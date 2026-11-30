@@ -87,7 +87,7 @@ def load_previous() -> dict:
 
 def repo_record(item: dict, category: dict, previous: dict, scanned_at: str) -> dict:
     full_name = item.get("full_name", "")
-    old = previous.get(full_name, {})
+    old = previous.get(full_name.lower(), {})
     stars = int(item.get("stargazers_count") or 0)
     old_stars = old.get("stars")
     license_info = item.get("license") or {}
