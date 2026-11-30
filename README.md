@@ -164,6 +164,49 @@ Actions：
 
 https://github.com/offddo/Repository-name-power-electronics-radar/actions
 
+
+---
+
+# GitHub 开源项目雷达
+
+在原电力电子资讯雷达之外，新增独立的 GitHub 项目发现模块。两个模块共享同一网站入口，但数据、采集任务和历史记录相互隔离。
+
+## 六大技术领域
+
+- 控制理论：control-theory、control-systems
+- 机器人：robotics、ROS
+- 嵌入式：embedded、STM32、RTOS
+- FPGA：FPGA、Verilog、VHDL
+- 科学计算：scientific-computing、numerical-methods
+- AI 工具：AI Agent、LLM、automation
+
+## 项目数据与采集
+
+新增数据目录：
+
+```text
+data/projects/
+├── latest.json
+└── history/
+    └── YYYY-MM-DD.json
+```
+
+采集程序为 `scripts/collect_projects.py`，使用 GitHub Repository Search API。每个领域最多收集 30 个候选仓库，记录仓库地址、简介、Topics、语言、Star、Fork、License、最近推送时间等元数据。
+
+GitHub Actions 工作流为 `.github/workflows/open-source-radar.yml`，每天 08:20（北京时间）运行，也支持手动触发。采集程序会比较上一次快照，计算两次成功采集之间的 Star 变化；首次发现的项目不显示增长值。
+
+> Star 增长是采集间隔内的差值，不是实时增长速度；最近推送时间也不等于持续高质量维护。项目分类来自 GitHub Topics，可能存在漏检或交叉分类。
+
+## 个人学习管理
+
+收藏和学习状态保存在当前浏览器的 localStorage，不上传到服务器。清理浏览器数据或更换设备会影响这些本地记录；需要跨设备同步时再考虑独立数据库。
+
+## DeepSeek 项目分析
+
+项目详情可调用现有 Cloudflare Worker，对 README 执行中文总结、学习难度分析、项目活跃度分析，以及安装与复现指南。浏览器只保存 Worker 地址，不保存 DeepSeek API Key；请求沿用 Worker 的 Cloudflare Turnstile 验证和限流机制。
+
+AI 分析受 README 内容完整度和 Worker 请求长度限制影响。安装命令、技术能力和维护状况必须以仓库原始内容为依据，不能把模型推测当成项目事实。
+
 ## License
 
 本项目的代码和数据处理流程用于个人技术学习与研究。原始文章、论文、图片、商标及其他内容的版权归其原作者或权利人所有。

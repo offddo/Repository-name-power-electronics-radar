@@ -1,0 +1,67 @@
+name: Open Source Project Radar
+
+on:
+  schedule:
+    - cron: "20 0 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/collect_projects.py"
+      - "scripts/project-radar.js"
+      - "assets/project-radar.css"
+      - "index.html"
+      - "README.md"
+      - ".github/workflows/open-source-radar.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: open-source-project-radar
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependency
+        run: python -m pip install --upgrade requests
+
+      - name: Validate collector and frontend JavaScript
+        run: |
+          python -m py_compile scripts/collect_projects.py
+          node --check scripts/project-radar.js
+
+      - name: Collect GitHub repositories
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/collect_projects.py
+
+      - name: Commit project snapshots
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/projects/latest.json data/projects/history/
+          if git diff --cached --quiet; then
+            echo "No project data changes."
+            exit 0
+          fi
+          git commit -m "Update open-source project radar"
+          git fetch origin "$GITHUB_REF_NAME"
+          if ! git rebase "origin/$GITHUB_REF_NAME"; then
+            echo "Concurrent run updated the same daily snapshot; keep this run’s project snapshot."
+            git checkout --theirs -- data/projects/latest.json data/projects/history/
+            git add data/projects/latest.json data/projects/history/
+            GIT_EDITOR=true git rebase --continue
+          fi
+          git push origin "HEAD:$GITHUB_REF_NAME"
