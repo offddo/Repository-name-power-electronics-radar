@@ -21,6 +21,7 @@ HISTORY_DIR = PROJECTS_DIR / "history"
 LATEST_PATH = PROJECTS_DIR / "latest.json"
 API = "https://api.github.com/search/repositories"
 UTC = timezone.utc
+BEIJING = timezone(timedelta(hours=8))
 
 CATEGORIES = [
     {
@@ -139,7 +140,7 @@ def search_category(category: dict, previous: dict, scanned_at: str) -> tuple[li
 
 def main() -> None:
     scanned_at = iso_now()
-    date_key = scanned_at[:10]
+    date_key = datetime.now(BEIJING).date().isoformat()
     previous_data = load_previous()
     previous = {
         item.get("full_name", "").lower(): item
