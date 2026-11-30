@@ -27,37 +27,37 @@ CATEGORIES = [
         "id": "control",
         "name": "控制理论",
         "description": "控制系统、自动控制、系统辨识与优化",
-        "query": "topic:control-theory OR topic:control-systems",
+        "query": "topic:control-systems",
     },
     {
         "id": "robotics",
         "name": "机器人",
         "description": "机器人学、ROS、运动规划与仿真",
-        "query": "topic:robotics OR topic:ros",
+        "query": "topic:robotics",
     },
     {
         "id": "embedded",
         "name": "嵌入式",
         "description": "嵌入式开发、STM32、RTOS 与边缘设备",
-        "query": "topic:embedded OR topic:stm32 OR topic:rtos",
+        "query": "topic:embedded",
     },
     {
         "id": "fpga",
         "name": "FPGA",
         "description": "FPGA、Verilog、VHDL 与数字硬件设计",
-        "query": "topic:fpga OR topic:verilog OR topic:vhdl",
+        "query": "topic:fpga",
     },
     {
         "id": "scientific-computing",
         "name": "科学计算",
         "description": "数值计算、科学编程、仿真与计算工具",
-        "query": "topic:scientific-computing OR topic:numerical-methods",
+        "query": "topic:scientific-computing",
     },
     {
         "id": "ai-tools",
         "name": "AI 工具",
         "description": "LLM、AI Agent、自动化与开发者工具",
-        "query": "topic:ai-agents OR topic:llm OR topic:automation",
+        "query": "topic:llm",
     },
 ]
 
@@ -124,7 +124,7 @@ def repo_record(item: dict, category: dict, previous: dict, scanned_at: str) -> 
 
 def search_category(category: dict, previous: dict, scanned_at: str) -> tuple[list[dict], int]:
     cutoff = (datetime.now(UTC).date() - timedelta(days=365)).isoformat()
-    query = f"({category['query']}) stars:>=10 pushed:>={cutoff} fork:false archived:false"
+    query = f"{category['query']} stars:>=10 pushed:>={cutoff} fork:false archived:false"
     params = {"q": query, "sort": "updated", "order": "desc", "per_page": 30, "page": 1}
     response = SESSION.get(API, params=params, timeout=30)
     response.raise_for_status()
