@@ -173,6 +173,9 @@ def main() -> None:
         })
         print(f"{category['name']}: {len(records)} repositories (GitHub total {total})")
 
+    if not all_repositories:
+        raise RuntimeError("GitHub Search API returned zero repositories across all six categories; keeping the previous snapshot unchanged.")
+
     repositories = sorted(
         all_repositories.values(),
         key=lambda item: (
