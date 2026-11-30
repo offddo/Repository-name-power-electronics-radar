@@ -29,6 +29,5 @@ $("projectSaveWorker").onclick=function(){var u=$("projectWorkerUrl").value.trim
 $("projectCloseAI").onclick=function(){$("projectAI").hidden=true;state.aiTarget=null;};
 document.querySelectorAll("[data-ai-kind]").forEach(function(b){b.onclick=function(){analyze(b.dataset.aiKind);};});
 $("projectWorkerUrl").value=localStorage.getItem("deepseek-proxy-url")||"";
-window.addEventListener("load",function(){if(window.turnstile)mountTurnstile();});
 setView("power");
 })();
