@@ -29,5 +29,6 @@ $("projectSaveWorker").onclick=function(){var u=$("projectWorkerUrl").value.trim
 $("projectCloseAI").onclick=function(){$("projectAI").hidden=true;state.aiTarget=null;};
 document.querySelectorAll("[data-ai-kind]").forEach(function(b){b.onclick=function(){analyze(b.dataset.aiKind);};});
 $("projectWorkerUrl").value=localStorage.getItem("deepseek-proxy-url")||"";
+var turnstileScript=document.querySelector('script[src*="turnstile"]');if(turnstileScript)turnstileScript.addEventListener("load",function(){if(!$("projectAI").hidden)mountTurnstile();});
 setView("power");
 })();
