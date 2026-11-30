@@ -58,5 +58,10 @@ jobs:
           fi
           git commit -m "Update open-source project radar"
           git fetch origin "$GITHUB_REF_NAME"
-          git rebase "origin/$GITHUB_REF_NAME"
+          if ! git rebase "origin/$GITHUB_REF_NAME"; then
+            echo "Concurrent run updated the same daily snapshot; keep this run’s project snapshot."
+            git checkout --theirs -- data/projects/latest.json data/projects/history/
+            git add data/projects/latest.json data/projects/history/
+            GIT_EDITOR=true git rebase --continue
+          fi
           git push origin "HEAD:$GITHUB_REF_NAME"
