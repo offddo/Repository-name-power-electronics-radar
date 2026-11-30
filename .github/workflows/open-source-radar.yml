@@ -7,6 +7,10 @@ on:
   push:
     paths:
       - "scripts/collect_projects.py"
+      - "scripts/project-radar.js"
+      - "assets/project-radar.css"
+      - "index.html"
+      - "README.md"
       - ".github/workflows/open-source-radar.yml"
 
 permissions:
@@ -31,6 +35,11 @@ jobs:
 
       - name: Install dependency
         run: python -m pip install --upgrade requests
+
+      - name: Validate collector and frontend JavaScript
+        run: |
+          python -m py_compile scripts/collect_projects.py
+          node --check scripts/project-radar.js
 
       - name: Collect GitHub repositories
         env:
