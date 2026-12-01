@@ -23,6 +23,50 @@ CATEGORIES = [
  {"id":"scientific-computing","name":"科学计算","description":"数值计算、优化、科学编程与计算工具","query":"topic:scientific-computing","sort":"stars"},
  {"id":"ai-tools","name":"AI 工具","description":"辅助学习、代码阅读与开发自动化工具","query":"topic:llm","sort":"updated"},
 ]
+
+CURATED_SEEDS = {
+ "power-electronics":[
+  "Aalto-Electric-Drives/motulator","fl4p/fugu-mppt-firmware","OpenRealTimeSimulation/SolverCodegen",
+  "XiangYyang/SOGI-PLL","owntech-foundation/Core","owntech-foundation/three_phase_inverter",
+  "owntech-foundation/OWNVERTER","owntech-foundation/micro-inverter","yuguang-power/SmartBMS",
+  "Rootthecause/DCDC","sawmacharles/ngspice_augmentation-src","LeVoileuxFaucher/convertisseurs-dc-dc",
+  "aly-rakha/modified-luo-converter-ltspice","MouaadO/synchronous-buck-converter","MouaadO/jones-thyristor-chopper",
+  "ClemF4/Digitally-Managed-Boost-Converter","PEESEgroup/Unified-Decentralized-Small-Signal-Stability-Criterion-for-Grid-Connected-Converters",
+  "GaetanoLongo/PowerElectronics","KSKelvin-Github/Qspice","mohammadrezwankhan/matlab-simulink-energy-lab",
+  "dweggg/inverter","Paesee/microgrid"
+ ],
+ "control":[
+  "Aalto-Electric-Drives/motulator","XiangYyang/SOGI-PLL",
+  "PEESEgroup/Unified-Decentralized-Small-Signal-Stability-Criterion-for-Grid-Connected-Converters",
+  "Paesee/microgrid","DPritykin/Control-Theory-Course","giusalfieri/control-theory-notes",
+  "python-control/Slycot"
+ ],
+ "embedded":[
+  "fl4p/fugu-mppt-firmware","owntech-foundation/Core","owntech-foundation/micro-inverter",
+  "yuguang-power/SmartBMS","alvaroserdotte/STM32-SERVO-FOC-PMSM-with-Encoder",
+  "ClemF4/Digitally-Managed-Boost-Converter"
+ ],
+ "fpga":[
+  "OpenRealTimeSimulation/SolverCodegen","RDSik/FPGA-Awesome-list","open-sdr/openwifi",
+  "logisim-evolution/logisim-evolution"
+ ],
+ "simulation":[
+  "sawmacharles/ngspice_augmentation-src","aly-rakha/modified-luo-converter-ltspice",
+  "KSKelvin-Github/Qspice","MouaadO/synchronous-buck-converter","MouaadO/jones-thyristor-chopper",
+  "efantnu/pwrsys-matlab","PEESEgroup/Unified-Decentralized-Small-Signal-Stability-Criterion-for-Grid-Connected-Converters",
+  "mohammadrezwankhan/matlab-simulink-energy-lab"
+ ],
+ "robotics":[
+  "Aalto-Electric-Drives/motulator","Paesee/microgrid","dweggg/inverter",
+  "alvaroserdotte/STM32-SERVO-FOC-PMSM-with-Encoder","HorizonRobotics/HoloMotion"
+ ],
+ "scientific-computing":[
+  "Aalto-Electric-Drives/motulator","PEESEgroup/Unified-Decentralized-Small-Signal-Stability-Criterion-for-Grid-Connected-Converters",
+  "mohammadrezwankhan/matlab-simulink-energy-lab","numpy/numpy","scipy/scipy","python-control/python-control"
+ ],
+ "ai-tools":["langchain-ai/langchain","google-gemini/gemini-cli","langflow-ai/langflow"]
+}
+
 SESSION=requests.Session()
 SESSION.headers.update({"Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28","User-Agent":"offddo-power-electronics-learning-radar"})
 TOKEN=os.getenv("GITHUB_TOKEN") or os.getenv("GH_TOKEN")
@@ -137,6 +181,32 @@ def search_category(category,previous,scanned_at):
    else: raise
  raise RuntimeError(f"Search failed for category {category['id']}")
 
+
+def collect_curated_seeds(previous, scanned_at, seed_map=None):
+ """Refresh a small hand-curated set via GitHub core API; missing/archived repos are skipped."""
+ seed_map = seed_map or CURATED_SEEDS
+ categories = {category["id"]:category for category in CATEGORIES}
+ collected = {}
+ for category_id, names in seed_map.items():
+  category = categories.get(category_id)
+  if not category: continue
+  for full_name in names:
+   try:
+    response = SESSION.get(f"https://api.github.com/repos/{full_name}",timeout=20)
+    if response.status_code == 404:
+     print("Curated seed not found:",full_name); continue
+    response.raise_for_status()
+    item = response.json()
+    if item.get("archived") or item.get("disabled"): continue
+    record = repo_record(item,category,previous,scanned_at)
+    record["curated_seed"] = True
+    record["curated_seed_reason"] = "人工精选候选；仍需自行检查源码、License、测试和复现情况"
+    merge_record(collected,record)
+   except requests.RequestException as exc:
+    print("Curated seed fetch skipped:",full_name,repr(exc))
+   time.sleep(0.25)
+ return collected
+
 def atomic_write(path,content):
  path.parent.mkdir(parents=True,exist_ok=True)
  tmp=path.with_suffix(path.suffix+".tmp")
@@ -159,7 +229,7 @@ def main():
   print(f"{category['name']}: {len(records)} records (GitHub reports {total})")
  if not all_repositories:
   raise RuntimeError("Zero repositories returned; refusing to replace the existing snapshot.")
- repositories=sorted(all_repositories.values(),key=lambda x:(x.get("discovery_score",0),x.get("stars",0),x.get("pushed_at") or ""),reverse=True)
+ curated=collect_curated_seeds(previous,scanned_at)\n for key,record in curated.items():\n  merge_record(all_repositories,record)\n repositories=sorted(all_repositories.values(),key=lambda x:(x.get("category_priority",0),x.get("discovery_score",0),x.get("stars",0),x.get("pushed_at") or ""),reverse=True)
  payload={"schema_version":"2.0","radar_type":"github-open-source-projects-learning","scanned_at":scanned_at,"report_date":date_key,
  "category_count":len(CATEGORIES),"repository_count":len(repositories),"categories":CATEGORIES,"category_stats":category_stats,"repositories":repositories,
  "data_notes":["候选项目来自 GitHub Search API，分类可能交叉且非全量索引。","发现分仅基于 Star、近期推送、描述/Topic、License 与 Fork 等元数据，不代表代码质量、安全性或学习适配认证。","Star 增量是两次成功采集间差值；首次发现项目没有历史差值。","长期未更新项目可能仍具有学习价值，活跃度仅是参考信号。"]}
