@@ -79,6 +79,25 @@ class ProjectCollectorTests(unittest.TestCase):
         self.assertEqual(set(result["also_in_categories"]), {"control", "embedded"})
         self.assertEqual(result["category_priority"], 95)
 
+
+    def test_curated_seed_fetch_uses_core_api_and_marks_seed(self):
+        response = Mock()
+        response.status_code = 200
+        response.raise_for_status.return_value = None
+        response.json.return_value = {
+            "full_name": "Org/Converter", "name": "Converter", "owner": {"login": "Org"},
+            "html_url": "https://github.com/Org/Converter", "description": "Power electronics converter",
+            "topics": ["power-electronics"], "stargazers_count": 22, "forks_count": 4,
+            "open_issues_count": 0, "watchers_count": 22, "license": {"spdx_id": "MIT"},
+            "created_at": "2025-01-01T00:00:00Z", "updated_at": "2026-11-01T00:00:00Z",
+            "pushed_at": "2026-11-01T00:00:00Z", "default_branch": "main",
+            "archived": False, "disabled": False,
+        }
+        with patch.object(collector.SESSION, "get", return_value=response), patch.object(collector.time, "sleep"):
+            seeds = collector.collect_curated_seeds({}, "2026-12-01T00:00:00Z", {"power-electronics": ["Org/Converter"]})
+        self.assertIn("org/converter", seeds)
+        self.assertTrue(seeds["org/converter"]["curated_seed"])
+
     def test_empty_search_results_are_not_published(self):
         # Main has a strict non-empty guard; test it by asserting its source contract.
         source = Path(collector.__file__).read_text(encoding="utf-8")
