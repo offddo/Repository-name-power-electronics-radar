@@ -131,7 +131,7 @@ def build_brief(items, label, start_date=None, end_date=None):
     top = sorted(items, key=lambda x: x.get("radar_score", 0), reverse=True)[:3]
     lines = [f"{label}共 {len(items)} 条已验证事件。"]
     if counts:
-        order = ["国内论文", "国内资讯", "国际论文", "国际资讯"]
+        order = ["国内资讯", "国际资讯"]
         parts = [f"{x}{counts[x]}条" for x in order if x in counts]
         lines.append("来源构成：" + "、".join(parts) + "。")
     if topics:
