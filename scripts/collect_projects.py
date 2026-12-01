@@ -75,6 +75,20 @@ def repo_record(item,category,previous,scanned_at):
  record["discovery_score_factors"]=factors
  return record
 
+def merge_record(records, record):
+ """Merge duplicate search hits without losing cross-category membership."""
+ key = record["full_name"].lower()
+ existing = records.get(key)
+ if existing is None:
+  record["also_in_categories"] = []
+  records[key] = record
+  return
+ categories = set(existing.get("also_in_categories", []))
+ categories.update(filter(None, [existing.get("category_id"), record.get("category_id")]))
+ if record.get("discovery_score", 0) > existing.get("discovery_score", 0):
+  existing.update(record)
+ existing["also_in_categories"] = sorted(categories)
+
 def search_category(category,previous,scanned_at):
  query=f"({category['query']}) stars:>=10 fork:false archived:false"
  params={"q":query,"sort":category.get("sort","updated"),"order":"desc","per_page":30,"page":1}
@@ -113,14 +127,7 @@ def main():
   if index: time.sleep(7)
   records,total=search_category(category,previous,scanned_at)
   for record in records:
-   key=record["full_name"].lower()
-   if key in all_repositories:
-    existing=all_repositories[key]
-    existing["also_in_categories"]=sorted(set(existing.get("also_in_categories",[])+[category["id"]]))
-    if record["discovery_score"]>existing.get("discovery_score",-1):
-     overlap=existing["also_in_categories"]; existing.update(record); existing["also_in_categories"]=overlap
-   else:
-    record["also_in_categories"]=[]; all_repositories[key]=record
+   merge_record(all_repositories,record)
   category_stats.append({"id":category["id"],"name":category["name"],"candidate_count":len(records),"github_total_count":total})
   print(f"{category['name']}: {len(records)} records (GitHub reports {total})")
  if not all_repositories:
