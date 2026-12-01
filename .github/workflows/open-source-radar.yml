@@ -10,6 +10,10 @@ on:
       - "scripts/project-radar.js"
       - "assets/project-radar.css"
       - "index.html"
+      - "pwa.js"
+      - "sw.js"
+      - "manifest.webmanifest"
+      - "icons/**"
       - "README.md"
       - ".github/workflows/open-source-radar.yml"
 
