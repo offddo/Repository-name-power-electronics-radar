@@ -189,8 +189,29 @@ technical_summary只能讨论SOURCE_TEXT明确出现的器件、拓扑、控制�
 """
     schema = {"events": [{"id": "", "title": "", "source_type": "", "primary_source": "", "published_at": "", "link": "", "category": [], "importance": "重点|一般", "plain_summary": "", "technical_summary": "", "technical": {"voltage": "", "power": "", "topology": "", "device": "", "switching_frequency": "", "efficiency": "", "power_density": "", "isolation": "", "control": "", "application": ""}, "industrialization": {"stage": "研究论文|实验室样机|工程样机|产品发布|试点/示范|试产|量产|商业部署|未知", "status": "", "target": ""}, "evidence": {"confirmed_facts": [], "source_claims": [], "inferences": [], "unknowns": []}, "sources": []}], "directions": {}, "observations": [], "quality_notes": ""}
     prompt = rules + "\n报告日期：" + report_date + "\n输出结构：\n" + json.dumps(schema, ensure_ascii=False) + "\n输入事件（只允许引用每条的SOURCE_TEXT）：\n" + json.dumps(events, ensure_ascii=False)
-    response = requests.post("https://api.deepseek.com/chat/completions", headers={"Authorization": "Bearer " + key, "Content-Type": "application/json"}, json={"model": "deepseek-chat", "messages": [{"role": "system", "content": "只输出合法JSON；严格执行SOURCE_TEXT事实边界。"}, {"role": "user", "content": prompt}], "temperature": 0.05, "max_tokens": 9000, "response_format": {"type": "json_object"}}, timeout=180)
-    response.raise_for_status(); text = response.json()["choices"][0]["message"]["content"].strip(); return json.loads(re.sub(r"^```(?:json)?\s*|\s*```$", "", text, flags=re.I).strip())
+    payload = {"model": "deepseek-chat", "messages": [{"role": "system", "content": "只输出合法JSON；严格执行SOURCE_TEXT事实边界。"}, {"role": "user", "content": prompt}], "temperature": 0.05, "max_tokens": 9000, "response_format": {"type": "json_object"}}
+    response = None
+    for attempt in range(3):
+        response = requests.post("https://api.deepseek.com/chat/completions", headers={"Authorization": "Bearer " + key, "Content-Type": "application/json"}, json=payload, timeout=180)
+        if response.status_code == 429 or response.status_code >= 500:
+            wait = min(30, 5 * (attempt + 1))
+            print(f"DeepSeek temporary status {response.status_code}; retry {attempt + 1}/3 after {wait}s")
+            if attempt < 2:
+                import time
+                time.sleep(wait)
+                continue
+        response.raise_for_status()
+        break
+    if response is None:
+        raise RuntimeError("DeepSeek request failed without a response")
+    result = response.json()
+    message = result.get("choices", [{}])[0].get("message", {})
+    content = message.get("content") or ""
+    if not content.strip():
+        raise ValueError("DeepSeek returned an empty content body")
+    content = content.strip().replace("```json", "").replace("```", "").strip()
+    return json.loads(content)
+
 def normalize_ai_event(ai_event, base):
     e = dict(ai_event or {})
     for k in ["id", "title", "source_type", "primary_source", "published_at", "link", "summary_raw", "source_text"]: e[k] = base.get(k, e.get(k, ""))
