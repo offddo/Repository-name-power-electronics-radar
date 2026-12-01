@@ -2,7 +2,7 @@ import sys
 import unittest
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import collect_projects as collector
@@ -41,11 +41,11 @@ class ProjectCollectorTests(unittest.TestCase):
 
     def test_search_category_retries_rate_limit_then_returns_data(self):
         category = {"id": "test", "name": "Test", "query": "converter", "sort": "stars"}
-        mock_response = unittest.mock.Mock()
+        mock_response = Mock()
         mock_response.status_code = 200
         mock_response.headers = {}
         mock_response.json.return_value = {"total_count": 1, "items": []}
-        with patch.object(collector.SESSION, "get", side_effect=[unittest.mock.Mock(status_code=429, headers={"Retry-After": "0"}), mock_response]) as mocked, patch.object(collector.time, "sleep"):
+        with patch.object(collector.SESSION, "get", side_effect=[Mock(status_code=429, headers={"Retry-After": "0"}), mock_response]) as mocked, patch.object(collector.time, "sleep"):
             rows, total = collector.search_category(category, {}, "2026-12-01T00:00:00Z")
         self.assertEqual(rows, [])
         self.assertEqual(total, 1)
