@@ -59,6 +59,12 @@ class ProjectCollectorTests(unittest.TestCase):
         self.assertFalse(collector.category_relevant(unrelated, "power-electronics"))
         self.assertTrue(collector.category_relevant(relevant, "power-electronics"))
 
+
+    def test_category_queries_use_single_github_topic_qualifier(self):
+        self.assertEqual(len(collector.CATEGORIES), 8)
+        self.assertTrue(all(category["query"].startswith("topic:") for category in collector.CATEGORIES))
+        self.assertIn("power-electronics", next(c["id"] for c in collector.CATEGORIES if c["id"] == "power-electronics"))
+
     def test_category_priority_prefers_professional_focus(self):
         self.assertGreater(collector.CATEGORY_PRIORITY["power-electronics"], collector.CATEGORY_PRIORITY["ai-tools"])
 
