@@ -1,4 +1,4 @@
-"""Fetch source article text for the news radar; academic-paper collection is intentionally excluded."""
+"""Fetch source article text only when the collector has no usable text."""
 import html
 import re
 import requests
@@ -43,23 +43,34 @@ def extract_text(raw):
         if text not in seen:
             seen.add(text)
             output.append(text)
-    return "\\n".join(output)[:MAX_BODY]
+    return "\n".join(output)[:MAX_BODY]
 
 def fetch_source_text(url):
     final_url, raw = fetch_html(url)
     return final_url, extract_text(raw)
 
 def enrich_events(events):
-    """Fetch/normalize article text; mark extraction state without inventing content."""
+    """Preserve already collected text; fetch only missing/short content as fallback."""
     for event in events:
+        existing = clean_text(event.get("source_text", ""))
+        if len(existing) >= 300:
+            event["source_text"] = existing[:MAX_BODY]
+            event.setdefault("source_content_status", "full_article")
+            continue
         url = event.get("link", "")
         final_url, body = fetch_source_text(url)
         if final_url and final_url != url:
             event["link"] = final_url
-        if body:
+        if len(body) >= 300:
             event["source_text"] = body[:MAX_BODY]
             event["source_content_status"] = "full_or_article_text"
         else:
-            event["source_content_status"] = "rss_only"
-    print("News sources enriched:", len(events))
+            excerpt = clean_text(event.get("summary_raw", ""))
+            if excerpt:
+                event["source_text"] = excerpt[:MAX_BODY]
+                event["source_content_status"] = "rss_only"
+            else:
+                event["source_text"] = ""
+                event["source_content_status"] = "unavailable"
+    print("News source text prepared:", len(events))
     return events
