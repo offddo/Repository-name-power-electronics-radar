@@ -63,7 +63,7 @@ jobs:
           data = json.loads(Path('data.json').read_text(encoding='utf-8'))
           fresh = int(data.get('event_count') or 0)
           if fresh <= 0:
-              raise SystemExit('No fresh news/paper records collected; refusing to mark this run successful or overwrite the published snapshot.')
+              raise SystemExit('No fresh news records collected; refusing to mark this run successful or overwrite the published snapshot.')
           print(f'Fresh collection guard passed: {fresh} records')
           PY
           python scripts/postprocess.py
