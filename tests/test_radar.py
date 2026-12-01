@@ -6,6 +6,7 @@ from radar_impl import canonical_url, same_event, topic_list
 
 
 class RadarSmokeTests(unittest.TestCase):
+    # QA branch validates the exact production collector source files.
     def test_tracking_query_is_removed(self):
         self.assertEqual(
             canonical_url("https://www.example.com/article/?utm_source=rss&gclid=abc&id=5#top"),
