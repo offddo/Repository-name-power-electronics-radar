@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "radar_type": "github-open-source-projects",
-  "scanned_at": "2026-12-01T01:06:53Z",
+  "scanned_at": "2026-12-01T01:07:46Z",
   "report_date": "2026-12-01",
   "category_count": 6,
   "repository_count": 177,
@@ -114,12 +114,12 @@
       "license": "MIT",
       "created_at": "2025-07-22T22:22:28Z",
       "updated_at": "2026-12-01T01:04:21Z",
-      "pushed_at": "2026-12-01T01:04:31Z",
+      "pushed_at": "2026-12-01T01:08:19Z",
       "default_branch": "main",
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 267289,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -154,17 +154,17 @@
       ],
       "stars": 64199,
       "forks": 13698,
-      "open_issues": 5686,
+      "open_issues": 5687,
       "watchers": 64199,
       "license": "NOASSERTION",
       "created_at": "2023-07-27T00:09:52Z",
       "updated_at": "2026-12-01T01:00:47Z",
-      "pushed_at": "2026-12-01T01:06:04Z",
+      "pushed_at": "2026-12-01T01:07:41Z",
       "default_branch": "main",
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T01:01:45Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 64199,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -210,7 +210,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 51266,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -251,7 +251,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T01:01:45Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 48826,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -298,7 +298,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:53:26Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 41221,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -334,12 +334,12 @@
       "license": "Apache-2.0",
       "created_at": "2025-06-26T01:37:46Z",
       "updated_at": "2026-11-30T23:26:51Z",
-      "pushed_at": "2026-12-01T01:04:48Z",
+      "pushed_at": "2026-12-01T01:08:21Z",
       "default_branch": "main",
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:56:26Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 31059,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -386,7 +386,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 30353,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -430,8 +430,8 @@
       "default_branch": "main",
       "archived": false,
       "disabled": false,
-      "first_seen_at": "2026-12-01T01:06:53Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "first_seen_at": "2026-12-01T01:07:46Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": null,
       "stars_gained_since_last_scan": null,
       "also_in_categories": []
@@ -457,17 +457,17 @@
       ],
       "stars": 21475,
       "forks": 3334,
-      "open_issues": 2388,
+      "open_issues": 2392,
       "watchers": 21475,
       "license": "MIT",
       "created_at": "2024-06-21T15:55:04Z",
       "updated_at": "2026-12-01T00:12:02Z",
-      "pushed_at": "2026-12-01T01:06:49Z",
+      "pushed_at": "2026-12-01T01:08:04Z",
       "default_branch": "main",
       "archived": false,
       "disabled": false,
-      "first_seen_at": "2026-12-01T01:06:53Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "first_seen_at": "2026-12-01T01:07:46Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": null,
       "stars_gained_since_last_scan": null,
       "also_in_categories": []
@@ -506,17 +506,17 @@
       ],
       "stars": 17562,
       "forks": 1712,
-      "open_issues": 1646,
+      "open_issues": 1645,
       "watchers": 17562,
       "license": "Apache-2.0",
       "created_at": "2014-04-28T23:29:15Z",
       "updated_at": "2026-12-01T00:53:37Z",
-      "pushed_at": "2026-12-01T00:52:28Z",
+      "pushed_at": "2026-12-01T01:07:50Z",
       "default_branch": "master",
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:56:26Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 17562,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -557,7 +557,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 17223,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -606,7 +606,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 16463,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -653,7 +653,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 16376,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -687,7 +687,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 15270,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -723,7 +723,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 11896,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -765,7 +765,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T01:01:45Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 10839,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -800,7 +800,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 10168,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -833,7 +833,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T01:01:45Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 6019,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -882,7 +882,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 5601,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -918,7 +918,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 5202,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -958,7 +958,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 5186,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -1001,7 +1001,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 4245,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -1049,8 +1049,8 @@
       "default_branch": "main",
       "archived": false,
       "disabled": false,
-      "first_seen_at": "2026-12-01T01:06:53Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "first_seen_at": "2026-12-01T01:07:46Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": null,
       "stars_gained_since_last_scan": null,
       "also_in_categories": []
@@ -1088,7 +1088,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:53:26Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 2714,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -1112,17 +1112,17 @@
       ],
       "stars": 2551,
       "forks": 557,
-      "open_issues": 548,
+      "open_issues": 550,
       "watchers": 2551,
       "license": "Apache-2.0",
       "created_at": "2026-06-19T20:27:39Z",
       "updated_at": "2026-12-01T00:56:49Z",
-      "pushed_at": "2026-12-01T00:58:26Z",
+      "pushed_at": "2026-12-01T01:08:05Z",
       "default_branch": "main",
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:56:26Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 2551,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -1166,7 +1166,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 2525,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -1206,7 +1206,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 2306,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -1250,7 +1250,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T01:01:45Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 2253,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -1283,7 +1283,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 2247,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -1318,7 +1318,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 1781,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -1354,7 +1354,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 1765,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -1393,7 +1393,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 1751,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -1434,7 +1434,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 1739,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -1475,7 +1475,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 1678,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -1522,7 +1522,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 1599,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -1567,7 +1567,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 1541,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -1611,8 +1611,8 @@
       "default_branch": "main",
       "archived": false,
       "disabled": false,
-      "first_seen_at": "2026-12-01T01:06:53Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "first_seen_at": "2026-12-01T01:07:46Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": null,
       "stars_gained_since_last_scan": null,
       "also_in_categories": []
@@ -1649,7 +1649,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 1447,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -1688,7 +1688,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:53:26Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 1412,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -1726,7 +1726,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 1286,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -1763,7 +1763,7 @@
       ],
       "stars": 1270,
       "forks": 173,
-      "open_issues": 656,
+      "open_issues": 659,
       "watchers": 1270,
       "license": "Apache-2.0",
       "created_at": "2021-08-16T16:01:29Z",
@@ -1773,7 +1773,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 1270,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -1812,7 +1812,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 1248,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -1843,7 +1843,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 1168,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -1883,7 +1883,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 1075,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -1932,7 +1932,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 1037,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -1970,7 +1970,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 1033,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -2018,7 +2018,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 982,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -2061,7 +2061,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 790,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -2104,7 +2104,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 754,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -2145,7 +2145,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 695,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -2192,7 +2192,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 683,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -2237,7 +2237,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:56:26Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 605,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -2272,7 +2272,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 604,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -2310,10 +2310,55 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 596,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
+    },
+    {
+      "id": "autonomous-ai/lampos",
+      "full_name": "autonomous-ai/lampOS",
+      "name": "lampOS",
+      "owner": "autonomous-ai",
+      "html_url": "https://github.com/autonomous-ai/lampOS",
+      "description": "The open-source operating system for physical AI.",
+      "category_id": "robotics",
+      "category_name": "机器人",
+      "language": "Rust",
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "claude-code",
+        "embedded",
+        "llm",
+        "open-source-robotics",
+        "openclaw",
+        "operating-system",
+        "physical-ai",
+        "raspberry-pi",
+        "reachy-mini",
+        "robotics",
+        "robots",
+        "voice-assistant"
+      ],
+      "stars": 594,
+      "forks": 90,
+      "open_issues": 259,
+      "watchers": 594,
+      "license": "Apache-2.0",
+      "created_at": "2026-06-04T17:37:16Z",
+      "updated_at": "2026-11-30T04:53:31Z",
+      "pushed_at": "2026-12-01T01:07:52Z",
+      "default_branch": "lamp-voice",
+      "archived": false,
+      "disabled": false,
+      "first_seen_at": "2026-11-30T20:02:50Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
+      "previous_stars": 594,
+      "stars_gained_since_last_scan": 0,
+      "also_in_categories": [
+        "embedded"
+      ]
     },
     {
       "id": "ttlequals0/minuspod",
@@ -2355,55 +2400,10 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T01:01:45Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 594,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
-    },
-    {
-      "id": "autonomous-ai/lampos",
-      "full_name": "autonomous-ai/lampOS",
-      "name": "lampOS",
-      "owner": "autonomous-ai",
-      "html_url": "https://github.com/autonomous-ai/lampOS",
-      "description": "The open-source operating system for physical AI.",
-      "category_id": "robotics",
-      "category_name": "机器人",
-      "language": "Rust",
-      "topics": [
-        "agentic-ai",
-        "ai-agents",
-        "claude-code",
-        "embedded",
-        "llm",
-        "open-source-robotics",
-        "openclaw",
-        "operating-system",
-        "physical-ai",
-        "raspberry-pi",
-        "reachy-mini",
-        "robotics",
-        "robots",
-        "voice-assistant"
-      ],
-      "stars": 594,
-      "forks": 90,
-      "open_issues": 259,
-      "watchers": 594,
-      "license": "Apache-2.0",
-      "created_at": "2026-06-04T17:37:16Z",
-      "updated_at": "2026-11-30T04:53:31Z",
-      "pushed_at": "2026-12-01T00:58:10Z",
-      "default_branch": "lamp-voice",
-      "archived": false,
-      "disabled": false,
-      "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
-      "previous_stars": 594,
-      "stars_gained_since_last_scan": 0,
-      "also_in_categories": [
-        "embedded"
-      ]
     },
     {
       "id": "juliacontrol/controlsystems.jl",
@@ -2449,7 +2449,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 587,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -2490,7 +2490,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 564,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -2537,7 +2537,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 542,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -2586,7 +2586,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 519,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -2620,7 +2620,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 474,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -2631,7 +2631,7 @@
       "name": "late-cli",
       "owner": "mlhher",
       "html_url": "https://github.com/mlhher/late-cli",
-      "description": "The AI agent that always stays sharp. 200k+ tokens of work in a 64k context window. Containerized overnight runs, plugins in any language. Sub-10ms, zero-dependency, local or cloud.",
+      "description": "Go coding agent: 250k+ tokens of work, 54k in context. Strips write tools from the main agent, forcing edits into disposable parallel subagents. Zero-config local or any cloud API.",
       "category_id": "ai-tools",
       "category_name": "AI 工具",
       "language": "Go",
@@ -2663,13 +2663,13 @@
       "watchers": 458,
       "license": "NOASSERTION",
       "created_at": "2026-02-22T05:00:28Z",
-      "updated_at": "2026-11-30T17:48:22Z",
+      "updated_at": "2026-12-01T01:08:15Z",
       "pushed_at": "2026-12-01T01:02:33Z",
       "default_branch": "main",
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T01:03:38Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 458,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -2704,7 +2704,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 453,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -2741,7 +2741,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T01:01:45Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 449,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -2790,7 +2790,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 448,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -2829,7 +2829,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 413,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -2871,7 +2871,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 406,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -2915,7 +2915,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 405,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -2948,7 +2948,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 403,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -2996,7 +2996,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 378,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -3039,7 +3039,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 357,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -3082,7 +3082,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 352,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -3131,7 +3131,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 351,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -3180,7 +3180,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T01:01:45Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 332,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -3218,7 +3218,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 329,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -3253,7 +3253,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 319,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -3300,7 +3300,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 290,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -3336,7 +3336,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 286,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -3377,7 +3377,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 273,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -3411,7 +3411,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:56:26Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 261,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -3447,7 +3447,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 260,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -3487,7 +3487,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 253,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -3533,7 +3533,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 221,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -3566,7 +3566,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 218,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -3612,7 +3612,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 198,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -3660,8 +3660,8 @@
       "default_branch": "master",
       "archived": false,
       "disabled": false,
-      "first_seen_at": "2026-12-01T01:06:53Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "first_seen_at": "2026-12-01T01:07:46Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": null,
       "stars_gained_since_last_scan": null,
       "also_in_categories": []
@@ -3710,7 +3710,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 193,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -3751,7 +3751,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 183,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -3791,7 +3791,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 178,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -3827,7 +3827,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 168,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": [
@@ -3878,7 +3878,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 161,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -3916,7 +3916,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 160,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -3954,7 +3954,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 157,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -4002,7 +4002,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 154,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -4049,7 +4049,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 148,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -4098,7 +4098,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 144,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -4138,7 +4138,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 143,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -4178,7 +4178,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 142,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -4219,7 +4219,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 141,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -4268,7 +4268,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 137,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -4305,7 +4305,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 135,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -4340,7 +4340,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 132,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -4375,7 +4375,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 130,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -4424,7 +4424,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T01:01:45Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 127,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -4473,7 +4473,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 118,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -4512,7 +4512,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 115,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -4544,7 +4544,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 114,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -4579,7 +4579,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 106,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -4616,7 +4616,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 103,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -4653,12 +4653,12 @@
       "license": "Apache-2.0",
       "created_at": "2026-04-17T15:00:19Z",
       "updated_at": "2026-12-01T00:55:58Z",
-      "pushed_at": "2026-12-01T01:06:46Z",
+      "pushed_at": "2026-12-01T01:08:10Z",
       "default_branch": "v5",
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:56:26Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 95,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -4707,7 +4707,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T01:01:45Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 95,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -4734,12 +4734,12 @@
       "license": "",
       "created_at": "2021-09-20T20:32:23Z",
       "updated_at": "2026-12-01T01:06:41Z",
-      "pushed_at": "2026-12-01T00:44:53Z",
+      "pushed_at": "2026-12-01T01:07:38Z",
       "default_branch": "master",
       "archived": false,
       "disabled": false,
-      "first_seen_at": "2026-12-01T01:06:53Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "first_seen_at": "2026-12-01T01:07:46Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": null,
       "stars_gained_since_last_scan": null,
       "also_in_categories": []
@@ -4777,7 +4777,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 86,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -4815,7 +4815,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 84,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": [
@@ -4865,8 +4865,8 @@
       "default_branch": "main",
       "archived": false,
       "disabled": false,
-      "first_seen_at": "2026-12-01T01:06:53Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "first_seen_at": "2026-12-01T01:07:46Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": null,
       "stars_gained_since_last_scan": null,
       "also_in_categories": []
@@ -4913,8 +4913,8 @@
       "default_branch": "main",
       "archived": false,
       "disabled": false,
-      "first_seen_at": "2026-12-01T01:06:53Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "first_seen_at": "2026-12-01T01:07:46Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": null,
       "stars_gained_since_last_scan": null,
       "also_in_categories": []
@@ -4963,7 +4963,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 80,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -5006,7 +5006,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 79,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -5043,7 +5043,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 74,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -5074,7 +5074,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 74,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -5116,7 +5116,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 73,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -5160,7 +5160,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 73,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -5209,7 +5209,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 71,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -5245,7 +5245,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 70,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -5290,7 +5290,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 68,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -5333,7 +5333,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 67,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -5376,7 +5376,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 59,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -5417,7 +5417,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 58,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -5457,7 +5457,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 53,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -5493,7 +5493,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 52,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -5535,7 +5535,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 52,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -5584,7 +5584,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 52,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -5628,7 +5628,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 51,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -5677,7 +5677,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T01:01:45Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 48,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -5722,7 +5722,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 48,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -5755,7 +5755,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 47,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -5791,7 +5791,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 45,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -5826,7 +5826,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 44,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -5863,7 +5863,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 41,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -5895,7 +5895,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 39,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -5936,7 +5936,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T01:01:45Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 38,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -5969,7 +5969,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 38,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -6005,17 +6005,17 @@
       ],
       "stars": 31,
       "forks": 5,
-      "open_issues": 11,
+      "open_issues": 10,
       "watchers": 31,
       "license": "",
       "created_at": "2026-03-30T20:35:21Z",
       "updated_at": "2026-11-25T08:05:43Z",
-      "pushed_at": "2026-12-01T01:07:33Z",
+      "pushed_at": "2026-12-01T01:08:00Z",
       "default_branch": "master",
       "archived": false,
       "disabled": false,
-      "first_seen_at": "2026-12-01T01:06:53Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "first_seen_at": "2026-12-01T01:07:46Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": null,
       "stars_gained_since_last_scan": null,
       "also_in_categories": []
@@ -6054,7 +6054,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 30,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -6089,7 +6089,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 28,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -6125,7 +6125,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 28,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -6160,7 +6160,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 28,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -6196,7 +6196,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 28,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -6230,7 +6230,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 25,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -6279,7 +6279,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 25,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -6312,7 +6312,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 25,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -6359,7 +6359,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 24,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -6395,17 +6395,17 @@
       ],
       "stars": 23,
       "forks": 2,
-      "open_issues": 228,
+      "open_issues": 229,
       "watchers": 23,
       "license": "MIT",
       "created_at": "2024-05-20T16:47:03Z",
       "updated_at": "2026-11-26T00:32:27Z",
-      "pushed_at": "2026-12-01T01:07:04Z",
+      "pushed_at": "2026-12-01T01:07:54Z",
       "default_branch": "main",
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 23,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -6448,7 +6448,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 22,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -6497,7 +6497,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 20,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -6530,7 +6530,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 20,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -6567,7 +6567,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 20,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -6606,7 +6606,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 19,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -6641,7 +6641,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 19,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -6690,7 +6690,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 18,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -6727,7 +6727,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T01:01:45Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 18,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -6766,7 +6766,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 18,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -6812,7 +6812,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 17,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -6857,7 +6857,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 16,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -6894,7 +6894,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 16,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -6931,7 +6931,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 16,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -6966,7 +6966,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 15,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -7003,7 +7003,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 15,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -7050,7 +7050,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 14,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -7087,7 +7087,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 14,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -7134,7 +7134,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T01:03:38Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 14,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -7177,7 +7177,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 13,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -7214,7 +7214,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 13,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -7251,7 +7251,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 10,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -7288,7 +7288,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 10,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -7324,7 +7324,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-12-01T00:51:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 10,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
@@ -7361,7 +7361,7 @@
       "archived": false,
       "disabled": false,
       "first_seen_at": "2026-11-30T20:02:50Z",
-      "last_seen_at": "2026-12-01T01:06:53Z",
+      "last_seen_at": "2026-12-01T01:07:46Z",
       "previous_stars": 10,
       "stars_gained_since_last_scan": 0,
       "also_in_categories": []
