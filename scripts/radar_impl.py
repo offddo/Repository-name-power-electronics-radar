@@ -137,7 +137,17 @@ def collect_events():
         else:
             source_text = fetch_source(c.get("link", ""), max_chars=6000)
             if len(source_text) < 300:
-                continue
+                # Publisher pages often block CI fetchers. Preserve a clearly
+                # labeled RSS excerpt as limited grounding instead of dropping
+                # every otherwise relevant story; AI must not treat it as full text.
+                rss_excerpt = clean(c.get("summary", ""))
+                if len(rss_excerpt) >= 120:
+                    source_text = "RSS 摘要（非原文全文）: " + rss_excerpt[:2500]
+                    c["source_content_status"] = "rss_excerpt"
+                else:
+                    continue
+            else:
+                c["source_content_status"] = "full_or_article_text"
         if any(mark in source_text for mark in ["�", "\x00", "PK\\x03\\x04"]) or source_text.count("Ã") >= 3:
             continue
         c["source_text"] = source_text
@@ -158,7 +168,7 @@ def collect_events():
 
 def ask_deepseek(events, report_date):
     key = os.environ["DEEPSEEK_API_KEY"]
-    rules = """你是严谨的电力电子技术情报分析员。SOURCE_TEXT 是唯一事实依据；禁止使用模型常识补充事实、参数、拓扑、应用、性能或产业化状态。RSS摘要只能帮助定位，不能作为SOURCE_TEXT之外的事实依据。
+    rules = """你是严谨的电力电子技术情报分析员。SOURCE_TEXT 是唯一事实依据；禁止使用模型常识补充事实、参数、拓扑、应用、性能或产业化状态。若SOURCE_TEXT标注为RSS摘要（非原文全文），只能总结摘要中明确出现的事实，并在输出中说明信息来自RSS摘要，禁止将其描述为已读取原文。
 输出合法JSON，不要Markdown。plain_summary 3-5句，面向普通读者；technical_summary 5-8句，面向电力电子工程师，而且二者不能只是同义改写。
 technical_summary只能讨论SOURCE_TEXT明确出现的器件、拓扑、控制、参数、实验、产品或产业化信息。SOURCE_TEXT没有明确写出的内容必须省略，不得推断。
 论文必须以摘要/正文明确内容为依据，不能根据标题猜结论。企业宣传中的“首个/领先/量产”等只能作为来源声称。
