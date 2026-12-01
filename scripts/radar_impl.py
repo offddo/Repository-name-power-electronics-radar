@@ -7,7 +7,6 @@ import feedparser
 from difflib import SequenceMatcher
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
-from concurrent.futures import ThreadPoolExecutor, as_completed
 try:
     from .source_fetcher import fetch_source, crossref_papers  # package import
 except ImportError:
@@ -98,7 +97,10 @@ def same_event(a, b):
     if ua and ub and ua == ub: return True
     ta, tb = title_key(a.get("title","")), title_key(b.get("title",""))
     if not ta or not tb: return False
-    if ta == tb or SequenceMatcher(None, ta, tb).ratio() >= 0.88: return True
+    if ta == tb: return True
+    da, db = (a.get("published_at") or "")[:10], (b.get("published_at") or "")[:10]
+    same_day = bool(da and db and da == db)
+    if same_day and SequenceMatcher(None, ta, tb).ratio() >= 0.88: return True
 
     # Same-story detection for news: require strong title overlap and a close
     # publication date, reducing accidental merges of separate technical reports.
@@ -114,40 +116,28 @@ def add_candidate(candidates, seen, item, source_name, source_type):
     link = item.get("link", "") or ""; key = link.split("#", 1)[0].rstrip("/") or title.lower()
     if key in seen: return
     seen.add(key); src = item.get("source"); source = clean(src.get("title") or src.get("name") or source_name) if isinstance(src, dict) else clean(src or source_name)
-    candidates.append({"source": source, "source_type": source_type, "title": title, "summary": summary[:5000], "link": link, "published_at": parse_published(item), "score": source_score(source), "paper": False})
+    candidates.append({"source": source, "source_type": source_type, "title": title, "summary": summary[:5000], "link": resolve_google(link), "published_at": parse_published(item), "score": source_score(source), "paper": False})
 def collect_events():
     candidates, seen = [], set()
     feed_ok = 0
     feed_entries = 0
-    feed_headers = {"User-Agent": "Mozilla/5.0 PowerElectronicsRadar/1.0", "Accept": "application/rss+xml,application/xml,text/xml,*/*"}
-    def fetch_feed(source):
-        source_name, url, source_type = source
+    for source_name, url, source_type in RSS_SOURCES:
         try:
-            response = requests.get(url, timeout=15, headers=feed_headers)
+            response = requests.get(url, timeout=25, headers={"User-Agent": "Mozilla/5.0 PowerElectronicsRadar/1.0", "Accept": "application/rss+xml,application/xml,text/xml,*/*"})
             response.raise_for_status()
             feed = feedparser.parse(response.content)
             if feed.bozo and not feed.entries:
                 raise ValueError(f"Feed parse error: {feed.bozo_exception}")
-            return source_name, url, source_type, feed.entries, ""
+            feed_ok += 1
+            feed_entries += len(feed.entries)
+            print(f"RSS OK: {source_name} entries={len(feed.entries)}")
         except Exception as exc:
-            return source_name, url, source_type, [], repr(exc)
-
-    # Fetch feeds in parallel, then process them in source order for stable ranking.
-    with ThreadPoolExecutor(max_workers=6) as pool:
-        feed_results = list(pool.map(fetch_feed, RSS_SOURCES))
-    for source_name, url, source_type, entries, error in feed_results:
-        if error:
-            print(f"RSS FAIL: {source_name} url={url} error={error}")
+            print(f"RSS FAIL: {source_name} url={url} error={repr(exc)}")
             continue
-        feed_ok += 1
-        feed_entries += len(entries)
-        print(f"RSS OK: {source_name} entries={len(entries)}")
-        for item in entries[:15]:
+        for item in feed.entries[:15]:
             add_candidate(candidates, seen, item, source_name, source_type)
-            if len(candidates) >= MAX_CANDIDATES:
-                break
-        if len(candidates) >= MAX_CANDIDATES:
-            break
+            if len(candidates) >= MAX_CANDIDATES: break
+        if len(candidates) >= MAX_CANDIDATES: break
     print(f"RSS diagnostic: {feed_ok}/{len(RSS_SOURCES)} feeds OK, {feed_entries} entries, {len(candidates)} candidates")
     paper_journals = ["电力电子技术", "电力自动化设备", "电力系统自动化", "电工技术学报", "中国电机工程学报"]
     paper_keywords = ["构网型", "SiC", "GaN", "电力电子", "变流器", "储能变流器", "DAB", "CLLC", "LLC", "固态变压器"]
@@ -155,38 +145,31 @@ def collect_events():
         key = (p.get("link") or p["title"]).lower()
         if key not in seen: seen.add(key); candidates.append(p)
     grounded = []
-    def prepare_source(c):
+    for c in candidates:
         if c.get("paper"):
-            # Domestic papers use Crossref abstracts as the only grounding source.
+            # Domestic papers: Crossref abstract is the only grounding source.
+            # Never fetch DOI landing pages as article text; Chinese journal pages often
+            # contain navigation/encoding noise that gets mistaken for paper content.
             source_text = clean(c.get("summary", ""))
             if len(source_text) < 80:
-                return None
+                continue
         else:
             source_text = fetch_source(c.get("link", ""), max_chars=6000)
             c["source_content_status"] = "full_article" if len(source_text) >= 300 else "rss_excerpt"
+            # Preserve useful RSS summaries when publisher pages block automated
+            # extraction. Clearly label these as excerpts so AI never treats them
+            # as verified full text.
             if len(source_text) < 300:
                 rss_excerpt = clean(c.get("summary", ""))
                 if len(rss_excerpt) < 120:
                     print("DROP: no readable publisher text or usable RSS excerpt:", c.get("title", ""))
-                    return None
+                    continue
                 source_text = "【RSS摘要；未能抓取全文，以下仅基于订阅摘要】" + rss_excerpt
         if any(mark in source_text for mark in ["�", "\x00", "PK\\x03\\x04"]) or source_text.count("Ã") >= 3:
             print("DROP: malformed text:", c.get("title", ""))
-            return None
+            continue
         c["source_text"] = source_text
-        return c
-
-    # Publisher pages are slow and often block automated requests; fetch them concurrently.
-    with ThreadPoolExecutor(max_workers=10) as pool:
-        futures = [pool.submit(prepare_source, c) for c in candidates]
-        for future in as_completed(futures):
-            try:
-                event = future.result()
-            except Exception as exc:
-                print("Source preparation failed:", repr(exc))
-                continue
-            if event:
-                grounded.append(event)
+        grounded.append(c)
     clusters = []
     for article in sorted(grounded, key=lambda x: (x["score"], x["published_at"]), reverse=True):
         cluster = next((c for c in clusters if same_event(article, c["primary"])), None)
