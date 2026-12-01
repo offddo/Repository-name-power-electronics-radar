@@ -33,5 +33,8 @@ jobs:
         run: pip install feedparser requests googlenewsdecoder
       - name: Compile
         run: python -m py_compile scripts/radar_impl.py scripts/radar_impl_v2.py scripts/radar_impl_v3.py scripts/source_fetcher.py scripts/source_enrichment.py scripts/radar_runner.py scripts/postprocess.py
+          node --check scripts/project-radar.js
+          node --check pwa.js
+          node --check sw.js
       - name: Run smoke tests
         run: python -m unittest discover -s tests -v
