@@ -14,7 +14,7 @@ class AuditParser(HTMLParser):
         self.ids = []
         self.inline_scripts = []
         self._script = None
-        self.assets = []
+        self.assets = []\n        self.theme_colors = []
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         if "id" in attrs:
