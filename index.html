@@ -34,8 +34,8 @@
   <div class="project-hero"><div><div class="crumb">OPEN SOURCE DISCOVERY / PERSONAL LEARNING</div><h1>GitHub 开源项目雷达</h1><p>按控制理论、机器人、嵌入式、FPGA、科学计算和 AI 工具发现项目。结合 Star、最近推送、许可证与 README，帮助你判断项目是否值得学习和复现。</p></div><div class="hero-meta">DAILY · GITHUB API<br><span id="projectScanTime">等待首次采集</span></div></div>
   <section class="project-ai" id="projectAI" hidden><div style="display:flex;justify-content:space-between;gap:12px;align-items:center"><h2 id="projectAIHeading">AI 中文总结</h2><button id="projectCloseAI">收起</button></div>
     <p>仅提供 README 中文总结。勾选后才会生成中文总结，内容基于 README，缺失信息会明确标注。</p>
-    <label class="project-summary-toggle"><input id="projectChineseSummary" type="checkbox" checked> 生成中文总结（默认勾选）</label>
-    <div id="projectTurnstile" style="margin:12px 0"></div><div id="projectAIStatus" class="small-note">选择项目后，完成安全验证即可生成中文总结。</div>
+    <label class="project-summary-toggle"><input id="projectChineseSummary" type="checkbox" > 生成中文总结（按需勾选）</label>
+    <div id="projectTurnstile" style="margin:12px 0"></div><div id="projectAIStatus" class="small-note">首次生成需验证；生成成功后会在本机缓存，重复打开不再验证。</div>
     <button id="projectGenerateSummary" type="button" class="primary" disabled>生成中文总结</button>
     <div class="project-ai-result" id="projectAIResult">选择项目卡片上的「中文总结」开始。</div>
   </section>
