@@ -1,0 +1,55 @@
+/* Radar UI refresh: compact editorial dashboard inspired by mature OSS projects */
+:root{--ink:#152536;--muted:#627286;--line:#dce5ed;--soft:#f5f8fb;--blue:#2167d5;--blue2:#edf4ff;--cyan:#0891b2}
+body{background:#f7f9fc;color:var(--ink);letter-spacing:.005em}
+.top{background:rgba(255,255,255,.94);border-bottom-color:#d8e1eb;box-shadow:0 2px 10px rgba(16,40,72,.035)}
+.brand{letter-spacing:.035em}.brand i{color:#2563eb}
+.search{border-radius:10px;background:#f8fafc;border-color:#d7e0ea;transition:border-color .2s,box-shadow .2s}
+.search:focus-within{border-color:#8db6f5;box-shadow:0 0 0 3px rgba(37,99,235,.09)}
+.search input{background:transparent}
+.radar-tabs{background:rgba(255,255,255,.92);border-color:var(--line)}
+.radar-tabs button{border-radius:9px;transition:background .2s,color .2s,border-color .2s}
+.layout{max-width:1440px}
+.side{background:#fbfcfe;border-color:var(--line)}
+.nav button,.dates button{border-radius:7px;margin:2px 0;transition:background .18s,color .18s}
+.nav button.active,.dates button.active{border-left-width:3px;border-radius:6px}
+.main{padding-top:30px}
+.hero{align-items:center;border-color:var(--line)}
+h1{letter-spacing:-.045em;color:#0f2034}
+.crumb{letter-spacing:.14em;color:#4774a8}
+.lead{font-size:14px;max-width:68ch}
+.toolbar{gap:7px;border-color:var(--line)}
+.toolbar button{border-radius:8px;color:#526276;transition:all .18s}
+.toolbar button:hover{border-color:#a9c4e7;color:#215da8}
+.toolbar button.active{background:#225ec7;border-color:#225ec7}
+.brief{background:linear-gradient(180deg,#f2f7ff,#f8fbff);border:1px solid #dce8f6;border-radius:14px;box-shadow:0 5px 18px rgba(30,64,115,.04)}
+.stat{border-radius:8px;border-color:#e0e9f3}
+.section-title{border-color:#263b52}
+.card{padding:20px 15px 22px;border-radius:12px;transition:background .18s,transform .18s}
+.card:hover{background:#fff;transform:translateY(-1px)}
+.card h3{font-size:16px;letter-spacing:-.01em}
+.card h3 a{color:#183b62}
+.card h3 a:hover{color:#2563eb}
+.badge,.label{border-radius:5px}
+.tech{border-radius:0 8px 8px 0;background:#f3f9fc}
+.source-links a{font-weight:650}
+.empty{border:1px dashed #dce5ed;border-radius:12px;padding:28px 18px;margin:8px 0}
+.footer{color:#77879a}
+#projectRadarView{max-width:1440px}
+.project-hero{border-color:var(--line)}
+.project-tools input,.project-tools select,.project-ai input{border-radius:9px;background:#f8fafc}
+.project-tools button,.project-ai button,.project-card button{border-radius:8px;transition:all .18s}
+.project-tools button:hover,.project-ai button:hover,.project-card button:hover{border-color:#a9c4e7}
+.project-card{padding:20px 14px;border-radius:12px;transition:background .18s,transform .18s}
+.project-card:hover{background:#fff;transform:translateY(-1px)}
+.project-card h3 a{color:#1e4d83}
+.project-pill{border-radius:5px}
+.project-ai{border-radius:14px;background:#f3f7fc;border-color:#dce6f0}
+.project-ai-result{border-radius:10px;max-height:640px;line-height:1.9}
+.project-ai-result .ai-md h2,.project-ai-result .ai-md h3{margin:1em 0 .45em;line-height:1.4;color:#193650}
+.project-ai-result .ai-md p{margin:.55em 0}
+.project-ai-result .ai-md ul,.project-ai-result .ai-md ol{padding-left:1.4em;margin:.5em 0}
+.project-ai-result .ai-md li{margin:.28em 0}
+.project-ai-result .ai-md code{background:#edf2f7;border:1px solid #e0e7ef;padding:1px 5px;border-radius:5px;font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+.project-ai-result .ai-md blockquote{margin:.7em 0;padding:.2em .8em;border-left:3px solid #94b8df;color:#52667a;background:#f7fafe}
+@media(max-width:980px){.side{background:transparent}.main{padding-top:22px}.card:hover,.project-card:hover{transform:none}}
+@media(max-width:560px){.radar-tabs button{padding:8px 11px}.card{padding:16px 8px}.brief{border-radius:11px}.project-ai{padding:13px}}
