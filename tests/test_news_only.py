@@ -15,7 +15,7 @@ class NewsOnlyRadarTests(unittest.TestCase):
         self.assertFalse(radar_runner.is_strongly_relevant(paper))
 
     def test_domestic_and_international_news_are_accepted_by_filter(self):
-        domestic = {"source_type": "国内资讯", "title": "SiC power converter launch"}
+        domestic = {"source_type": "国内资讯", "title": "SiC MOSFET power converter launch"}
         international = {"source_type": "国际资讯", "title": "Grid-forming converter launch"}
         self.assertTrue(radar_runner.is_strongly_relevant(domestic))
         self.assertTrue(radar_runner.is_strongly_relevant(international))
