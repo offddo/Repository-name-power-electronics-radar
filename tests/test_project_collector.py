@@ -70,7 +70,8 @@ class ProjectCollectorTests(unittest.TestCase):
         collector.merge_record(records, second)
         result = records["org/repo"]
         self.assertEqual(result["category_id"], "control")
-        self.assertEqual(set(result["also_in_categories"]), {"control", "embedded"})\n        self.assertEqual(result["category_priority"], 95)
+        self.assertEqual(set(result["also_in_categories"]), {"control", "embedded"})
+        self.assertEqual(result["category_priority"], 95)
 
     def test_empty_search_results_are_not_published(self):
         # Main has a strict non-empty guard; test it by asserting its source contract.
