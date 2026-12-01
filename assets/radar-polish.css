@@ -200,3 +200,13 @@ h1,.project-hero h1{margin:8px 0 10px;font-size:clamp(28px,3.3vw,42px);line-heig
 @media(prefers-reduced-motion:reduce){
  *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
 }
+
+/* AI Markdown output improvements */
+.project-ai-result pre{max-width:100%;overflow:auto;padding:12px;border:1px solid var(--line);border-radius:9px;background:var(--surface-2);white-space:pre-wrap;overflow-wrap:anywhere}
+.project-ai-result blockquote{margin:10px 0;padding:8px 12px;border-left:3px solid var(--blue);background:var(--surface-2);color:var(--muted)}
+.project-ai-result hr{border:0;border-top:1px solid var(--line);margin:14px 0}
+.project-ai-result .md-table-wrap{max-width:100%;overflow-x:auto;margin:10px 0}
+.project-ai-result table{border-collapse:collapse;width:100%;min-width:320px}
+.project-ai-result td{padding:8px 10px;border:1px solid var(--line);vertical-align:top}
+.project-ai-result tr:nth-child(even){background:var(--surface-2)}
+.project-ai-result li{line-height:1.8}
