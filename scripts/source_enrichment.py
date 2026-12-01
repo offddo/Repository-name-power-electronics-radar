@@ -9,7 +9,7 @@ MAX_BODY = 14000
 
 def clean_text(text):
     text = html.unescape(str(text or ""))
-    text = re.sub(r"\\s+", " ", text)
+    text = re.sub(r"\s+", " ", text)
     return text.strip()
 
 def fetch_html(url):
