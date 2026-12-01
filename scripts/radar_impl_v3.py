@@ -51,9 +51,11 @@ def resolve(u):
  except Exception:pass
  return u
 def similar(a,b):
- a=re.sub(r"[^\w\u4e00-\u9fff ]","",a["title"].lower()); b=re.sub(r"[^\w\u4e00-\u9fff ]","",b["title"].lower())
+ ta=re.sub(r"[^\\w\\u4e00-\\u9fff ]","",a["title"].lower())
+ tb=re.sub(r"[^\\w\\u4e00-\\u9fff ]","",b["title"].lower())
+ if ta==tb:return True
  da,db=(a.get("published_at") or "")[:10],(b.get("published_at") or "")[:10]
- return a==b or (bool(da and db and da==db) and SequenceMatcher(None,a,b).ratio()>=.86)
+ return bool(da and db and da==db) and SequenceMatcher(None,ta,tb).ratio()>=.86
 
 def collect():
  cand=[]; seen=set()
