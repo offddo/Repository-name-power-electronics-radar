@@ -267,3 +267,27 @@ h1,.project-hero h1{margin:8px 0 10px;font-size:clamp(28px,3.3vw,42px);line-heig
  .project-search-controls input{flex:1 1 100%;width:100%}
  .monthly-heading{align-items:flex-start;flex-direction:column}
 }
+
+/* AI configuration layout correction: stable popover on desktop, dedicated row on mobile */
+.top-ai-config{min-width:0;flex:0 0 auto;position:relative;z-index:100}
+.top-ai-config>summary{gap:7px;white-space:nowrap;min-width:104px}
+.ai-config-chevron{font-size:10px;opacity:.65;transition:transform .18s}
+.top-ai-config[open] .ai-config-chevron{transform:rotate(180deg)}
+.top-ai-panel{display:none}
+.top-ai-config[open]>.top-ai-panel{display:block;position:absolute;top:calc(100% + 9px);right:0;width:min(420px,calc(100vw - 24px));padding:14px;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--ink);box-shadow:0 14px 36px rgba(15,35,65,.18)}
+.top-ai-panel .ai-config{display:flex;flex-direction:column;gap:8px;margin:0}
+.top-ai-panel .ai-config-label{font-size:12px;font-weight:700;color:var(--muted)}
+.top-ai-panel .ai-config-field{display:flex;align-items:stretch;gap:8px;width:100%;min-width:0}
+.top-ai-panel .ai-config-field input{flex:1 1 0;width:100%;min-width:0;height:42px;padding:9px 11px;border:1px solid var(--line);border-radius:10px;background:var(--surface-2);color:var(--ink);font-size:12px}
+.top-ai-panel .ai-config-field button{flex:0 0 auto;min-height:42px;padding:8px 12px;border:1px solid var(--blue);border-radius:10px;background:var(--blue);color:var(--blue-contrast);font-size:12px;font-weight:700;white-space:nowrap}
+.top-ai-panel .small-note{margin:10px 0 0;max-width:none;font-size:11px;line-height:1.6;color:var(--muted)}
+@media(max-width:650px){
+ .top-ai-config{order:2;flex:0 0 auto}
+ .top-ai-config[open]{flex:1 1 100%;width:100%}
+ .top-ai-config>summary{width:max-content;max-width:100%}
+ .top-ai-config[open]>.top-ai-panel{position:static;width:100%;margin-top:8px;padding:12px}
+ .top-ai-panel .ai-config-field{flex-direction:column}
+ .top-ai-panel .ai-config-field input{width:100%;flex:none}
+ .top-ai-panel .ai-config-field button{width:100%}
+ .top-ai-panel .small-note{max-width:none}
+}
