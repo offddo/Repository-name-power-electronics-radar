@@ -79,8 +79,8 @@ jobs:
           current = json.loads(current_path.read_text(encoding="utf-8"))
           previous = json.loads(previous_path.read_text(encoding="utf-8"))
 
-          current_events = current.get("events") or []
-          previous_events = previous.get("events") or []
+          current_events = [e for e in (current.get("events") or []) if e.get("source_type") not in {"国内论文", "国际论文"}]
+          previous_events = [e for e in (previous.get("events") or []) if e.get("source_type") not in {"国内论文", "国际论文"}]
           merged = []
           seen = set()
 
