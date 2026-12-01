@@ -60,6 +60,15 @@ class ProjectCollectorTests(unittest.TestCase):
         self.assertTrue(collector.category_relevant(relevant, "power-electronics"))
 
 
+
+    def test_embedded_topic_modeling_is_not_hardware_project(self):
+        topic_model = {"name": "Top2Vec", "description": "Embedded topic modeling for text",
+                       "topics": ["embedded-topic-modeling"]}
+        hardware = {"name": "STM32 Firmware", "description": "RTOS control firmware for embedded motor drive",
+                   "topics": ["embedded", "stm32", "firmware"]}
+        self.assertFalse(collector.category_relevant(topic_model, "embedded"))
+        self.assertTrue(collector.category_relevant(hardware, "embedded"))
+
     def test_category_queries_use_single_github_topic_qualifier(self):
         self.assertEqual(len(collector.CATEGORIES), 8)
         self.assertTrue(all(category["query"].startswith("topic:") for category in collector.CATEGORIES))
