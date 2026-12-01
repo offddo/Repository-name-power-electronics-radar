@@ -157,7 +157,7 @@ def merge_record(records, record):
  old_rank = (existing.get("category_priority", 0), existing.get("discovery_score", 0))
  if rank > old_rank:
   existing.update(record)
- existing["also_in_categories"] = sorted(categories)
+ existing["also_in_categories"] = sorted(categories)\n if record.get("curated_seed"):\n  existing["curated_seed"] = True\n  existing["curated_seed_reason"] = record.get("curated_seed_reason", "")
 
 def search_category(category,previous,scanned_at):
  query=f"({category['query']}) stars:>=10 fork:false archived:false"
@@ -226,13 +226,18 @@ def main():
   for record in records:
    merge_record(all_repositories,record)
   category_stats.append({"id":category["id"],"name":category["name"],"candidate_count":len(records),"github_total_count":total})
-  print(f"{category['name']}: {len(records)} records (GitHub reports {total})")
+  print(f"{category['name']}: {len(records)} filtered records (GitHub reports {total})")
+ curated=collect_curated_seeds(previous,scanned_at)
+ for key,record in curated.items():
+  merge_record(all_repositories,record)
+ for stats in category_stats:
+  stats["curated_seed_count"]=sum(1 for record in curated.values() if record.get("category_id")==stats["id"] or stats["id"] in record.get("also_in_categories",[]))
  if not all_repositories:
-  raise RuntimeError("Zero repositories returned; refusing to replace the existing snapshot.")
- curated=collect_curated_seeds(previous,scanned_at)\n for key,record in curated.items():\n  merge_record(all_repositories,record)\n repositories=sorted(all_repositories.values(),key=lambda x:(x.get("category_priority",0),x.get("discovery_score",0),x.get("stars",0),x.get("pushed_at") or ""),reverse=True)
- payload={"schema_version":"2.0","radar_type":"github-open-source-projects-learning","scanned_at":scanned_at,"report_date":date_key,
+  raise RuntimeError("No repositories from search or curated seeds; refusing to replace the existing snapshot.")
+ repositories=sorted(all_repositories.values(),key=lambda x:(x.get("category_priority",0),x.get("discovery_score",0),x.get("stars",0),x.get("pushed_at") or ""),reverse=True)
+ payload={"schema_version":"2.1","radar_type":"github-open-source-projects-learning","scanned_at":scanned_at,"report_date":date_key,
  "category_count":len(CATEGORIES),"repository_count":len(repositories),"categories":CATEGORIES,"category_stats":category_stats,"repositories":repositories,
- "data_notes":["候选项目来自 GitHub Search API，分类可能交叉且非全量索引。","发现分仅基于 Star、近期推送、描述/Topic、License 与 Fork 等元数据，不代表代码质量、安全性或学习适配认证。","Star 增量是两次成功采集间差值；首次发现项目没有历史差值。","长期未更新项目可能仍具有学习价值，活跃度仅是参考信号。"]}
+ "data_notes":["候选项目来自GitHub主题搜索与人工精选种子；分类可能交叉，搜索结果非全量索引。","人工精选仓库是学习候选入口，不是质量认证；仍需查看源码、License、测试、维护情况与复现性。","发现分基于Star、近期推送、描述/Topic、License和Fork等元数据，不代表代码质量、安全性或学习适配认证。","Star增量是两次成功采集间差值；首次发现项目没有历史增量。","长期未更新的项目可能仍有学习价值，活跃度仅作为筛选信号。"]}
  serialized=json.dumps(payload,ensure_ascii=False,indent=2)+"\n"
  atomic_write(LATEST_PATH,serialized)
  atomic_write(HISTORY_DIR/f"{date_key}.json",serialized)
