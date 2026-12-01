@@ -291,3 +291,19 @@ h1,.project-hero h1{margin:8px 0 10px;font-size:clamp(28px,3.3vw,42px);line-heig
  .top-ai-panel .ai-config-field button{width:100%}
  .top-ai-panel .small-note{max-width:none}
 }
+
+/* Layout QA fix: tablet header wrapping and panel containment */
+@media (min-width:601px) and (max-width:980px){
+ :root{--header-h:112px}
+ .top{height:auto;min-height:var(--header-h);display:flex;flex-wrap:wrap;gap:8px;padding:10px 16px}
+ .brand{order:1;flex:1 1 auto;min-width:0}
+ .top-ai-config{order:2;flex:0 0 auto}
+ .topright{order:3;margin-left:auto}
+ .pwa-install{order:4}
+ .search{order:5;flex:1 1 100%;max-width:none;width:100%;min-width:0}
+ .top-ai-config[open]>.top-ai-panel{right:0;max-width:calc(100vw - 24px)}
+}
+.top-ai-panel{overflow-wrap:anywhere}
+.project-ai-result{overflow-wrap:anywhere;word-break:normal}
+.project-ai-result table{display:block;max-width:100%;overflow-x:auto}
+.project-ai-result th{padding:8px 10px;border:1px solid var(--line);text-align:left;background:var(--surface-2);color:var(--ink)}
