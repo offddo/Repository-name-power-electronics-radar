@@ -52,6 +52,8 @@ flowchart TD
  H --> I[GitHub Pages 展示]
 ```
 
+为减少单一聚合器失效的影响，资讯采集还包含 **Power Electronics News、PV Magazine、Electrical Engineering Portal** 的直接 RSS 源；所有源仍经过电力电子关键词筛选。
+
 **摘要回退说明：** RSS 摘要不等于全文。页面会标记摘要来源；AI 分析仅依据实际送入的原文或摘要，不应将摘要推断为全文事实。
 
 ## 技术方向
