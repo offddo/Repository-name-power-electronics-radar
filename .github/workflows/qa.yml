@@ -48,6 +48,7 @@ jobs:
       - name: Check JavaScript
         run: |
           node --check scripts/project-radar.js
+          node --check scripts/academic-radar.js
           node --check pwa.js
           node --check sw.js
       - name: UI smoke checks
