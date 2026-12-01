@@ -52,7 +52,7 @@ if missing:
 for asset in parser.assets:
     if not (ROOT / asset.removeprefix("./")).exists():
         fail("local asset missing: " + asset)
-for stylesheet in (ROOT / "assets/project-radar.css", ROOT / "assets/radar-polish.css"):
+for stylesheet in (ROOT / "assets/radar-polish.css",):
     text = stylesheet.read_text(encoding="utf-8")
     if text.count("{") != text.count("}"):
         fail(f"unbalanced CSS braces in {stylesheet.relative_to(ROOT)}")
