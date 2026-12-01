@@ -24,7 +24,7 @@ def source_type(e):
     # Older snapshots may contain paper records. Keep them out of the news UI.
     source = str(e.get("primary_source") or e.get("source") or e.get("link") or "")
     title = str(e.get("title") or "")
-    if re.search(r"[\\u4e00-\\u9fff]", title) or re.search(r"(\\.cn|cnki|中国)", source, flags=re.I):
+    if re.search(r"[\u4e00-\u9fff]", title) or re.search(r"(\.cn|cnki|中国)", source, flags=re.I):
         return "国内资讯"
     return "国际资讯"
 
