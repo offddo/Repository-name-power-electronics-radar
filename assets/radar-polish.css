@@ -325,3 +325,75 @@ h1,.project-hero h1{margin:8px 0 10px;font-size:clamp(28px,3.3vw,42px);line-heig
  .top{position:sticky;top:0}
  .radar-tabs{top:var(--header-h)}
 }
+
+/* Definitive mobile header reset: override legacy fixed grid rows that caused panel overlap */
+@media (max-width:600px){
+ .top{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:stretch!important;
+  justify-content:flex-start!important;
+  gap:10px!important;
+  height:auto!important;
+  min-height:0!important;
+  max-height:none!important;
+  padding:12px!important;
+  position:relative!important;
+  overflow:visible!important;
+ }
+ .top .brand{
+  display:block!important;
+  order:0!important;
+  flex:0 0 auto!important;
+  width:100%!important;
+  min-width:0!important;
+  white-space:normal!important;
+  overflow:visible!important;
+  line-height:1.3!important;
+ }
+ .top .search{
+  display:flex!important;
+  order:1!important;
+  flex:0 0 auto!important;
+  width:100%!important;
+  max-width:none!important;
+  min-width:0!important;
+  height:44px!important;
+  margin:0!important;
+ }
+ .top .top-ai-config{
+  display:block!important;
+  order:2!important;
+  flex:0 0 auto!important;
+  width:100%!important;
+  min-width:0!important;
+  margin:0!important;
+ }
+ .top .top-ai-config>summary{
+  display:flex!important;
+  width:100%!important;
+  min-width:0!important;
+  min-height:44px!important;
+  justify-content:flex-start!important;
+  white-space:normal!important;
+ }
+ .top .top-ai-config[open]>.top-ai-panel{
+  display:block!important;
+  position:static!important;
+  inset:auto!important;
+  width:100%!important;
+  max-width:none!important;
+  margin:8px 0 0!important;
+  padding:12px!important;
+  box-shadow:none!important;
+ }
+ .top-ai-panel .ai-config{display:flex!important;flex-direction:column!important;gap:8px!important}
+ .top-ai-panel .ai-config-field{display:flex!important;flex-direction:column!important;gap:8px!important;width:100%!important}
+ .top-ai-panel .ai-config-field input{display:block!important;flex:0 0 auto!important;width:100%!important;max-width:none!important;min-width:0!important}
+ .top-ai-panel .ai-config-field button{display:block!important;flex:0 0 auto!important;width:100%!important}
+ .top-ai-panel .small-note{margin:10px 0 0!important;max-width:none!important;overflow-wrap:anywhere!important}
+ .top .topright,.top .pwa-install{display:none!important}
+ .radar-tabs{position:relative!important;top:auto!important;z-index:2!important}
+ .radar-tabs button{flex:0 0 auto!important}
+ .mobile-nav{position:sticky!important;top:0!important;z-index:20!important}
+}
