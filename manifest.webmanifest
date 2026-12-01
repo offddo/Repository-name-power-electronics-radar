@@ -1,0 +1,14 @@
+{
+  "name": "电力电子技术雷达",
+  "short_name": "技术雷达",
+  "description": "电力电子技术资讯与 GitHub 开源项目发现、收藏和学习管理",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "lang": "zh-CN",
+  "icons": [
+    {"src": "./icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+  ]
+}
