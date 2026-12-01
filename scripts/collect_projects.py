@@ -107,7 +107,7 @@ def repo_record(item,category,previous,scanned_at):
  return record
 
 def merge_record(records, record):
- """Merge duplicate search hits without losing cross-category membership."""
+ """Merge duplicate search hits without losing category membership or priority."""
  key = record["full_name"].lower()
  existing = records.get(key)
  if existing is None:
@@ -116,7 +116,9 @@ def merge_record(records, record):
   return
  categories = set(existing.get("also_in_categories", []))
  categories.update(filter(None, [existing.get("category_id"), record.get("category_id")]))
- if record.get("discovery_score", 0) > existing.get("discovery_score", 0):
+ rank = (record.get("category_priority", 0), record.get("discovery_score", 0))
+ old_rank = (existing.get("category_priority", 0), existing.get("discovery_score", 0))
+ if rank > old_rank:
   existing.update(record)
  existing["also_in_categories"] = sorted(categories)
 
