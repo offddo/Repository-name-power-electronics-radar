@@ -64,8 +64,8 @@ class ProjectCollectorTests(unittest.TestCase):
 
     def test_merge_keeps_highest_priority_primary_category(self):
         records = {}
-        first = {"full_name": "org/repo", "category_id": "control", "discovery_score": 40}
-        second = {"full_name": "org/repo", "category_id": "embedded", "discovery_score": 80}
+        first = {"full_name": "org/repo", "category_id": "control", "category_priority": 95, "discovery_score": 40}
+        second = {"full_name": "org/repo", "category_id": "embedded", "category_priority": 85, "discovery_score": 80}
         collector.merge_record(records, first)
         collector.merge_record(records, second)
         result = records["org/repo"]
