@@ -40,6 +40,8 @@ jobs:
         run: |
           python -m py_compile scripts/collect_projects.py
           node --check scripts/project-radar.js
+          node --check pwa.js
+          node --check sw.js
 
       - name: Collect GitHub repositories
         env:
