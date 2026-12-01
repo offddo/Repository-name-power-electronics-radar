@@ -53,7 +53,7 @@ h1{letter-spacing:-.045em;color:#0f2034}
 @media(max-width:560px){.radar-tabs button{padding:8px 11px}.card{padding:16px 8px}.brief{border-radius:11px}.project-ai{padding:13px}}
 
 /* Unified responsive theme layer shared by both radar views */
-:root{color-scheme:light dark;--bg:#f2f5f9;--surface:#f8fafc;--surface2:#e9eef5;--ink:#172438;--muted:#64748b;--line:#d9e2ed;--soft:#eaf0f7;--blue:#2563eb;--blue2:#e5efff;--cyan:#0ea5e9;--panel-shadow:0 8px 26px rgba(22,39,64,.055}
+:root{color-scheme:light dark;--bg:#f2f5f9;--surface:#f8fafc;--surface2:#e9eef5;--ink:#172438;--muted:#64748b;--line:#d9e2ed;--soft:#eaf0f7;--blue:#2563eb;--blue2:#e5efff;--cyan:#0ea5e9;--panel-shadow:0 8px 26px rgba(22,39,64,.055)}
 html,body{background:var(--bg);color:var(--ink)}
 .top,.radar-tabs,.mobile-nav,.side{background:var(--surface);color:var(--ink);border-color:var(--line)}
 .search,.search input,.toolbar button,.stat,.project-tools input,.project-tools select,.project-ai input,.project-tools button,.project-ai button,.project-card button,.project-categories button,.project-card select{background:var(--surface2);color:var(--ink);border-color:var(--line)}
@@ -67,7 +67,7 @@ html,body{background:var(--bg);color:var(--ink)}
 #projectRadarView,.main{color:var(--ink)}
 .project-categories button.active,.nav button.active,.dates button.active{background:var(--blue2);color:var(--blue)}
 @media(prefers-color-scheme:dark){
-:root:not([data-theme="light"]){--bg:#111820;--surface:#171f29;--surface2:#202a36;--ink:#e7edf5;--muted:#9aa9ba;--line:#303d4b;--soft:#1c2733;--blue:#83b4ff;--blue2:#263a55;--cyan:#49c5e6;--panel-shadow:0 8px 26px rgba(0,0,0,.18}
+:root:not([data-theme="light"]){--bg:#111820;--surface:#171f29;--surface2:#202a36;--ink:#e7edf5;--muted:#9aa9ba;--line:#303d4b;--soft:#1c2733;--blue:#83b4ff;--blue2:#263a55;--cyan:#49c5e6;--panel-shadow:0 8px 26px rgba(0,0,0,.18)}
 :root:not([data-theme="light"]) .top{background:rgba(23,31,41,.94)}
 :root:not([data-theme="light"]) .project-card h3 a,:root:not([data-theme="light"]) .card h3 a{color:#a6c9ff}
 :root:not([data-theme="light"]) .project-ai-result .ai-md h1,:root:not([data-theme="light"]) .project-ai-result .ai-md h2,:root:not([data-theme="light"]) .project-ai-result .ai-md h3{color:var(--ink)}
