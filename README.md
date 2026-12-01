@@ -1,146 +1,159 @@
-# ⚡ Power Electronics Radar
-
-> A focused technical-intelligence dashboard for power electronics. Track papers, engineering news, industry releases, and open-source projects across the power-conversion ecosystem.
-
-**Live site:** https://offddo.github.io/Repository-name-power-electronics-radar/
-
 <div align="center">
 
-![GitHub Pages](https://img.shields.io/badge/hosted-GitHub%20Pages-2563eb?style=flat-square)
-![Automation](https://img.shields.io/badge/updates-GitHub%20Actions-0f172a?style=flat-square)
-![AI](https://img.shields.io/badge/analysis-DeepSeek-0ea5e9?style=flat-square)
+# ⚡ Power Electronics Radar
+
+[![Pages](https://img.shields.io/badge/website-GitHub%20Pages-222?logo=github)](https://offddo.github.io/Repository-name-power-electronics-radar/)
+[![Radar workflow](https://img.shields.io/github/actions/workflow/status/offddo/Repository-name-power-electronics-radar/radar.yml?label=资讯采集)](https://github.com/offddo/Repository-name-power-electronics-radar/actions/workflows/radar.yml)
+[![Open source radar](https://img.shields.io/github/actions/workflow/status/offddo/Repository-name-power-electronics-radar/open-source-radar.yml?label=开源项目采集)](https://github.com/offddo/Repository-name-power-electronics-radar/actions/workflows/open-source-radar.yml)
+[![QA](https://img.shields.io/github/actions/workflow/status/offddo/Repository-name-power-electronics-radar/qa.yml?label=QA)](https://github.com/offddo/Repository-name-power-electronics-radar/actions/workflows/qa.yml)
+
+**面向电力电子工程与研究的技术情报雷达 + 开源项目发现站**
+
+追踪值得关注的技术：**SST · SiC/GaN · GFM · PCS · DAB/CLLC/LLC · 800 V · AI Data Center**
+
+[🌐 在线体验](https://offddo.github.io/Repository-name-power-electronics-radar/) · [⚙️ 自动采集](https://github.com/offddo/Repository-name-power-electronics-radar/actions) · [🐛 问题反馈](https://github.com/offddo/Repository-name-power-electronics-radar/issues)
 
 </div>
 
 ---
 
-## Overview
+## 项目定位
 
-Power Electronics Radar collects and organizes high-signal information in two separate modules:
+电力电子信息分散在期刊、企业技术公告、行业媒体和论文数据库。Power Electronics Radar 将技术发现、相关性筛选、原文核验、AI 摘要与学习跟踪放在一个轻量网站中。
 
-- **Power Electronics Radar** — papers, domestic and international news, company technical announcements.
-- **Open-Source Project Radar** — GitHub projects for control, robotics, embedded systems, FPGA, scientific computing, and AI tools.
+它不是泛能源新闻聚合器：优先关注与电力电子设计、器件、拓扑、控制及工程应用直接相关的信息。
 
-The goal is to reduce noise and make it easier to identify developments worth reading, researching, or reproducing.
+## 功能一览
 
-## Technology watchlist
-
-| Topic | Coverage |
+| 模块 | 功能 |
 |---|---|
-| SST | Solid-state transformers |
-| SiC / GaN | Wide-bandgap power semiconductors |
-| GFM / PCS | Grid-forming converters and energy-storage conversion |
-| DAB / CLLC / LLC | Isolated and resonant DC/DC topologies |
-| 800 V / AI DC | High-voltage power architectures and AI data-center power |
-| Magnetics | High-frequency magnetic components and integration |
+| 📰 资讯雷达 | 国内资讯、国际资讯、国内论文分栏；时间筛选、关键词搜索 |
+| 🧭 技术重点 | SST、SiC、GaN、GFM、PCS、DAB、CLLC、LLC、800 V、磁性器件等 |
+| 🧹 去重与评分 | 规范化链接、标题相似度、主题匹配、多来源与新鲜度评分 |
+| 📄 来源追溯 | 每条事件保留原始链接；抓取失败时使用有标记的 RSS 摘要回退 |
+| 🤖 AI 技术分析 | 通俗版与技术版分开；结构化技术要点；原文事实与企业声明区分 |
+| 🔎 开源项目雷达 | 控制、机器人、嵌入式、FPGA、科学计算、AI 工具六大领域 |
+| 📚 学习管理 | 收藏、待学习、学习中、已复现；项目搜索与排序 |
+| 🧠 项目 AI | README 总结、学习难度、活跃度、安装复现指南，支持 Markdown 格式输出 |
+| 📱 PWA | 手机/平板可安装；部分静态资源和数据支持离线缓存 |
 
-## Features
+## 资讯数据如何产生
 
-- Time filters: today, yesterday, last 7 days, and all available history
-- Search across titles, summaries, source names, and technical tags
-- Separate domestic papers, domestic news, international items, and highlights
-- Source links and evidence-oriented AI summaries
-- Relevance, freshness, technical-depth, and radar-score indicators
-- Independent GitHub project radar with sorting, favorites, and learning status
-- AI-assisted README summaries, difficulty, activity, and setup guidance
-- Mobile-friendly layout and installable PWA support
-
-## Data pipeline
-
-```text
-RSS / journal discovery / Crossref
-            ↓
-       Candidate collection
-            ↓
- Topic relevance screening
-            ↓
-    Original-source fetch
-            ↓
-    Deduplication / clustering
-            ↓
-  DeepSeek structured analysis
-            ↓
-  Validation + scoring + history
-            ↓
-     data.json → GitHub Pages
+```mermaid
+flowchart TD
+ A[RSS / Crossref] --> B[采集与主题匹配]
+ B --> C[原文抓取]
+ C -->|成功| D[原文内容作为 AI 依据]
+ C -->|受限 / 超时| E[有限长度 RSS 摘要回退]
+ D --> F[去重 / 分类 / 评分]
+ E --> F
+ F --> G[DeepSeek 结构化分析]
+ G --> H[data.json]
+ H --> I[GitHub Pages 展示]
 ```
 
-The collector is scheduled by GitHub Actions and can also be manually triggered from the repository's **Actions** tab. Times are configured in UTC and correspond to Beijing time.
+**摘要回退说明：** RSS 摘要不等于全文。页面会标记摘要来源；AI 分析仅依据实际送入的原文或摘要，不应将摘要推断为全文事实。
 
-## AI analysis & evidence policy
+## 技术方向
 
-AI summaries are grounded in source text wherever available. The interface separates:
+- **器件：** SiC、GaN、IGBT、宽禁带功率半导体
+- **系统：** SST、800 V DC、AI 数据中心供电
+- **拓扑：** DAB、CLLC、LLC、隔离型 DC/DC
+- **电网与储能：** GFM、PCS、构网型变流器
+- **磁件：** 高频磁性器件、磁集成与功率密度
 
-- **Plain-language summary** — a concise explanation of what happened and why it may matter.
-- **Technical summary** — details explicitly supported by the article, such as device, topology, control approach, voltage/power, frequency, efficiency, or experimental results.
+## 使用
 
-Missing values are omitted rather than guessed. Company statements and promotional claims are treated as claims from that source, not independently verified facts. Some publisher pages block automated access; those items may be excluded from the verified feed.
+1. 打开 [在线雷达](https://offddo.github.io/Repository-name-power-electronics-radar/)。
+2. 在「电力电子资讯雷达」中搜索关键词，切换时间范围和来源类别。
+3. 点击资讯标题阅读原始来源。
+4. 切换至「GitHub 开源项目雷达」，按领域、Star、最近更新或关键词探索仓库。
+5. 收藏项目并更新学习状态；需要时调用项目 AI 分析。
 
-The project-radar AI feature uses the configured Cloudflare Worker as a proxy to DeepSeek. Keep API credentials on the server side—never commit keys to this repository or place them in browser code.
+### 手机 / 平板安装
 
-## Repository structure
+在 Android Chrome 打开网页，使用网页内「安装应用」按钮或浏览器菜单中的「添加到主屏幕 / 安装应用」（不同浏览器版本显示可能不同）。首次联网后，静态资源可缓存；离线时数据可能过期。
 
-```text
-.
-├── .github/workflows/
-│   ├── radar.yml                 # Power-electronics collection & publishing
-│   └── open-source-radar.yml      # GitHub project discovery
-├── assets/
-│   └── project-radar.css         # Project radar styles
-├── data/
-│   └── projects/
-│       ├── latest.json
-│       └── history/               # Daily snapshots
-├── scripts/
-│   ├── radar_runner.py            # Production collector entry point
-│   ├── radar_impl.py              # RSS/Crossref collection & analysis
-│   ├── source_fetcher.py          # Article text extraction
-│   ├── source_enrichment.py        # Source enrichment / paper verification
-│   ├── postprocess.py              # Date indexes, scores, daily brief
-│   ├── collect_projects.py         # GitHub project discovery
-│   └── project-radar.js            # Project-radar client
-├── data.json                      # Published power-electronics events
-├── index.html                     # Dashboard
-└── README.md
-```
+## 自动更新
 
-## Automation
+| 工作流 | 计划时间（北京时间） | 用途 |
+|---|---:|---|
+| Power Electronics Radar | 每日 08:00 | 资讯、论文采集与 AI 结构化分析 |
+| Open Source Project Radar | 每日 08:20 | GitHub 项目发现与元数据快照 |
 
-| Workflow | Schedule | Manual run |
-|---|---|---|
-| Power Electronics Radar | Daily | Actions → Power Electronics Radar → Run workflow |
-| GitHub Open-Source Radar | Daily | Actions → Open Source Project Radar → Run workflow |
+两个工作流均可在 [GitHub Actions](https://github.com/offddo/Repository-name-power-electronics-radar/actions) 手动触发。采集失败或结果为空时，应保留上一版已发布数据，不把空结果覆盖成正常更新。
 
-The collection workflow validates the generated data before publication. Historical records are merged and deduplicated so a fresh collection does not erase the archive.
+## AI 与密钥
 
-## Run locally
+- 新闻 AI 使用 GitHub Actions 环境中的 `DEEPSEEK_API_KEY` Secret。
+- 开源项目 AI 通过 Cloudflare Worker 代理调用 DeepSeek；浏览器不应保存 API Key。
+- 项目分析需要通过 Turnstile 验证；Worker 地址只保存在当前浏览器本地设置。
+- AI 输出用于辅助阅读，不代替论文审查、工程计算、产品选型或安全评估。
 
-Requires Python 3.12.
+## 本地运行
+
+需要 Python 3.12：
 
 ```bash
 git clone https://github.com/offddo/Repository-name-power-electronics-radar.git
 cd Repository-name-power-electronics-radar
 python -m pip install feedparser requests googlenewsdecoder
+python -m http.server 8000
+```
+
+访问 `http://localhost:8000`。本地手动采集：
+
+```bash
 python scripts/radar_runner.py
 python scripts/postprocess.py
 ```
 
-For AI analysis, configure the `DEEPSEEK_API_KEY` environment variable. Without a key, the collector's AI stage cannot run.
+运行采集需要配置 `DEEPSEEK_API_KEY`。不要将密钥提交到仓库。
 
-## Limitations
+## 目录结构
 
-- RSS discovery, Google News links, Crossref metadata, and publisher access can change or be rate-limited.
-- Article pages may be paywalled, robots-blocked, or unavailable to automated fetchers.
-- Radar scores are internal, explainable signals—not a market ranking or external popularity score.
-- GitHub project Star growth is measured between snapshots, not continuously.
-- Browser-local favorites and learning states are not synchronized across devices.
+```text
+.
+├── index.html
+├── data.json
+├── manifest.webmanifest
+├── pwa.js
+├── sw.js
+├── assets/
+│   ├── project-radar.css
+│   └── radar-polish.css
+├── scripts/
+│   ├── radar_runner.py
+│   ├── radar_impl.py
+│   ├── source_fetcher.py
+│   ├── source_enrichment.py
+│   ├── postprocess.py
+│   └── collect_projects.py
+└── .github/workflows/
+    ├── radar.yml
+    ├── open-source-radar.yml
+    └── qa.yml
+```
 
-## Contributing / feedback
+## 质量边界与已知限制
 
-Issues and suggestions are welcome. Useful reports should include the affected article or repository URL, the date, and the observed behavior—without sharing API keys or secrets.
+- RSS、期刊数据库及出版商的访问策略可能变化；部分来源只提供摘要。
+- RSS 摘要标记为摘要来源，不能作为全文引用。
+- Crossref 数据可能不完整，论文检索结果并不代表期刊收录完整。
+- Star 增量是采集间隔内的差值，不是实时增速；最近推送也不等于高质量维护。
+- 收藏和学习状态存储在本机浏览器，不跨设备同步。
+- AI 可能误读内容；技术参数和工程结论请回到原始链接核对。
 
----
+## Roadmap
 
-## License & content
+- [ ] 更多独立 RSS / 直接来源，降低对单一聚合器的依赖
+- [ ] 展示采集健康度、成功来源数、全文 / 摘要比例
+- [ ] 加强论文来源验证和检索覆盖
+- [ ] 可选跨设备学习清单同步
+- [ ] 更完整的自动化采集、前端与 AI 回归测试
 
-Code and collection logic are intended for learning and research. Article, paper, image, logo, and trademark rights remain with their respective owners. Please refer to original sources for full text and authoritative details.
+## 反馈与致谢
+
+发现失效来源、错误摘要或 UI 问题，请提交 [Issue](https://github.com/offddo/Repository-name-power-electronics-radar/issues)，尽量附上链接和复现步骤。
+
+原始文章、论文、图片、商标及其他内容的权利归各自作者或权利人。此项目用于个人学习与技术研究。
