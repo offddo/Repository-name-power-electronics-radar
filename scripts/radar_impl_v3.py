@@ -20,7 +20,10 @@ RSS = [
 ("国内资讯 - 中国电力电子","https://news.google.com/rss/search?q=%E4%B8%AD%E5%9B%BD+%E7%94%B5%E5%8A%9B%E7%94%B5%E5%AD%90+SiC+GaN+PCS&hl=zh-CN&gl=CN&ceid=CN:zh-Hans","国内资讯"),
 ("国内资讯 - 构网型变流器","https://news.google.com/rss/search?q=%E6%9E%84%E7%BD%91%E5%9E%8B+%E5%8F%98%E6%B5%81%E5%99%A8+GFM+PCS&hl=zh-CN&gl=CN&ceid=CN:zh-Hans","国内资讯"),
 ("国内资讯 - SiC GaN","https://news.google.com/rss/search?q=SiC+GaN+%E7%94%B5%E5%8A%9B%E7%94%B5%E5%AD%90+%E5%8A%9F%E7%8E%87%E5%8D%8A%E5%AF%BC%E4%BD%93&hl=zh-CN&gl=CN&ceid=CN:zh-Hans","国内资讯"),
-("国内资讯 - 800V 数据中心","https://news.google.com/rss/search?q=800V+%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83+%E7%94%B5%E6%BA%90+%E7%94%B5%E5%8A%9B%E7%94%B5%E5%AD%90&hl=zh-CN&gl=CN&ceid=CN:zh-Hans","国内资讯")]
+("国内资讯 - 800V 数据中心","https://news.google.com/rss/search?q=800V+%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83+%E7%94%B5%E6%BA%90+%E7%94%B5%E5%8A%9B%E7%94%B5%E5%AD%90&hl=zh-CN&gl=CN&ceid=CN:zh-Hans","国内资讯"),
+("国际资讯 - Power Electronics News","https://www.powerelectronicsnews.com/feed/","国际资讯"),
+("国际资讯 - PV Magazine","https://www.pv-magazine.com/feed/","国际资讯"),
+("国际资讯 - Electrical Engineering Portal","https://electrical-engineering-portal.com/feed","国际资讯")]
 KW=["sst","solid-state transformer","solid state transformer","sic","silicon carbide","gan","gallium nitride","grid-forming","grid forming","gfm","pcs","800v","ai data center","ai datacenter","power electronics","power semiconductor","wide-bandgap","dual active bridge","dab","cllc","llc","magnetics","构网型","变流器","电力电子","碳化硅","氮化镓"]
 TOP={"sst":["sst","solid-state transformer","solid state transformer"],"sic":["sic","silicon carbide","碳化硅"],"gan":["gan","gallium nitride","氮化镓"],"gfm":["grid-forming","grid forming","gfm","构网型"],"pcs":["pcs","power conversion system","变流器","储能变流器"],"ai_dc":["ai data center","ai datacenter","data center","datacenter","数据中心"],"dab":["dab","dual active bridge"],"cllc":["cllc"],"llc":["llc"],"800v":["800v","800 v","800-volt","800伏"],"magnetics":["magnetics","magnetic integration","high-frequency magnetics","磁性元件"]}
 PRIO={"ieee":98,"nature.com":98,"infineon":96,"ti.com":96,"texas instruments":96,"renesas":95,"sungrow":95,"tmeic":95,"电力电子技术":96,"电力自动化设备":96,"电力系统自动化":96,"电工技术学报":96,"中国电机工程学报":96,"pv magazine":90}
