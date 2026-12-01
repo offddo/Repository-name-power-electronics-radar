@@ -1,18 +1,9 @@
 #!/usr/bin/env python3
-"""Collect GitHub repositories for the personal open-source project radar.
-
-This collector is intentionally separate from the power-electronics news pipeline.
-It writes data/projects/latest.json and one immutable daily snapshot.
-"""
+"""Engineering-learning GitHub discovery radar. Scores are discovery heuristics, not certifications."""
 from __future__ import annotations
-
-import json
-import os
-import time
+import json, math, os, time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import quote
-
 import requests
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -22,194 +13,126 @@ LATEST_PATH = PROJECTS_DIR / "latest.json"
 API = "https://api.github.com/search/repositories"
 UTC = timezone.utc
 BEIJING = timezone(timedelta(hours=8))
-
 CATEGORIES = [
-    {
-        "id": "control",
-        "name": "控制理论",
-        "description": "控制系统、自动控制、系统辨识与优化",
-        "query": "topic:control-systems",
-    },
-    {
-        "id": "robotics",
-        "name": "机器人",
-        "description": "机器人学、ROS、运动规划与仿真",
-        "query": "topic:robotics",
-    },
-    {
-        "id": "embedded",
-        "name": "嵌入式",
-        "description": "嵌入式开发、STM32、RTOS 与边缘设备",
-        "query": "topic:embedded",
-    },
-    {
-        "id": "fpga",
-        "name": "FPGA",
-        "description": "FPGA、Verilog、VHDL 与数字硬件设计",
-        "query": "topic:fpga",
-    },
-    {
-        "id": "scientific-computing",
-        "name": "科学计算",
-        "description": "数值计算、科学编程、仿真与计算工具",
-        "query": "topic:scientific-computing",
-    },
-    {
-        "id": "ai-tools",
-        "name": "AI 工具",
-        "description": "LLM、AI Agent、自动化与开发者工具",
-        "query": "topic:llm",
-    },
+ {"id":"power-electronics","name":"电力电子","description":"功率变换、逆变器、器件与电源工程","query":"power electronics OR power converter OR inverter","sort":"stars"},
+ {"id":"control","name":"控制理论","description":"自动控制、系统辨识、优化与控制算法","query":"control systems OR system identification OR control theory","sort":"updated"},
+ {"id":"embedded","name":"嵌入式","description":"STM32、DSP、RTOS、固件与实时控制","query":"STM32 OR embedded OR RTOS OR motor control","sort":"stars"},
+ {"id":"fpga","name":"FPGA","description":"Verilog、VHDL、数字控制与硬件设计","query":"FPGA OR Verilog OR VHDL","sort":"stars"},
+ {"id":"simulation","name":"仿真与电路","description":"SPICE、电路仿真、建模和数值工具","query":"SPICE OR circuit simulation OR power converter simulation","sort":"updated"},
+ {"id":"robotics","name":"机器人与运动控制","description":"机器人、ROS、伺服、运动规划与自动化","query":"ROS OR robotics OR motion control","sort":"updated"},
+ {"id":"scientific-computing","name":"科学计算","description":"数值计算、优化、科学编程与计算工具","query":"scientific computing OR numerical simulation OR optimization","sort":"stars"},
+ {"id":"ai-tools","name":"AI 工具","description":"辅助学习、代码阅读与开发自动化工具","query":"LLM OR AI agent developer tools","sort":"updated"},
 ]
+SESSION=requests.Session()
+SESSION.headers.update({"Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28","User-Agent":"offddo-power-electronics-learning-radar"})
+TOKEN=os.getenv("GITHUB_TOKEN") or os.getenv("GH_TOKEN")
+if TOKEN: SESSION.headers["Authorization"]="Bearer "+TOKEN
 
-SESSION = requests.Session()
-SESSION.headers.update({
-    "Accept": "application/vnd.github+json",
-    "X-GitHub-Api-Version": "2022-11-28",
-    "User-Agent": "offddo-personal-open-source-radar",
-})
-TOKEN = os.getenv("GITHUB_TOKEN") or os.getenv("GH_TOKEN")
-if TOKEN:
-    SESSION.headers["Authorization"] = f"Bearer {TOKEN}"
+def iso_now():
+ return datetime.now(UTC).replace(microsecond=0).isoformat().replace("+00:00","Z")
 
+def load_previous():
+ try:
+  payload=json.loads(LATEST_PATH.read_text(encoding="utf-8"))
+  return payload if isinstance(payload,dict) else {}
+ except (OSError,json.JSONDecodeError):
+  print("Previous snapshot unavailable; historical growth metrics will be blank.")
+  return {}
 
-def iso_now() -> str:
-    return datetime.now(UTC).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+def quality_score(item, now=None):
+ """Explainable discovery score: popularity/activity/metadata/license/forks only."""
+ now=now or datetime.now(UTC)
+ stars=max(0,int(item.get("stars") or item.get("stargazers_count") or 0))
+ forks=max(0,int(item.get("forks") or item.get("forks_count") or 0))
+ star_score=min(100,round(math.log10(stars+1)*20))
+ age=None
+ try:
+  dt=datetime.fromisoformat(str(item.get("pushed_at") or "").replace("Z","+00:00"))
+  if dt.tzinfo is None: dt=dt.replace(tzinfo=UTC)
+  age=max(0,(now-dt.astimezone(UTC)).days)
+ except (ValueError,TypeError): pass
+ activity=0 if item.get("archived") else (100 if age is not None and age<=30 else 85 if age is not None and age<=90 else 65 if age is not None and age<=180 else 40 if age is not None and age<=365 else 20 if age is not None else 35)
+ metadata=min(100,(55 if (item.get("description") or "").strip() else 20)+min(45,len(item.get("topics") or [])*9))
+ license_score=100 if item.get("license") else 35
+ fork_score=min(100,round(math.log10(forks+1)*25))
+ score=round(.35*star_score+.30*activity+.20*metadata+.10*license_score+.05*fork_score)
+ return score,{"stars":star_score,"activity":activity,"metadata":metadata,"license":license_score,"forks":fork_score}
 
+def repo_record(item,category,previous,scanned_at):
+ full_name=item.get("full_name","")
+ old=previous.get(full_name.lower(),{})
+ stars=int(item.get("stargazers_count") or 0)
+ lic=item.get("license") or {}
+ record={"id":full_name.lower(),"full_name":full_name,"name":item.get("name",""),"owner":(item.get("owner") or {}).get("login",""),"html_url":item.get("html_url",""),"description":item.get("description") or "",
+ "category_id":category["id"],"category_name":category["name"],"language":item.get("language"),"topics":item.get("topics") or [],
+ "stars":stars,"forks":int(item.get("forks_count") or 0),"open_issues":int(item.get("open_issues_count") or 0),"watchers":int(item.get("watchers_count") or 0),
+ "license":lic.get("spdx_id") or lic.get("name") or "","created_at":item.get("created_at"),"updated_at":item.get("updated_at"),"pushed_at":item.get("pushed_at"),
+ "default_branch":item.get("default_branch"),"archived":bool(item.get("archived")),"disabled":bool(item.get("disabled")),
+ "first_seen_at":old.get("first_seen_at") or scanned_at,"last_seen_at":scanned_at,"previous_stars":old.get("stars"),
+ "stars_gained_since_last_scan":max(0,stars-int(old["stars"])) if old.get("stars") is not None else None}
+ score,factors=quality_score(record)
+ record["discovery_score"]=score
+ record["discovery_score_factors"]=factors
+ return record
 
-def load_previous() -> dict:
-    if not LATEST_PATH.exists():
-        return {}
-    try:
-        return json.loads(LATEST_PATH.read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError):
-        return {}
+def search_category(category,previous,scanned_at):
+ query=f"({category['query']}) stars:>=10 fork:false archived:false"
+ params={"q":query,"sort":category.get("sort","updated"),"order":"desc","per_page":30,"page":1}
+ for attempt in range(3):
+  try:
+   response=SESSION.get(API,params=params,timeout=30)
+   if response.status_code in (403,429) or response.status_code>=500:
+    if attempt<2:
+     delay=min(60,int(response.headers.get("Retry-After",8*(attempt+1))))
+     print(f"GitHub API temporary/rate-limit {response.status_code}; retrying after {delay}s")
+     time.sleep(delay); continue
+   response.raise_for_status()
+   payload=response.json()
+   records=[repo_record(x,category,previous,scanned_at) for x in payload.get("items",[]) if x.get("full_name") and not x.get("archived") and not x.get("disabled")]
+   return records,int(payload.get("total_count") or 0)
+  except requests.RequestException as exc:
+   if attempt<2:
+    delay=4*(attempt+1); print(f"GitHub API request failed; retry after {delay}s: {exc}"); time.sleep(delay)
+   else: raise
+ raise RuntimeError(f"Search failed for category {category['id']}")
 
+def atomic_write(path,content):
+ path.parent.mkdir(parents=True,exist_ok=True)
+ tmp=path.with_suffix(path.suffix+".tmp")
+ tmp.write_text(content,encoding="utf-8")
+ tmp.replace(path)
 
-def repo_record(item: dict, category: dict, previous: dict, scanned_at: str) -> dict:
-    full_name = item.get("full_name", "")
-    old = previous.get(full_name.lower(), {})
-    stars = int(item.get("stargazers_count") or 0)
-    old_stars = old.get("stars")
-    license_info = item.get("license") or {}
-    return {
-        "id": full_name.lower(),
-        "full_name": full_name,
-        "name": item.get("name", ""),
-        "owner": (item.get("owner") or {}).get("login", ""),
-        "html_url": item.get("html_url", ""),
-        "description": item.get("description") or "",
-        "category_id": category["id"],
-        "category_name": category["name"],
-        "language": item.get("language"),
-        "topics": item.get("topics") or [],
-        "stars": stars,
-        "forks": int(item.get("forks_count") or 0),
-        "open_issues": int(item.get("open_issues_count") or 0),
-        "watchers": int(item.get("watchers_count") or 0),
-        "license": license_info.get("spdx_id") or license_info.get("name") or "",
-        "created_at": item.get("created_at"),
-        "updated_at": item.get("updated_at"),
-        "pushed_at": item.get("pushed_at"),
-        "default_branch": item.get("default_branch"),
-        "archived": bool(item.get("archived")),
-        "disabled": bool(item.get("disabled")),
-        "first_seen_at": old.get("first_seen_at") or scanned_at,
-        "last_seen_at": scanned_at,
-        "previous_stars": old_stars,
-        "stars_gained_since_last_scan": (
-            max(0, stars - int(old_stars)) if old_stars is not None else None
-        ),
-    }
+def main():
+ scanned_at=iso_now()
+ date_key=datetime.now(BEIJING).date().isoformat()
+ previous_data=load_previous()
+ previous={x.get("full_name","").lower():x for x in previous_data.get("repositories",[]) if x.get("full_name")}
+ all_repositories={}
+ category_stats=[]
+ for index,category in enumerate(CATEGORIES):
+  if index: time.sleep(7)
+  records,total=search_category(category,previous,scanned_at)
+  for record in records:
+   key=record["full_name"].lower()
+   if key in all_repositories:
+    existing=all_repositories[key]
+    existing["also_in_categories"]=sorted(set(existing.get("also_in_categories",[])+[category["id"]]))
+    if record["discovery_score"]>existing.get("discovery_score",-1):
+     overlap=existing["also_in_categories"]; existing.update(record); existing["also_in_categories"]=overlap
+   else:
+    record["also_in_categories"]=[]; all_repositories[key]=record
+  category_stats.append({"id":category["id"],"name":category["name"],"candidate_count":len(records),"github_total_count":total})
+  print(f"{category['name']}: {len(records)} records (GitHub reports {total})")
+ if not all_repositories:
+  raise RuntimeError("Zero repositories returned; refusing to replace the existing snapshot.")
+ repositories=sorted(all_repositories.values(),key=lambda x:(x.get("discovery_score",0),x.get("stars",0),x.get("pushed_at") or ""),reverse=True)
+ payload={"schema_version":"2.0","radar_type":"github-open-source-projects-learning","scanned_at":scanned_at,"report_date":date_key,
+ "category_count":len(CATEGORIES),"repository_count":len(repositories),"categories":CATEGORIES,"category_stats":category_stats,"repositories":repositories,
+ "data_notes":["候选项目来自 GitHub Search API，分类可能交叉且非全量索引。","发现分仅基于 Star、近期推送、描述/Topic、License 与 Fork 等元数据，不代表代码质量、安全性或学习适配认证。","Star 增量是两次成功采集间差值；首次发现项目没有历史差值。","长期未更新项目可能仍具有学习价值，活跃度仅是参考信号。"]}
+ serialized=json.dumps(payload,ensure_ascii=False,indent=2)+"\n"
+ atomic_write(LATEST_PATH,serialized)
+ atomic_write(HISTORY_DIR/f"{date_key}.json",serialized)
+ print(f"Saved {len(repositories)} unique repositories to {LATEST_PATH}")
 
-
-def search_category(category: dict, previous: dict, scanned_at: str) -> tuple[list[dict], int]:
-    cutoff = (datetime.now(UTC).date() - timedelta(days=365)).isoformat()
-    query = f"{category['query']} stars:>=10 pushed:>={cutoff} fork:false archived:false"
-    params = {"q": query, "sort": "updated", "order": "desc", "per_page": 30, "page": 1}
-    response = SESSION.get(API, params=params, timeout=30)
-    response.raise_for_status()
-    payload = response.json()
-    records = [
-        repo_record(item, category, previous, scanned_at)
-        for item in payload.get("items", [])
-        if item.get("full_name") and not item.get("archived") and not item.get("disabled")
-    ]
-    return records, int(payload.get("total_count") or 0)
-
-
-def main() -> None:
-    scanned_at = iso_now()
-    date_key = datetime.now(BEIJING).date().isoformat()
-    previous_data = load_previous()
-    previous = {
-        item.get("full_name", "").lower(): item
-        for item in previous_data.get("repositories", [])
-        if item.get("full_name")
-    }
-
-    all_repositories: dict[str, dict] = {}
-    category_stats = []
-    for index, category in enumerate(CATEGORIES):
-        # Search API has a tighter unauthenticated limit; spacing requests also
-        # keeps this job well below the standard 10-search-requests/minute ceiling.
-        if index:
-            time.sleep(7)
-        records, total = search_category(category, previous, scanned_at)
-        for record in records:
-            key = record["full_name"].lower()
-            existing = all_repositories.get(key)
-            if existing:
-                existing["also_in_categories"] = sorted(set(
-                    existing.get("also_in_categories", []) + [category["id"]]
-                ))
-            else:
-                record["also_in_categories"] = []
-                all_repositories[key] = record
-        category_stats.append({
-            "id": category["id"],
-            "name": category["name"],
-            "candidate_count": len(records),
-            "github_total_count": total,
-        })
-        print(f"{category['name']}: {len(records)} repositories (GitHub total {total})")
-
-    if not all_repositories:
-        raise RuntimeError("GitHub Search API returned zero repositories across all six categories; keeping the previous snapshot unchanged.")
-
-    repositories = sorted(
-        all_repositories.values(),
-        key=lambda item: (
-            item.get("stars_gained_since_last_scan") or 0,
-            item.get("stars") or 0,
-            item.get("pushed_at") or "",
-        ),
-        reverse=True,
-    )
-    payload = {
-        "schema_version": "1.0",
-        "radar_type": "github-open-source-projects",
-        "scanned_at": scanned_at,
-        "report_date": date_key,
-        "category_count": len(CATEGORIES),
-        "repository_count": len(repositories),
-        "categories": CATEGORIES,
-        "category_stats": category_stats,
-        "repositories": repositories,
-        "data_notes": [
-            "Star 增长是相邻两次成功采集之间的差值，不等同于实时增长速度。",
-            "首次发现的仓库没有历史 Star 差值。",
-            "候选仓库由 GitHub Topics 搜索发现，分类结果可能存在交叉。",
-        ],
-    }
-
-    PROJECTS_DIR.mkdir(parents=True, exist_ok=True)
-    HISTORY_DIR.mkdir(parents=True, exist_ok=True)
-    serialized = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
-    LATEST_PATH.write_text(serialized, encoding="utf-8")
-    (HISTORY_DIR / f"{date_key}.json").write_text(serialized, encoding="utf-8")
-    print(f"Saved {len(repositories)} unique repositories to {LATEST_PATH}")
-
-
-if __name__ == "__main__":
-    main()
+if __name__=="__main__":
+ main()
