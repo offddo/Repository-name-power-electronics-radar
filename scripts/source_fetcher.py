@@ -58,9 +58,19 @@ def _paper_matches(title, abstract, keywords):
     return any(k.lower() in hay for k in keywords)
 
 def _crossref_items(params):
-    r = requests.get("https://api.crossref.org/works", params=params, timeout=15, headers={"User-Agent": "PowerElectronicsRadar/1.0 (mailto:radar@example.com)"})
-    r.raise_for_status()
-    return r.json().get("message", {}).get("items", [])
+    import time
+    headers = {"User-Agent": "PowerElectronicsRadar/1.0 (mailto:contact@offddo.github.io)"}
+    for attempt in range(3):
+        r = requests.get("https://api.crossref.org/works", params=params, timeout=20, headers=headers)
+        if r.status_code == 429 or r.status_code >= 500:
+            wait = min(20, int(r.headers.get("Retry-After", 4 * (attempt + 1))))
+            print(f"Crossref throttled/temporary error {r.status_code}; retrying in {wait}s")
+            if attempt < 2:
+                time.sleep(wait)
+                continue
+        r.raise_for_status()
+        return r.json().get("message", {}).get("items", [])
+    return []
 
 def _make_paper(x, journal, keywords):
     title = clean_text(" ".join(x.get("title") or []))
