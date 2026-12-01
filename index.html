@@ -36,7 +36,7 @@
   <div class="section-title"><h2>发现的开源项目</h2><span id="projectCount">等待数据</span></div><div class="project-grid" id="projectGrid"><div class="project-empty">首次采集完成后，这里会显示项目列表。</div></div><button id="projectLoadMore" class="project-load-more" type="button" hidden>加载更多项目</button>
   <section class="project-ai" id="projectAI" hidden><div style="display:flex;justify-content:space-between;gap:12px;align-items:center"><h2 id="projectAIHeading">AI 项目分析</h2><button id="projectCloseAI">收起</button></div>
     <p>AI 使用 Cloudflare Worker 代理。连接设置可折叠，密钥不放在网页端；每次请求需通过人机验证。</p>
-    <details class="ai-settings"><summary>AI 连接设置 · Worker 地址</summary><div class="ai-config"><input id="projectWorkerUrl" type="url" aria-label="Cloudflare Worker 地址" placeholder="https://你的-worker.workers.dev"><button id="projectSaveWorker">保存地址</button></div></details>
+    <details class="ai-settings"><summary>AI 连接设置 · 本项目独立 Worker</summary><div class="ai-config"><input id="projectWorkerUrl" type="url" aria-label="本项目 Cloudflare Worker 地址" placeholder="https://power-radar-ai.你的域名.workers.dev"><button id="projectSaveWorker">保存地址</button></div><p class="small-note">使用本项目独立保存的 Worker 地址，不读取 GitHub Trending 的 AI 配置。Worker 需兼容 DeepSeek Chat Completions + Turnstile 请求格式。</p></details>
     <div id="projectTurnstile" style="margin:12px 0"></div><div id="projectAIStatus" class="small-note">请先完成人机验证。</div>
     <div class="project-actions"><button data-ai-kind="summary" class="primary">README 中文总结</button><button data-ai-kind="difficulty">学习难度分析</button><button data-ai-kind="activity">项目活跃度分析</button><button data-ai-kind="setup">安装与复现指南</button></div>
     <div class="project-ai-result" id="projectAIResult">选择一个项目并点击 AI 项目分析。</div>
