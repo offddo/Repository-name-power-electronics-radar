@@ -7,9 +7,9 @@
 [![Open source radar](https://img.shields.io/github/actions/workflow/status/offddo/Repository-name-power-electronics-radar/open-source-radar.yml?label=开源项目采集)](https://github.com/offddo/Repository-name-power-electronics-radar/actions/workflows/open-source-radar.yml)
 [![QA](https://img.shields.io/github/actions/workflow/status/offddo/Repository-name-power-electronics-radar/qa.yml?label=QA)](https://github.com/offddo/Repository-name-power-electronics-radar/actions/workflows/qa.yml)
 
-**面向电力电子工程与研究的技术情报雷达 + 开源项目发现站**
+**面向电力电子工程的国内外资讯雷达 + 开源项目发现站**
 
-追踪值得关注的技术：**SST · SiC/GaN · GFM · PCS · DAB/CLLC/LLC · 800 V · AI Data Center**
+追踪国内外行业新闻、企业动态、技术趋势和开源项目：**SST · SiC/GaN · GFM · PCS · DAB/CLLC/LLC · 800 V · AI Data Center**
 
 [🌐 在线体验](https://offddo.github.io/Repository-name-power-electronics-radar/) · [⚙️ 自动采集](https://github.com/offddo/Repository-name-power-electronics-radar/actions) · [🐛 问题反馈](https://github.com/offddo/Repository-name-power-electronics-radar/issues)
 
