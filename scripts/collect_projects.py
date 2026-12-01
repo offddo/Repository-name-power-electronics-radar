@@ -14,14 +14,14 @@ API = "https://api.github.com/search/repositories"
 UTC = timezone.utc
 BEIJING = timezone(timedelta(hours=8))
 CATEGORIES = [
- {"id":"power-electronics","name":"电力电子","description":"功率变换、逆变器、器件与电源工程","query":'topic:power-electronics OR "power electronics" in:name,description,readme OR "power converter" in:name,description,readme OR inverter in:name,description,readme OR rectifier in:name,description,readme',"sort":"stars"},
- {"id":"control","name":"控制理论","description":"自动控制、系统辨识、优化与控制算法","query":'topic:control-systems OR "control theory" in:name,description,readme OR "system identification" in:name,description,readme OR "model predictive control" in:name,description,readme OR PID in:name,description,readme',"sort":"updated"},
- {"id":"embedded","name":"嵌入式","description":"STM32、DSP、RTOS、固件与实时控制","query":"topic:embedded OR STM32 in:name,description,readme OR ESP32 in:name,description,readme OR RTOS in:name,description,readme OR DSP in:name,description,readme","sort":"stars"},
- {"id":"fpga","name":"FPGA","description":"Verilog、VHDL、数字控制与硬件设计","query":"topic:fpga OR Verilog in:name,description,readme OR VHDL in:name,description,readme","sort":"stars"},
- {"id":"simulation","name":"仿真与电路","description":"SPICE、电路仿真、建模和数值工具","query":"topic:spice OR LTspice in:name,description,readme OR PLECS in:name,description,readme OR PSIM in:name,description,readme OR Simulink in:name,description,readme","sort":"updated"},
- {"id":"robotics","name":"机器人与运动控制","description":"机器人、ROS、伺服、运动规划与自动化","query":"topic:robotics OR ROS in:name,description,readme OR \"motion planning\" in:name,description,readme","sort":"updated"},
- {"id":"scientific-computing","name":"科学计算","description":"数值计算、优化、科学编程与计算工具","query":"topic:scientific-computing OR NumPy in:name,description,readme OR SciPy in:name,description,readme OR \"numerical methods\" in:name,description,readme","sort":"stars"},
- {"id":"ai-tools","name":"AI 工具","description":"辅助学习、代码阅读与开发自动化工具","query":"topic:llm OR topic:ai-agent OR \"AI agent\" in:name,description,readme OR LLM in:name,description,readme","sort":"updated"},
+ {"id":"power-electronics","name":"电力电子","description":"功率变换、逆变器、器件与电源工程","query":"topic:power-electronics OR topic:power-converters OR topic:dc-dc-converter OR topic:inverters OR topic:powerelectronics","sort":"stars"},
+ {"id":"control","name":"控制理论","description":"自动控制、系统辨识、优化与控制算法","query":"topic:control-systems OR topic:control-theory OR topic:system-identification OR topic:model-predictive-control OR topic:pid","sort":"updated"},
+ {"id":"embedded","name":"嵌入式","description":"STM32、DSP、RTOS、固件与实时控制","query":"topic:embedded OR topic:stm32 OR topic:esp32 OR topic:rtos OR topic:dsp","sort":"stars"},
+ {"id":"fpga","name":"FPGA","description":"Verilog、VHDL、数字控制与硬件设计","query":"topic:fpga OR topic:verilog OR topic:vhdl","sort":"stars"},
+ {"id":"simulation","name":"仿真与电路","description":"SPICE、电路仿真、建模和数值工具","query":"topic:spice OR topic:ltspice OR topic:plecs OR topic:psim OR topic:simulink","sort":"updated"},
+ {"id":"robotics","name":"机器人与运动控制","description":"机器人、ROS、伺服、运动规划与自动化","query":"topic:robotics OR topic:ros OR topic:motion-control","sort":"updated"},
+ {"id":"scientific-computing","name":"科学计算","description":"数值计算、优化、科学编程与计算工具","query":"topic:scientific-computing OR topic:numerical-methods OR topic:numpy OR topic:scipy","sort":"stars"},
+ {"id":"ai-tools","name":"AI 工具","description":"辅助学习、代码阅读与开发自动化工具","query":"topic:llm OR topic:ai-agent OR topic:machine-learning","sort":"updated"},
 ]
 SESSION=requests.Session()
 SESSION.headers.update({"Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28","User-Agent":"offddo-power-electronics-learning-radar"})
@@ -64,21 +64,14 @@ CATEGORY_PRIORITY = {
  "simulation":80, "scientific-computing":70, "robotics":65, "ai-tools":35,
 }
 CATEGORY_TERMS = {
- "power-electronics":[
-  "power electronics","power-electronic","power converter","inverter","dc-dc","dc/dc","ac-dc",
-  "rectifier","switching power","power supply","pfc","sic mosfet","gan power","power semiconductor",
-  "motor drive","power module","solar inverter","photovoltaic inverter","battery charger",
- ],
- "control":[
-  "control system","control systems","control theory","system identification","model predictive control",
-  "sliding mode","state space","feedback control","automatic control","pid controller","controller design",
- ],
- "embedded":["embedded system","embedded systems","stm32","esp32","microcontroller","firmware","rtos","arm cortex","dsp"],
+ "power-electronics":["power electronics","power-electronic","power converter","power-electronics","power-converters","dc-dc-converter","dc/dc","ac-dc","inverter","inverters","rectifier","switching power","power supply","pfc","sic mosfet","gan power","power semiconductor","motor drive","power module","solar inverter","photovoltaic inverter","battery charger","powerelectronics"],
+ "control":["control system","control systems","control-systems","control theory","control-theory","system identification","system-identification","model predictive control","model-predictive-control","sliding mode","state space","feedback control","automatic control","pid controller","pid","controller design"],
+ "embedded":["embedded","embedded system","embedded systems","stm32","esp32","microcontroller","firmware","rtos","arm cortex","dsp"],
  "fpga":["fpga","verilog","vhdl","hdl","vivado","quartus","programmable logic"],
- "simulation":["spice","ltspice","plecs","psim","simulink","circuit simulation","circuit simulator","ngspice","qspice","xschem"],
- "robotics":["robotics","robot arm","robot","ros","motion planning","kinematics","servo motor"],
- "scientific-computing":["scientific computing","numerical methods","numerical computation","numpy","scipy","optimization","mathematical modeling","mathematical modelling"],
- "ai-tools":["llm","large language model","ai agent","agentic","machine learning","generative ai"],
+ "simulation":["spice","ltspice","plecs","psim","simulink","circuit simulation","circuit simulator","circuit-simulation","circuit-simulator","ngspice","qspice","xschem"],
+ "robotics":["robotics","robot arm","robot","ros","motion planning","motion-control","kinematics","servo motor"],
+ "scientific-computing":["scientific computing","scientific-computing","numerical methods","numerical-methods","numerical computation","numpy","scipy","optimization","mathematical modeling","mathematical modelling"],
+ "ai-tools":["llm","large language model","ai agent","ai-agent","agentic","machine learning","machine-learning","generative ai"],
 }
 def category_relevant(record, category_id):
  """High-precision local keyword check to reject GitHub search false positives."""
