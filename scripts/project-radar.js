@@ -15,7 +15,34 @@ function renderProjects(){var list=current(),visible=list.slice(0,state.pageSize
 function syncViewButtons(){$("projectFavorites").classList.toggle("active",state.view==="favorites");$("projectFavorites").setAttribute("aria-pressed",state.view==="favorites"?"true":"false");$("projectLearning").classList.toggle("active",state.view==="learning");$("projectLearning").setAttribute("aria-pressed",state.view==="learning"?"true":"false");}function setView(v){state.view=v;syncViewButtons();$("powerRadarView").style.display=v==="power"?"block":"none";$("projectRadarView").style.display=v==="projects"?"block":"none";document.querySelectorAll("[data-radar-view]").forEach(function(b){var active=b.dataset.radarView===v;b.classList.toggle("active",active);b.setAttribute("aria-selected",active?"true":"false");});if(v==="projects"&&!state.data)loadProjects();}
 async function loadProjects(){$("projectGrid").innerHTML='<div class="project-empty">正在读取项目数据…</div>';try{var r=await fetch("./data/projects/latest.json?ts="+Date.now(),{cache:"no-store"});if(!r.ok)throw new Error("HTTP "+r.status);state.data=await r.json();renderCategories();renderProjects();$("projectScanTime").textContent=state.data.scanned_at?new Date(state.data.scanned_at).toLocaleString("zh-CN"):"等待首次自动采集";}catch(e){$("projectGrid").innerHTML='<div class="project-empty">项目数据读取失败：'+esc(e.message)+'</div>';}}
 function mountTurnstile(){if(state.widget!==null||!window.turnstile)return;state.widget=window.turnstile.render("#projectTurnstile",{sitekey:"0x4AAAAAAGaCzIZvmxfeBgoW",callback:function(t){state.token=t;$("projectAIStatus").textContent="安全验证通过，可以执行一次 AI 分析。";},"expired-callback":function(){state.token=null;$("projectAIStatus").textContent="验证已过期，请重新验证。";},"error-callback":function(){state.token=null;$("projectAIStatus").textContent="验证失败，请重试。";}});}
-async function getReadme(r){var controller=new AbortController(),timer=setTimeout(function(){controller.abort();},18000);try{var response=await fetch("https://api.github.com/repos/"+encodeURIComponent(r.full_name)+"/readme",{headers:{Accept:"application/vnd.github.raw+json"},signal:controller.signal});if(!response.ok)throw new Error("README 获取失败（HTTP "+response.status+"）。可能是 GitHub API 限流或仓库未提供 README。");var text=await response.text();try{var payload=JSON.parse(text);if(payload&&payload.content){var binary=atob(payload.content.replace(/\\s/g,""));var bytes=Uint8Array.from(binary,function(ch){return ch.charCodeAt(0);});text=new TextDecoder("utf-8").decode(bytes);}}catch(e){}return text.slice(0,8000);}catch(e){if(e.name==="AbortError")throw new Error("README 请求超时（18秒）。");throw e;}finally{clearTimeout(timer);}}
+async function getReadme(r){
+var parts=String(r.full_name||"").split("/");
+if(parts.length!==2)throw new Error("仓库地址格式无效");
+var owner=encodeURIComponent(parts[0]),repo=encodeURIComponent(parts[1]),branch=encodeURIComponent(r.default_branch||"main");
+var candidates=["README.md","readme.md","README","Readme.md","README.rst","README.txt"];
+var errors=[];
+for(var i=0;i<candidates.length;i++){
+var controller=new AbortController(),timer=setTimeout(function(){controller.abort();},6000);
+try{
+var rawUrl="https://raw.githubusercontent.com/"+owner+"/"+repo+"/"+branch+"/"+candidates[i];
+var response=await fetch(rawUrl,{signal:controller.signal,cache:"no-store"});
+if(response.ok){var text=await response.text();if(text&&text.trim())return text.slice(0,6000);}
+errors.push(candidates[i]+": HTTP "+response.status);
+}catch(e){errors.push(candidates[i]+": "+(e.name==="AbortError"?"超时":e.message));}
+finally{clearTimeout(timer);}
+}
+var controller=new AbortController(),timer=setTimeout(function(){controller.abort();},12000);
+try{
+var apiUrl="https://api.github.com/repos/"+owner+"/"+repo+"/readme";
+var response=await fetch(apiUrl,{headers:{Accept:"application/vnd.github.raw+json"},signal:controller.signal});
+if(!response.ok)throw new Error("GitHub API HTTP "+response.status);
+var text=await response.text();
+try{var payload=JSON.parse(text);if(payload&&payload.content){var binary=atob(payload.content.replace(/\\s/g,""));var bytes=Uint8Array.from(binary,function(ch){return ch.charCodeAt(0);});text=new TextDecoder("utf-8").decode(bytes);}}catch(e){}
+if(!text||!text.trim())throw new Error("README 内容为空");
+return text.slice(0,6000);
+}catch(e){if(e.name==="AbortError")throw new Error("README 请求超时。");throw new Error("README 获取失败：Raw 文件路径未命中，GitHub API "+e.message+"。请检查仓库是否公开及 README 文件是否存在。");}
+finally{clearTimeout(timer);}
+}
 var prompts={summary:"请用中文总结该项目 README。说明项目目标、核心功能、主要技术栈、典型使用场景、项目结构和适合什么人使用。只依据提供的 README，不得编造。",difficulty:"评估该项目的学习难度。按前置知识、代码复杂度、环境依赖、数学/工程基础、建议学习顺序分别说明，并给出初学者、中级学习者的适配建议。区分 README 明示信息和你的合理判断。",activity:"分析项目活跃度。结合 GitHub 元数据中的 stars、forks、pushed_at、updated_at、license、archived 及采集到的 Star 增量进行判断。说明活跃度只是有限信号，不能把最近 push 等同于持续高质量维护；不要虚构 commit 频率或 issue 解决速度。",setup:"根据 README 提取安装和复现指南。按环境要求、依赖安装、配置、运行命令、验证结果、常见风险组织。README 没写的命令必须明确标为需要自行核实，不得杜撰。"};
 async function openAI(id){var r=(state.data.repositories||[]).find(function(x){return x.id===id;});if(!r)return;state.aiTarget=r;$("projectAIHeading").textContent="AI 分析 · "+r.full_name;$("projectAIResult").textContent="请完成安全验证，然后选择分析类型。";$("projectAI").hidden=false;$("projectAI").scrollIntoView({behavior:"smooth",block:"start"});if(window.turnstile)mountTurnstile();else $("projectAIStatus").textContent="正在加载 Cloudflare 安全验证…";}
 function renderMarkdown(text){
