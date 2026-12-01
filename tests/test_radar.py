@@ -1,5 +1,8 @@
 import unittest
-from scripts.radar_impl import canonical_url, same_event, topic_list
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+from radar_impl import canonical_url, same_event, topic_list
 
 
 class RadarSmokeTests(unittest.TestCase):
