@@ -11,7 +11,7 @@ All scores are heuristics used to help triage information. None is a factuality,
 Source-authority labels and keyword-based scoring can misclassify sources. Check the original link.
 
 ## GitHub project radar
-The discovery score combines:
+In the all-category view, the primary category is chosen by domain learning priority (power electronics, control, embedded, FPGA/simulation, scientific computing, robotics, AI tools). Category priority is a personalized browsing order, not a project quality grade.\n\nThe discovery score combines:
 - 35% logarithmic Star score
 - 30% recent-push activity
 - 20% description/topic metadata completeness
