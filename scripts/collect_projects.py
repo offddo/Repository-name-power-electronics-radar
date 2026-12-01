@@ -153,10 +153,12 @@ def merge_record(records, record):
  key = record["full_name"].lower()
  existing = records.get(key)
  if existing is None:
-  record["also_in_categories"] = []
+  record["also_in_categories"] = sorted(set(record.get("also_in_categories", [])))
   records[key] = record
   return
  categories = set(existing.get("also_in_categories", []))
+ categories.update(existing.get("category_id", ""))
+ categories.update(record.get("also_in_categories", []))
  categories.update(filter(None, [existing.get("category_id"), record.get("category_id")]))
  rank = (record.get("category_priority", 0), record.get("discovery_score", 0))
  old_rank = (existing.get("category_priority", 0), existing.get("discovery_score", 0))
