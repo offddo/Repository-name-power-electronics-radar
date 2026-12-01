@@ -111,3 +111,5 @@ html,body,#powerRadarView,#projectRadarView{background:var(--bg)!important;color
 :root[data-theme="dark"] .quality-badge.q-b{background:#203757!important;color:#a9c9ff!important;border-color:#446b9d!important}
 :root[data-theme="dark"] .quality-badge.q-c{background:#283340!important;color:#bac6d3!important;border-color:#44515f!important}
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .quality-badge.q-s{background:#53331e!important;color:#ffd19a!important;border-color:#80562f!important}:root:not([data-theme="light"]) .quality-badge.q-a{background:#173c2a!important;color:#8ee0b2!important;border-color:#2b7450!important}:root:not([data-theme="light"]) .quality-badge.q-b{background:#203757!important;color:#a9c9ff!important;border-color:#446b9d!important}:root:not([data-theme="light"]) .quality-badge.q-c{background:#283340!important;color:#bac6d3!important;border-color:#44515f!important}}
+
+@media(max-width:560px){.radar-tabs,.mobile-nav{top:100px!important}}
