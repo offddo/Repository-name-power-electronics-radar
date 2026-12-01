@@ -79,4 +79,5 @@ function render(){
 }
 fetch('./data.json?ts='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('data.json HTTP '+r.status);return r.json()}).then(d=>{DATA=d;const q=document.getElementById('q');q.oninput=e=>{query=e.target.value.trim();render()};document.getElementById('clearSearch').onclick=()=>{q.value='';query='';q.focus();render()};renderNav();renderTime();render()}).catch(err=>{console.error(err);document.getElementById('daily').textContent='数据加载失败：'+(err?.message||'无法读取 data.json')+'。请刷新页面。';document.getElementById('highlights').innerHTML='<div class="empty">数据文件未成功加载。</div>'})
 </script>
+<script src="./pwa.js"></script>
 </body></html>
