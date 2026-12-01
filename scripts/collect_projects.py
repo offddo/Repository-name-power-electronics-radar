@@ -110,7 +110,7 @@ CATEGORY_PRIORITY = {
 CATEGORY_TERMS = {
  "power-electronics":["power electronics","power-electronic","power converter","power-electronics","power-converters","dc-dc-converter","dc/dc","ac-dc","inverter","inverters","rectifier","switching power","power supply","pfc","sic mosfet","gan power","power semiconductor","motor drive","power module","solar inverter","photovoltaic inverter","battery charger","powerelectronics"],
  "control":["control system","control systems","control-systems","control theory","control-theory","system identification","system-identification","model predictive control","model-predictive-control","sliding mode","state space","feedback control","automatic control","pid controller","pid","controller design"],
- "embedded":["embedded","embedded system","embedded systems","stm32","esp32","microcontroller","firmware","rtos","arm cortex","dsp"],
+ "embedded":["embedded system","embedded systems","embedded-systems","stm32","esp32","microcontroller","firmware","rtos","arm cortex","dsp","mcu","bare metal","bare-metal"],
  "fpga":["fpga","verilog","vhdl","hdl","vivado","quartus","programmable logic"],
  "simulation":["spice","ltspice","plecs","psim","simulink","circuit simulation","circuit simulator","circuit-simulation","circuit-simulator","ngspice","qspice","xschem"],
  "robotics":["robotics","robot arm","robot","ros","motion planning","motion-control","kinematics","servo motor"],
@@ -119,7 +119,12 @@ CATEGORY_TERMS = {
 }
 def category_relevant(record, category_id):
  """High-precision local keyword check to reject GitHub search false positives."""
- blob=" ".join([str(record.get("name","")),str(record.get("description",""))," ".join(record.get("topics") or [])]).lower()
+ topics=[str(topic).lower() for topic in (record.get("topics") or [])]
+ blob=" ".join([str(record.get("name","")),str(record.get("description",""))," ".join(topics)]).lower()
+ if category_id=="embedded" and "embedded" in topics:
+  hardware=["stm32","esp32","microcontroller","firmware","rtos","arm cortex","dsp","mcu","embedded system","bare metal"]
+  if not any(term in blob for term in hardware):
+   return False
  for term in CATEGORY_TERMS.get(category_id,[]):
   if len(term)<=4:
    if re.search(r"\b"+re.escape(term)+r"\b",blob): return True
