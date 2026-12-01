@@ -84,7 +84,7 @@ flowchart TD
 
 | 工作流 | 计划时间（北京时间） | 用途 |
 |---|---:|---|
-| Power Electronics Radar | 每日 08:00 | 资讯、论文采集与 AI 结构化分析 |
+| Power Electronics Radar | 每 6 小时 | 资讯、论文采集与 AI 结构化分析 |
 | Open Source Project Radar | 每日 08:20 | GitHub 项目发现与元数据快照 |
 
 两个工作流均可在 [GitHub Actions](https://github.com/offddo/Repository-name-power-electronics-radar/actions) 手动触发。采集失败或结果为空时，应保留上一版已发布数据，不把空结果覆盖成正常更新。
