@@ -100,7 +100,10 @@ def same_event(a, b):
     if ua and ub and ua == ub: return True
     ta, tb = title_key(a.get("title","")), title_key(b.get("title",""))
     if not ta or not tb: return False
-    if ta == tb or SequenceMatcher(None, ta, tb).ratio() >= 0.88: return True
+    if ta == tb: return True
+    da, db = (a.get("published_at") or "")[:10], (b.get("published_at") or "")[:10]
+    same_day = bool(da and db and da == db)
+    if same_day and SequenceMatcher(None, ta, tb).ratio() >= 0.88: return True
 
     # Same-story detection for news: require strong title overlap and a close
     # publication date, reducing accidental merges of separate technical reports.
