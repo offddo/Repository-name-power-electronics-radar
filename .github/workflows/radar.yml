@@ -161,7 +161,7 @@ jobs:
           path = Path("data.json")
           data = json.loads(path.read_text(encoding="utf-8"))
           forbidden = ("AI结构化分析失败",)
-          allowed_types = {"国内资讯", "国内论文", "国际资讯", "国际论文"}
+          allowed_types = {"国内资讯", "国际资讯"}
 
           def reject(v):
               if isinstance(v, str) and any(token in v for token in forbidden):
