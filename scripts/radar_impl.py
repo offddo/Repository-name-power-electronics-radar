@@ -24,6 +24,9 @@ RSS_SOURCES = [
     ("国内资讯 - 构网型变流器", "https://news.google.com/rss/search?q=%E6%9E%84%E7%BD%91%E5%9E%8B+%E5%8F%98%E6%B5%81%E5%99%A8+GFM+PCS&hl=zh-CN&gl=CN&ceid=CN:zh-Hans", "国内资讯"),
     ("国内资讯 - SiC GaN", "https://news.google.com/rss/search?q=SiC+GaN+%E7%94%B5%E5%8A%9B%E7%94%B5%E5%AD%90+%E5%8A%9F%E7%8E%87%E5%8D%8A%E5%AF%BC%E4%BD%93&hl=zh-CN&gl=CN&ceid=CN:zh-Hans", "国内资讯"),
     ("国内资讯 - 800V 数据中心", "https://news.google.com/rss/search?q=800V+%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83+%E7%94%B5%E6%BA%90+%E7%94%B5%E5%8A%9B%E7%94%B5%E5%AD%90&hl=zh-CN&gl=CN&ceid=CN:zh-Hans", "国内资讯"),
+    ("Power Electronics News", "https://www.powerelectronicsnews.com/feed/", "国际资讯"),
+    ("PV Magazine", "https://www.pv-magazine.com/feed/", "国际资讯"),
+    ("Electrical Engineering Portal", "https://electrical-engineering-portal.com/feed", "国际资讯"),
 ]
 KEYWORDS = ["sst", "solid-state transformer", "solid state transformer", "sic", "silicon carbide", "gan", "gallium nitride", "grid-forming", "grid forming", "gfm", "pcs", "800v", "800 v", "ai data center", "ai datacenter", "power electronics", "power semiconductor", "wide-bandgap", "dual active bridge", "dab", "cllc", "llc", "magnetics", "构网型", "变流器", "电力电子", "碳化硅", "氮化镓"]
 TOPICS = {"sst": ["sst", "solid-state transformer", "solid state transformer"], "sic": ["sic", "silicon carbide", "碳化硅"], "gan": ["gan", "gallium nitride", "氮化镓"], "gfm": ["grid-forming", "grid forming", "gfm", "构网型"], "pcs": ["pcs", "power conversion system", "变流器", "储能变流器"], "ai_dc": ["ai data center", "ai datacenter", "data center", "datacenter", "数据中心"], "dab": ["dab", "dual active bridge"], "cllc": ["cllc"], "llc": ["llc"], "800v": ["800v", "800 v", "800-volt", "800伏"], "magnetics": ["magnetics", "magnetic integration", "high-frequency magnetics", "磁性元件"]}
@@ -110,13 +113,26 @@ def add_candidate(candidates, seen, item, source_name, source_type):
     candidates.append({"source": source, "source_type": source_type, "title": title, "summary": summary[:5000], "link": resolve_google(link), "published_at": parse_published(item), "score": source_score(source), "paper": False})
 def collect_events():
     candidates, seen = [], set()
+    feed_ok = 0
+    feed_entries = 0
     for source_name, url, source_type in RSS_SOURCES:
-        try: feed = feedparser.parse(url)
-        except Exception as exc: print("RSS error:", source_name, repr(exc)); continue
-        for item in feed.entries[:12]:
+        try:
+            response = requests.get(url, timeout=25, headers={"User-Agent": "Mozilla/5.0 PowerElectronicsRadar/1.0", "Accept": "application/rss+xml,application/xml,text/xml,*/*"})
+            response.raise_for_status()
+            feed = feedparser.parse(response.content)
+            if feed.bozo and not feed.entries:
+                raise ValueError(f"Feed parse error: {feed.bozo_exception}")
+            feed_ok += 1
+            feed_entries += len(feed.entries)
+            print(f"RSS OK: {source_name} entries={len(feed.entries)}")
+        except Exception as exc:
+            print(f"RSS FAIL: {source_name} url={url} error={repr(exc)}")
+            continue
+        for item in feed.entries[:15]:
             add_candidate(candidates, seen, item, source_name, source_type)
             if len(candidates) >= MAX_CANDIDATES: break
         if len(candidates) >= MAX_CANDIDATES: break
+    print(f"RSS diagnostic: {feed_ok}/{len(RSS_SOURCES)} feeds OK, {feed_entries} entries, {len(candidates)} candidates")
     paper_journals = ["电力电子技术", "电力自动化设备", "电力系统自动化", "电工技术学报", "中国电机工程学报"]
     paper_keywords = ["构网型", "SiC", "GaN", "电力电子", "变流器", "储能变流器", "DAB", "CLLC", "LLC", "固态变压器"]
     for p in crossref_papers(paper_journals, paper_keywords, since="2026-01-01", rows=5):
@@ -133,9 +149,18 @@ def collect_events():
                 continue
         else:
             source_text = fetch_source(c.get("link", ""), max_chars=6000)
+            c["source_content_status"] = "full_article" if len(source_text) >= 300 else "rss_excerpt"
+            # Preserve useful RSS summaries when publisher pages block automated
+            # extraction. Clearly label these as excerpts so AI never treats them
+            # as verified full text.
             if len(source_text) < 300:
-                continue
+                rss_excerpt = clean(c.get("summary", ""))
+                if len(rss_excerpt) < 120:
+                    print("DROP: no readable publisher text or usable RSS excerpt:", c.get("title", ""))
+                    continue
+                source_text = "【RSS摘要；未能抓取全文，以下仅基于订阅摘要】" + rss_excerpt
         if any(mark in source_text for mark in ["�", "\x00", "PK\\x03\\x04"]) or source_text.count("Ã") >= 3:
+            print("DROP: malformed text:", c.get("title", ""))
             continue
         c["source_text"] = source_text
         grounded.append(c)
@@ -147,6 +172,7 @@ def collect_events():
             if len(article["source_text"]) > len(cluster["primary"]["source_text"]): cluster["primary"].update({"summary": article["summary"], "source_text": article["source_text"]})
             if article["published_at"] and (not cluster["primary"]["published_at"] or article["published_at"] > cluster["primary"]["published_at"]): cluster["primary"]["published_at"] = article["published_at"]
         else: clusters.append({"primary": dict(article), "sources": []})
+    print(f"Collection diagnostic: {len(candidates)} candidates, {len(grounded)} text-grounded, {len(clusters)} clusters")
     events = []
     for i, cluster in enumerate(clusters[:MAX_EVENTS], 1):
         p = cluster["primary"]
