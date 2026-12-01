@@ -51,3 +51,6 @@
 .academic-footer-note{margin-top:18px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--soft);font-size:11px;color:var(--muted);line-height:1.8}
 @media(max-width:800px){.academic-results{grid-template-columns:1fr}.academic-shell{padding:18px 14px 42px}.academic-card{padding:14px}.academic-actions span{flex-basis:100%}}
 @media(max-width:420px){.academic-controls select{min-width:100px}.academic-controls{gap:8px}.academic-card-top{gap:5px}}
+
+.academic-verify-slot{margin:10px 0;max-width:320px}
+.academic-lang{color:var(--muted);padding:2px 6px;border:1px solid var(--line);border-radius:7px;font-size:10px}
