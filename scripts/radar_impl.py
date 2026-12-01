@@ -8,9 +8,12 @@ from difflib import SequenceMatcher
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 try:
-    from .source_fetcher import fetch_source, crossref_papers  # package import (tests/QA)
+    from .source_fetcher import fetch_source, crossref_papers
+except ImportError:  # Script execution from scripts/ and package imports in tests
+    try:
+    from .source_fetcher import fetch_source, crossref_papers  # package import for QA
 except ImportError:
-    from source_fetcher import fetch_source, crossref_papers  # script execution (Actions)
+    from source_fetcher import fetch_source, crossref_papers  # direct script execution
 try:
     from googlenewsdecoder import gnewsdecoder
 except Exception:
@@ -27,6 +30,9 @@ RSS_SOURCES = [
     ("国内资讯 - 构网型变流器", "https://news.google.com/rss/search?q=%E6%9E%84%E7%BD%91%E5%9E%8B+%E5%8F%98%E6%B5%81%E5%99%A8+GFM+PCS&hl=zh-CN&gl=CN&ceid=CN:zh-Hans", "国内资讯"),
     ("国内资讯 - SiC GaN", "https://news.google.com/rss/search?q=SiC+GaN+%E7%94%B5%E5%8A%9B%E7%94%B5%E5%AD%90+%E5%8A%9F%E7%8E%87%E5%8D%8A%E5%AF%BC%E4%BD%93&hl=zh-CN&gl=CN&ceid=CN:zh-Hans", "国内资讯"),
     ("国内资讯 - 800V 数据中心", "https://news.google.com/rss/search?q=800V+%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83+%E7%94%B5%E6%BA%90+%E7%94%B5%E5%8A%9B%E7%94%B5%E5%AD%90&hl=zh-CN&gl=CN&ceid=CN:zh-Hans", "国内资讯"),
+    ("Power Electronics News", "https://www.powerelectronicsnews.com/feed/", "国际资讯"),
+    ("PV Magazine", "https://www.pv-magazine.com/feed/", "国际资讯"),
+    ("Electrical Engineering Portal", "https://electrical-engineering-portal.com/feed", "国际资讯"),
 ]
 KEYWORDS = ["sst", "solid-state transformer", "solid state transformer", "sic", "silicon carbide", "gan", "gallium nitride", "grid-forming", "grid forming", "gfm", "pcs", "800v", "800 v", "ai data center", "ai datacenter", "power electronics", "power semiconductor", "wide-bandgap", "dual active bridge", "dab", "cllc", "llc", "magnetics", "构网型", "变流器", "电力电子", "碳化硅", "氮化镓"]
 TOPICS = {"sst": ["sst", "solid-state transformer", "solid state transformer"], "sic": ["sic", "silicon carbide", "碳化硅"], "gan": ["gan", "gallium nitride", "氮化镓"], "gfm": ["grid-forming", "grid forming", "gfm", "构网型"], "pcs": ["pcs", "power conversion system", "变流器", "储能变流器"], "ai_dc": ["ai data center", "ai datacenter", "data center", "datacenter", "数据中心"], "dab": ["dab", "dual active bridge"], "cllc": ["cllc"], "llc": ["llc"], "800v": ["800v", "800 v", "800-volt", "800伏"], "magnetics": ["magnetics", "magnetic integration", "high-frequency magnetics", "磁性元件"]}
@@ -113,13 +119,26 @@ def add_candidate(candidates, seen, item, source_name, source_type):
     candidates.append({"source": source, "source_type": source_type, "title": title, "summary": summary[:5000], "link": resolve_google(link), "published_at": parse_published(item), "score": source_score(source), "paper": False})
 def collect_events():
     candidates, seen = [], set()
+    feed_ok = 0
+    feed_entries = 0
     for source_name, url, source_type in RSS_SOURCES:
-        try: feed = feedparser.parse(url)
-        except Exception as exc: print("RSS error:", source_name, repr(exc)); continue
-        for item in feed.entries[:12]:
+        try:
+            response = requests.get(url, timeout=25, headers={"User-Agent": "Mozilla/5.0 PowerElectronicsRadar/1.0", "Accept": "application/rss+xml,application/xml,text/xml,*/*"})
+            response.raise_for_status()
+            feed = feedparser.parse(response.content)
+            if feed.bozo and not feed.entries:
+                raise ValueError(f"Feed parse error: {feed.bozo_exception}")
+            feed_ok += 1
+            feed_entries += len(feed.entries)
+            print(f"RSS OK: {source_name} entries={len(feed.entries)}")
+        except Exception as exc:
+            print(f"RSS FAIL: {source_name} url={url} error={repr(exc)}")
+            continue
+        for item in feed.entries[:15]:
             add_candidate(candidates, seen, item, source_name, source_type)
             if len(candidates) >= MAX_CANDIDATES: break
         if len(candidates) >= MAX_CANDIDATES: break
+    print(f"RSS diagnostic: {feed_ok}/{len(RSS_SOURCES)} feeds OK, {feed_entries} entries, {len(candidates)} candidates")
     paper_journals = ["电力电子技术", "电力自动化设备", "电力系统自动化", "电工技术学报", "中国电机工程学报"]
     paper_keywords = ["构网型", "SiC", "GaN", "电力电子", "变流器", "储能变流器", "DAB", "CLLC", "LLC", "固态变压器"]
     for p in crossref_papers(paper_journals, paper_keywords, since="2026-01-01", rows=5):
@@ -136,19 +155,18 @@ def collect_events():
                 continue
         else:
             source_text = fetch_source(c.get("link", ""), max_chars=6000)
+            c["source_content_status"] = "full_article" if len(source_text) >= 300 else "rss_excerpt"
+            # Preserve useful RSS summaries when publisher pages block automated
+            # extraction. Clearly label these as excerpts so AI never treats them
+            # as verified full text.
             if len(source_text) < 300:
-                # Publisher pages often block CI fetchers. Preserve a clearly
-                # labeled RSS excerpt as limited grounding instead of dropping
-                # every otherwise relevant story; AI must not treat it as full text.
                 rss_excerpt = clean(c.get("summary", ""))
-                if len(rss_excerpt) >= 120:
-                    source_text = "RSS 摘要（非原文全文）: " + rss_excerpt[:2500]
-                    c["source_content_status"] = "rss_excerpt"
-                else:
+                if len(rss_excerpt) < 120:
+                    print("DROP: no readable publisher text or usable RSS excerpt:", c.get("title", ""))
                     continue
-            else:
-                c["source_content_status"] = "full_or_article_text"
+                source_text = "【RSS摘要；未能抓取全文，以下仅基于订阅摘要】" + rss_excerpt
         if any(mark in source_text for mark in ["�", "\x00", "PK\\x03\\x04"]) or source_text.count("Ã") >= 3:
+            print("DROP: malformed text:", c.get("title", ""))
             continue
         c["source_text"] = source_text
         grounded.append(c)
@@ -160,6 +178,7 @@ def collect_events():
             if len(article["source_text"]) > len(cluster["primary"]["source_text"]): cluster["primary"].update({"summary": article["summary"], "source_text": article["source_text"]})
             if article["published_at"] and (not cluster["primary"]["published_at"] or article["published_at"] > cluster["primary"]["published_at"]): cluster["primary"]["published_at"] = article["published_at"]
         else: clusters.append({"primary": dict(article), "sources": []})
+    print(f"Collection diagnostic: {len(candidates)} candidates, {len(grounded)} text-grounded, {len(clusters)} clusters")
     events = []
     for i, cluster in enumerate(clusters[:MAX_EVENTS], 1):
         p = cluster["primary"]
@@ -168,7 +187,7 @@ def collect_events():
 
 def ask_deepseek(events, report_date):
     key = os.environ["DEEPSEEK_API_KEY"]
-    rules = """你是严谨的电力电子技术情报分析员。SOURCE_TEXT 是唯一事实依据；禁止使用模型常识补充事实、参数、拓扑、应用、性能或产业化状态。若SOURCE_TEXT标注为RSS摘要（非原文全文），只能总结摘要中明确出现的事实，并在输出中说明信息来自RSS摘要，禁止将其描述为已读取原文。
+    rules = """你是严谨的电力电子技术情报分析员。SOURCE_TEXT 是唯一事实依据；禁止使用模型常识补充事实、参数、拓扑、应用、性能或产业化状态。RSS摘要只能帮助定位，不能作为SOURCE_TEXT之外的事实依据。若SOURCE_TEXT以【RSS摘要】开头，明确告知用户本条仅依据订阅摘要而非全文，避免将未验证细节写成事实。
 输出合法JSON，不要Markdown。plain_summary 3-5句，面向普通读者；technical_summary 5-8句，面向电力电子工程师，而且二者不能只是同义改写。
 technical_summary只能讨论SOURCE_TEXT明确出现的器件、拓扑、控制、参数、实验、产品或产业化信息。SOURCE_TEXT没有明确写出的内容必须省略，不得推断。
 论文必须以摘要/正文明确内容为依据，不能根据标题猜结论。企业宣传中的“首个/领先/量产”等只能作为来源声称。
@@ -176,11 +195,32 @@ technical_summary只能讨论SOURCE_TEXT明确出现的器件、拓扑、控制�
 """
     schema = {"events": [{"id": "", "title": "", "source_type": "", "primary_source": "", "published_at": "", "link": "", "category": [], "importance": "重点|一般", "plain_summary": "", "technical_summary": "", "technical": {"voltage": "", "power": "", "topology": "", "device": "", "switching_frequency": "", "efficiency": "", "power_density": "", "isolation": "", "control": "", "application": ""}, "industrialization": {"stage": "研究论文|实验室样机|工程样机|产品发布|试点/示范|试产|量产|商业部署|未知", "status": "", "target": ""}, "evidence": {"confirmed_facts": [], "source_claims": [], "inferences": [], "unknowns": []}, "sources": []}], "directions": {}, "observations": [], "quality_notes": ""}
     prompt = rules + "\n报告日期：" + report_date + "\n输出结构：\n" + json.dumps(schema, ensure_ascii=False) + "\n输入事件（只允许引用每条的SOURCE_TEXT）：\n" + json.dumps(events, ensure_ascii=False)
-    response = requests.post("https://api.deepseek.com/chat/completions", headers={"Authorization": "Bearer " + key, "Content-Type": "application/json"}, json={"model": "deepseek-chat", "messages": [{"role": "system", "content": "只输出合法JSON；严格执行SOURCE_TEXT事实边界。"}, {"role": "user", "content": prompt}], "temperature": 0.05, "max_tokens": 12000, "response_format": {"type": "json_object"}}, timeout=180)
-    response.raise_for_status(); text = response.json()["choices"][0]["message"]["content"].strip(); return json.loads(re.sub(r"^```(?:json)?\s*|\s*```$", "", text, flags=re.I).strip())
+    payload = {"model": "deepseek-chat", "messages": [{"role": "system", "content": "只输出合法JSON；严格执行SOURCE_TEXT事实边界。"}, {"role": "user", "content": prompt}], "temperature": 0.05, "max_tokens": 9000, "response_format": {"type": "json_object"}}
+    response = None
+    for attempt in range(3):
+        response = requests.post("https://api.deepseek.com/chat/completions", headers={"Authorization": "Bearer " + key, "Content-Type": "application/json"}, json=payload, timeout=180)
+        if response.status_code == 429 or response.status_code >= 500:
+            wait = min(30, 5 * (attempt + 1))
+            print(f"DeepSeek temporary status {response.status_code}; retry {attempt + 1}/3 after {wait}s")
+            if attempt < 2:
+                import time
+                time.sleep(wait)
+                continue
+        response.raise_for_status()
+        break
+    if response is None:
+        raise RuntimeError("DeepSeek request failed without a response")
+    result = response.json()
+    message = result.get("choices", [{}])[0].get("message", {})
+    content = message.get("content") or ""
+    if not content.strip():
+        raise ValueError("DeepSeek returned an empty content body")
+    content = content.strip().replace("```json", "").replace("```", "").strip()
+    return json.loads(content)
+
 def normalize_ai_event(ai_event, base):
     e = dict(ai_event or {})
-    for k in ["id", "title", "source_type", "primary_source", "published_at", "link", "summary_raw", "source_text"]: e[k] = base.get(k, e.get(k, ""))
+    for k in ["id", "title", "source_type", "primary_source", "published_at", "link", "summary_raw", "source_text", "source_content_status"]: e[k] = base.get(k, e.get(k, ""))
     e["category"] = e.get("category") or base.get("category", []); e["sources"] = e.get("sources") or base.get("sources", []); e["plain_summary"] = clean(e.get("plain_summary", "")); e["technical_summary"] = clean(e.get("technical_summary", ""))
     technical = dict(e.get("technical") or {})
     for k in ["voltage", "power", "topology", "device", "switching_frequency", "efficiency", "power_density", "isolation", "control", "application"]: technical[k] = technical.get(k, "")
@@ -198,8 +238,8 @@ def main():
         try:
             # Process in batches so longer, richer summaries do not get truncated.
             ai = {"events": [], "directions": {}, "observations": [], "quality_notes": ""}
-            for start in range(0, len(raw_events), 15):
-                batch = raw_events[start:start+15]
+            for start in range(0, len(raw_events), 10):
+                batch = raw_events[start:start+10]
                 part = ask_deepseek(batch, report_date)
                 ai["events"].extend(part.get("events", []))
                 ai["directions"].update(part.get("directions", {}) or {})
