@@ -31,8 +31,10 @@ jobs:
           python-version: "3.12"
       - name: Install dependencies
         run: pip install feedparser requests googlenewsdecoder
-      - name: Compile
+      - name: Compile Python
         run: python -m py_compile scripts/radar_impl.py scripts/radar_impl_v2.py scripts/radar_impl_v3.py scripts/source_fetcher.py scripts/source_enrichment.py scripts/radar_runner.py scripts/postprocess.py
+      - name: Check JavaScript
+        run: |
           node --check scripts/project-radar.js
           node --check pwa.js
           node --check sw.js
