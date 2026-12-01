@@ -3,7 +3,7 @@
 "use strict";
 var $=function(id){return document.getElementById(id);};
 var store={get:function(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d;}catch(e){return d;}},set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}};
-var state={data:null,category:"all",query:"",sort:"growth",favorites:store.get("project-radar-favorites",[]),statuses:store.get("project-radar-statuses",{}),view:"all",aiTarget:null,token:null,widget:null};
+var state={data:null,category:"all",query:"",sort:"growth",favorites:(function(v){return Array.isArray(v)?v:[];})(store.get("project-radar-favorites",[])),statuses:(function(v){return v&&typeof v==="object"&&!Array.isArray(v)?v:{};})(store.get("project-radar-statuses",{})),view:"all",aiTarget:null,token:null,widget:null};
 var esc=function(v){return String(v==null?"":v).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});};
 var fmt=function(n){return Number(n||0).toLocaleString("zh-CN");};
 var daysSince=function(v){if(!v)return null;var d=new Date(v);return isNaN(d.getTime())?null:Math.max(0,Math.floor((Date.now()-d.getTime())/86400000));};
