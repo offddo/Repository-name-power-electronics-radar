@@ -5,6 +5,7 @@ on:
     - cron: "0 0 * * *"
   workflow_dispatch:
   push:
+    branches: [main]
     paths:
       - "scripts/radar.py"
       - "scripts/radar_runner.py"
