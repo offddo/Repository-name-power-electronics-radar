@@ -8,12 +8,9 @@ from difflib import SequenceMatcher
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 try:
-    from .source_fetcher import fetch_source, crossref_papers
-except ImportError:  # Script execution from scripts/ and package imports in tests
-    try:
-    from .source_fetcher import fetch_source, crossref_papers  # package import for QA
+    from .source_fetcher import fetch_source, crossref_papers  # package import
 except ImportError:
-    from source_fetcher import fetch_source, crossref_papers  # direct script execution
+    from source_fetcher import fetch_source, crossref_papers  # script execution
 try:
     from googlenewsdecoder import gnewsdecoder
 except Exception:
