@@ -397,3 +397,35 @@ h1,.project-hero h1{margin:8px 0 10px;font-size:clamp(28px,3.3vw,42px);line-heig
  .radar-tabs button{flex:0 0 auto!important}
  .mobile-nav{position:sticky!important;top:0!important;z-index:20!important}
 }
+
+/* Structural layout reset: configuration is separate from the search/header */
+.ai-config-shell{position:relative;z-index:15;display:block;width:100%;padding:8px clamp(12px,3vw,28px);background:var(--surface);border-bottom:1px solid var(--line)}
+.ai-config-shell .top-ai-config{display:block;position:relative;z-index:auto;width:100%;min-width:0;margin:0}
+.ai-config-shell .top-ai-config>summary{display:flex;width:max-content;max-width:100%;justify-content:flex-start;min-height:40px;white-space:normal}
+.ai-config-shell .top-ai-panel{display:none}
+.ai-config-shell .top-ai-config[open]>.top-ai-panel{display:block;position:static;inset:auto;width:100%;max-width:none;margin:8px 0 0;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--surface-2);box-shadow:none}
+.ai-config-shell .ai-config{display:flex;flex-direction:column;gap:8px;margin:0}
+.ai-config-shell .ai-config-label{display:block;font-size:12px;font-weight:700;color:var(--muted)}
+.ai-config-shell .ai-config-field{display:flex;gap:8px;width:100%;min-width:0}
+.ai-config-shell .ai-config-field input{flex:1 1 0;width:100%;min-width:0;max-width:none;height:44px}
+.ai-config-shell .ai-config-field button{flex:0 0 auto;min-height:44px}
+.ai-config-shell .small-note{margin:8px 0 0;max-width:none;line-height:1.6;overflow-wrap:anywhere}
+#projectRadarView{display:block}
+#projectRadarView[hidden],#powerRadarView[hidden]{display:none!important}
+#projectRadarView .project-tools{position:relative;top:auto!important}
+@media(max-width:600px){
+ .top{display:grid!important;grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto 44px!important;gap:8px!important;width:100%;height:auto!important;min-height:0!important;padding:10px 12px!important;position:relative!important;overflow:visible!important}
+ .top .brand{grid-column:1!important;grid-row:1!important;order:0!important;width:100%!important;min-width:0!important;white-space:normal!important;overflow:visible!important}
+ .top .search{grid-column:1/-1!important;grid-row:2!important;order:1!important;width:100%!important;max-width:none!important;min-width:0!important;height:44px!important;margin:0!important}
+ .top .search input{width:100%!important;min-width:0!important;flex:1 1 0!important;font-size:14px!important}
+ .top .search button{flex:0 0 36px!important;min-width:36px!important}
+ .top .topright,.top .pwa-install,.top .top-ai-config{display:none!important}
+ .ai-config-shell{padding:8px 12px!important}
+ .ai-config-shell .top-ai-config>summary{width:100%!important;min-height:44px!important}
+ .ai-config-shell .top-ai-config[open]>.top-ai-panel{position:static!important;width:100%!important;max-width:none!important;padding:12px!important}
+ .ai-config-shell .ai-config-field{flex-direction:column!important}
+ .ai-config-shell .ai-config-field input,.ai-config-shell .ai-config-field button{width:100%!important;min-width:0!important;max-width:none!important}
+ .radar-tabs{position:relative!important;top:auto!important;z-index:2!important;display:flex!important;min-height:0!important;overflow-x:auto!important}
+ .radar-tabs button{flex:0 0 auto!important;max-width:calc(100vw - 24px)!important;white-space:normal!important;line-height:1.3!important}
+ .mobile-nav{position:sticky!important;top:0!important;z-index:20!important}
+}
