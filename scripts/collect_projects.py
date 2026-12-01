@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Engineering-learning GitHub discovery radar. Scores are discovery heuristics, not certifications."""
 from __future__ import annotations
-import json, math, os, time
+import json, math, os, re, time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 import requests
@@ -58,13 +58,44 @@ def quality_score(item, now=None):
  score=round(.35*star_score+.30*activity+.20*metadata+.10*license_score+.05*fork_score)
  return score,{"stars":star_score,"activity":activity,"metadata":metadata,"license":license_score,"forks":fork_score}
 
+
+CATEGORY_PRIORITY = {
+ "power-electronics":100, "control":95, "embedded":85, "fpga":80,
+ "simulation":80, "scientific-computing":70, "robotics":65, "ai-tools":35,
+}
+CATEGORY_TERMS = {
+ "power-electronics":[
+  "power electronics","power-electronic","power converter","inverter","dc-dc","dc/dc","ac-dc",
+  "rectifier","switching power","power supply","pfc","sic mosfet","gan power","power semiconductor",
+  "motor drive","power module","solar inverter","photovoltaic inverter","battery charger",
+ ],
+ "control":[
+  "control system","control systems","control theory","system identification","model predictive control",
+  "sliding mode","state space","feedback control","automatic control","pid controller","controller design",
+ ],
+ "embedded":["embedded system","embedded systems","stm32","esp32","microcontroller","firmware","rtos","arm cortex","dsp"],
+ "fpga":["fpga","verilog","vhdl","hdl","vivado","quartus","programmable logic"],
+ "simulation":["spice","ltspice","plecs","psim","simulink","circuit simulation","circuit simulator","ngspice","qspice","xschem"],
+ "robotics":["robotics","robot arm","robot","ros","motion planning","kinematics","servo motor"],
+ "scientific-computing":["scientific computing","numerical methods","numerical computation","numpy","scipy","optimization","mathematical modeling","mathematical modelling"],
+ "ai-tools":["llm","large language model","ai agent","agentic","machine learning","generative ai"],
+}
+def category_relevant(record, category_id):
+ """High-precision local keyword check to reject GitHub search false positives."""
+ blob=" ".join([str(record.get("name","")),str(record.get("description",""))," ".join(record.get("topics") or [])]).lower()
+ for term in CATEGORY_TERMS.get(category_id,[]):
+  if len(term)<=4:
+   if re.search(r"\b"+re.escape(term)+r"\b",blob): return True
+  elif term in blob: return True
+ return False
+
 def repo_record(item,category,previous,scanned_at):
  full_name=item.get("full_name","")
  old=previous.get(full_name.lower(),{})
  stars=int(item.get("stargazers_count") or 0)
  lic=item.get("license") or {}
  record={"id":full_name.lower(),"full_name":full_name,"name":item.get("name",""),"owner":(item.get("owner") or {}).get("login",""),"html_url":item.get("html_url",""),"description":item.get("description") or "",
- "category_id":category["id"],"category_name":category["name"],"language":item.get("language"),"topics":item.get("topics") or [],
+ "category_id":category["id"],"category_name":category["name"],"category_priority":CATEGORY_PRIORITY.get(category["id"],0),"language":item.get("language"),"topics":item.get("topics") or [],
  "stars":stars,"forks":int(item.get("forks_count") or 0),"open_issues":int(item.get("open_issues_count") or 0),"watchers":int(item.get("watchers_count") or 0),
  "license":lic.get("spdx_id") or lic.get("name") or "","created_at":item.get("created_at"),"updated_at":item.get("updated_at"),"pushed_at":item.get("pushed_at"),
  "default_branch":item.get("default_branch"),"archived":bool(item.get("archived")),"disabled":bool(item.get("disabled")),
@@ -102,7 +133,7 @@ def search_category(category,previous,scanned_at):
      time.sleep(delay); continue
    response.raise_for_status()
    payload=response.json()
-   records=[repo_record(x,category,previous,scanned_at) for x in payload.get("items",[]) if x.get("full_name") and not x.get("archived") and not x.get("disabled")]
+   records=[repo_record(x,category,previous,scanned_at) for x in payload.get("items",[]) if x.get("full_name") and not x.get("archived") and not x.get("disabled")]\n   records=[record for record in records if category_relevant(record,category["id"]) ]
    return records,int(payload.get("total_count") or 0)
   except requests.RequestException as exc:
    if attempt<2:
