@@ -11,3 +11,5 @@
 .project-ai-result a{color:#2563eb;text-decoration:underline;text-underline-offset:2px}
 
 .bexcerpt{color:#875b00;background:#fff8e8;border-color:#efdca5}.bfull{color:#197255;background:#eef8f3;border-color:#cfe8dc}
+/* Inline summary is placed inside the project card that requested it. */
+.project-ai-slot{width:100%;}.project-ai-slot .project-ai{margin:14px 0 4px;padding:14px;border-radius:10px;background:var(--soft);border:1px solid var(--line);}.project-ai-slot .project-ai-result{max-height:min(65vh,620px);}.project-ai-slot #projectTurnstile{overflow:hidden;}
