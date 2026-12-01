@@ -1,0 +1,42 @@
+name: Radar QA
+
+on:
+  pull_request:
+    paths:
+      - "scripts/**"
+      - "tests/**"
+      - ".github/workflows/radar.yml"
+      - ".github/workflows/qa.yml"
+  push:
+    branches:
+      - "fix/**"
+      - "feature/**"
+    paths:
+      - "scripts/**"
+      - "tests/**"
+      - ".github/workflows/radar.yml"
+      - ".github/workflows/qa.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  smoke-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install feedparser requests googlenewsdecoder
+      - name: Compile Python
+        run: python -m py_compile scripts/radar_impl.py scripts/radar_impl_v2.py scripts/radar_impl_v3.py scripts/source_fetcher.py scripts/source_enrichment.py scripts/radar_runner.py scripts/postprocess.py
+      - name: Check JavaScript
+        run: |
+          node --check scripts/project-radar.js
+          node --check pwa.js
+          node --check sw.js
+      - name: Run smoke tests
+        run: python -m unittest discover -s tests -v
