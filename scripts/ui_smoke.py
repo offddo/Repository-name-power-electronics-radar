@@ -43,7 +43,7 @@ parser.feed(HTML.read_text(encoding="utf-8"))
 duplicates = sorted({i for i in parser.ids if parser.ids.count(i) > 1})
 if duplicates:
     fail("duplicate HTML id(s): " + ", ".join(duplicates))
-required = {"q", "clearSearch", "pwaInstall", "powerRadarView",
+required = {"q", "clearSearch", "pwaInstall", "themeToggle", "powerRadarView",
              "projectRadarView", "projectSearch", "projectSort", "projectGrid",
              "projectAI", "projectAIResult", "projectCloseAI", "projectLanguageFilter", "projectActivityFilter", "projectStarsFilter", "projectStatusFilter", "projectLoadMore", "backToTop", "projectClearFilters"}
 missing = sorted(required - set(parser.ids))
