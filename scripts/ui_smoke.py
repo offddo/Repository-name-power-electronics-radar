@@ -45,7 +45,7 @@ if duplicates:
     fail("duplicate HTML id(s): " + ", ".join(duplicates))
 required = {"q", "clearSearch", "pwaInstall", "powerRadarView",
              "projectRadarView", "projectSearch", "projectSort", "projectGrid",
-             "projectAI", "projectAIResult", "projectCloseAI", "academicRadarView", "academicQuery", "academicSearch", "academicResults", "academicAnalyze", "academicAiOutput", "projectLanguageFilter", "projectActivityFilter", "projectStarsFilter", "projectStatusFilter", "projectLoadMore", "backToTop", "projectClearFilters"}
+             "projectAI", "projectAIResult", "projectCloseAI", "academicRadarView", "academicQuery", "academicSearch", "academicAIExpand", "academicResults", "academicAnalyze", "academicAiOutput", "projectLanguageFilter", "projectActivityFilter", "projectStarsFilter", "projectStatusFilter", "projectLoadMore", "backToTop", "projectClearFilters"}
 missing = sorted(required - set(parser.ids))
 if missing:
     fail("required UI elements missing: " + ", ".join(missing))
