@@ -10,7 +10,10 @@ from email.utils import parsedate_to_datetime
 try:
     from .source_fetcher import fetch_source, crossref_papers
 except ImportError:  # Script execution from scripts/ and package imports in tests
-    from source_fetcher import fetch_source, crossref_papers
+    try:
+    from .source_fetcher import fetch_source, crossref_papers  # package import for QA
+except ImportError:
+    from source_fetcher import fetch_source, crossref_papers  # direct script execution
 try:
     from googlenewsdecoder import gnewsdecoder
 except Exception:
