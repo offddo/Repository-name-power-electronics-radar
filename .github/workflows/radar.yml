@@ -21,6 +21,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: power-electronics-radar-collection
+  cancel-in-progress: false
+
 jobs:
   radar:
     runs-on: ubuntu-latest
