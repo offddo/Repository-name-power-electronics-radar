@@ -235,3 +235,35 @@ h1,.project-hero h1{margin:8px 0 10px;font-size:clamp(28px,3.3vw,42px);line-heig
  .project-hero h1{font-size:25px}.project-hero .hero-meta{text-align:left;margin-top:12px}.project-load-more{min-height:44px}
 }
 @media(prefers-reduced-motion:reduce){#backToTop{transition:none}.project-card{transition:none}}
+
+/* Requested controls: top-level collapsible AI config, collapsible project filters, monthly grade grouping */
+.top-ai-config{flex:0 1 auto;position:relative;min-width:110px;z-index:60}
+.top-ai-config>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:center;min-height:40px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface-2);color:var(--ink);font-size:12px;font-weight:700}
+.top-ai-config>summary::-webkit-details-marker{display:none}
+.top-ai-config[open]{position:relative}
+.top-ai-config .ai-config{display:flex;gap:6px;margin-top:8px}
+.top-ai-config .ai-config input{width:min(280px,65vw);min-width:0;height:40px;padding:8px 10px;border:1px solid var(--line);border-radius:9px;background:var(--surface);color:var(--ink)}
+.top-ai-config .ai-config button{min-height:40px;padding:7px 10px;border:1px solid var(--line);border-radius:9px;background:var(--blue);color:var(--blue-contrast);font-weight:700;font-size:12px}
+.top-ai-config .small-note{margin:6px 0 0;max-width:320px;font-size:11px;color:var(--muted)}
+.project-search-controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap;width:100%}
+.project-search-controls[hidden]{display:none!important}
+.monthly-group{margin:16px 0 24px}
+.monthly-heading{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:8px 0 12px;padding:8px 10px;border-bottom:1px solid var(--line);background:var(--surface-2);border-radius:10px}
+.monthly-heading h3{margin:0;font-size:16px;color:var(--ink)}
+.monthly-heading span{font-size:11px;color:var(--muted)}
+#monthFilter{min-height:38px;padding:6px 10px;border:1px solid var(--line);border-radius:9px;background:var(--surface);color:var(--ink)}
+@media(max-width:650px){
+ .top{height:auto;min-height:var(--header-h);flex-wrap:wrap;padding:8px 12px;gap:7px}
+ .brand{flex:1 1 auto}
+ .top-ai-config{order:2}
+ .topright{order:3;margin-left:auto}
+ .pwa-install{order:4}
+ .search{order:5;flex:1 1 100%;max-width:none}
+ .top-ai-config[open]{flex:1 1 100%}
+ .top-ai-config .ai-config input{flex:1;width:auto}
+ .top-ai-config .small-note{max-width:none}
+ .project-tools{top:auto}
+ .project-search-controls{width:100%}
+ .project-search-controls input{flex:1 1 100%;width:100%}
+ .monthly-heading{align-items:flex-start;flex-direction:column}
+}
