@@ -135,7 +135,8 @@ def search_category(category,previous,scanned_at):
      time.sleep(delay); continue
    response.raise_for_status()
    payload=response.json()
-   records=[repo_record(x,category,previous,scanned_at) for x in payload.get("items",[]) if x.get("full_name") and not x.get("archived") and not x.get("disabled")]\n   records=[record for record in records if category_relevant(record,category["id"]) ]
+   records=[repo_record(x,category,previous,scanned_at) for x in payload.get("items",[]) if x.get("full_name") and not x.get("archived") and not x.get("disabled")]
+   records=[record for record in records if category_relevant(record,category["id"]) ]
    return records,int(payload.get("total_count") or 0)
   except requests.RequestException as exc:
    if attempt<2:
