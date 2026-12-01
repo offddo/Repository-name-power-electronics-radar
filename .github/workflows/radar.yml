@@ -22,6 +22,10 @@ permissions:
   contents: write
 
 concurrency:
+  group: power-electronics-radar-${{ github.ref }}
+  cancel-in-progress: true
+
+concurrency:
   group: power-electronics-radar-collection
   cancel-in-progress: false
 
