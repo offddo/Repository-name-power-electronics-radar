@@ -214,7 +214,7 @@ technical_summary只能讨论SOURCE_TEXT明确出现的器件、拓扑、控制�
 
 def normalize_ai_event(ai_event, base):
     e = dict(ai_event or {})
-    for k in ["id", "title", "source_type", "primary_source", "published_at", "link", "summary_raw", "source_text"]: e[k] = base.get(k, e.get(k, ""))
+    for k in ["id", "title", "source_type", "primary_source", "published_at", "link", "summary_raw", "source_text", "source_content_status"]: e[k] = base.get(k, e.get(k, ""))
     e["category"] = e.get("category") or base.get("category", []); e["sources"] = e.get("sources") or base.get("sources", []); e["plain_summary"] = clean(e.get("plain_summary", "")); e["technical_summary"] = clean(e.get("technical_summary", ""))
     technical = dict(e.get("technical") or {})
     for k in ["voltage", "power", "topology", "device", "switching_frequency", "efficiency", "power_density", "isolation", "control", "application"]: technical[k] = technical.get(k, "")
