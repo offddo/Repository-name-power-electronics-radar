@@ -50,7 +50,9 @@ missing = sorted(required - set(parser.ids))
 if missing:
     fail("required UI elements missing: " + ", ".join(missing))
 for asset in parser.assets:
-    if not (ROOT / asset.removeprefix("./")).exists():
+    # Local links may carry a cache-busting query string; resolve only the path.
+    asset_path = asset.split("?", 1)[0].split("#", 1)[0]
+    if not (ROOT / asset_path.removeprefix("./")).exists():
         fail("local asset missing: " + asset)
 for stylesheet in (ROOT / "assets/radar-polish.css",):
     text = stylesheet.read_text(encoding="utf-8")
