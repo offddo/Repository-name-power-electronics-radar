@@ -3,18 +3,27 @@ name: Radar QA
 on:
   pull_request:
     paths:
+      - "index.html"
+      - "assets/**"
       - "scripts/**"
       - "tests/**"
-      - ".github/workflows/radar.yml"
+      - "pwa.js"
+      - "sw.js"
+      - "manifest.webmanifest"
       - ".github/workflows/qa.yml"
   push:
     branches:
+      - "main"
       - "fix/**"
       - "feature/**"
     paths:
+      - "index.html"
+      - "assets/**"
       - "scripts/**"
       - "tests/**"
-      - ".github/workflows/radar.yml"
+      - "pwa.js"
+      - "sw.js"
+      - "manifest.webmanifest"
       - ".github/workflows/qa.yml"
 
 permissions:
@@ -29,14 +38,19 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
       - name: Install dependencies
         run: pip install feedparser requests googlenewsdecoder
       - name: Compile Python
-        run: python -m py_compile scripts/radar_impl.py scripts/radar_impl_v2.py scripts/radar_impl_v3.py scripts/source_fetcher.py scripts/source_enrichment.py scripts/radar_runner.py scripts/postprocess.py
+        run: python -m py_compile scripts/radar_impl.py scripts/radar_impl_v2.py scripts/radar_impl_v3.py scripts/source_fetcher.py scripts/source_enrichment.py scripts/radar_runner.py scripts/postprocess.py scripts/collect_projects.py scripts/ui_smoke.py
       - name: Check JavaScript
         run: |
           node --check scripts/project-radar.js
           node --check pwa.js
           node --check sw.js
+      - name: UI smoke checks
+        run: python scripts/ui_smoke.py
       - name: Run smoke tests
         run: python -m unittest discover -s tests -v
