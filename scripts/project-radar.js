@@ -37,7 +37,7 @@ var apiUrl="https://api.github.com/repos/"+owner+"/"+repo+"/readme";
 var response=await fetch(apiUrl,{headers:{Accept:"application/vnd.github.raw+json"},signal:controller.signal});
 if(!response.ok)throw new Error("GitHub API HTTP "+response.status);
 var text=await response.text();
-try{var payload=JSON.parse(text);if(payload&&payload.content){var binary=atob(payload.content.replace(/\\s/g,""));var bytes=Uint8Array.from(binary,function(ch){return ch.charCodeAt(0);});text=new TextDecoder("utf-8").decode(bytes);}}catch(e){}
+try{var payload=JSON.parse(text);if(payload&&payload.content){var binary=atob(payload.content.replace(/\s/g,""));var bytes=Uint8Array.from(binary,function(ch){return ch.charCodeAt(0);});text=new TextDecoder("utf-8").decode(bytes);}}catch(e){}
 if(!text||!text.trim())throw new Error("README 内容为空");
 return text.slice(0,6000);
 }catch(e){if(e.name==="AbortError")throw new Error("README 请求超时。");throw new Error("README 获取失败：Raw 文件路径未命中，GitHub API "+e.message+"。请检查仓库是否公开及 README 文件是否存在。");}
