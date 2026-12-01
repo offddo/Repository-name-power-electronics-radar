@@ -181,7 +181,7 @@ def collect_events():
 
 def ask_deepseek(events, report_date):
     key = os.environ["DEEPSEEK_API_KEY"]
-    rules = """你是严谨的电力电子技术情报分析员。SOURCE_TEXT 是唯一事实依据；禁止使用模型常识补充事实、参数、拓扑、应用、性能或产业化状态。RSS摘要只能帮助定位，不能作为SOURCE_TEXT之外的事实依据。
+    rules = """你是严谨的电力电子技术情报分析员。SOURCE_TEXT 是唯一事实依据；禁止使用模型常识补充事实、参数、拓扑、应用、性能或产业化状态。RSS摘要只能帮助定位，不能作为SOURCE_TEXT之外的事实依据。若SOURCE_TEXT以【RSS摘要】开头，明确告知用户本条仅依据订阅摘要而非全文，避免将未验证细节写成事实。
 输出合法JSON，不要Markdown。plain_summary 3-5句，面向普通读者；technical_summary 5-8句，面向电力电子工程师，而且二者不能只是同义改写。
 technical_summary只能讨论SOURCE_TEXT明确出现的器件、拓扑、控制、参数、实验、产品或产业化信息。SOURCE_TEXT没有明确写出的内容必须省略，不得推断。
 论文必须以摘要/正文明确内容为依据，不能根据标题猜结论。企业宣传中的“首个/领先/量产”等只能作为来源声称。
@@ -189,7 +189,7 @@ technical_summary只能讨论SOURCE_TEXT明确出现的器件、拓扑、控制�
 """
     schema = {"events": [{"id": "", "title": "", "source_type": "", "primary_source": "", "published_at": "", "link": "", "category": [], "importance": "重点|一般", "plain_summary": "", "technical_summary": "", "technical": {"voltage": "", "power": "", "topology": "", "device": "", "switching_frequency": "", "efficiency": "", "power_density": "", "isolation": "", "control": "", "application": ""}, "industrialization": {"stage": "研究论文|实验室样机|工程样机|产品发布|试点/示范|试产|量产|商业部署|未知", "status": "", "target": ""}, "evidence": {"confirmed_facts": [], "source_claims": [], "inferences": [], "unknowns": []}, "sources": []}], "directions": {}, "observations": [], "quality_notes": ""}
     prompt = rules + "\n报告日期：" + report_date + "\n输出结构：\n" + json.dumps(schema, ensure_ascii=False) + "\n输入事件（只允许引用每条的SOURCE_TEXT）：\n" + json.dumps(events, ensure_ascii=False)
-    response = requests.post("https://api.deepseek.com/chat/completions", headers={"Authorization": "Bearer " + key, "Content-Type": "application/json"}, json={"model": "deepseek-chat", "messages": [{"role": "system", "content": "只输出合法JSON；严格执行SOURCE_TEXT事实边界。"}, {"role": "user", "content": prompt}], "temperature": 0.05, "max_tokens": 12000, "response_format": {"type": "json_object"}}, timeout=180)
+    response = requests.post("https://api.deepseek.com/chat/completions", headers={"Authorization": "Bearer " + key, "Content-Type": "application/json"}, json={"model": "deepseek-chat", "messages": [{"role": "system", "content": "只输出合法JSON；严格执行SOURCE_TEXT事实边界。"}, {"role": "user", "content": prompt}], "temperature": 0.05, "max_tokens": 9000, "response_format": {"type": "json_object"}}, timeout=180)
     response.raise_for_status(); text = response.json()["choices"][0]["message"]["content"].strip(); return json.loads(re.sub(r"^```(?:json)?\s*|\s*```$", "", text, flags=re.I).strip())
 def normalize_ai_event(ai_event, base):
     e = dict(ai_event or {})
@@ -211,8 +211,8 @@ def main():
         try:
             # Process in batches so longer, richer summaries do not get truncated.
             ai = {"events": [], "directions": {}, "observations": [], "quality_notes": ""}
-            for start in range(0, len(raw_events), 15):
-                batch = raw_events[start:start+15]
+            for start in range(0, len(raw_events), 10):
+                batch = raw_events[start:start+10]
                 part = ask_deepseek(batch, report_date)
                 ai["events"].extend(part.get("events", []))
                 ai["directions"].update(part.get("directions", {}) or {})
