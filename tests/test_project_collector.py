@@ -51,6 +51,17 @@ class ProjectCollectorTests(unittest.TestCase):
         self.assertEqual(total, 1)
         self.assertEqual(mocked.call_count, 2)
 
+
+    def test_merge_preserves_category_membership_when_higher_score_hit_replaces(self):
+        records = {}
+        first = {"full_name": "org/repo", "category_id": "control", "discovery_score": 40}
+        second = {"full_name": "org/repo", "category_id": "embedded", "discovery_score": 80}
+        collector.merge_record(records, first)
+        collector.merge_record(records, second)
+        result = records["org/repo"]
+        self.assertEqual(result["category_id"], "embedded")
+        self.assertEqual(set(result["also_in_categories"]), {"control", "embedded"})
+
     def test_empty_search_results_are_not_published(self):
         # Main has a strict non-empty guard; test it by asserting its source contract.
         source = Path(collector.__file__).read_text(encoding="utf-8")
