@@ -90,8 +90,16 @@ def collect():
    except Exception:t=""
    if len(t)>=500:
     c["source_text"]=t
+    c["source_content_status"]="full_article"
     grounded.append(c)
-   else: print("Skipped without original source content:",c["title"])
+   else:
+    excerpt=clean(c.get("summary",""))
+    if len(excerpt)>=120:
+     c["source_text"]="【RSS摘要；未能抓取全文，以下仅基于订阅摘要】"+excerpt
+     c["source_content_status"]="rss_excerpt"
+     grounded.append(c)
+    else:
+     print("Skipped: full text unavailable and RSS excerpt too short:",c["title"])
  clusters=[]
  for a in sorted(grounded,key=lambda x:(x["score"],x["published_at"]),reverse=True):
   cl=next((x for x in clusters if (
@@ -110,17 +118,17 @@ def collect():
  return out
 
 def ai(events,date):
- rules="""SOURCE_TEXT是唯一事实依据。禁止使用预训练知识、常识、标题推断或外部知识补充事实、参数、拓扑、应用、性能、成本或产业化状态。只能重组SOURCE_TEXT明确内容。企业/机构判断必须标为来源声称。plain_summary 3-5句，通俗解释发生了什么；technical_summary 5-8句，工程师视角，优先器件、拓扑、控制、参数、实验和产品信息；若原文不足，少写，绝不凑句。二者不能同义改写。没有写到的内容直接省略，不输出“原文未提供/未知参数/无法判断”。evidence.inferences和unknowns永远为空数组。confirmed_facts必须能在SOURCE_TEXT逐项找到，source_claims只写来源明确声称。只输出JSON。"""
+ rules="""SOURCE_TEXT是唯一事实依据。若SOURCE_TEXT以【RSS摘要】开头，必须明确标注本条仅依据RSS摘要而非全文。禁止使用预训练知识、常识、标题推断或外部知识补充事实、参数、拓扑、应用、性能、成本或产业化状态。只能重组SOURCE_TEXT明确内容。企业/机构判断必须标为来源声称。plain_summary 3-5句，通俗解释发生了什么；technical_summary 5-8句，工程师视角，优先器件、拓扑、控制、参数、实验和产品信息；若原文不足，少写，绝不凑句。二者不能同义改写。没有写到的内容直接省略，不输出“原文未提供/未知参数/无法判断”。evidence.inferences和unknowns永远为空数组。confirmed_facts必须能在SOURCE_TEXT逐项找到，source_claims只写来源明确声称。只输出JSON。"""
  schema={"events":[{"id":"","title":"","source_type":"","primary_source":"","published_at":"","link":"","category":[],"importance":"重点|一般","plain_summary":"","technical_summary":"","technical":{"voltage":"","power":"","topology":"","device":"","switching_frequency":"","efficiency":"","power_density":"","isolation":"","control":"","application":""},"industrialization":{"stage":"研究论文|实验室样机|工程样机|产品发布|试点/示范|试产|量产|商业部署|未知","status":"","target":""},"evidence":{"confirmed_facts":[],"source_claims":[],"inferences":[],"unknowns":[]},"sources":[]}],"directions":{},"observations":[],"quality_notes":""}
  inp=[]
  for e in events:
   x=dict(e);x["SOURCE_TEXT"]=x.pop("source_text","");inp.append(x)
  p=rules+"\n报告日期："+date+"\n结构："+json.dumps(schema,ensure_ascii=False)+"\n事件："+json.dumps(inp,ensure_ascii=False)
- r=requests.post("https://api.deepseek.com/chat/completions",headers={"Authorization":"Bearer "+os.environ["DEEPSEEK_API_KEY"],"Content-Type":"application/json"},json={"model":"deepseek-chat","messages":[{"role":"system","content":"只输出合法JSON，任何事实必须来自对应SOURCE_TEXT。"},{"role":"user","content":p}],"temperature":.02,"max_tokens":28000,"response_format":{"type":"json_object"}},timeout=180);r.raise_for_status();return json.loads(re.sub(r"^```(?:json)?\s*|\s*```$","",r.json()["choices"][0]["message"]["content"].strip(),flags=re.I).strip())
+ r=requests.post("https://api.deepseek.com/chat/completions",headers={"Authorization":"Bearer "+os.environ["DEEPSEEK_API_KEY"],"Content-Type":"application/json"},json={"model":"deepseek-flash","messages":[{"role":"system","content":"只输出合法JSON，任何事实必须来自对应SOURCE_TEXT。"},{"role":"user","content":p}],"temperature":.02,"max_tokens":28000,"response_format":{"type":"json_object"}},timeout=180);r.raise_for_status();return json.loads(re.sub(r"^```(?:json)?\s*|\s*```$","",r.json()["choices"][0]["message"]["content"].strip(),flags=re.I).strip())
 
 def normalize(x,b):
  e=dict(x or {})
- for k in ["id","title","source_type","primary_source","published_at","link","summary_raw"]:e[k]=b.get(k,e.get(k,""))
+ for k in ["id","title","source_type","primary_source","published_at","link","summary_raw","source_content_status"]:e[k]=b.get(k,e.get(k,""))
  e["category"]=e.get("category") or b.get("category",[]);e["sources"]=e.get("sources") or b.get("sources",[]);e["plain_summary"]=clean(e.get("plain_summary"));e["technical_summary"]=clean(e.get("technical_summary"))
  t=dict(e.get("technical") or {}); 
  for k in ["voltage","power","topology","device","switching_frequency","efficiency","power_density","isolation","control","application"]:t[k]=t.get(k,"")
