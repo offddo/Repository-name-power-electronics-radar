@@ -8,9 +8,9 @@ from difflib import SequenceMatcher
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 try:
-    from .source_fetcher import fetch_source, crossref_papers  # package import
+    from .source_fetcher import fetch_source  # package import
 except ImportError:
-    from source_fetcher import fetch_source, crossref_papers  # script execution
+    from source_fetcher import fetch_source  # script execution
 try:
     from googlenewsdecoder import gnewsdecoder
 except Exception:
@@ -84,31 +84,23 @@ def title_key(title):
     return re.sub(r"\s+", " ", t).strip()
 
 def same_event(a, b):
-    # Papers: DOI/URL or exact normalized title only. Do not merge distinct papers
-    # merely because they share technical keywords.
-    if a.get("paper") or b.get("paper"):
-        ua, ub = canonical_url(a.get("link")), canonical_url(b.get("link"))
-        if ua and ub and ua == ub:
-            return True
-        ta, tb = title_key(a.get("title","")), title_key(b.get("title",""))
-        return bool(ta and tb and ta == tb)
-
+    """Deduplicate news by canonical URL or strong title/date similarity."""
     ua, ub = canonical_url(a.get("link")), canonical_url(b.get("link"))
-    if ua and ub and ua == ub: return True
-    ta, tb = title_key(a.get("title","")), title_key(b.get("title",""))
-    if not ta or not tb: return False
-    if ta == tb: return True
+    if ua and ub and ua == ub:
+        return True
+    ta, tb = title_key(a.get("title", "")), title_key(b.get("title", ""))
+    if not ta or not tb:
+        return False
+    if ta == tb:
+        return True
     da, db = (a.get("published_at") or "")[:10], (b.get("published_at") or "")[:10]
     same_day = bool(da and db and da == db)
-    if same_day and SequenceMatcher(None, ta, tb).ratio() >= 0.88: return True
-
-    # Same-story detection for news: require strong title overlap and a close
-    # publication date, reducing accidental merges of separate technical reports.
+    if same_day and SequenceMatcher(None, ta, tb).ratio() >= 0.88:
+        return True
     sa, sb = set(ta.split()), set(tb.split())
     overlap = len(sa & sb) / max(1, min(len(sa), len(sb)))
-    da, db = (a.get("published_at") or "")[:10], (b.get("published_at") or "")[:10]
-    close_date = bool(da and db and da == db)
-    return len(sa) >= 5 and len(sb) >= 5 and overlap >= 0.78 and close_date
+    return len(sa) >= 5 and len(sb) >= 5 and overlap >= 0.78 and same_day
+
 
 def add_candidate(candidates, seen, item, source_name, source_type):
     title = clean(item.get("title", "")); summary = clean(item.get("summary", ""))
@@ -116,7 +108,7 @@ def add_candidate(candidates, seen, item, source_name, source_type):
     link = item.get("link", "") or ""; key = link.split("#", 1)[0].rstrip("/") or title.lower()
     if key in seen: return
     seen.add(key); src = item.get("source"); source = clean(src.get("title") or src.get("name") or source_name) if isinstance(src, dict) else clean(src or source_name)
-    candidates.append({"source": source, "source_type": source_type, "title": title, "summary": summary[:5000], "link": resolve_google(link), "published_at": parse_published(item), "score": source_score(source), "paper": False})
+    candidates.append({"source": source, "source_type": source_type, "title": title, "summary": summary[:5000], "link": resolve_google(link), "published_at": parse_published(item), "score": source_score(source)})
 def collect_events():
     candidates, seen = [], set()
     feed_ok = 0
@@ -139,33 +131,17 @@ def collect_events():
             if len(candidates) >= MAX_CANDIDATES: break
         if len(candidates) >= MAX_CANDIDATES: break
     print(f"RSS diagnostic: {feed_ok}/{len(RSS_SOURCES)} feeds OK, {feed_entries} entries, {len(candidates)} candidates")
-    paper_journals = ["电力电子技术", "电力自动化设备", "电力系统自动化", "电工技术学报", "中国电机工程学报"]
-    paper_keywords = ["构网型", "SiC", "GaN", "电力电子", "变流器", "储能变流器", "DAB", "CLLC", "LLC", "固态变压器"]
-    for p in crossref_papers(paper_journals, paper_keywords, since="2026-01-01", rows=5):
-        key = (p.get("link") or p["title"]).lower()
-        if key not in seen: seen.add(key); candidates.append(p)
     grounded = []
     for c in candidates:
-        if c.get("paper"):
-            # Domestic papers: Crossref abstract is the only grounding source.
-            # Never fetch DOI landing pages as article text; Chinese journal pages often
-            # contain navigation/encoding noise that gets mistaken for paper content.
-            source_text = clean(c.get("summary", ""))
-            if len(source_text) < 80:
+        source_text = fetch_source(c.get("link", ""), max_chars=6000)
+        c["source_content_status"] = "full_article" if len(source_text) >= 300 else "rss_excerpt"
+        if len(source_text) < 300:
+            rss_excerpt = clean(c.get("summary", ""))
+            if len(rss_excerpt) < 120:
+                print("DROP: no readable publisher text or usable RSS excerpt:", c.get("title", ""))
                 continue
-        else:
-            source_text = fetch_source(c.get("link", ""), max_chars=6000)
-            c["source_content_status"] = "full_article" if len(source_text) >= 300 else "rss_excerpt"
-            # Preserve useful RSS summaries when publisher pages block automated
-            # extraction. Clearly label these as excerpts so AI never treats them
-            # as verified full text.
-            if len(source_text) < 300:
-                rss_excerpt = clean(c.get("summary", ""))
-                if len(rss_excerpt) < 120:
-                    print("DROP: no readable publisher text or usable RSS excerpt:", c.get("title", ""))
-                    continue
-                source_text = "【RSS摘要；未能抓取全文，以下仅基于订阅摘要】" + rss_excerpt
-        if any(mark in source_text for mark in ["�", "\x00", "PK\\x03\\x04"]) or source_text.count("Ã") >= 3:
+            source_text = "【RSS摘要；未能抓取全文，以下仅基于订阅摘要】" + rss_excerpt
+        if any(mark in source_text for mark in ["�", "\\x00", "PK\\x03\\x04"]) or source_text.count("Ã") >= 3:
             print("DROP: malformed text:", c.get("title", ""))
             continue
         c["source_text"] = source_text
@@ -190,10 +166,10 @@ def ask_deepseek(events, report_date):
     rules = """你是严谨的电力电子技术情报分析员。SOURCE_TEXT 是唯一事实依据；禁止使用模型常识补充事实、参数、拓扑、应用、性能或产业化状态。RSS摘要只能帮助定位，不能作为SOURCE_TEXT之外的事实依据。若SOURCE_TEXT以【RSS摘要】开头，明确告知用户本条仅依据订阅摘要而非全文，避免将未验证细节写成事实。
 输出合法JSON，不要Markdown。plain_summary 3-5句，面向普通读者；technical_summary 5-8句，面向电力电子工程师，而且二者不能只是同义改写。
 technical_summary只能讨论SOURCE_TEXT明确出现的器件、拓扑、控制、参数、实验、产品或产业化信息。SOURCE_TEXT没有明确写出的内容必须省略，不得推断。
-论文必须以摘要/正文明确内容为依据，不能根据标题猜结论。企业宣传中的“首个/领先/量产”等只能作为来源声称。
+技术事件的结论必须以 SOURCE_TEXT 明确内容为依据，不能根据标题猜结论。企业宣传中的“首个/领先/量产”等只能作为来源声称。
 不要输出“原文未提供”“未知参数”等填充句；缺失内容直接不写。保留输入的id、source_type、primary_source、published_at、link、sources。
 """
-    schema = {"events": [{"id": "", "title": "", "source_type": "", "primary_source": "", "published_at": "", "link": "", "category": [], "importance": "重点|一般", "plain_summary": "", "technical_summary": "", "technical": {"voltage": "", "power": "", "topology": "", "device": "", "switching_frequency": "", "efficiency": "", "power_density": "", "isolation": "", "control": "", "application": ""}, "industrialization": {"stage": "研究论文|实验室样机|工程样机|产品发布|试点/示范|试产|量产|商业部署|未知", "status": "", "target": ""}, "evidence": {"confirmed_facts": [], "source_claims": [], "inferences": [], "unknowns": []}, "sources": []}], "directions": {}, "observations": [], "quality_notes": ""}
+    schema = {"events": [{"id": "", "title": "", "source_type": "", "primary_source": "", "published_at": "", "link": "", "category": [], "importance": "重点|一般", "plain_summary": "", "technical_summary": "", "technical": {"voltage": "", "power": "", "topology": "", "device": "", "switching_frequency": "", "efficiency": "", "power_density": "", "isolation": "", "control": "", "application": ""}, "industrialization": {"stage": "研发阶段|实验室样机|工程样机|产品发布|试点/示范|试产|量产|商业部署|未知", "status": "", "target": ""}, "evidence": {"confirmed_facts": [], "source_claims": [], "inferences": [], "unknowns": []}, "sources": []}], "directions": {}, "observations": [], "quality_notes": ""}
     prompt = rules + "\n报告日期：" + report_date + "\n输出结构：\n" + json.dumps(schema, ensure_ascii=False) + "\n输入事件（只允许引用每条的SOURCE_TEXT）：\n" + json.dumps(events, ensure_ascii=False)
     payload = {"model": "deepseek-chat", "messages": [{"role": "system", "content": "只输出合法JSON；严格执行SOURCE_TEXT事实边界。"}, {"role": "user", "content": prompt}], "temperature": 0.05, "max_tokens": 9000, "response_format": {"type": "json_object"}}
     response = None

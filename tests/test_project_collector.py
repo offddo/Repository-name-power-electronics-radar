@@ -1,0 +1,73 @@
+import sys
+import unittest
+from datetime import datetime, timezone, timedelta
+from pathlib import Path
+from unittest.mock import Mock, patch
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+import collect_projects as collector
+
+
+class ProjectCollectorTests(unittest.TestCase):
+    def test_discovery_score_is_bounded_and_explainable(self):
+        item = {"stars": 500, "forks": 120, "topics": ["power-electronics", "sic"],
+                 "description": "Power converter example", "license": "MIT",
+                 "pushed_at": datetime.now(timezone.utc).isoformat(), "archived": False}
+        score, factors = collector.quality_score(item)
+        self.assertGreaterEqual(score, 0)
+        self.assertLessEqual(score, 100)
+        self.assertEqual(set(factors), {"stars", "activity", "metadata", "license", "forks"})
+        self.assertTrue(all(0 <= value <= 100 for value in factors.values()))
+
+    def test_archived_project_has_zero_activity_factor(self):
+        score, factors = collector.quality_score({"stars": 50, "forks": 3, "archived": True})
+        self.assertEqual(factors["activity"], 0)
+        self.assertGreaterEqual(score, 0)
+
+    def test_repo_record_preserves_first_seen_and_star_growth(self):
+        now = "2026-12-01T00:00:00Z"
+        category = {"id": "power-electronics", "name": "电力电子", "query": "power electronics"}
+        previous = {"org/repo": {"stars": 42, "first_seen_at": "2026-11-30T00:00:00Z"}}
+        item = {"full_name": "Org/Repo", "name": "Repo", "owner": {"login": "Org"},
+                 "html_url": "https://github.com/Org/Repo", "stargazers_count": 49,
+                 "forks_count": 8, "open_issues_count": 1, "watchers_count": 49,
+                 "license": {"spdx_id": "MIT"}, "topics": ["power-electronics"],
+                 "pushed_at": "2026-11-30T23:00:00Z", "archived": False}
+        record = collector.repo_record(item, category, previous, now)
+        self.assertEqual(record["stars_gained_since_last_scan"], 7)
+        self.assertEqual(record["first_seen_at"], "2026-11-30T00:00:00Z")
+        self.assertEqual(record["category_id"], "power-electronics")
+        self.assertIn("discovery_score_factors", record)
+
+    def test_search_category_retries_rate_limit_then_returns_data(self):
+        category = {"id": "test", "name": "Test", "query": "converter", "sort": "stars"}
+        mock_response = Mock()
+        mock_response.status_code = 200
+        mock_response.headers = {}
+        mock_response.json.return_value = {"total_count": 1, "items": []}
+        with patch.object(collector.SESSION, "get", side_effect=[Mock(status_code=429, headers={"Retry-After": "0"}), mock_response]) as mocked, patch.object(collector.time, "sleep"):
+            rows, total = collector.search_category(category, {}, "2026-12-01T00:00:00Z")
+        self.assertEqual(rows, [])
+        self.assertEqual(total, 1)
+        self.assertEqual(mocked.call_count, 2)
+
+
+    def test_merge_preserves_category_membership_when_higher_score_hit_replaces(self):
+        records = {}
+        first = {"full_name": "org/repo", "category_id": "control", "discovery_score": 40}
+        second = {"full_name": "org/repo", "category_id": "embedded", "discovery_score": 80}
+        collector.merge_record(records, first)
+        collector.merge_record(records, second)
+        result = records["org/repo"]
+        self.assertEqual(result["category_id"], "embedded")
+        self.assertEqual(set(result["also_in_categories"]), {"control", "embedded"})
+
+    def test_empty_search_results_are_not_published(self):
+        # Main has a strict non-empty guard; test it by asserting its source contract.
+        source = Path(collector.__file__).read_text(encoding="utf-8")
+        self.assertIn("if not all_repositories:", source)
+        self.assertIn("refusing to replace the existing snapshot", source)
+
+
+if __name__ == "__main__":
+    unittest.main()

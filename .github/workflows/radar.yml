@@ -63,7 +63,7 @@ jobs:
           data = json.loads(Path('data.json').read_text(encoding='utf-8'))
           fresh = int(data.get('event_count') or 0)
           if fresh <= 0:
-              raise SystemExit('No fresh news/paper records collected; refusing to mark this run successful or overwrite the published snapshot.')
+              raise SystemExit('No fresh news records collected; refusing to mark this run successful or overwrite the published snapshot.')
           print(f'Fresh collection guard passed: {fresh} records')
           PY
           python scripts/postprocess.py
@@ -79,8 +79,8 @@ jobs:
           current = json.loads(current_path.read_text(encoding="utf-8"))
           previous = json.loads(previous_path.read_text(encoding="utf-8"))
 
-          current_events = current.get("events") or []
-          previous_events = previous.get("events") or []
+          current_events = [e for e in (current.get("events") or []) if e.get("source_type") not in {"国内论文", "国际论文"}]
+          previous_events = [e for e in (previous.get("events") or []) if e.get("source_type") not in {"国内论文", "国际论文"}]
           merged = []
           seen = set()
 
@@ -161,7 +161,7 @@ jobs:
           path = Path("data.json")
           data = json.loads(path.read_text(encoding="utf-8"))
           forbidden = ("AI结构化分析失败",)
-          allowed_types = {"国内资讯", "国内论文", "国际资讯", "国际论文"}
+          allowed_types = {"国内资讯", "国际资讯"}
 
           def reject(v):
               if isinstance(v, str) and any(token in v for token in forbidden):
