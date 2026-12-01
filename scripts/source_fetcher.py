@@ -27,7 +27,7 @@ def clean_text(text):
     text = html.unescape(str(text or ""))
     text = re.sub(r"<[^>]+>", " ", text)
     text = re.sub(r"\s+", " ", text)
-        return text.strip()
+    return text.strip()
 
 def fetch_source(url, max_chars=9000):
     if not url or url.startswith("mailto:") or "news.google.com" in url:
