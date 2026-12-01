@@ -12,26 +12,22 @@ FOCUS = {
     "800V/AI DC": ["800v", "800 v", "800-volt", "ai data center", "ai datacenter", "数据中心电源"],
     "Magnetics": ["magnetics", "magnetic integration", "high-frequency magnetics", "高频磁件", "磁集成"],
 }
-DOMESTIC_PAPER = ["电力电子技术", "电工技术学报", "电力自动化设备", "电力系统自动化", "中国电机工程学报", "cnki", "知网", "dldzqk", "epae.cn", "aeps-info", "dgjsxb", "cjepe"]
-PAPER_HINTS = ["doi.org", "ieeexplore", "ieee", "springer", "sciencedirect", "nature.com", "journal", "论文", "期刊", "transactions"]
 
 def text(e):
     return " ".join(str(e.get(k, "")) for k in ["title", "primary_source", "summary_raw", "plain_summary", "technical_summary", "link"]).lower()
 
 def source_type(e):
+    """Normalize the feed's country/source label to the two news types."""
     current = e.get("source_type")
-    if current in {"国内资讯", "国内论文", "国际资讯", "国际论文"}:
-        if current == "国际资讯" and any(x in text(e) for x in PAPER_HINTS):
-            return "国际论文"
+    if current in {"国内资讯","国际资讯"}:
         return current
-    t = text(e)
-    if any(x.lower() in t for x in DOMESTIC_PAPER):
-        return "国内论文"
-    if any(x in t for x in PAPER_HINTS):
-        return "国际论文"
-    if re.search(r"[\u4e00-\u9fff]", e.get("title", "")):
+    # Older snapshots may contain paper records. Keep them out of the news UI.
+    source = str(e.get("primary_source") or e.get("source") or e.get("link") or "")
+    title = str(e.get("title") or "")
+    if re.search(r"[\\u4e00-\\u9fff]", title) or re.search(r"(\\.cn|cnki|中国)", source, flags=re.I):
         return "国内资讯"
     return "国际资讯"
+
 
 def relevance(e):
     t = text(e)
@@ -73,7 +69,7 @@ def heat(e, report_date):
 
 data = json.loads(PATH.read_text(encoding="utf-8"))
 report_date = str(data.get("report_date") or date.today())[:10]
-events = data.get("events") or []
+events = [e for e in (data.get("events") or []) if e.get("source_type") not in {"国内论文", "国际论文"}]
 
 # Remove legacy records whose "summary_raw" is actually PDF/binary bytes.
 # They are invalid evidence and must never be rendered as article content.
