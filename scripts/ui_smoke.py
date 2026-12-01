@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lightweight UI smoke checks for the static radar website."""
+"""Lightweight static UI smoke checks for the responsive radar website."""
 from html.parser import HTMLParser
 from pathlib import Path
 import subprocess
@@ -14,20 +14,26 @@ class AuditParser(HTMLParser):
         self.ids = []
         self.inline_scripts = []
         self._script = None
-        self.assets = []\n        self.theme_colors = []
+        self.assets = []
+        self.theme_colors = []
+
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         if "id" in attrs:
             self.ids.append(attrs["id"])
+        if tag == "meta" and attrs.get("name") == "theme-color":
+            self.theme_colors.append(attrs.get("content", ""))
         if tag in ("script", "link"):
             src = attrs.get("src") or attrs.get("href")
             if src and not src.startswith(("http://", "https://", "#")):
                 self.assets.append(src)
         if tag == "script" and "src" not in attrs:
             self._script = []
+
     def handle_data(self, data):
         if self._script is not None:
             self._script.append(data)
+
     def handle_endtag(self, tag):
         if tag == "script" and self._script is not None:
             self.inline_scripts.append("".join(self._script))
@@ -43,23 +49,30 @@ parser.feed(HTML.read_text(encoding="utf-8"))
 duplicates = sorted({i for i in parser.ids if parser.ids.count(i) > 1})
 if duplicates:
     fail("duplicate HTML id(s): " + ", ".join(duplicates))
-required = {"q", "clearSearch", "pwaInstall", "themeToggle", "powerRadarView",
-             "projectRadarView", "projectSearch", "projectSort", "projectGrid",
-             "projectAI", "projectAIResult", "projectCloseAI", "projectLanguageFilter", "projectActivityFilter", "projectStarsFilter", "projectStatusFilter", "projectLoadMore", "backToTop", "projectClearFilters"}
+required = {
+    "q", "clearSearch", "pwaInstall", "themeToggle", "powerRadarView",
+    "projectRadarView", "projectSearch", "projectSort", "projectGrid",
+    "projectAI", "projectAIResult", "projectCloseAI", "projectLanguageFilter",
+    "projectActivityFilter", "projectStarsFilter", "projectStatusFilter",
+    "projectLoadMore", "backToTop", "projectClearFilters",
+}
 missing = sorted(required - set(parser.ids))
 if missing:
     fail("required UI elements missing: " + ", ".join(missing))
+if len(parser.theme_colors) != 1 or not parser.theme_colors[0]:
+    fail("theme-color meta missing or duplicated; PWA chrome may mismatch the page")
+if any("academic-radar" in asset for asset in parser.assets):
+    fail("obsolete academic-paper UI assets still referenced")
 for asset in parser.assets:
-    # Local links may carry a cache-busting query string; resolve only the path.
     asset_path = asset.split("?", 1)[0].split("#", 1)[0]
     if not (ROOT / asset_path.removeprefix("./")).exists():
         fail("local asset missing: " + asset)
-for stylesheet in (ROOT / "assets/radar-polish.css",):
-    text = stylesheet.read_text(encoding="utf-8")
-    if text.count("{") != text.count("}"):
-        fail(f"unbalanced CSS braces in {stylesheet.relative_to(ROOT)}")
-    if not text.strip():
-        fail(f"empty stylesheet: {stylesheet.relative_to(ROOT)}")
+stylesheet = ROOT / "assets/radar-polish.css"
+text = stylesheet.read_text(encoding="utf-8")
+if text.count("{") != text.count("}"):
+    fail("unbalanced CSS braces in assets/radar-polish.css")
+if not text.strip():
+    fail("empty stylesheet: assets/radar-polish.css")
 for n, code in enumerate(parser.inline_scripts, 1):
     with tempfile.NamedTemporaryFile("w", suffix=".js", encoding="utf-8", delete=False) as tmp:
         tmp.write(code)
