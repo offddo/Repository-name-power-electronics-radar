@@ -435,3 +435,9 @@ h1,.project-hero h1{margin:8px 0 10px;font-size:clamp(28px,3.3vw,42px);line-heig
 @media(max-width:600px){
  .top[data-radar-mode="projects"]{grid-template-rows:auto!important}
 }
+
+/* AI summary is placed above project discovery controls */
+#projectRadarView .project-ai{margin:12px 0 18px}
+.project-summary-toggle{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);font-size:13px;font-weight:650}
+.project-summary-toggle input{width:20px;height:20px;accent-color:var(--blue);flex:0 0 auto}
+#projectGenerateSummary{width:100%;margin-top:10px;min-height:44px}
