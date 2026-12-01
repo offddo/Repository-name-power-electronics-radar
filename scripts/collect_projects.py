@@ -157,7 +157,10 @@ def merge_record(records, record):
  old_rank = (existing.get("category_priority", 0), existing.get("discovery_score", 0))
  if rank > old_rank:
   existing.update(record)
- existing["also_in_categories"] = sorted(categories)\n if record.get("curated_seed"):\n  existing["curated_seed"] = True\n  existing["curated_seed_reason"] = record.get("curated_seed_reason", "")
+ existing["also_in_categories"] = sorted(categories)
+ if record.get("curated_seed"):
+  existing["curated_seed"] = True
+  existing["curated_seed_reason"] = record.get("curated_seed_reason", "")
 
 def search_category(category,previous,scanned_at):
  query=f"({category['query']}) stars:>=10 fork:false archived:false"
