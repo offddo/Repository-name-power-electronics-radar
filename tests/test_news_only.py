@@ -36,7 +36,7 @@ class NewsOnlyRadarTests(unittest.TestCase):
         self.assertEqual(result[0]["source_text"], "A" * 400)
         self.assertEqual(result[0]["source_content_status"], "full_article")
 
-    def test_enrichment_module_has_no_paper_discovery_entrypoint(self)
+    def test_enrichment_module_has_no_paper_discovery_entrypoint(self):
         self.assertFalse(hasattr(source_enrichment, "collect_domestic_papers"))
         self.assertFalse(hasattr(source_enrichment, "PAPER_FEEDS"))
 
