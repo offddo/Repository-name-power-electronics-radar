@@ -1,5 +1,5 @@
-const CACHE_NAME="power-radar-shell-v18";
-const SHELL=["./","./index.html","./assets/radar-polish.css?v=20261201-summarytop1","./scripts/project-radar.js?v=20261201-v2reform","./pwa.js?v=20261201-v2reform","./manifest.webmanifest","./icons/icon.svg"];
+const CACHE_NAME="power-radar-shell-v19";
+const SHELL=["./","./index.html","./assets/radar-polish.css?v=20261201-v2reform","./scripts/project-radar.js?v=20261201-v2reform","./pwa.js?v=20261201-v2reform","./manifest.webmanifest","./icons/icon.svg"];
 self.addEventListener("install",event=>{event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(SHELL)).then(()=>self.skipWaiting()));});
 self.addEventListener("activate",event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE_NAME).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
 self.addEventListener("fetch",event=>{
