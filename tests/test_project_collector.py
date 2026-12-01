@@ -52,6 +52,16 @@ class ProjectCollectorTests(unittest.TestCase):
         self.assertEqual(mocked.call_count, 2)
 
 
+
+    def test_category_filter_rejects_false_positive_and_keeps_converter_repo(self):
+        unrelated = {"name": "langflow", "description": "Powerful AI workflows and agents", "topics": ["ai"]}
+        relevant = {"name": "sic-converter", "description": "Power electronics inverter and DC-DC converter", "topics": ["power-electronics"]}
+        self.assertFalse(collector.category_relevant(unrelated, "power-electronics"))
+        self.assertTrue(collector.category_relevant(relevant, "power-electronics"))
+
+    def test_category_priority_prefers_professional_focus(self):
+        self.assertGreater(collector.CATEGORY_PRIORITY["power-electronics"], collector.CATEGORY_PRIORITY["ai-tools"])
+
     def test_merge_preserves_category_membership_when_higher_score_hit_replaces(self):
         records = {}
         first = {"full_name": "org/repo", "category_id": "control", "discovery_score": 40}
