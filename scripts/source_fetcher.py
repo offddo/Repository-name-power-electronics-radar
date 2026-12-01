@@ -90,49 +90,49 @@ def _make_paper(x, journal, keywords):
     }
 
 def crossref_papers(journal_names, keywords, since="2026-01-01", rows=20):
-    """Discover domestic papers using two Crossref strategies.
-
-    Strategy 1 queries the journal container directly. Some Chinese journals have sparse
-    container metadata in Crossref, so Strategy 2 searches journal+keyword bibliographic
-    combinations and then applies the same strict journal/title/abstract checks.
-    """
+    """Rate-limit Crossref discovery and avoid the previous 30+ request burst."""
+    import time
     items = []
-    for journal in journal_names:
+    select = "DOI,title,container-title,published,published-print,published-online,URL,abstract"
+    for index, journal in enumerate(journal_names):
+        if index:
+            time.sleep(1.25)
+        params = {
+            "query.container-title": journal,
+            "filter": f"from-pub-date:{since}",
+            "rows": min(rows, 8),
+            "select": select,
+        }
         try:
-            params = {
-                "query.container-title": journal,
-                "filter": f"from-pub-date:{since}",
-                "rows": rows,
-                "select": "DOI,title,container-title,published,published-print,published-online,URL,abstract"
-            }
             for x in _crossref_items(params):
                 paper = _make_paper(x, journal, keywords)
                 if paper:
                     items.append(paper)
-        except Exception as exc:
+        except requests.HTTPError as exc:
             print("Crossref container error:", journal, repr(exc))
-
-        # Fallback: Crossref's container-title index is often incomplete for Chinese journals.
-        # Search several high-value technical terms against the bibliographic index instead.
-        for keyword in keywords[:6]:
+            # One conservative fallback query per journal, not six separate calls.
+            time.sleep(2)
             try:
                 params = {
-                    "query.bibliographic": f"{journal} {keyword}",
+                    "query.bibliographic": f"{journal} power electronics converter",
                     "filter": f"from-pub-date:{since}",
-                    "rows": max(8, rows // 2),
-                    "select": "DOI,title,container-title,published,published-print,published-online,URL,abstract"
+                    "rows": 6,
+                    "select": select,
                 }
                 for x in _crossref_items(params):
                     paper = _make_paper(x, journal, keywords)
                     if paper:
                         items.append(paper)
-            except Exception as exc:
-                print("Crossref fallback error:", journal, keyword, repr(exc))
+            except Exception as fallback_exc:
+                print("Crossref fallback error:", journal, repr(fallback_exc))
+        except Exception as exc:
+            print("Crossref request error:", journal, repr(exc))
 
     out, seen = [], set()
-    for x in sorted(items, key=lambda v: v.get("published_at", ""), reverse=True):
-        key = (x.get("link") or "").lower() or x["title"].lower()
+    for item in sorted(items, key=lambda v: v.get("published_at", ""), reverse=True):
+        key = (item.get("link") or "").lower() or item["title"].lower()
         if key not in seen:
             seen.add(key)
-            out.append(x)
+            out.append(item)
+    print(f"Crossref diagnostic: {len(out)} verified papers from {len(journal_names)} journal queries")
     return out
