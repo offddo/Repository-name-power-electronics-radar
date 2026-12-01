@@ -43,7 +43,7 @@ return text.slice(0,6000);
 }catch(e){if(e.name==="AbortError")throw new Error("README 请求超时。");throw new Error("README 获取失败：Raw 文件路径未命中，GitHub API "+e.message+"。请检查仓库是否公开及 README 文件是否存在。");}
 finally{clearTimeout(timer);}
 }
-var prompts={summary:"请按固定结构用中文总结 README，使用 Markdown 标题和短列表，避免长段堆叠。结构：## 项目定位（一句话）；## 核心功能（3-6条）；## 技术栈与架构（README有依据才写）；## 典型应用；## 代码目录（仅README提供时）；## 适合谁；## 结论（学习/使用价值及限制）。事实只来自README；未知写“README未说明。”};
+var prompts={summary:"请按固定结构用中文总结 README，使用 Markdown 标题和短列表，避免长段堆叠。结构：## 项目定位（一句话）；## 核心功能（3-6条）；## 技术栈与架构（README有依据才写）；## 典型应用；## 代码目录（仅README提供时）；## 适合谁；## 结论（学习/使用价值及限制）。事实只来自README；未知写“README未说明。”"};
 async function openAI(id){var r=(state.data.repositories||[]).find(function(x){return x.id===id;});if(!r)return;state.aiTarget=r;$("projectAIHeading").textContent="中文总结 · "+r.full_name;$("projectAIResult").textContent="准备生成中文总结…";$("projectAI").hidden=false;$("projectGenerateSummary").disabled=!$("projectChineseSummary").checked||!state.token;$("projectAI").scrollIntoView({behavior:"smooth",block:"start"});if(window.turnstile)mountTurnstile();else $("projectAIStatus").textContent="正在加载安全验证…";}function renderMarkdown(text){
 var raw=String(text||"").replace(/\r/g,""),lines=raw.split("\n"),out=[],paragraph=[],list="",code=false,codeLines=[],fence=String.fromCharCode(96,96,96);
 function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
