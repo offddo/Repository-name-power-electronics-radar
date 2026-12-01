@@ -78,7 +78,8 @@ flowchart TD
 1. 打开 [在线雷达](https://offddo.github.io/Repository-name-power-electronics-radar/)。
 2. 在「电力电子资讯雷达」中搜索关键词，切换时间范围和来源类别。
 3. 点击资讯标题阅读原始来源。
-4. 切换至「GitHub 开源项目雷达」，按领域、Star、最近更新或关键词探索仓库。
+4. 切换至「AI 学术论文搜索」，输入研究问题，查询 OpenAlex / Crossref，展开摘要、DOI 与来源，选择论文进行 AI 综合分析。
+5. 切换至「GitHub 开源项目雷达」，按领域、Star、最近更新或关键词探索仓库。
 6. 收藏项目并更新学习状态；需要时调用项目 AI 分析。
 
 ### 手机 / 平板安装
@@ -95,6 +96,10 @@ flowchart TD
 两个工作流均可在 [GitHub Actions](https://github.com/offddo/Repository-name-power-electronics-radar/actions) 手动触发。采集失败或结果为空时，应保留上一版已发布数据，不把空结果覆盖成正常更新。
 
 ## AI 与密钥
+
+- 学术检索由浏览器直接查询 OpenAlex 与 Crossref，不需要 API Key；支持年份筛选、排序、摘要、DOI 与开放获取优先。
+- AI 文献综合分析调用本项目 Worker 和 Turnstile，依据所选论文摘要/元数据，不宣称读取未提供的全文。
+- 中文论文覆盖受 API 元数据和语言标注限制，不能替代知网/万方完整检索。
 
 - 新闻 AI 使用 GitHub Actions 环境中的 `DEEPSEEK_API_KEY` Secret。
 - 开源项目 AI 通过 Cloudflare Worker 代理调用 DeepSeek；浏览器不应保存 API Key。
@@ -132,8 +137,10 @@ python scripts/postprocess.py
 ├── sw.js
 ├── assets/
 │   ├── project-radar.css
-│   └── radar-polish.css
+│   ├── radar-polish.css
+│   └── academic-radar.css
 ├── scripts/
+│   ├── academic-radar.js
 │   ├── radar_runner.py
 │   ├── radar_impl.py
 │   ├── source_fetcher.py
