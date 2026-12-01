@@ -14,14 +14,14 @@ API = "https://api.github.com/search/repositories"
 UTC = timezone.utc
 BEIJING = timezone(timedelta(hours=8))
 CATEGORIES = [
- {"id":"power-electronics","name":"电力电子","description":"功率变换、逆变器、器件与电源工程","query":"power electronics OR power converter OR inverter","sort":"stars"},
- {"id":"control","name":"控制理论","description":"自动控制、系统辨识、优化与控制算法","query":"control systems OR system identification OR control theory","sort":"updated"},
- {"id":"embedded","name":"嵌入式","description":"STM32、DSP、RTOS、固件与实时控制","query":"STM32 OR embedded OR RTOS OR motor control","sort":"stars"},
- {"id":"fpga","name":"FPGA","description":"Verilog、VHDL、数字控制与硬件设计","query":"FPGA OR Verilog OR VHDL","sort":"stars"},
- {"id":"simulation","name":"仿真与电路","description":"SPICE、电路仿真、建模和数值工具","query":"SPICE OR circuit simulation OR power converter simulation","sort":"updated"},
- {"id":"robotics","name":"机器人与运动控制","description":"机器人、ROS、伺服、运动规划与自动化","query":"ROS OR robotics OR motion control","sort":"updated"},
- {"id":"scientific-computing","name":"科学计算","description":"数值计算、优化、科学编程与计算工具","query":"scientific computing OR numerical simulation OR optimization","sort":"stars"},
- {"id":"ai-tools","name":"AI 工具","description":"辅助学习、代码阅读与开发自动化工具","query":"LLM OR AI agent developer tools","sort":"updated"},
+ {"id":"power-electronics","name":"电力电子","description":"功率变换、逆变器、器件与电源工程","query":'topic:power-electronics OR "power electronics" in:name,description,readme OR "power converter" in:name,description,readme OR inverter in:name,description,readme OR rectifier in:name,description,readme',"sort":"stars"},
+ {"id":"control","name":"控制理论","description":"自动控制、系统辨识、优化与控制算法","query":'topic:control-systems OR "control theory" in:name,description,readme OR "system identification" in:name,description,readme OR "model predictive control" in:name,description,readme OR PID in:name,description,readme',"sort":"updated"},
+ {"id":"embedded","name":"嵌入式","description":"STM32、DSP、RTOS、固件与实时控制","query":"topic:embedded OR STM32 in:name,description,readme OR ESP32 in:name,description,readme OR RTOS in:name,description,readme OR DSP in:name,description,readme","sort":"stars"},
+ {"id":"fpga","name":"FPGA","description":"Verilog、VHDL、数字控制与硬件设计","query":"topic:fpga OR Verilog in:name,description,readme OR VHDL in:name,description,readme","sort":"stars"},
+ {"id":"simulation","name":"仿真与电路","description":"SPICE、电路仿真、建模和数值工具","query":"topic:spice OR LTspice in:name,description,readme OR PLECS in:name,description,readme OR PSIM in:name,description,readme OR Simulink in:name,description,readme","sort":"updated"},
+ {"id":"robotics","name":"机器人与运动控制","description":"机器人、ROS、伺服、运动规划与自动化","query":"topic:robotics OR ROS in:name,description,readme OR \"motion planning\" in:name,description,readme","sort":"updated"},
+ {"id":"scientific-computing","name":"科学计算","description":"数值计算、优化、科学编程与计算工具","query":"topic:scientific-computing OR NumPy in:name,description,readme OR SciPy in:name,description,readme OR \"numerical methods\" in:name,description,readme","sort":"stars"},
+ {"id":"ai-tools","name":"AI 工具","description":"辅助学习、代码阅读与开发自动化工具","query":"topic:llm OR topic:ai-agent OR \"AI agent\" in:name,description,readme OR LLM in:name,description,readme","sort":"updated"},
 ]
 SESSION=requests.Session()
 SESSION.headers.update({"Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28","User-Agent":"offddo-power-electronics-learning-radar"})
