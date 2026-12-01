@@ -6,7 +6,8 @@ from unittest import mock
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import radar_runner
-import source_enrichment\nimport radar_impl
+import source_enrichment
+import radar_impl
 
 
 class NewsOnlyRadarTests(unittest.TestCase):
