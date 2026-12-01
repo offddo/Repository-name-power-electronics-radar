@@ -107,6 +107,18 @@ class ProjectCollectorTests(unittest.TestCase):
         self.assertIn("org/converter", seeds)
         self.assertTrue(seeds["org/converter"]["curated_seed"])
 
+
+    def test_merge_imports_category_sets_from_existing_and_incoming_seed(self):
+        records = {"org/repo": {"full_name": "org/repo", "category_id": "power-electronics",
+                                "category_priority": 100, "discovery_score": 50,
+                                "also_in_categories": ["control"]}}
+        incoming = {"full_name": "org/repo", "category_id": "simulation",
+                    "category_priority": 80, "discovery_score": 50,
+                    "also_in_categories": ["robotics"]}
+        collector.merge_record(records, incoming)
+        self.assertEqual(set(records["org/repo"]["also_in_categories"]),
+                         {"control", "simulation", "robotics", "power-electronics"})
+
     def test_empty_search_results_are_not_published(self):
         # Main has a strict non-empty guard; test it by asserting its source contract.
         source = Path(collector.__file__).read_text(encoding="utf-8")
