@@ -7,6 +7,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import radar_runner
 import source_enrichment
+import radar_impl
 
 
 class NewsOnlyRadarTests(unittest.TestCase):
@@ -27,6 +28,18 @@ class NewsOnlyRadarTests(unittest.TestCase):
         self.assertNotIn("alert", extracted)
         self.assertNotIn("Navigation noise", extracted)
 
+
+
+    def test_parallel_grounding_preserves_full_source_and_marks_status(self):
+        candidates = [
+            {"title": "Article A", "link": "https://example.com/a", "summary": "Short excerpt"},
+            {"title": "Article B", "link": "https://example.com/b", "summary": "Short excerpt"},
+        ]
+        with mock.patch.object(radar_impl, "fetch_source", return_value="Readable full article text " * 20):
+            grounded = radar_impl.ground_candidates(candidates)
+        self.assertEqual(len(grounded), 2)
+        self.assertTrue(all(event["source_content_status"] == "full_article" for event in grounded))
+        self.assertTrue(all(len(event["source_text"]) >= 300 for event in grounded))
 
     def test_existing_article_text_is_not_fetched_again(self):
         event = {"link": "https://example.org/news", "source_text": "A" * 400,

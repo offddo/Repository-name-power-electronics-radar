@@ -7,6 +7,7 @@ import feedparser
 from difflib import SequenceMatcher
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
+from concurrent.futures import ThreadPoolExecutor
 try:
     from .source_fetcher import fetch_source  # package import
 except ImportError:
@@ -109,6 +110,34 @@ def add_candidate(candidates, seen, item, source_name, source_type):
     if key in seen: return
     seen.add(key); src = item.get("source"); source = clean(src.get("title") or src.get("name") or source_name) if isinstance(src, dict) else clean(src or source_name)
     candidates.append({"source": source, "source_type": source_type, "title": title, "summary": summary[:5000], "link": resolve_google(link), "published_at": parse_published(item), "score": source_score(source)})
+def ground_candidates(candidates):
+    """Fetch publisher pages concurrently with a bounded worker pool."""
+    def ground_one(candidate):
+        try:
+            source_text = fetch_source(candidate.get("link", ""), max_chars=6000)
+        except Exception as exc:
+            print("Source fetch exception:", candidate.get("link", ""), repr(exc))
+            source_text = ""
+        candidate["source_content_status"] = "full_article" if len(source_text) >= 300 else "rss_excerpt"
+        if len(source_text) < 300:
+            excerpt = clean(candidate.get("summary", ""))
+            if len(excerpt) < 120:
+                print("DROP: no readable publisher text or usable RSS excerpt:", candidate.get("title", ""))
+                return None
+            source_text = "【RSS摘要；未能抓取全文，以下仅基于订阅摘要】" + excerpt
+        if any(mark in source_text for mark in ["�", "\x00", "PK\x03\x04"]) or source_text.count("Ã") >= 3:
+            print("DROP: malformed text:", candidate.get("title", ""))
+            return None
+        candidate["source_text"] = source_text
+        return candidate
+
+    grounded = []
+    with ThreadPoolExecutor(max_workers=6) as executor:
+        for result in executor.map(ground_one, candidates):
+            if result:
+                grounded.append(result)
+    return grounded
+
 def collect_events():
     candidates, seen = [], set()
     feed_ok = 0
@@ -131,21 +160,7 @@ def collect_events():
             if len(candidates) >= MAX_CANDIDATES: break
         if len(candidates) >= MAX_CANDIDATES: break
     print(f"RSS diagnostic: {feed_ok}/{len(RSS_SOURCES)} feeds OK, {feed_entries} entries, {len(candidates)} candidates")
-    grounded = []
-    for c in candidates:
-        source_text = fetch_source(c.get("link", ""), max_chars=6000)
-        c["source_content_status"] = "full_article" if len(source_text) >= 300 else "rss_excerpt"
-        if len(source_text) < 300:
-            rss_excerpt = clean(c.get("summary", ""))
-            if len(rss_excerpt) < 120:
-                print("DROP: no readable publisher text or usable RSS excerpt:", c.get("title", ""))
-                continue
-            source_text = "【RSS摘要；未能抓取全文，以下仅基于订阅摘要】" + rss_excerpt
-        if any(mark in source_text for mark in ["�", "\\x00", "PK\\x03\\x04"]) or source_text.count("Ã") >= 3:
-            print("DROP: malformed text:", c.get("title", ""))
-            continue
-        c["source_text"] = source_text
-        grounded.append(c)
+    grounded = ground_candidates(candidates)
     clusters = []
     for article in sorted(grounded, key=lambda x: (x["score"], x["published_at"]), reverse=True):
         cluster = next((c for c in clusters if same_event(article, c["primary"])), None)
