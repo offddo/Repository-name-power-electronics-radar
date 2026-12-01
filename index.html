@@ -31,9 +31,9 @@
 </main></div>
 </section>
 <section id="projectRadarView" aria-label="GitHub 开源项目雷达" hidden>
-  <div class="project-hero"><div><div class="crumb">OPEN SOURCE DISCOVERY / PERSONAL LEARNING</div><h1>GitHub 开源项目雷达</h1><p>按控制理论、机器人、嵌入式、FPGA、科学计算和 AI 工具发现项目。结合 Star、最近推送、许可证与 README，帮助你判断项目是否值得学习和复现。</p></div><div class="hero-meta">DAILY · GITHUB API<br><span id="projectScanTime">等待首次采集</span></div></div>
+  <div class="project-hero"><div><div class="crumb">OPEN SOURCE DISCOVERY / PERSONAL LEARNING</div><h1>GitHub 开源项目雷达</h1><p>按电力电子、控制理论、嵌入式、FPGA、仿真、科学计算及机器人等方向发现工程项目。发现分仅用于排序参考，综合项目文档、源码和实际运行结果再决定是否学习。</p></div><div class="hero-meta">DAILY · GITHUB API<br><span id="projectScanTime">等待首次采集</span></div></div>
   <section class="project-ai" id="projectAI" hidden><div style="display:flex;justify-content:space-between;gap:12px;align-items:center"><h2 id="projectAIHeading">AI 中文总结</h2><button id="projectCloseAI">收起</button></div>
-    <p>仅提供 README 中文总结。勾选后才会生成中文总结，内容基于 README，缺失信息会明确标注。</p>
+    <p>中文总结基于仓库 README 内容；它是初步概览，不等同于源码审查。涉及运行、依赖、测试和安全性请以实际仓库文件为准。</p>
     <label class="project-summary-toggle"><input id="projectChineseSummary" type="checkbox" > 生成中文总结（按需勾选）</label>
     <div id="projectTurnstile" style="margin:12px 0"></div><div id="projectAIStatus" class="small-note">首次生成需验证；生成成功后会在本机缓存，重复打开不再验证。</div>
     <button id="projectGenerateSummary" type="button" class="primary" disabled>生成中文总结</button>
