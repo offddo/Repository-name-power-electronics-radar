@@ -8,9 +8,9 @@ from difflib import SequenceMatcher
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 try:
-    from .source_fetcher import fetch_source, crossref_papers  # package import
+    from .source_fetcher import fetch_source  # package import
 except ImportError:
-    from source_fetcher import fetch_source, crossref_papers  # script execution
+    from source_fetcher import fetch_source  # script execution
 try:
     from googlenewsdecoder import gnewsdecoder
 except Exception:
@@ -84,31 +84,23 @@ def title_key(title):
     return re.sub(r"\s+", " ", t).strip()
 
 def same_event(a, b):
-    # Papers: DOI/URL or exact normalized title only. Do not merge distinct papers
-    # merely because they share technical keywords.
-    if a.get("paper") or b.get("paper"):
-        ua, ub = canonical_url(a.get("link")), canonical_url(b.get("link"))
-        if ua and ub and ua == ub:
-            return True
-        ta, tb = title_key(a.get("title","")), title_key(b.get("title",""))
-        return bool(ta and tb and ta == tb)
-
+    """Deduplicate news by canonical URL or strong title/date similarity."""
     ua, ub = canonical_url(a.get("link")), canonical_url(b.get("link"))
-    if ua and ub and ua == ub: return True
-    ta, tb = title_key(a.get("title","")), title_key(b.get("title",""))
-    if not ta or not tb: return False
-    if ta == tb: return True
+    if ua and ub and ua == ub:
+        return True
+    ta, tb = title_key(a.get("title", "")), title_key(b.get("title", ""))
+    if not ta or not tb:
+        return False
+    if ta == tb:
+        return True
     da, db = (a.get("published_at") or "")[:10], (b.get("published_at") or "")[:10]
     same_day = bool(da and db and da == db)
-    if same_day and SequenceMatcher(None, ta, tb).ratio() >= 0.88: return True
-
-    # Same-story detection for news: require strong title overlap and a close
-    # publication date, reducing accidental merges of separate technical reports.
+    if same_day and SequenceMatcher(None, ta, tb).ratio() >= 0.88:
+        return True
     sa, sb = set(ta.split()), set(tb.split())
     overlap = len(sa & sb) / max(1, min(len(sa), len(sb)))
-    da, db = (a.get("published_at") or "")[:10], (b.get("published_at") or "")[:10]
-    close_date = bool(da and db and da == db)
-    return len(sa) >= 5 and len(sb) >= 5 and overlap >= 0.78 and close_date
+    return len(sa) >= 5 and len(sb) >= 5 and overlap >= 0.78 and same_day
+
 
 def add_candidate(candidates, seen, item, source_name, source_type):
     title = clean(item.get("title", "")); summary = clean(item.get("summary", ""))
@@ -116,7 +108,7 @@ def add_candidate(candidates, seen, item, source_name, source_type):
     link = item.get("link", "") or ""; key = link.split("#", 1)[0].rstrip("/") or title.lower()
     if key in seen: return
     seen.add(key); src = item.get("source"); source = clean(src.get("title") or src.get("name") or source_name) if isinstance(src, dict) else clean(src or source_name)
-    candidates.append({"source": source, "source_type": source_type, "title": title, "summary": summary[:5000], "link": resolve_google(link), "published_at": parse_published(item), "score": source_score(source), "paper": False})
+    candidates.append({"source": source, "source_type": source_type, "title": title, "summary": summary[:5000], "link": resolve_google(link), "published_at": parse_published(item), "score": source_score(source)})
 def collect_events():
     candidates, seen = [], set()
     feed_ok = 0
@@ -139,11 +131,6 @@ def collect_events():
             if len(candidates) >= MAX_CANDIDATES: break
         if len(candidates) >= MAX_CANDIDATES: break
     print(f"RSS diagnostic: {feed_ok}/{len(RSS_SOURCES)} feeds OK, {feed_entries} entries, {len(candidates)} candidates")
-    paper_journals = ["电力电子技术", "电力自动化设备", "电力系统自动化", "电工技术学报", "中国电机工程学报"]
-    paper_keywords = ["构网型", "SiC", "GaN", "电力电子", "变流器", "储能变流器", "DAB", "CLLC", "LLC", "固态变压器"]
-    for p in crossref_papers(paper_journals, paper_keywords, since="2026-01-01", rows=5):
-        key = (p.get("link") or p["title"]).lower()
-        if key not in seen: seen.add(key); candidates.append(p)
     grounded = []
     for c in candidates:
         if c.get("paper"):
