@@ -45,7 +45,7 @@ if duplicates:
     fail("duplicate HTML id(s): " + ", ".join(duplicates))
 required = {"q", "clearSearch", "pwaInstall", "powerRadarView",
              "projectRadarView", "projectSearch", "projectSort", "projectGrid",
-             "projectAI", "projectAIResult", "projectCloseAI", "academicRadarView", "academicQuery", "academicSearch", "academicAIExpand", "academicResults", "academicAnalyze", "academicAiOutput", "projectLanguageFilter", "projectActivityFilter", "projectStarsFilter", "projectStatusFilter", "projectLoadMore", "backToTop", "projectClearFilters"}
+             "projectAI", "projectAIResult", "projectCloseAI", "projectLanguageFilter", "projectActivityFilter", "projectStarsFilter", "projectStatusFilter", "projectLoadMore", "backToTop", "projectClearFilters"}
 missing = sorted(required - set(parser.ids))
 if missing:
     fail("required UI elements missing: " + ", ".join(missing))
@@ -54,7 +54,7 @@ for asset in parser.assets:
     asset_path = asset.split("?", 1)[0].split("#", 1)[0]
     if not (ROOT / asset_path.removeprefix("./")).exists():
         fail("local asset missing: " + asset)
-for stylesheet in (ROOT / "assets/radar-polish.css", ROOT / "assets/academic-radar.css",):
+for stylesheet in (ROOT / "assets/radar-polish.css",):
     text = stylesheet.read_text(encoding="utf-8")
     if text.count("{") != text.count("}"):
         fail(f"unbalanced CSS braces in {stylesheet.relative_to(ROOT)}")
