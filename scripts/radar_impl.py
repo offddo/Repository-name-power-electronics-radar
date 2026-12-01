@@ -133,26 +133,15 @@ def collect_events():
     print(f"RSS diagnostic: {feed_ok}/{len(RSS_SOURCES)} feeds OK, {feed_entries} entries, {len(candidates)} candidates")
     grounded = []
     for c in candidates:
-        if c.get("paper"):
-            # Domestic papers: Crossref abstract is the only grounding source.
-            # Never fetch DOI landing pages as article text; Chinese journal pages often
-            # contain navigation/encoding noise that gets mistaken for paper content.
-            source_text = clean(c.get("summary", ""))
-            if len(source_text) < 80:
+        source_text = fetch_source(c.get("link", ""), max_chars=6000)
+        c["source_content_status"] = "full_article" if len(source_text) >= 300 else "rss_excerpt"
+        if len(source_text) < 300:
+            rss_excerpt = clean(c.get("summary", ""))
+            if len(rss_excerpt) < 120:
+                print("DROP: no readable publisher text or usable RSS excerpt:", c.get("title", ""))
                 continue
-        else:
-            source_text = fetch_source(c.get("link", ""), max_chars=6000)
-            c["source_content_status"] = "full_article" if len(source_text) >= 300 else "rss_excerpt"
-            # Preserve useful RSS summaries when publisher pages block automated
-            # extraction. Clearly label these as excerpts so AI never treats them
-            # as verified full text.
-            if len(source_text) < 300:
-                rss_excerpt = clean(c.get("summary", ""))
-                if len(rss_excerpt) < 120:
-                    print("DROP: no readable publisher text or usable RSS excerpt:", c.get("title", ""))
-                    continue
-                source_text = "【RSS摘要；未能抓取全文，以下仅基于订阅摘要】" + rss_excerpt
-        if any(mark in source_text for mark in ["�", "\x00", "PK\\x03\\x04"]) or source_text.count("Ã") >= 3:
+            source_text = "【RSS摘要；未能抓取全文，以下仅基于订阅摘要】" + rss_excerpt
+        if any(mark in source_text for mark in ["�", "\\x00", "PK\\x03\\x04"]) or source_text.count("Ã") >= 3:
             print("DROP: malformed text:", c.get("title", ""))
             continue
         c["source_text"] = source_text
