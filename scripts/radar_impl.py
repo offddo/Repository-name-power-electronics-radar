@@ -7,7 +7,10 @@ import feedparser
 from difflib import SequenceMatcher
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
-from source_fetcher import fetch_source, crossref_papers
+try:
+    from .source_fetcher import fetch_source, crossref_papers  # package import (tests/QA)
+except ImportError:
+    from source_fetcher import fetch_source, crossref_papers  # script execution (Actions)
 try:
     from googlenewsdecoder import gnewsdecoder
 except Exception:
