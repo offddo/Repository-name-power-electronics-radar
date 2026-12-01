@@ -307,3 +307,21 @@ h1,.project-hero h1{margin:8px 0 10px;font-size:clamp(28px,3.3vw,42px);line-heig
 .project-ai-result{overflow-wrap:anywhere;word-break:normal}
 .project-ai-result table{display:block;max-width:100%;overflow-x:auto}
 .project-ai-result th{padding:8px 10px;border:1px solid var(--line);text-align:left;background:var(--surface-2);color:var(--ink)}
+
+/* Critical mobile overlap correction: sticky tab offset cannot assume header stays 68px when AI config expands */
+@media(max-width:650px){
+ .top{position:relative;top:auto;height:auto;min-height:0;align-items:center;overflow:visible}
+ .top-ai-config{width:100%;min-width:0}
+ .top-ai-config>summary{width:100%;justify-content:flex-start;min-height:42px}
+ .top-ai-config[open]>.top-ai-panel{position:relative;top:auto;right:auto;left:auto;width:100%;max-width:100%;margin:8px 0 0;box-shadow:none}
+ .top-ai-panel .ai-config-field{min-width:0}
+ .top-ai-panel .ai-config-field input{min-width:0;max-width:100%;width:100%}
+ .top-ai-panel .small-note{font-size:12px;line-height:1.5}
+ .radar-tabs{position:relative;top:auto;z-index:1;min-height:0;padding:8px 12px;overflow-x:auto}
+ .radar-tabs button{flex:0 0 auto;max-width:100%;white-space:normal;line-height:1.3}
+ .mobile-nav{top:0}
+}
+@media(min-width:651px) and (max-width:980px){
+ .top{position:sticky;top:0}
+ .radar-tabs{top:var(--header-h)}
+}
