@@ -1,6 +1,6 @@
 {
   "schema_version": "3.4",
-  "updated": "2026-12-06T12:57:15.017047+08:00",
+  "updated": "2026-12-06T22:55:01.803143+08:00",
   "report_date": "2026-12-06",
   "event_count": 127,
   "events": [
@@ -15,8 +15,8 @@
         "dab"
       ],
       "importance": "一般",
-      "plain_summary": "Becquerel Institute 在 pv magazine 专栏中指出，亚洲、非洲、中东和小岛屿国家的新兴光伏市场正快速成长，但很多装机并未被官方统计记录。文章认为，决定这些市场未来增长的关键在于电网基础设施、储能、可负担融资和质量保障，而非组件价格下降。报告援引 IEA PVPS 数据称，2025 年全球新增装机约 690 GW，累计接近 3 TW，其中中国约占新增的 60%。新兴市场同时沿两条路径发展：海湾国家通过大型招标自上而下推进，巴基斯坦、南非、巴西等地则以屋顶和分布式系统自下而上增长。",
-      "technical_summary": "文章引用 IEA PVPS《Trends in Photovoltaic Applications 2026》数据：2025 年全球新增光伏约 690 GW，累计接近 3 TW，中国约占新增容量 60%，亚太约占四分之三，前十大市场占近九成新增装机。2025 年有 36 个国家新增超过 1 GW，比上一年增加三个。沙特阿拉伯 2025 年装机 6.8 GW 并进入全球前十，其最低投标价为 11 美元/MWh；印度以 54 GW 成为全球第二大市场，约四分之三为公用事业规模。文章指出，许多新兴市场已在大型项目中配置共址电池，以应对光伏激增对电网的冲击。分布式路径方面，巴基斯坦 2025 年估计新增 14 GW 且全部为分布式，南非屋顶容量达 8.5 GW，巴西 12 GW 装机中约三分之二为分布式系统。文章强调，招标模式依赖电网容量和信用良好的买方，屋顶热潮则可能使公用事业面对无法观测的发电和难以完全控制的电网。",
+      "plain_summary": "Becquerel Institute 在 pv magazine 专栏中指出，亚洲、非洲、中东和小岛屿国家的新兴光伏市场正快速扩张，但很多装机并未被官方统计记录。文章认为，决定这些市场未来增长的关键是电网基础设施、储能、可负担融资和质量保障，而非组件价格下降。报告援引 IEA PVPS 数据称，2025 年全球新增装机约 690 GW，累计接近 3 TW，其中中国约占新增容量 60%。新兴市场同时沿两条路径发展：海湾国家的大型招标，以及巴基斯坦、南非、巴西等地由用户自建的屋顶和分布式系统。",
+      "technical_summary": "文章引用 IEA PVPS《Trends in Photovoltaic Applications 2026》数据：2025 年全球新增约 690 GW，累计接近 3 TW，中国约占新增 60%，亚太约占四分之三，前十大市场占近九成新增容量；2025 年有 36 个国家新增超过 1 GW。新兴市场呈现两条路径：一是海湾国家通过大型常规招标采购，沙特 2025 年装机 6.8 GW 并进入全球前十，最低投标价 11 美元/MWh；二是分布式自建，巴基斯坦 2025 年估计新增 14 GW 且全部为分布式，南非屋顶容量达 8.5 GW，巴西 12 GW 中约三分之二为分布式系统。文章指出，许多新项目已在大项目中配置共址电池，以应对光伏骤增对电网的冲击。印度以 54 GW 成为全球第二大市场，约四分之三为公用事业规模；泰国新增 2.8 GW。文章强调，招标路径依赖电网容量和信用良好的购电方，屋顶路径则带来电网不可见发电和调度控制问题。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -27,27 +27,28 @@
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": "光伏发电、屋顶分布式、共址储能、离网系统、岛屿微电网"
+        "application": "光伏发电、屋顶分布式、共址储能、离网与微电网"
       },
       "industrialization": {
         "stage": "商业部署",
-        "status": "新兴光伏市场沿大型招标与屋顶分布式两条路径增长",
+        "status": "新兴市场光伏装机持续增长，分布式与大型招标并行",
         "target": "亚洲、非洲、中东及小岛屿国家光伏市场"
       },
       "evidence": {
         "confirmed_facts": [
-          "IEA PVPS 数据显示 2025 年全球新增光伏约 690 GW，累计接近 3 TW",
-          "中国约占 2025 年新增容量 60%，亚太约占四分之三",
+          "2025 年全球新增光伏装机约 690 GW，累计接近 3 TW",
+          "中国约占 2025 年新增容量 60%",
           "2025 年有 36 个国家新增超过 1 GW",
-          "沙特阿拉伯 2025 年装机 6.8 GW，最低投标价 11 美元/MWh",
+          "沙特 2025 年装机 6.8 GW，最低投标价 11 美元/MWh",
+          "巴基斯坦 2025 年估计新增 14 GW，全部为分布式",
+          "南非屋顶光伏容量达 8.5 GW",
+          "巴西 12 GW 装机中约三分之二为分布式",
           "印度以 54 GW 成为全球第二大市场，约四分之三为公用事业规模",
-          "巴基斯坦 2025 年估计新增 14 GW 且全部为分布式",
-          "南非屋顶容量达 8.5 GW",
-          "巴西 12 GW 装机中约三分之二为分布式系统"
+          "泰国新增 2.8 GW"
         ],
         "source_claims": [
           "Becquerel Institute 认为电网、融资和质量而非组件价格将决定新兴市场增长",
-          "许多新兴市场已在大型项目中配置共址电池"
+          "许多新兴市场新项目已配置共址电池"
         ],
         "inferences": [],
         "unknowns": []
@@ -217,7 +218,7 @@
       "radar_rank": 3
     },
     {
-      "id": "261206-06",
+      "id": "261206-05",
       "title": "TDK Expands i1C DC-DC Converter Series for Physical AI Systems",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -227,12 +228,12 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，未获取全文。摘要显示，TDK 为 i1C 系列新增两款升降压转换器，输出功率最高 300 W，效率达 98%，面向紧凑型电池供电系统。摘要未提供输入电压范围、拓扑或封装等细节。",
-      "technical_summary": "本条仅依据 RSS 订阅摘要，未获取全文。摘要显示，TDK 在 i1C 系列中新增两款升降压（buck-boost）转换器，输出功率最高 300 W，效率 98%，面向紧凑型电池供电系统。摘要未披露输入电压范围、开关频率、拓扑细节或封装信息。",
+      "plain_summary": "本条仅依据订阅摘要，未获取全文。TDK 为 i1C 系列新增两款升降压转换器，摘要称其输出功率最高 300 W、效率达 98%，面向紧凑型电池供电系统。摘要未提供输入电压范围、拓扑或封装细节。",
+      "technical_summary": "本条仅依据 RSS 摘要，未获取全文。TDK 扩展 i1C DC-DC 转换器系列，新增两款升降压转换器，摘要称输出功率最高 300 W、效率 98%，面向紧凑型电池供电的物理 AI 系统。摘要未给出输入电压范围、开关频率、拓扑结构或隔离方式。",
       "technical": {
         "voltage": "",
-        "power": "最高 300 W 输出",
-        "topology": "升降压（buck-boost）",
+        "power": "最高 300 W",
+        "topology": "升降压转换器",
         "device": "",
         "switching_frequency": "",
         "efficiency": "98%",
@@ -243,8 +244,8 @@
       },
       "industrialization": {
         "stage": "产品发布",
-        "status": "i1C 系列新增两款升降压转换器",
-        "target": "紧凑型电池供电系统"
+        "status": "TDK 扩展 i1C 系列，新增两款升降压转换器",
+        "target": "紧凑型电池供电的物理 AI 系统"
       },
       "evidence": {
         "confirmed_facts": [],
@@ -253,9 +254,7 @@
           "输出功率最高 300 W，效率 98%"
         ],
         "inferences": [],
-        "unknowns": [
-          "输入电压范围、开关频率与封装未在摘要中披露"
-        ]
+        "unknowns": []
       },
       "sources": [],
       "summary_raw": "TDK adds two buck-boost converters to its i1C series, offering up to 300W output and 98% efficiency for compact battery-powered systems. The post TDK Expands i1C DC-DC Converter Series for Physical AI Systems appeared first on Power Electronics News .",
@@ -282,7 +281,7 @@
       "radar_rank": 4
     },
     {
-      "id": "261206-05",
+      "id": "261206-04",
       "title": "Electronica 2026: Onsemi Takes on Trench For SiC",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -292,14 +291,14 @@
         "ai_dc",
         "sic"
       ],
-      "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，未获取全文。摘要显示，Onsemi 在 Electronica 2026 上介绍了 EliteSiC M4，这是该公司首个基于沟槽结构的 SiC 平台，并介绍了面向电动汽车牵引逆变器和 AI 数据中心的路线图。摘要未提供具体参数或量产时间。",
-      "technical_summary": "本条仅依据 RSS 订阅摘要，未获取全文。摘要显示，Onsemi 的 EliteSiC M4 是其首个沟槽型 SiC 平台，公司同时介绍了面向电动汽车牵引逆变器和 AI 数据中心的路线图。摘要未披露电压等级、导通电阻、开关频率或效率等参数。",
+      "importance": "重点",
+      "plain_summary": "本条仅依据订阅摘要，未获取全文。安森美在 Electronica 2026 上介绍 EliteSiC M4，这是该公司首个基于沟槽结构的 SiC 平台。摘要称该平台面向电动汽车牵引逆变器和 AI 数据中心。摘要未提供电压、电流、效率等具体参数。",
+      "technical_summary": "本条仅依据 RSS 摘要，未获取全文。安森美介绍 EliteSiC M4，称其为公司首个沟槽型 SiC 平台，并给出面向电动汽车牵引逆变器和 AI 数据中心的路线图。摘要未披露器件电压等级、导通电阻、开关频率、拓扑或效率数据。",
       "technical": {
         "voltage": "",
         "power": "",
         "topology": "",
-        "device": "沟槽型 SiC 平台 EliteSiC M4",
+        "device": "SiC（沟槽型）",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
@@ -308,20 +307,18 @@
         "application": "电动汽车牵引逆变器、AI 数据中心"
       },
       "industrialization": {
-        "stage": "未知",
-        "status": "公司在展会上介绍首个沟槽型 SiC 平台及路线图",
+        "stage": "产品发布",
+        "status": "安森美在 Electronica 2026 介绍首个沟槽型 SiC 平台 EliteSiC M4",
         "target": "电动汽车牵引逆变器、AI 数据中心"
       },
       "evidence": {
         "confirmed_facts": [],
         "source_claims": [
-          "EliteSiC M4 是 Onsemi 首个沟槽型 SiC 平台",
-          "Onsemi 介绍了面向电动汽车牵引逆变器和 AI 数据中心的路线图"
+          "EliteSiC M4 是安森美首个沟槽型 SiC 平台",
+          "该平台路线图面向电动汽车牵引逆变器和 AI 数据中心"
         ],
         "inferences": [],
-        "unknowns": [
-          "参数与量产时间未在摘要中披露"
-        ]
+        "unknowns": []
       },
       "sources": [],
       "summary_raw": "Onsemi discuss EliteSiC M4, the company's first trench-based SiC platform, and its roadmap for EV traction inverters and AI data centers. The post Electronica 2026: Onsemi Takes on Trench For SiC appeared first on Power Electronics News .",
@@ -421,7 +418,69 @@
       "radar_rank": 6
     },
     {
-      "id": "261206-04",
+      "id": "261206-06",
+      "title": "AI data centre boom fuels interest in emerging solid-state transformer technologies, BNEF panel hears - Energy-Storage.News",
+      "source_type": "国际资讯",
+      "primary_source": "Energy-Storage.News",
+      "published_at": "2026-12-04T01:34:19+00:00",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPa1VDMDE5OUloanR3MDgzamxWN05SN1lHZk12cEgwLUI3LWEwaWhjazRBdG83UlNDQmhXVE11VmEzcEdKczMyRjlEdkpMSEY3bFFFQWt6anI2X1JPV3hnM3locG81R0hyLXpOY0RDRXQ0V283QVQwaV9reDNaVFF2NThnSWd0QUVGV2lCWE4zcjFLNV9zcUNGWFE0eUpJYktkR1ZzYy1YMHo5akNVVHpoaEYzZWU5OGd1LV9oWUVwU3k3S0NnNFBidzR2T2VPUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": [
+        "sst"
+      ],
+      "importance": "一般",
+      "plain_summary": "本条仅依据订阅摘要，未获取全文。摘要称，在 BNEF 的一场小组讨论中，AI 数据中心热潮推动了对新兴固态变压器技术的关注。摘要未提供具体技术参数、厂商或部署状态。",
+      "technical_summary": "本条仅依据 RSS 摘要，未获取全文。摘要仅提及 AI 数据中心需求带动固态变压器技术关注，讨论场合为 BNEF 小组。摘要未给出拓扑、电压等级、器件、效率或产业化阶段等信息。",
+      "technical": {
+        "voltage": "",
+        "power": "",
+        "topology": "固态变压器",
+        "device": "",
+        "switching_frequency": "",
+        "efficiency": "",
+        "power_density": "",
+        "isolation": "",
+        "control": "",
+        "application": "AI 数据中心"
+      },
+      "industrialization": {
+        "stage": "未知",
+        "status": "行业讨论关注度上升",
+        "target": "AI 数据中心供电"
+      },
+      "evidence": {
+        "confirmed_facts": [],
+        "source_claims": [
+          "BNEF 小组讨论认为 AI 数据中心热潮推动固态变压器技术关注"
+        ],
+        "inferences": [],
+        "unknowns": []
+      },
+      "sources": [],
+      "summary_raw": "AI data centre boom fuels interest in emerging solid-state transformer technologies, BNEF panel hears Energy-Storage.News",
+      "source_text": "AI data centre boom fuels interest in emerging solid-state transformer technologies, BNEF panel hears Energy-Storage.News",
+      "source_content_status": "rss_only",
+      "published_date": "2026-12-04",
+      "relevance_score": 53,
+      "relevance_factors": {
+        "focus_match": 48,
+        "technical_density": 43,
+        "engineering_usability": 80,
+        "matched_topics": [
+          "SST"
+        ]
+      },
+      "heat_score": 60,
+      "heat_factors": {
+        "freshness": 70,
+        "multi_source": 45,
+        "source_authority": 58
+      },
+      "technical_depth_score": 53,
+      "radar_score": 55,
+      "radar_rank": 7
+    },
+    {
+      "id": "261206-03",
       "title": "Smart Coils Balance Voltage Stress in SiC-Driven Motors, PCIM India 2026, Rotor Accuracy Drives Motor Performance: Power Electronics Week Insights",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -431,8 +490,8 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，未获取全文。摘要显示，这是 Power Electronics News 的每周文章汇总，涉及智能线圈平衡 SiC 驱动电机中的电压应力、PCIM India 2026 展会，以及转子精度对电机性能的影响等主题。摘要未提供具体技术参数或结论。",
-      "technical_summary": "本条仅依据 RSS 订阅摘要，未获取全文。摘要列出的本周文章主题包括：智能线圈平衡 SiC 驱动电机中的电压应力、PCIM India 2026，以及转子精度影响电机性能。摘要未披露任何器件型号、拓扑、参数或实验数据。",
+      "plain_summary": "本条仅依据订阅摘要，未获取全文。摘要为 Power Electronics News 本周文章汇总，主题包括 SiC 驱动电机中智能线圈平衡电压应力、PCIM India 2026 展会，以及转子精度对电机性能的影响。摘要未提供具体技术参数或结论。",
+      "technical_summary": "本条仅依据 RSS 摘要，未获取全文。摘要仅列出三个主题：智能线圈用于平衡 SiC 驱动电机中的电压应力、PCIM India 2026 展会、转子精度影响电机性能。摘要未给出拓扑、器件参数、控制方法或实验数据。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -447,18 +506,16 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "文章汇总，未披露具体产业化信息",
+        "status": "文章汇总",
         "target": ""
       },
       "evidence": {
         "confirmed_facts": [],
         "source_claims": [
-          "本周文章涉及智能线圈平衡 SiC 驱动电机电压应力、PCIM India 2026 及转子精度对电机性能的影响"
+          "本周文章涉及 SiC 驱动电机智能线圈、PCIM India 2026 和转子精度"
         ],
         "inferences": [],
-        "unknowns": [
-          "具体技术内容与参数未在摘要中披露"
-        ]
+        "unknowns": []
       },
       "sources": [],
       "summary_raw": "Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on Smart Coils Balance Voltage Stress in SiC-Driven Motors, PCIM India 2026, and Rotor Accuracy Drives Motor Performance! The post Smart Coils Balance Voltage Stress in SiC-Driven Motors, PCIM India 2026, Rotor Accuracy Drives Motor Performance: Power Electronics Week Insights appeared first on Power Electronics News .",
@@ -482,10 +539,10 @@
       },
       "technical_depth_score": 53,
       "radar_score": 55,
-      "radar_rank": 7
+      "radar_rank": 8
     },
     {
-      "id": "261206-03",
+      "id": "261206-02",
       "title": "Power Electronics Market to Hit USD 83.59 Billion by 2034 as AI Data Centres Shift to 800 VDC: Maximize Market Research - PR Newswire",
       "source_type": "国际资讯",
       "primary_source": "PR Newswire",
@@ -495,8 +552,8 @@
         "800v"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，未获取全文。摘要显示，Maximize Market Research 发布报告称，随着 AI 数据中心转向 800 VDC，电力电子市场到 2034 年将达到 835.9 亿美元。摘要未提供报告的方法、细分数据或技术细节。",
-      "technical_summary": "本条仅依据 RSS 订阅摘要，未获取全文。摘要仅提及 Maximize Market Research 的市场预测：AI 数据中心向 800 VDC 转变，推动电力电子市场到 2034 年达到 835.9 亿美元。摘要未披露 800 VDC 架构的拓扑、器件、效率或具体产品信息。",
+      "plain_summary": "本条仅依据订阅摘要，未获取全文。Maximize Market Research 的标题称，受 AI 数据中心转向 800 VDC 推动，电力电子市场到 2034 年将达到 835.9 亿美元。摘要未提供细分市场、增长率或技术路线细节。",
+      "technical_summary": "本条仅依据 RSS 摘要，未获取全文。摘要仅提及 AI 数据中心向 800 VDC 架构转变，以及电力电子市场到 2034 年达 835.9 亿美元的市场预测。摘要未给出拓扑、器件、效率、功率密度或控制方案等工程细节。",
       "technical": {
         "voltage": "800 VDC",
         "power": "",
@@ -507,23 +564,21 @@
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": "AI 数据中心"
+        "application": "AI 数据中心供电"
       },
       "industrialization": {
         "stage": "未知",
-        "status": "市场研究机构发布预测报告",
-        "target": "AI 数据中心供电"
+        "status": "市场研究机构预测",
+        "target": "AI 数据中心 800 VDC 供电"
       },
       "evidence": {
         "confirmed_facts": [],
         "source_claims": [
-          "Maximize Market Research 预测电力电子市场到 2034 年达 835.9 亿美元",
-          "AI 数据中心正向 800 VDC 转变"
+          "Maximize Market Research 称电力电子市场到 2034 年将达 835.9 亿美元",
+          "AI 数据中心正转向 800 VDC"
         ],
         "inferences": [],
-        "unknowns": [
-          "报告方法与细分数据未在摘要中披露"
-        ]
+        "unknowns": []
       },
       "sources": [
         {
@@ -555,74 +610,10 @@
       },
       "technical_depth_score": 53,
       "radar_score": 55,
-      "radar_rank": 8
-    },
-    {
-      "id": "261206-07",
-      "title": "AI data centre boom fuels interest in emerging solid-state transformer technologies, BNEF panel hears - Energy-Storage.News",
-      "source_type": "国际资讯",
-      "primary_source": "Energy-Storage.News",
-      "published_at": "2026-12-04T01:34:19+00:00",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPa1VDMDE5OUloanR3MDgzamxWN05SN1lHZk12cEgwLUI3LWEwaWhjazRBdG83UlNDQmhXVE11VmEzcEdKczMyRjlEdkpMSEY3bFFFQWt6anI2X1JPV3hnM3locG81R0hyLXpOY0RDRXQ0V283QVQwaV9reDNaVFF2NThnSWd0QUVGV2lCWE4zcjFLNV9zcUNGWFE0eUpJYktkR1ZzYy1YMHo5akNVVHpoaEYzZWU5OGd1LV9oWUVwU3k3S0NnNFBidzR2T2VPUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "category": [
-        "sst"
-      ],
-      "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，未获取全文。摘要显示，在 BNEF 的一场座谈会上，与会者讨论了 AI 数据中心热潮如何推动业界对新兴固态变压器技术的兴趣。摘要未提供具体技术参数、产品或项目信息。",
-      "technical_summary": "本条仅依据 RSS 订阅摘要，未获取全文。摘要仅提及 BNEF 座谈会讨论了 AI 数据中心热潮对新兴固态变压器技术兴趣的推动。摘要未披露拓扑、电压等级、功率、器件或示范项目等细节。",
-      "technical": {
-        "voltage": "",
-        "power": "",
-        "topology": "",
-        "device": "",
-        "switching_frequency": "",
-        "efficiency": "",
-        "power_density": "",
-        "isolation": "",
-        "control": "",
-        "application": "AI 数据中心"
-      },
-      "industrialization": {
-        "stage": "未知",
-        "status": "行业座谈会讨论，未披露具体项目",
-        "target": "AI 数据中心"
-      },
-      "evidence": {
-        "confirmed_facts": [],
-        "source_claims": [
-          "BNEF 座谈会讨论了 AI 数据中心热潮推动固态变压器技术兴趣上升"
-        ],
-        "inferences": [],
-        "unknowns": [
-          "技术参数与项目信息未在摘要中披露"
-        ]
-      },
-      "sources": [],
-      "summary_raw": "AI data centre boom fuels interest in emerging solid-state transformer technologies, BNEF panel hears Energy-Storage.News",
-      "source_text": "AI data centre boom fuels interest in emerging solid-state transformer technologies, BNEF panel hears Energy-Storage.News",
-      "source_content_status": "rss_only",
-      "published_date": "2026-12-04",
-      "relevance_score": 51,
-      "relevance_factors": {
-        "focus_match": 48,
-        "technical_density": 35,
-        "engineering_usability": 80,
-        "matched_topics": [
-          "SST"
-        ]
-      },
-      "heat_score": 60,
-      "heat_factors": {
-        "freshness": 70,
-        "multi_source": 45,
-        "source_authority": 58
-      },
-      "technical_depth_score": 44,
-      "radar_score": 53,
       "radar_rank": 9
     },
     {
-      "id": "261206-09",
+      "id": "261206-08",
       "title": "onsemi Expands Automotive Power Collaboration with Toyota Industries and Nidec Mobility",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -632,13 +623,13 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，未获取全文。摘要显示，Onsemi 与丰田自动织机在电动压缩机方面开展合作，并向 Nidec Mobility 供应 EliteSiC JFET，用于混合动力汽车转换器。摘要未提供具体参数或供货规模。",
-      "technical_summary": "本条仅依据 RSS 订阅摘要，未获取全文。摘要显示，Onsemi 与丰田自动织机合作开发电动压缩机，并向 Nidec Mobility 供应 EliteSiC JFET，用于混合动力汽车转换器。摘要未披露器件电压等级、电流能力或合作规模。",
+      "plain_summary": "本条仅依据订阅摘要，未获取全文。安森美与丰田自动织机在电动压缩机方面合作，并向 Nidec Mobility 供应 EliteSiC JFET，用于混合动力汽车转换器。摘要未提供器件参数或量产时间。",
+      "technical_summary": "本条仅依据 RSS 摘要，未获取全文。安森美与丰田自动织机围绕电动压缩机展开合作，并向 Nidec Mobility 供应 EliteSiC JFET，用于混合动力汽车转换器。摘要未披露电压等级、导通电阻、拓扑或量产节点。",
       "technical": {
         "voltage": "",
         "power": "",
         "topology": "",
-        "device": "EliteSiC JFET",
+        "device": "SiC JFET（EliteSiC）",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
@@ -648,19 +639,17 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "宣布扩大汽车功率合作",
-        "target": "电动压缩机与混合动力汽车转换器"
+        "status": "安森美扩大与丰田自动织机、Nidec Mobility 的汽车功率合作",
+        "target": "电动压缩机、混合动力汽车转换器"
       },
       "evidence": {
         "confirmed_facts": [],
         "source_claims": [
-          "Onsemi 与丰田自动织机在电动压缩机方面合作",
-          "Onsemi 向 Nidec Mobility 供应 EliteSiC JFET 用于混合动力汽车转换器"
+          "安森美与丰田自动织机在电动压缩机方面合作",
+          "安森美向 Nidec Mobility 供应 EliteSiC JFET 用于混合动力汽车转换器"
         ],
         "inferences": [],
-        "unknowns": [
-          "器件参数与供货规模未在摘要中披露"
-        ]
+        "unknowns": []
       },
       "sources": [],
       "summary_raw": "onsemi works with Toyota Industries on electric compressors and supplies EliteSiC JFETs for Nidec Mobility hybrid-vehicle converters. The post onsemi Expands Automotive Power Collaboration with Toyota Industries and Nidec Mobility appeared first on Power Electronics News .",
@@ -687,7 +676,7 @@
       "radar_rank": 10
     },
     {
-      "id": "261206-08",
+      "id": "261206-07",
       "title": "Power Corner: Empower’s Mukund Krishna on IVRs, Silicon Capacitors, and Vertical Power",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -695,13 +684,13 @@
       "link": "https://www.powerelectronicsnews.com/power-corner-empowers-mukund-krishna-on-ivrs-silicon-capacitors-and-vertical-power/",
       "category": [],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，未获取全文。摘要显示，现已并入 ADI 的 Empower 公司的 Mukund Krishna 介绍了 FinFast IVR 和 ECAP 如何改变 AI 供电方式。摘要未提供具体参数或产品细节。",
-      "technical_summary": "本条仅依据 RSS 订阅摘要，未获取全文。摘要显示，Empower（现已并入 ADI）的 Mukund Krishna 介绍了 FinFast IVR 与 ECAP 硅电容在 AI 供电中的作用，并涉及垂直供电。摘要未披露电压、电流、效率或拓扑等参数。",
+      "plain_summary": "本条仅依据订阅摘要，未获取全文。Empower 现已并入 ADI，其 Mukund Krishna 在访谈中介绍 FinFast IVR 和 ECAP 如何改变 AI 供电方式。摘要未提供具体参数或产品状态。",
+      "technical_summary": "本条仅依据 RSS 摘要，未获取全文。摘要称 Empower 已并入 ADI，访谈围绕 FinFast IVR（集成电压调节器）和 ECAP（硅电容）如何重塑 AI 供电展开。摘要未给出电压、电流、效率、拓扑或封装等工程细节。",
       "technical": {
         "voltage": "",
         "power": "",
-        "topology": "",
-        "device": "FinFast IVR、ECAP 硅电容",
+        "topology": "集成电压调节器（IVR）",
+        "device": "硅电容",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
@@ -711,29 +700,27 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "企业访谈，未披露产业化细节",
+        "status": "Empower 已并入 ADI，访谈介绍相关技术",
         "target": "AI 供电"
       },
       "evidence": {
         "confirmed_facts": [],
         "source_claims": [
           "Empower 现已并入 ADI",
-          "FinFast IVR 与 ECAP 用于改变 AI 供电方式"
+          "FinFast IVR 和 ECAP 用于重塑 AI 供电"
         ],
         "inferences": [],
-        "unknowns": [
-          "具体参数与产品状态未在摘要中披露"
-        ]
+        "unknowns": []
       },
       "sources": [],
       "summary_raw": "Now part of ADI, Empower's Mukund Krishna explains how FinFast IVRs and ECAPs reshape AI power delivery. The post Power Corner: Empower’s Mukund Krishna on IVRs, Silicon Capacitors, and Vertical Power appeared first on Power Electronics News .",
       "source_text": "Now part of ADI, Empower's Mukund Krishna explains how FinFast IVRs and ECAPs reshape AI power delivery. The post Power Corner: Empower’s Mukund Krishna on IVRs, Silicon Capacitors, and Vertical Power appeared first on Power Electronics News .",
       "source_content_status": "rss_only",
       "published_date": "2026-12-03",
-      "relevance_score": 46,
+      "relevance_score": 48,
       "relevance_factors": {
         "focus_match": 35,
-        "technical_density": 43,
+        "technical_density": 51,
         "engineering_usability": 80,
         "matched_topics": []
       },
@@ -743,12 +730,12 @@
         "multi_source": 45,
         "source_authority": 58
       },
-      "technical_depth_score": 53,
-      "radar_score": 50,
+      "technical_depth_score": 62,
+      "radar_score": 52,
       "radar_rank": 11
     },
     {
-      "id": "261206-11",
+      "id": "261206-10",
       "title": "Smart Coils: A Solution to Uneven Voltage Stress Distribution in SiC-Driven AC Motors",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -759,38 +746,32 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "本文介绍一种用于缓解SiC驱动交流电机中电压应力分布不均的自适应抑制技术。该方案采用带有快速GaN开关的“智能线圈”。本条仅依据订阅摘要，未获取全文，具体电路结构、参数与实验数据未在摘要中给出。",
-      "technical_summary": "文章主题为SiC驱动交流电机中电压应力分布不均问题的自适应缓解技术。方案载体为“智能线圈”，其内部集成快速GaN开关。摘要仅给出技术方向与关键器件类型，未披露线圈结构、开关位置、控制策略、电压等级、开关频率及实测应力改善数据。本条依据订阅摘要而非全文，上述细节均未验证。",
+      "plain_summary": "本条仅依据订阅摘要，未获取全文。文章介绍一种自适应缓解技术，利用带快速 GaN 开关的智能线圈来改善 SiC 驱动交流电机中的电压应力分布不均问题。摘要未提供实验数据或具体参数。",
+      "technical_summary": "本条仅依据 RSS 摘要，未获取全文。文章讨论一种自适应缓解方法，采用内置快速 GaN 开关的智能线圈，用于解决 SiC 驱动交流电机中电压应力分布不均的问题。摘要未给出开关频率、电压等级、线圈参数或实验验证结果。",
       "technical": {
         "voltage": "",
         "power": "",
         "topology": "",
-        "device": "快速GaN开关（用于智能线圈）",
+        "device": "SiC、GaN 开关",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
         "isolation": "",
-        "control": "自适应缓解技术",
-        "application": "SiC驱动的交流电机"
+        "control": "自适应缓解",
+        "application": "SiC 驱动交流电机"
       },
       "industrialization": {
         "stage": "未知",
-        "status": "",
-        "target": ""
+        "status": "技术文章介绍",
+        "target": "SiC 驱动交流电机"
       },
       "evidence": {
-        "confirmed_facts": [
-          "文章讨论SiC驱动交流电机中电压应力分布不均的自适应缓解技术",
-          "该技术使用带快速GaN开关的智能线圈"
+        "confirmed_facts": [],
+        "source_claims": [
+          "智能线圈采用快速 GaN 开关，用于缓解 SiC 驱动交流电机的电压应力分布不均"
         ],
-        "source_claims": [],
         "inferences": [],
-        "unknowns": [
-          "智能线圈的具体结构与开关位置",
-          "控制策略细节",
-          "电压等级与开关频率",
-          "实测应力改善效果"
-        ]
+        "unknowns": []
       },
       "sources": [],
       "summary_raw": "In this article, we look at an adaptive mitigation technique to stress distribution using smart coils that feature a fast GaN switch. The post Smart Coils: A Solution to Uneven Voltage Stress Distribution in SiC-Driven AC Motors appeared first on Power Electronics News .",
@@ -817,7 +798,7 @@
       "radar_rank": 12
     },
     {
-      "id": "261206-10",
+      "id": "261206-09",
       "title": "Toshiba Introduces 80V eFuse IC for 48V Power Line Protection",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -825,13 +806,13 @@
       "link": "https://www.powerelectronicsnews.com/toshiba-introduces-80v-efuse-ic-for-48v-power-line-protection/",
       "category": [],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，未获取全文。摘要显示，东芝推出 80V 的 TCKE1401NM eFuse IC，集成多种保护与监测功能，面向紧凑型 24V、48V 和 54V 电源系统。摘要未提供电流等级或保护类型等细节。",
-      "technical_summary": "本条仅依据 RSS 订阅摘要，未获取全文。摘要显示，东芝 TCKE1401NM 是一款 80V eFuse IC，集成多种保护与监测功能，面向紧凑型 24V、48V 和 54V 电源系统。摘要未披露额定电流、保护类型或封装等参数。",
+      "plain_summary": "本条仅依据订阅摘要，未获取全文。东芝推出 80V 的 TCKE1401NM eFuse IC，集成多种保护与监测功能，面向紧凑型 24V、48V 和 54V 电源系统。摘要未提供电流等级或保护类型细节。",
+      "technical_summary": "本条仅依据 RSS 摘要，未获取全文。东芝 TCKE1401NM 为 80V eFuse IC，集成多种保护与监测功能，面向紧凑型 24V、48V 和 54V 电源系统。摘要未给出额定电流、保护类型、响应时间或封装信息。",
       "technical": {
-        "voltage": "80V",
+        "voltage": "80V（器件耐压）；24V、48V、54V 系统",
         "power": "",
         "topology": "",
-        "device": "TCKE1401NM eFuse IC",
+        "device": "eFuse IC（TCKE1401NM）",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
@@ -841,19 +822,17 @@
       },
       "industrialization": {
         "stage": "产品发布",
-        "status": "推出 80V eFuse IC",
+        "status": "东芝推出 TCKE1401NM eFuse IC",
         "target": "紧凑型 24V、48V、54V 电源系统"
       },
       "evidence": {
         "confirmed_facts": [],
         "source_claims": [
-          "东芝 TCKE1401NM 为 80V eFuse IC，集成多种保护与监测功能",
-          "面向 24V、48V、54V 电源系统"
+          "东芝 TCKE1401NM 为 80V eFuse IC",
+          "集成多种保护与监测功能，面向 24V、48V、54V 系统"
         ],
         "inferences": [],
-        "unknowns": [
-          "额定电流与保护类型未在摘要中披露"
-        ]
+        "unknowns": []
       },
       "sources": [],
       "summary_raw": "Toshiba’s 80V TCKE1401NM integrates multiple protection and monitoring functions for compact 24V, 48V and 54V power systems. The post Toshiba Introduces 80V eFuse IC for 48V Power Line Protection appeared first on Power Electronics News .",
@@ -948,7 +927,7 @@
       "radar_rank": 14
     },
     {
-      "id": "261206-12",
+      "id": "261206-11",
       "title": "ST Adds Industrial and Automotive 80V Power MOSFETs",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -956,8 +935,8 @@
       "link": "https://www.powerelectronicsnews.com/st-adds-industrial-and-automotive-80v-power-mosfets/",
       "category": [],
       "importance": "一般",
-      "plain_summary": "意法半导体推出面向工业与汽车应用的80V功率MOSFET，属于STripFET F8系列。摘要称其漏极电流最高可达220A，并具有较低的栅极电荷。该器件定位为高效、高密度功率转换。本条仅依据订阅摘要，未获取全文。",
-      "technical_summary": "新产品为STripFET F8系列80V功率MOSFET，面向工业与汽车应用。摘要给出的关键参数为漏极电流最高220A、低栅极电荷，指向高效高密度功率转换用途。摘要未披露导通电阻、封装形式、栅极电荷具体数值、开关频率适用范围及可靠性认证信息。本条依据订阅摘要而非全文，参数细节未经验证。",
+      "plain_summary": "意法半导体推出面向工业和汽车应用的80V功率MOSFET产品。该系列属于STripFET F8，漏极电流最高可达220A。器件强调低栅极电荷，用于提升功率转换效率与功率密度。本条仅依据订阅摘要，未获取全文。",
+      "technical_summary": "SOURCE_TEXT显示，该器件为80V STripFET F8系列功率MOSFET。摘要给出的关键参数包括漏极电流最高220A，以及低栅极电荷特性。来源将其定位为面向高效、高密度功率转换的器件。SOURCE_TEXT同时标明面向工业与汽车应用。除上述内容外，未提供导通电阻、封装、开关频率或具体拓扑信息。本条仅依据订阅摘要，未获取全文。",
       "technical": {
         "voltage": "80V",
         "power": "",
@@ -968,29 +947,28 @@
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": "工业与汽车功率转换"
+        "application": "工业与汽车"
       },
       "industrialization": {
         "stage": "产品发布",
-        "status": "ST新增80V STripFET F8系列工业与汽车功率MOSFET",
-        "target": "工业与汽车应用"
+        "status": "ST扩充80V工业与汽车功率MOSFET产品",
+        "target": "工业与汽车功率转换应用"
       },
       "evidence": {
         "confirmed_facts": [
           "器件为80V STripFET F8功率MOSFET",
           "漏极电流最高220A",
-          "具有低栅极电荷",
+          "具备低栅极电荷特性",
           "面向工业与汽车应用"
         ],
         "source_claims": [
-          "支持高效、高密度功率转换"
+          "用于高效、高密度功率转换"
         ],
         "inferences": [],
         "unknowns": [
           "导通电阻",
           "封装形式",
-          "栅极电荷具体数值",
-          "车规认证状态"
+          "量产状态细节"
         ]
       },
       "sources": [],
@@ -1084,7 +1062,7 @@
       "radar_rank": 16
     },
     {
-      "id": "261206-13",
+      "id": "261206-12",
       "title": "PCIM India 2026: What to Watch as India Builds its Power Semiconductor Industry",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -1092,8 +1070,8 @@
       "link": "https://www.powerelectronicsnews.com/pcim-india-2026-what-to-watch-as-india-builds-its-power-semiconductor-industry/",
       "category": [],
       "importance": "一般",
-      "plain_summary": "PCIM India 2026会议聚焦印度功率半导体产业建设。议题关注从设计到认证（qualification）各环节中，印度当前具备承接能力的阶段。本条仅依据订阅摘要，未获取全文，具体企业与产能信息未披露。",
-      "technical_summary": "该条为会议前瞻类内容，核心议题是印度功率半导体产业链的能力边界，即从设计到认证各阶段中印度当前可承担的部分。摘要未涉及具体器件类型、工艺平台、产能数据或企业名单。本条依据订阅摘要而非全文，产业细节未经验证。",
+      "plain_summary": "PCIM India 2026将聚焦印度功率半导体产业的建设进程。会议关注印度当前能够承担功率半导体从设计到认证的哪些环节。本条仅依据订阅摘要，未获取全文。",
+      "technical_summary": "SOURCE_TEXT仅说明PCIM India 2026会议将考察印度在功率半导体产业链中从设计到认证各阶段当前可承担的能力。摘要未给出具体器件、拓扑、参数或产品信息。本条仅依据订阅摘要，未获取全文。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -1108,18 +1086,18 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "",
+        "status": "会议议题聚焦印度功率半导体产业能力",
         "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "PCIM India 2026讨论印度功率半导体产业从设计到认证各阶段的能力"
+          "PCIM India 2026会议将考察印度功率半导体从设计到认证各阶段的能力"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "涉及的具体企业与产能",
-          "器件类型与工艺平台"
+          "具体参会企业",
+          "具体技术发布"
         ]
       },
       "sources": [],
@@ -1145,7 +1123,7 @@
       "radar_rank": 17
     },
     {
-      "id": "261206-14",
+      "id": "261206-13",
       "title": "TI TPS563200 Synchronous Buck Converter, 200-mm Single-Crystal Diamond, Optimizing power delivery in AI data centers: Power Electronics Week Insights",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -1155,37 +1133,35 @@
         "ai_dc"
       ],
       "importance": "一般",
-      "plain_summary": "本条为每周资讯汇总，标题列出三个主题：TI TPS563200同步降压转换器、200mm单晶金刚石、以及AI数据中心供电优化。本条仅依据订阅摘要，未获取全文，各主题的具体内容与参数均未在摘要中展开。",
-      "technical_summary": "该条为Power Electronics Week Insights汇总，涉及TI TPS563200同步降压转换器、200mm单晶金刚石材料，以及AI数据中心供电优化三个方向。摘要仅给出主题名称，未提供转换器的输入输出范围、开关频率、效率，也未说明单晶金刚石的具体用途与AI数据中心供电方案细节。本条依据订阅摘要而非全文，不得据此推断任何参数或结论。",
+      "plain_summary": "这是Power Electronics News的一周文章汇总。摘要列出三个主题：TI TPS563200同步降压转换器、200毫米单晶金刚石，以及AI数据中心供电优化。本条仅依据订阅摘要，未获取全文，各主题的具体内容无法确认。",
+      "technical_summary": "SOURCE_TEXT为周度文章汇总，摘要仅列出主题词：TI TPS563200同步降压转换器、200-mm单晶金刚石、AI数据中心供电优化。摘要未给出任何拓扑细节、参数、控制方式或实验结果。本条仅依据订阅摘要，未获取全文，不能据此确认器件规格或应用结论。",
       "technical": {
         "voltage": "",
         "power": "",
-        "topology": "同步降压转换器（TPS563200）",
-        "device": "TI TPS563200",
+        "topology": "同步降压转换器（仅主题词）",
+        "device": "TI TPS563200（仅主题词）",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": "AI数据中心供电"
+        "application": "AI数据中心（仅主题词）"
       },
       "industrialization": {
         "stage": "未知",
-        "status": "",
+        "status": "周度文章汇总，非单一产品发布",
         "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "汇总内容涉及TI TPS563200同步降压转换器",
-          "涉及200mm单晶金刚石",
-          "涉及AI数据中心供电优化"
+          "摘要列出TI TPS563200同步降压转换器、200-mm单晶金刚石、AI数据中心供电优化三个主题"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "TPS563200的输入输出与开关频率",
-          "单晶金刚石的具体用途",
-          "AI数据中心供电方案细节"
+          "各主题的具体技术内容",
+          "器件参数",
+          "实验结果"
         ]
       },
       "sources": [],
@@ -2055,21 +2031,21 @@
       "radar_rank": 31
     },
     {
-      "id": "261206-15",
+      "id": "261206-14",
       "title": "Tesla Unveils Powercore Medium-Voltage Platform, With 7.4MW Solid-State Transformer Feeding AI Data Centers Directly - BigGo Finance",
       "source_type": "国际资讯",
       "primary_source": "BigGo Finance",
       "published_at": "2026-11-18T08:00:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IUW1CblhMWFQyR1NhemlzUUJVQ1NEaW02RTExOG5FeUI5QU5HVUcwLUpWc3pJS3J2TWE1MUhxUW9STE1ubkpTY0RvbXlFLTR3ZzZYbnVKTnF5UGU1RkhNc0F4cnUzcTh2SlZOSnN2WW5xTUludHc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IUW1CblhMWFQyR1NhemlzUUJVQ1NEaW02RTExOG5FeUI5QU5HVUcwLUpWc3pJS3J2TWE1MUhxUW9STE1ubkpTY0RvbXlFLTR3ZzZYbnVKTnF5UGU1RkhNc0F4cnUzcTh2SlZOSnN2WW5xTUludHc?oc=5&hl=en-US&gl=US&ceid=US:en",
       "category": [
         "ai_dc",
         "sst"
       ],
       "importance": "重点",
-      "plain_summary": "特斯拉发布Powercore中压平台，其中包含一台7.4MW固态变压器，可直接为AI数据中心供电。该信息来自标题级摘要，仅能确认平台名称、中压定位、7.4MW容量与固态变压器形态。本条仅依据订阅摘要，未获取全文，拓扑、效率与部署状态均未验证。",
-      "technical_summary": "特斯拉发布Powercore中压平台，核心设备为7.4MW固态变压器，应用指向直接为AI数据中心供电。摘要仅给出平台名称、中压属性、单机容量与固态变压器形态，未披露输入输出电压等级、变换级数、所用功率器件、开关频率、效率及隔离方式。本条依据订阅摘要而非全文，上述技术细节均未验证，不应据标题推断性能结论。",
+      "plain_summary": "据标题信息，特斯拉发布Powercore中压平台。该平台包含7.4MW固态变压器，可直接为AI数据中心供电。本条仅依据订阅摘要，未获取全文，平台细节与验证状态无法确认。",
+      "technical_summary": "SOURCE_TEXT仅包含标题信息：特斯拉发布Powercore中压平台，其中固态变压器容量为7.4MW，并直接向AI数据中心供电。摘要未给出拓扑结构、器件类型、控制方式、效率或实验数据。本条仅依据订阅摘要，未获取全文，上述容量与应用定位应视为来源标题声称。",
       "technical": {
-        "voltage": "中压（未给出具体电压等级）",
+        "voltage": "中压（平台定位）",
         "power": "7.4MW",
         "topology": "固态变压器",
         "device": "",
@@ -2078,26 +2054,26 @@
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": "直接为AI数据中心供电"
+        "application": "AI数据中心直接供电"
       },
       "industrialization": {
         "stage": "产品发布",
-        "status": "特斯拉发布Powercore中压平台",
+        "status": "特斯拉发布Powercore中压平台（据标题）",
         "target": "AI数据中心供电"
       },
       "evidence": {
-        "confirmed_facts": [
+        "confirmed_facts": [],
+        "source_claims": [
           "特斯拉发布Powercore中压平台",
-          "平台包含7.4MW固态变压器",
-          "应用指向直接为AI数据中心供电"
+          "固态变压器容量7.4MW",
+          "直接为AI数据中心供电"
         ],
-        "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "具体电压等级",
-          "变换拓扑与器件",
-          "效率与开关频率",
-          "部署与量产状态"
+          "拓扑细节",
+          "器件类型",
+          "效率与实验数据",
+          "商用状态"
         ]
       },
       "sources": [],
@@ -2126,7 +2102,7 @@
       "radar_rank": 32
     },
     {
-      "id": "261206-16",
+      "id": "261206-15",
       "title": "Comparison of Electromagnetic Fields in LV/MV and HV Power Substations",
       "source_type": "国际资讯",
       "primary_source": "Electrical Engineering Portal",
@@ -2137,14 +2113,14 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "本文比较高压变电站与低压/中压变电站产生的极低频电磁场。文章指出电场由电压驱动且易于屏蔽，磁场由电流驱动且穿透性强。高压空气绝缘变电站电场强，而GIS与金属外壳可消除外部电场；城市低压/中压变电站虽电压较低，但二次电流大，产生较强的无屏蔽磁场。",
-      "technical_summary": "文章在50/60Hz极低频（3Hz–3kHz）范围内分析变电站电磁场，指出该频段电场与磁场解耦、需分别评估。电场以V/m计、正比于导体电压且易屏蔽；磁场以A/m或µT计、正比于电流且穿透性强，并随负荷动态波动。高压空气绝缘变电站（AIS）电压高、电场强，对作业人员构成微电击风险；气体绝缘开关设备（GIS）与金属外壳可完全消除外部电场并将磁场集中于局部。城市低压/中压变电站电压较低但二次电流大，产生较强的无屏蔽磁场，且因嵌入居民楼而直接辐射邻近公寓。文章还比较ICNIRP与IEEE对职业人员与公众的限值框架，并提及相序紧凑化与铁磁屏蔽等缓解措施。",
+      "plain_summary": "文章比较高压变电站与低压/中压变电站产生的极低频电磁场。电场由电压驱动且易屏蔽，磁场由电流驱动且穿透性强。高压空气绝缘变电站电场强，GIS与金属外壳可消除外部电场。城市低压/中压变电站电压较低但二次电流大，产生较强无屏蔽磁场。",
+      "technical_summary": "SOURCE_TEXT指出，变电站电磁环境处于50Hz或60Hz的极低频段，电场与磁场解耦，需分别分析。电场以V/m计量，与导体电压成正比；磁场以A/m或µT计量，与电流成正比，并随负荷动态波动。高压空气绝缘变电站因电压极高产生强电场，对作业人员构成微电击风险；GIS与金属外壳可完全消除外部电场，同时将磁场集中于局部。城市低压/中压变电站电压较低，但二次电流大，产生严重且无屏蔽的磁场。文章还比较ICNIRP与IEEE对职业人员与公众的限值框架，并提及相位紧凑化与铁磁屏蔽等缓解措施。",
       "technical": {
-        "voltage": "高压、低压/中压（未给出具体数值）",
+        "voltage": "高压、低压/中压（变电站等级）",
         "power": "",
-        "topology": "",
+        "topology": "空气绝缘变电站（AIS）、气体绝缘开关设备（GIS）、低压/中压配电变电站",
         "device": "",
-        "switching_frequency": "工频50/60Hz（ELF 3Hz–3kHz）",
+        "switching_frequency": "50Hz/60Hz工频",
         "efficiency": "",
         "power_density": "",
         "isolation": "",
@@ -2153,21 +2129,23 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "",
+        "status": "技术综述文章",
         "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "电场由电压驱动且易屏蔽，磁场由电流驱动且穿透性强",
-          "AIS高压变电站电场强，GIS与金属外壳可消除外部电场",
-          "城市LV/MV变电站二次电流大，产生较强无屏蔽磁场",
-          "文章比较ICNIRP与IEEE对职业与公众的限值框架",
-          "缓解措施包括相序紧凑化与铁磁屏蔽"
+          "电场与磁场在极低频段解耦，需分别分析",
+          "电场与电压成正比，磁场与电流成正比",
+          "GIS与金属外壳可消除外部电场并集中磁场",
+          "低压/中压变电站二次电流大，产生无屏蔽磁场",
+          "文章比较ICNIRP与IEEE的暴露限值框架"
         ],
-        "source_claims": [],
+        "source_claims": [
+          "相位紧凑化与铁磁屏蔽可用于磁场缓解"
+        ],
         "inferences": [],
         "unknowns": [
-          "具体场强测量数值"
+          "具体测量数值"
         ]
       },
       "sources": [],
@@ -2175,10 +2153,10 @@
       "source_text": "Comparison of Electromagnetic Fields in LV/MV and HV Power Substations | EEP Premium Membership ♕ Join EEP PREMIUM today to unlock professional articles, specialized guides, and 50% discount on academy courses (lifetime access included) More Information » High Voltage / Low Voltage / Medium Voltage / Power Substation / Protection Comparison of Electromagnetic Fields in LV/MV and HV Power Substations By Edvard Csanyi | Published on November 3rd, 2026 | No comments | rators & Neighbours This article provides a comprehensive comparative analysis of Extremely Low Frequency (ELF) electromagnetic fields generated by High Voltage (HV) and Low/Medium Voltage (LV/MV) electrical substations. We explore the fundamental physics of these environments, establishing that electric fields are driven by voltage and easily shielded, whereas magnetic fields are driven by current and are highly penetrating. Comparison of Electromagnetic Fields in LV/MV and HV Power Substations The discussion breaks down HV Air Insulated Substations (AIS), where immense voltages produce formidable electric fields that pose acute micro-shock hazards to occupational personnel. In contrast, we examine how Gas Insulated Switchgear (GIS) and metallic enclosures completely eradicate external electric fields while concentrating magnetic forces locally. We then shift focus to urban LV/MV distribution substations, which operate at lower voltages but generate large secondary currents that create severe, unshielded magnetic fields. The article evaluates the differing regulatory frameworks established by ICNIRP and IEEE for both trained occupational workers and the more vulnerable general public. We analyze how substation operators safely navigate high-voltage zones using specialized safety protocols and equipment, such as full-body conductive Faraday suits . For neighboring residents, we address the epidemiological concerns regarding chronic magnetic field exposure and the global application of the precautionary principle. A central irony explored is that large HV transmission yards rarely expose neighbors to significant fields, whereas compact LV/MV substations embedded in residential basements directly radiate into adjacent apartments. Finally, we detail practical engineering mitigation strategies, highlighting how phase compaction and specialized ferromagnetic shielding are utilized to harmonize dense electrical distribution with human health guidelines. Table of Contents: Introduction to Extremely Low Frequency (ELF) Environments The Physics of Substation Electromagnetic Fields: Electric Field Generation and Attenuation Magnetic Field Generation and Permeation HV Substations: Field Topologies and Exposures: Air Insulated Substations (AIS) Gas Insulated Substations (GIS) Low and Medium Voltage (LV/MV) Substations: Urban Integration: Field Profiles in LV/MV Environments Influence on Substation Operators (Occupational Exposure): Occupational Regulatory Frameworks Practical Occupational Effects in HV Substations Practical Occupational Effects in LV/MV Substations Influence on Neighbours (Public Exposure): Public Regulatory Frameworks Epidemiological Concerns and the “Precautionary Principle” Exposure from HV Substations for Neighbours Exposure from LV/MV Substations for Neighbours Engineering Mitigation Strategies: Electric Field Mitigation Magnetic Field Mitigation Measurement and Dosimetry Conclusion Attachment (PDF) 🔗 Download ‘Design handbook For Electric Machines, Transformers, and Power Systems (11.4 MB)’ 1. Introduction to Extremely Low Frequency (ELF) Environments The global infrastructure for electricity generation, transmission, and distribution operates predominantly at power frequencies of 50 Hz or 60 Hz. These frequencies fall into the Extremely Low Frequency (ELF) spectrum (defined as 3 Hz to 3 kHz). Within this spectrum, electric and magnetic fields are uncoupled , meaning they exist independently of one another and must be analyzed as separate physical phenomena. The environment in and around electrical substations presents a complex spatial distribution of these fields, varying significantly depending on the voltage level, current magnitude, phase arrangement, and physical geometry of the busbars and switchgear. Understanding the distinction between High Voltage (HV) transmission substations and Low/Medium Voltage (LV/MV) distribution substations is critical for evaluating exposure profiles. Electric fields (measured in Volts per meter, V/m) are directly proportional to the voltage of the energized conductors. Magnetic fields (measured in Amperes per meter, A/m, or expressed in terms of magnetic flux density in microTeslas, µT) are directly proportional to the current flowing through the conductors. Because power systems operate under varying load conditions, magnetic fields are highly dynamic, fluctuating with daily and seasonal demand cycles, whereas electric fields remain relatively constant as long as the equipment is energized. Figure",
       "source_content_status": "full_article",
       "published_date": "2026-11-03",
-      "relevance_score": 55,
+      "relevance_score": 57,
       "relevance_factors": {
         "focus_match": 48,
-        "technical_density": 51,
+        "technical_density": 59,
         "engineering_usability": 80,
         "matched_topics": [
           "SiC/GaN"
@@ -2190,8 +2168,8 @@
         "multi_source": 45,
         "source_authority": 58
       },
-      "technical_depth_score": 62,
-      "radar_score": 52,
+      "technical_depth_score": 71,
+      "radar_score": 54,
       "radar_rank": 33
     },
     {
@@ -2263,7 +2241,7 @@
       "radar_rank": 34
     },
     {
-      "id": "261206-17",
+      "id": "261206-16",
       "title": "‘Advancing grid-forming energy storage’: Sungrow wins Hazelwood BESS 2 PCS and BESS order in Australia - Energy-Storage.News",
       "source_type": "国际资讯",
       "primary_source": "Energy-Storage.News",
@@ -2274,8 +2252,8 @@
         "pcs"
       ],
       "importance": "一般",
-      "plain_summary": "阳光电源获得澳大利亚Hazelwood BESS 2项目的PCS与BESS订单。标题将其与“推进构网型储能”相关联。本条仅依据订阅摘要，未获取全文，项目容量、构网控制细节与交付时间均未验证。",
-      "technical_summary": "阳光电源中标澳大利亚Hazelwood BESS 2项目的PCS与电池储能系统订单，标题表述与构网型（grid-forming）储能相关。摘要仅给出订单归属与项目名称，未披露PCS功率等级、构网控制策略、并网电压、电池容量及交付节点。本条依据订阅摘要而非全文，不得据标题推断构网性能结论。",
+      "plain_summary": "据标题信息，阳光电源获得澳大利亚Hazelwood BESS 2项目的PCS与储能系统订单。标题将其与构网型储能相关联。本条仅依据订阅摘要，未获取全文，项目规模与技术细节无法确认。",
+      "technical_summary": "SOURCE_TEXT仅包含标题信息：阳光电源获得澳大利亚Hazelwood BESS 2项目的PCS与BESS订单，标题提及构网型储能。摘要未给出PCS功率等级、拓扑、控制策略或并网参数。本条仅依据订阅摘要，未获取全文。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -2285,27 +2263,25 @@
         "efficiency": "",
         "power_density": "",
         "isolation": "",
-        "control": "构网型（标题表述）",
+        "control": "构网型（仅标题提及）",
         "application": "电池储能系统（BESS）"
       },
       "industrialization": {
         "stage": "商业部署",
-        "status": "阳光电源获Hazelwood BESS 2的PCS与BESS订单",
+        "status": "阳光电源获澳大利亚Hazelwood BESS 2的PCS与BESS订单（据标题）",
         "target": "澳大利亚Hazelwood BESS 2项目"
       },
       "evidence": {
-        "confirmed_facts": [
-          "阳光电源获得Hazelwood BESS 2的PCS与BESS订单",
-          "项目位于澳大利亚"
-        ],
+        "confirmed_facts": [],
         "source_claims": [
-          "标题称其推进构网型储能"
+          "阳光电源获得Hazelwood BESS 2的PCS与BESS订单",
+          "标题提及构网型储能"
         ],
         "inferences": [],
         "unknowns": [
-          "PCS功率等级",
-          "构网控制细节",
-          "项目容量与交付时间"
+          "项目容量",
+          "PCS规格",
+          "控制细节"
         ]
       },
       "sources": [],
@@ -2333,7 +2309,7 @@
       "radar_rank": 35
     },
     {
-      "id": "261206-18",
+      "id": "261206-17",
       "title": "Earthed vs. Unearthed Cables in LV and MV Applications",
       "source_type": "国际资讯",
       "primary_source": "Electrical Engineering Portal",
@@ -2343,36 +2319,36 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "本文说明低压与中压电缆中“接地”与“不接地”的区别，指出这并非材料选择，而是由网络接地方式决定的系统设计参数。文章强调单相接地故障时电压矢量偏移对绝缘应力的影响。不接地系统中非故障相电压会升至线电压，绝缘需承受约173%的应力提升。",
-      "technical_summary": "文章以IEC的U0/U(Um)标注体系界定电缆绝缘阈值：U0为相与地间额定工频电压，U为相间额定工频电压，Um为设备最高系统电压。接地系统中故障被瞬时清除，绝缘仅需长期承受U0；不接地系统需在接地故障下持续运行，非故障相电压升至线电压U，绝缘须承受约173%的应力提升。低压侧按TN、TT、IT接地拓扑区分故障行为与绝缘应力。文章还涉及中压电压偏移物理、IEC 60183绝缘配合分类、接地与不接地中压电缆的设计构造、安装与终端挑战、局部放电诊断及IEEE 400.2/IEC 60502-2测试参数，并讨论CapEx与OpEx权衡。",
+      "plain_summary": "文章讨论低压与中压电缆中接地与非接地绝缘分级的选择。该选择由电网接地方式决定，影响投资、可靠性与绝缘厚度。单相接地故障时，非接地系统中非故障相电压升至线电压，绝缘需承受约173%的电压应力。",
+      "technical_summary": "SOURCE_TEXT指出，电缆按U0/U(Um)标注，U0为相对地电压，U为相间电压，Um为最高系统电压。接地系统中故障快速切除，绝缘只需长期承受U0；非接地系统需在接地故障下继续运行，非故障相对地电压升至线电压U，绝缘需承受约173%的应力。低压侧按TN、TT、IT接地拓扑区分，TN与TT为直接接地。文章还涉及IEC 60183绝缘配合分类、中压接地与非接地电缆的结构设计、终端安装挑战、局部放电诊断，以及IEEE 400.2与IEC 60502-2的试验参数。",
       "technical": {
-        "voltage": "低压（≤1000V AC）、中压；标注体系U0/U(Um)",
+        "voltage": "低压（≤1000V AC）、中压；U0/U(Um)标注体系",
         "power": "",
-        "topology": "",
+        "topology": "TN、TT、IT接地系统",
         "device": "",
-        "switching_frequency": "工频",
+        "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
-        "isolation": "按网络接地方式确定绝缘等级（接地/不接地）",
+        "isolation": "接地与非接地电缆绝缘分级",
         "control": "",
-        "application": "LV/MV电力电缆选型与绝缘配合"
+        "application": "低压与中压电力电缆选型"
       },
       "industrialization": {
         "stage": "未知",
-        "status": "",
+        "status": "技术综述文章",
         "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "电缆按U0/U(Um)标注绝缘阈值",
-          "不接地系统中非故障相电压升至线电压，绝缘应力提升约173%",
+          "电缆按U0/U(Um)标注",
+          "非接地系统单相接地故障时非故障相电压升至线电压，绝缘应力约增173%",
           "低压按TN、TT、IT接地拓扑区分",
-          "涉及IEC 60183绝缘配合分类与IEEE 400.2/IEC 60502-2测试参数"
+          "文章引用IEC 60183、IEEE 400.2、IEC 60502-2"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "具体工程案例参数"
+          "具体绝缘厚度数值"
         ]
       },
       "sources": [],
@@ -4759,78 +4735,6 @@
       "radar_rank": 71
     },
     {
-      "id": "261206-20",
-      "title": "Bloom Energy’s 800V DC-Native Power Can Cut Billions from AI Data Center Costs, Reduce Power Use, and Eliminate Need for Transformers - Bloom Energy",
-      "source_type": "国际资讯",
-      "primary_source": "Bloom Energy",
-      "published_at": "2026-09-16T07:00:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQdndGU1BvUHZxM1NnMHFyd3BXcmJOdVZIZ3FIUlpneGhHdjZkX0xoZTQ5Wk1HWGF5d0Vqdm1tMzJrZE5vakZvUHlobVhtZUJleHNRc0RVdEpVYTRCNElxaDBSN1hHWndOcUhNNU1UVVZ2UmFZX0tlT205SGl3d04tT2dXd1ZLS2ljMXpZalZidTdtR2pTbl9lR2NieUsxbmFoMmV1WjZkWnFWWHFsU2ZPNXVtYlh2UFpvQ1Zwb1FVWGl6TWxYN3FUNlJDZE9lT0lkbHY5TnZIMGEwUENhTTdtbkViVHgxb0FHbnNZYU02V21LTkR4TVBaaTJnOE82RjdHT1ZSUU1qcWxUTFZNMVdJWDJIdUpvTWxsQlhhdVFmbkhfSXpja1lBUndfby1yVGNJWmJEdzJDUUY3Y2c2SnVV?oc=5",
-      "category": [
-        "800v",
-        "ai_dc"
-      ],
-      "importance": "重点",
-      "plain_summary": "Bloom Energy宣称其800V直流原生供电方案可削减AI数据中心数十亿美元成本、降低用电量，并省去变压器。上述表述来自企业自身发布，属于来源声称。本条仅依据订阅摘要，未获取全文，具体架构与验证数据未披露。",
-      "technical_summary": "Bloom Energy提出800V直流原生供电方案，面向AI数据中心，宣称可降低数十亿美元成本、减少用电并省去变压器。摘要仅给出电压等级、直流原生属性与上述效益声称，未披露电源形态、变换级数、效率数值、功率等级及与现有架构的对比测试数据。本条依据订阅摘要而非全文，效益表述为企业声称，未经独立验证。",
-      "technical": {
-        "voltage": "800V DC",
-        "power": "",
-        "topology": "直流原生供电架构",
-        "device": "",
-        "switching_frequency": "",
-        "efficiency": "",
-        "power_density": "",
-        "isolation": "",
-        "control": "",
-        "application": "AI数据中心供电"
-      },
-      "industrialization": {
-        "stage": "产品发布",
-        "status": "Bloom Energy发布800V直流原生供电方案",
-        "target": "AI数据中心"
-      },
-      "evidence": {
-        "confirmed_facts": [
-          "方案电压等级为800V DC",
-          "方案定位为直流原生供电，面向AI数据中心"
-        ],
-        "source_claims": [
-          "可削减数十亿美元成本",
-          "可降低用电量",
-          "可省去变压器"
-        ],
-        "inferences": [],
-        "unknowns": [
-          "电源形态与变换级数",
-          "效率与功率等级",
-          "独立验证数据"
-        ]
-      },
-      "sources": [],
-      "summary_raw": "Bloom Energy’s 800V DC-Native Power Can Cut Billions from AI Data Center Costs, Reduce Power Use, and Eliminate Need for Transformers Bloom Energy",
-      "source_text": "Bloom Energy’s 800V DC-Native Power Can Cut Billions from AI Data Center Costs, Reduce Power Use, and Eliminate Need for Transformers Bloom Energy",
-      "source_content_status": "rss_only",
-      "published_date": "2026-09-16",
-      "relevance_score": 55,
-      "relevance_factors": {
-        "focus_match": 48,
-        "technical_density": 51,
-        "engineering_usability": 80,
-        "matched_topics": [
-          "800V/AI DC"
-        ]
-      },
-      "heat_score": 38,
-      "heat_factors": {
-        "freshness": 20,
-        "multi_source": 45,
-        "source_authority": 58
-      },
-      "technical_depth_score": 62,
-      "radar_score": 52,
-      "radar_rank": 72
-    },
-    {
       "id": "260920-17",
       "title": "From grid code to grid connection: what makes a grid-forming BESS work in the real world? - Energy-Storage.News",
       "source_type": "国际资讯",
@@ -4894,6 +4798,76 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
+      "radar_rank": 72
+    },
+    {
+      "id": "261206-18",
+      "title": "Bloom Energy’s 800V DC-Native Power Can Cut Billions from AI Data Center Costs, Reduce Power Use, and Eliminate Need for Transformers - Bloom Energy",
+      "source_type": "国际资讯",
+      "primary_source": "Bloom Energy",
+      "published_at": "2026-09-16T07:00:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQdndGU1BvUHZxM1NnMHFyd3BXcmJOdVZIZ3FIUlpneGhHdjZkX0xoZTQ5Wk1HWGF5d0Vqdm1tMzJrZE5vakZvUHlobVhtZUJleHNRc0RVdEpVYTRCNElxaDBSN1hHWndOcUhNNU1UVVZ2UmFZX0tlT205SGl3d04tT2dXd1ZLS2ljMXpZalZidTdtR2pTbl9lR2NieUsxbmFoMmV1WjZkWnFWWHFsU2ZPNXVtYlh2UFpvQ1Zwb1FVWGl6TWxYN3FUNlJDZE9lT0lkbHY5TnZIMGEwUENhTTdtbkViVHgxb0FHbnNZYU02V21LTkR4TVBaaTJnOE82RjdHT1ZSUU1qcWxUTFZNMVdJWDJIdUpvTWxsQlhhdVFmbkhfSXpja1lBUndfby1yVGNJWmJEdzJDUUY3Y2c2SnVV?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": [
+        "800v",
+        "ai_dc"
+      ],
+      "importance": "重点",
+      "plain_summary": "据标题信息，Bloom Energy提出800V直流原生供电方案，面向AI数据中心。标题声称可削减数十亿美元成本、降低用电并省去变压器。本条仅依据订阅摘要，未获取全文，上述效益均为来源声称。",
+      "technical_summary": "SOURCE_TEXT仅包含标题信息：Bloom Energy的800V DC-Native供电方案面向AI数据中心，标题声称可降低数据中心成本、减少用电并消除对变压器的需求。摘要未给出拓扑、器件、效率或功率等级数据。本条仅依据订阅摘要，未获取全文，成本与节能结论应视为来源声称。",
+      "technical": {
+        "voltage": "800V DC",
+        "power": "",
+        "topology": "",
+        "device": "",
+        "switching_frequency": "",
+        "efficiency": "",
+        "power_density": "",
+        "isolation": "",
+        "control": "",
+        "application": "AI数据中心"
+      },
+      "industrialization": {
+        "stage": "未知",
+        "status": "Bloom Energy提出800V直流原生供电方案（据标题）",
+        "target": "AI数据中心"
+      },
+      "evidence": {
+        "confirmed_facts": [],
+        "source_claims": [
+          "800V DC-Native供电方案",
+          "可削减数十亿美元成本",
+          "降低用电",
+          "省去变压器"
+        ],
+        "inferences": [],
+        "unknowns": [
+          "拓扑与器件",
+          "效率数据",
+          "部署状态"
+        ]
+      },
+      "sources": [],
+      "summary_raw": "Bloom Energy’s 800V DC-Native Power Can Cut Billions from AI Data Center Costs, Reduce Power Use, and Eliminate Need for Transformers Bloom Energy",
+      "source_text": "Bloom Energy’s 800V DC-Native Power Can Cut Billions from AI Data Center Costs, Reduce Power Use, and Eliminate Need for Transformers Bloom Energy",
+      "source_content_status": "rss_only",
+      "published_date": "2026-09-16",
+      "relevance_score": 53,
+      "relevance_factors": {
+        "focus_match": 48,
+        "technical_density": 43,
+        "engineering_usability": 80,
+        "matched_topics": [
+          "800V/AI DC"
+        ]
+      },
+      "heat_score": 38,
+      "heat_factors": {
+        "freshness": 20,
+        "multi_source": 45,
+        "source_authority": 58
+      },
+      "technical_depth_score": 53,
+      "radar_score": 50,
       "radar_rank": 73
     },
     {
@@ -7317,19 +7291,19 @@
       "radar_rank": 109
     },
     {
-      "id": "261206-21",
+      "id": "261206-19",
       "title": "Power GaN device market growing at 35% CAGR to $3.5bn in 2031, driven by data centers, EVs and industrial systems - Semiconductor Today",
       "source_type": "国际资讯",
       "primary_source": "Semiconductor Today",
       "published_at": "2026-08-20T07:00:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBUZnotV3RrWURsYWcxeHlnQmc1NHJ3NXRCMDJtMVdRVkp0S09ubHpOZFpHdjRZX2tSSEctMUN2WlN4SFVWWnEyWVVvMzVwekdvSkZCNWxHOTQ5LVpRVDlEb3AyVzhhclZqX0ZjaWVCUUFNeFhOcFRHXzgtdTNlUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBUZnotV3RrWURsYWcxeHlnQmc1NHJ3NXRCMDJtMVdRVkp0S09ubHpOZFpHdjRZX2tSSEctMUN2WlN4SFVWWnEyWVVvMzVwekdvSkZCNWxHOTQ5LVpRVDlEb3AyVzhhclZqX0ZjaWVCUUFNeFhOcFRHXzgtdTNlUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
       "category": [
         "ai_dc",
         "gan"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，未获取全文。摘要称功率GaN器件市场将以35%的年复合增长率增长，到2031年达到35亿美元规模。增长动力被归结为数据中心、电动汽车和工业系统三大应用领域。",
-      "technical_summary": "本条仅依据RSS订阅摘要，未获取全文，以下仅为摘要中出现的表述。摘要给出功率GaN器件市场的增长预测：35%年复合增长率，2031年市场规模35亿美元。摘要列出的需求驱动领域为数据中心、电动汽车和工业系统。摘要未涉及具体器件结构、电压等级、拓扑、开关频率、效率或功率密度等参数。摘要未提及具体厂商、产品型号或产业化阶段信息。",
+      "plain_summary": "据标题信息，功率GaN器件市场预计以35%年复合增长率增长，2031年达到35亿美元。增长动力来自数据中心、电动汽车与工业系统。本条仅依据订阅摘要，未获取全文，具体数据来源无法核实。",
+      "technical_summary": "SOURCE_TEXT仅包含标题信息：功率GaN器件市场预计以35% CAGR增长，2031年规模达35亿美元，驱动领域为数据中心、电动汽车与工业系统。摘要未给出具体器件、拓扑或技术参数。本条仅依据订阅摘要，未获取全文，市场预测数据应视为来源声称。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -7344,20 +7318,20 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "摘要为市场规模与增速预测，未给出产业化阶段信息",
-        "target": ""
+        "status": "功率GaN器件市场预测（据标题）",
+        "target": "2031年35亿美元市场规模"
       },
       "evidence": {
         "confirmed_facts": [],
         "source_claims": [
-          "功率GaN器件市场以35%年复合增长率增长",
-          "2031年市场规模达35亿美元",
-          "增长由数据中心、电动汽车和工业系统驱动"
+          "功率GaN器件市场35% CAGR",
+          "2031年达35亿美元",
+          "由数据中心、电动汽车与工业系统驱动"
         ],
         "inferences": [],
         "unknowns": [
-          "具体器件参数、厂商与产品信息",
-          "预测机构与统计口径"
+          "预测机构",
+          "统计口径"
         ]
       },
       "sources": [],
@@ -7385,7 +7359,7 @@
       "radar_rank": 110
     },
     {
-      "id": "261206-22",
+      "id": "261206-20",
       "title": "NC State, New York Power Authority and EPRI Demonstrate Solid State Transformer Success Under Real World Conditions - NC State News",
       "source_type": "国际资讯",
       "primary_source": "NC State News",
@@ -7394,9 +7368,9 @@
       "category": [
         "sst"
       ],
-      "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，未获取全文。摘要称北卡罗来纳州立大学、纽约电力局与EPRI联合展示了固态变压器在真实工况下的运行成果。摘要未给出电压等级、容量、效率或测试时长等具体数据。",
-      "technical_summary": "本条仅依据RSS订阅摘要，未获取全文，以下仅为摘要中出现的表述。摘要显示参与方为NC State、New York Power Authority与EPRI，内容为固态变压器在真实世界条件下的演示。摘要未披露拓扑结构、器件类型、电压与功率等级、开关频率、效率或控制策略。摘要未说明示范地点、运行时长与并网方式。结论性表述仅为“演示成功”，具体性能指标未在摘要中出现。",
+      "importance": "重点",
+      "plain_summary": "据标题信息，北卡罗来纳州立大学、纽约电力局与EPRI在真实工况下演示了固态变压器。本条仅依据订阅摘要，未获取全文，演示的具体条件与结果无法确认。",
+      "technical_summary": "SOURCE_TEXT仅包含标题信息：NC State、New York Power Authority与EPRI在真实世界条件下演示固态变压器成功运行。摘要未给出拓扑、电压等级、功率容量、器件或控制方式。本条仅依据订阅摘要，未获取全文。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -7407,22 +7381,24 @@
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": "电力系统真实工况"
+        "application": "电网（真实工况演示）"
       },
       "industrialization": {
         "stage": "试点/示范",
-        "status": "摘要称在真实世界条件下完成固态变压器演示",
+        "status": "三方在真实工况下演示固态变压器（据标题）",
         "target": ""
       },
       "evidence": {
         "confirmed_facts": [],
         "source_claims": [
-          "NC State、纽约电力局与EPRI在真实世界条件下演示固态变压器并称取得成功"
+          "NC State、NYPA与EPRI在真实世界条件下演示固态变压器成功"
         ],
         "inferences": [],
         "unknowns": [
-          "电压、功率、效率等具体参数",
-          "示范地点与运行时长"
+          "电压等级",
+          "功率容量",
+          "拓扑与器件",
+          "演示地点与时长"
         ]
       },
       "sources": [],
@@ -8433,7 +8409,7 @@
       "radar_rank": 124
     },
     {
-      "id": "261206-24",
+      "id": "261206-21",
       "title": "Samsung Electronics to Begin Mass Production of GaN Power Semiconductors, Expanding Foundry Footprint - THE ELEC, Korea Electronics Industry Media",
       "source_type": "国际资讯",
       "primary_source": "THE ELEC, Korea Electronics Industry Media",
@@ -8442,14 +8418,14 @@
       "category": [
         "gan"
       ],
-      "importance": "重点",
-      "plain_summary": "本条仅依据订阅摘要，未获取全文。摘要称三星电子将开始量产GaN功率半导体，并借此扩大其代工业务布局。摘要未给出量产时间表、工艺节点、电压等级或客户信息。",
-      "technical_summary": "本条仅依据RSS订阅摘要，未获取全文，以下仅为摘要中出现的表述。摘要称三星电子将启动GaN功率半导体的量产，并将其定位为扩大代工业务版图的一步。摘要未披露器件电压等级、导通电阻、工艺平台、衬底类型或封装形式。摘要未提及目标应用、产能规模与投产时间。量产表述来自媒体标题，具体进度与产品规格未在摘要中给出。",
+      "importance": "一般",
+      "plain_summary": "本条仅依据订阅源摘要，而非文章全文，因此可确认的信息有限。摘要显示，三星电子将开始量产氮化镓（GaN）功率半导体，并借此扩展其代工业务版图。报道来源为韩国电子产业媒体 THE ELEC。摘要未披露量产时间表、产品规格、产能或客户等细节。",
+      "technical_summary": "本条仅依据 RSS 摘要，未包含全文技术细节。摘要明确提及的对象为 GaN 功率半导体，并指出三星电子将进入量产阶段，同时将其定位为代工业务版图的扩展。摘要未给出器件电压等级、导通电阻、拓扑、封装、开关频率、效率或可靠性数据，也未说明所采用的工艺平台或代工产线信息。因此本条只能确认“GaN 功率半导体”与“量产启动”这一事件方向，具体技术参数与产品形态需以全文为准。",
       "technical": {
         "voltage": "",
         "power": "",
         "topology": "",
-        "device": "GaN功率半导体",
+        "device": "GaN 功率半导体",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
@@ -8459,19 +8435,25 @@
       },
       "industrialization": {
         "stage": "量产",
-        "status": "摘要称三星电子将开始GaN功率半导体量产，并扩大代工布局",
-        "target": ""
+        "status": "来源摘要称三星电子将开始量产 GaN 功率半导体，并扩展代工业务版图；具体产线、产能与时间表未在摘要中给出。",
+        "target": "GaN 功率半导体代工业务"
       },
       "evidence": {
-        "confirmed_facts": [],
+        "confirmed_facts": [
+          "SOURCE_TEXT 为 THE ELEC 的 RSS 摘要，标题称三星电子将开始量产 GaN 功率半导体并扩展代工版图。",
+          "SOURCE_TEXT 明确出现“GaN Power Semiconductors”与“Mass Production”表述。"
+        ],
         "source_claims": [
-          "三星电子将开始量产GaN功率半导体",
-          "此举用于扩大其代工业务布局"
+          "三星电子将开始量产 GaN 功率半导体（来源标题声称）。",
+          "该举措将扩展三星电子的代工业务版图（来源标题声称）。"
         ],
         "inferences": [],
         "unknowns": [
-          "量产时间表、工艺平台与产品规格",
-          "目标应用与客户"
+          "量产启动的具体时间",
+          "产品电压/电流规格与封装形式",
+          "所用工艺平台与产线",
+          "产能规模与目标客户",
+          "器件可靠性与认证状态"
         ]
       },
       "sources": [],
@@ -8636,34 +8618,26 @@
     }
   ],
   "directions": {
-    "固态变压器": "LWT 将在 PCIM Asia 新德里展示固态变压器技术；BNEF 座谈会讨论 AI 数据中心热潮推动固态变压器技术关注度上升。两条均为摘要级信息，未披露技术参数。",
-    "SiC 器件": "Onsemi 推出首个沟槽型 SiC 平台 EliteSiC M4，并扩大与丰田自动织机、Nidec Mobility 的汽车功率合作，供应 EliteSiC JFET。",
-    "800V 直流与 AI 数据中心供电": "市场报告称 AI 数据中心转向 800 VDC；TDK 扩展 i1C 升降压转换器；Empower 讨论 FinFast IVR 与硅电容在 AI 供电中的应用。",
-    "光伏市场": "新兴光伏市场沿大型招标与屋顶分布式两条路径增长，电网、储能、融资与质量成为关键约束。",
-    "sic_gan_motor_drive": "SiC驱动交流电机电压应力分布不均的自适应缓解，采用含快速GaN开关的智能线圈（仅摘要级信息）",
-    "power_device_release": "80V STripFET F8功率MOSFET面向工业与汽车，220A漏极电流、低栅极电荷",
-    "ai_datacenter_power": "800V直流原生供电与中压固态变压器直接为AI数据中心供电成为两条并行路线",
-    "sst_mv": "特斯拉Powercore中压平台搭载7.4MW固态变压器",
-    "grid_forming_storage": "构网型储能PCS与BESS订单在澳洲落地",
-    "power_semiconductor_industry": "印度功率半导体产业从设计到认证的能力边界受到关注",
-    "lv_mv_engineering": "变电站电磁场暴露与电缆接地方式选型等工程基础议题",
-    "gan_power_device": "摘要层面显示功率GaN器件市场被预测以35%年复合增长率扩张至2031年35亿美元，同时三星电子被报道将启动GaN功率半导体量产并扩展代工布局；两条均为订阅摘要，缺少器件参数与产能细节。",
-    "sst": "NC State、纽约电力局与EPRI被报道在真实工况下完成固态变压器演示，摘要未给出电压、容量与效率数据。",
-    "grid_forming": "科华数能与TÜV莱茵联合发布构网型技术白皮书并提供下载，摘要未披露技术指标与测试结论。"
+    "800VDC 数据中心供电": "事件 261206-02 仅以摘要形式提及 AI 数据中心转向 800 VDC 的市场预测，无工程细节。",
+    "SiC 器件与汽车应用": "安森美沟槽型 SiC 平台 EliteSiC M4 面向电动汽车牵引逆变器和 AI 数据中心（261206-04）；安森美向 Nidec Mobility 供应 EliteSiC JFET 用于混动转换器（261206-08）。",
+    "固态变压器": "BNEF 小组讨论提及 AI 数据中心热潮带动固态变压器关注（261206-06），无技术参数。",
+    "光伏新兴市场": "新兴光伏市场沿大型招标与屋顶分布式两条路径增长，电网、储能、融资与质量成为关键约束（261206-01）。",
+    "ai_data_center_power": "800V直流原生供电与中压固态变压器直接供电成为AI数据中心供电的两条来源声称路径（261206-14、261206-18）；功率GaN市场增长亦被归因于数据中心需求（261206-19）。",
+    "solid_state_transformer": "固态变压器在真实工况下的示范（261206-20）与7.4MW级中压平台发布（261206-14）同期出现，均仅依据标题信息。",
+    "power_semiconductor_supply_chain": "印度功率半导体产业从设计到认证的能力建设成为PCIM India 2026议题（261206-12）；ST扩充80V工业与汽车MOSFET产品（261206-11）。",
+    "grid_forming_storage": "阳光电源获澳大利亚Hazelwood BESS 2的PCS与BESS订单，标题关联构网型储能（261206-16）。",
+    "gan": "三星电子 GaN 功率半导体量产动向（仅据 RSS 摘要，细节待全文核实）。"
   },
   "observations": [
-    "本期多条事件为 RSS 摘要级信息，技术参数与产业化状态披露有限。",
-    "固态变压器方向出现两条独立信号：LWT 展会展示与 BNEF 座谈会讨论，均指向 AI 数据中心等应用场景的关注度上升。",
-    "SiC 方向集中在 Onsemi，涵盖沟槽型平台发布与汽车客户合作。",
-    "800 VDC 与 AI 数据中心供电成为市场报告与器件厂商共同关注的方向。",
-    "多条事件为RSS摘要级信息，技术参数与结论均未验证，需谨慎引用",
-    "特斯拉7.4MW固态变压器与Bloom Energy 800V直流原生方案均指向AI数据中心供电，但两者技术路线与成熟度信息不足",
-    "企业宣传性表述（如Bloom Energy的成本与省变压器声称）应标注为来源声称",
-    "四条事件均为RSS订阅摘要，未获取全文，技术参数与结论性数据普遍缺失。",
-    "GaN方向同时出现市场增速预测与三星量产动向两条摘要，但均无器件规格与产能信息。",
-    "固态变压器与构网型两条摘要停留在演示与白皮书发布层面，未提供可核验的性能指标。"
+    "多条事件为 RSS 摘要，缺少全文，技术参数与结论有限，需谨慎引用。",
+    "安森美在 SiC 领域同时推进沟槽型平台与汽车客户合作，但摘要未披露参数与量产节点。",
+    "AI 数据中心供电成为 800 VDC、固态变压器、IVR 与硅电容等多条技术线索的共同驱动因素。",
+    "本期多条事件仅有标题级SOURCE_TEXT，技术参数与结论无法核实，需谨慎引用。",
+    "261206-13标注为full_article但SOURCE_TEXT实为RSS摘要，已按摘要处理。",
+    "261206-15与261206-17为技术综述类文章，非产品事件，其category标签与内容关联度有限。",
+    "本条为 RSS 摘要级信息，source_content_status 为 rss_only，技术参数与产业化细节均未在 SOURCE_TEXT 中出现。"
   ],
-  "quality_notes": "全部事件source_content_status为rss_only，仅能依据标题级摘要陈述；已避免补充器件参数、拓扑细节与产业化结论，企业或机构表述均按来源声称处理。",
+  "quality_notes": "本条仅依据订阅摘要而非全文，标题中的“将开始量产”属来源声称，未获全文参数与时间表佐证；技术字段除器件类型外均无 SOURCE_TEXT 依据，故留空。",
   "daily_summary": "2026-12-06 今日技术简报：共 0 条已验证事件。该时间范围暂无已验证事件。",
   "daily_highlights": [],
   "daily_focus": [
