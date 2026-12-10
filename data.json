@@ -1,11 +1,75 @@
 {
   "schema_version": "3.4",
-  "updated": "2026-12-10T03:44:28.974874+08:00",
+  "updated": "2026-12-10T20:10:59.320186+08:00",
   "report_date": "2026-12-10",
-  "event_count": 136,
+  "event_count": 137,
   "events": [
     {
-      "id": "261209-01",
+      "id": "261210-01",
+      "title": "JBM Group, Haryana government and Fraunhofer IISB partner for semiconductor, power electronics and BESS centres - Powerline Magazine",
+      "source_type": "国际资讯",
+      "primary_source": "Powerline Magazine",
+      "published_at": "2026-12-10T05:42:13+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTHNiMXV6dTYzZFQ5UzhOX1pGV2JXdDJlaWZzNUNFMlhTcGdsdFlkTDFndS1nRGNiVzVJT3NVZnRJQno1VWZtNnB3MGxHMFh2eTRwejBKSkt2dWpERjkwYjVrcE1yM2xXcDhVNjJ0ZjlBYjYxVGNmX3plT1Q5SjEtMDJkRlhLNkw3WnB2YUMxdDhfcXB3SFozLVp5YWZEZWlJV0R3QlFmVlBGeEhUVklfS0dQTlpYZEV3M0RSaGxZVFNUX3FJdDJSaEdwQnlPR0MzLWtEZ21peldKUks1N28waG9R?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": [],
+      "importance": "一般",
+      "plain_summary": "据Powerline Magazine报道，JBM Group、哈里亚纳邦政府与Fraunhofer IISB建立合作，共同推进半导体、电力电子和电池储能系统（BESS）相关中心的建设。该消息仅来自订阅摘要，未提供中心选址、投资规模、建设时间表或具体技术方向等细节。",
+      "technical_summary": "本条仅依据RSS订阅摘要，未获取全文。摘要显示三方合作范围覆盖半导体、电力电子与BESS三类中心。摘要未披露任何器件类型、拓扑、电压/功率等级、控制方案或实验数据。",
+      "technical": {
+        "voltage": "",
+        "power": "",
+        "topology": "",
+        "device": "",
+        "switching_frequency": "",
+        "efficiency": "",
+        "power_density": "",
+        "isolation": "",
+        "control": "",
+        "application": ""
+      },
+      "industrialization": {
+        "stage": "未知",
+        "status": "三方宣布合作建设半导体、电力电子与BESS中心，具体进展未披露",
+        "target": ""
+      },
+      "evidence": {
+        "confirmed_facts": [
+          "JBM Group、哈里亚纳邦政府与Fraunhofer IISB建立合作",
+          "合作涉及半导体、电力电子和BESS中心"
+        ],
+        "source_claims": [],
+        "inferences": [],
+        "unknowns": [
+          "中心选址",
+          "投资规模",
+          "建设时间表",
+          "技术方向细节"
+        ]
+      },
+      "sources": [],
+      "summary_raw": "JBM Group, Haryana government and Fraunhofer IISB partner for semiconductor, power electronics and BESS centres Powerline Magazine",
+      "source_text": "JBM Group, Haryana government and Fraunhofer IISB partner for semiconductor, power electronics and BESS centres Powerline Magazine",
+      "source_content_status": "rss_only",
+      "published_date": "2026-12-10",
+      "relevance_score": 44,
+      "relevance_factors": {
+        "focus_match": 35,
+        "technical_density": 35,
+        "engineering_usability": 80,
+        "matched_topics": []
+      },
+      "heat_score": 74,
+      "heat_factors": {
+        "freshness": 100,
+        "multi_source": 45,
+        "source_authority": 58
+      },
+      "technical_depth_score": 35,
+      "radar_score": 52,
+      "radar_rank": 1
+    },
+    {
+      "id": "261210-02",
       "title": "Power Electronics Course with QSPICE (Episode 21): SCRs",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -13,35 +77,37 @@
       "link": "https://www.powerelectronicsnews.com/power-electronics-course-with-qspice-episode-21-scrs/",
       "category": [],
       "importance": "一般",
-      "plain_summary": "这是一篇电力电子教学课程的第21期内容，主题是SCR（可控硅整流器）。文章借助QSPICE仿真，演示SCR如何通过门极脉冲触发导通（latch on），以及在直流电路中如何关断。示例电路采用按钮控制灯的电路。内容属于教学演示性质，不涉及产品或产业进展。",
-      "technical_summary": "该课程使用QSPICE仿真工具演示SCR的工作行为。仿真展示了SCR在门极脉冲作用下发生闩锁导通的过程。在直流电路场景中，仿真还演示了SCR的关断过程。教学示例采用按钮开关控制灯的电路来呈现上述导通与关断行为。内容定位于器件原理与仿真教学，未涉及具体电压、电流参数或拓扑设计。",
+      "plain_summary": "Power Electronics News发布QSPICE电力电子课程第21期，主题为SCR（晶闸管）。内容通过QSPICE仿真展示SCR在门极脉冲触发下导通（latch on）以及在直流电路中关断的过程，并以按钮灯电路作为示例。该消息仅来自订阅摘要。",
+      "technical_summary": "本条仅依据RSS订阅摘要，未获取全文。摘要表明课程使用QSPICE仿真演示SCR的门极脉冲触发导通与直流电路中的关断行为，示例电路为按钮灯电路。摘要未给出具体电压、电流、门极驱动参数或仿真模型细节。",
       "technical": {
         "voltage": "",
         "power": "",
         "topology": "",
-        "device": "SCR",
+        "device": "SCR（晶闸管）",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
         "isolation": "",
         "control": "门极脉冲触发",
-        "application": ""
+        "application": "教学示例（按钮灯电路）"
       },
       "industrialization": {
         "stage": "未知",
-        "status": "教学课程内容",
+        "status": "教学课程内容发布",
         "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "使用QSPICE仿真演示SCR",
-          "仿真展示SCR通过门极脉冲闩锁导通",
-          "仿真展示SCR在直流电路中的关断",
-          "示例为按钮控制灯的电路"
+          "课程主题为SCR",
+          "使用QSPICE仿真演示SCR门极脉冲触发导通与直流关断",
+          "示例为按钮灯电路"
         ],
         "source_claims": [],
         "inferences": [],
-        "unknowns": []
+        "unknowns": [
+          "具体电气参数",
+          "仿真模型细节"
+        ]
       },
       "sources": [],
       "summary_raw": "QSPICE simulations show how an SCR latches on with a gate pulse and turns off in DC circuits, using a push-button lamp circuit as an example. The post Power Electronics Course with QSPICE (Episode 21): SCRs appeared first on Power Electronics News .",
@@ -55,15 +121,15 @@
         "engineering_usability": 80,
         "matched_topics": []
       },
-      "heat_score": 74,
+      "heat_score": 67,
       "heat_factors": {
-        "freshness": 100,
+        "freshness": 85,
         "multi_source": 45,
         "source_authority": 58
       },
-      "technical_depth_score": 53,
+      "technical_depth_score": 62,
       "radar_score": 56,
-      "radar_rank": 1
+      "radar_rank": 2
     },
     {
       "id": "261209-02",
@@ -114,18 +180,18 @@
         "engineering_usability": 80,
         "matched_topics": []
       },
-      "heat_score": 74,
+      "heat_score": 67,
       "heat_factors": {
-        "freshness": 100,
+        "freshness": 85,
         "multi_source": 45,
         "source_authority": 58
       },
       "technical_depth_score": 35,
-      "radar_score": 52,
-      "radar_rank": 2
+      "radar_score": 50,
+      "radar_rank": 3
     },
     {
-      "id": "261209-03",
+      "id": "261210-03",
       "title": "Improved Short-Circuit Performance for GaN GIT HEMTs in Motor Drive Applications",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -135,8 +201,8 @@
         "gan"
       ],
       "importance": "一般",
-      "plain_summary": "文章介绍了一种栅极驱动与检测方案，用于改善GaN GIT型HEMT器件的短路性能。应用背景为电机驱动。该信息来自订阅摘要，未披露具体电路结构、检测阈值或实验数据。",
-      "technical_summary": "本条仅依据订阅摘要，未获取全文。摘要指出所述栅极驱动与检测（sense）方案可改善GaN HEMT中GIT版本的短路（SC）性能。器件类型为GaN GIT HEMT，应用场景为电机驱动。摘要未给出短路耐受时间、检测响应速度、栅极驱动电压或保护阈值等参数。也未说明拓扑结构或实验验证条件。",
+      "plain_summary": "Power Electronics News刊文介绍一种栅极驱动与检测方案，用于改善GaN GIT HEMT器件的短路（SC）性能，应用背景为电机驱动。该消息仅来自订阅摘要，未提供具体电路结构、参数或测试结果。",
+      "technical_summary": "本条仅依据RSS订阅摘要，未获取全文。摘要指出所述栅极驱动与检测（sense）方案可改善GaN HEMT的GIT版本的短路性能，应用指向电机驱动。摘要未披露驱动电压、检测阈值、短路耐受时间、拓扑或实验数据。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -151,17 +217,22 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "",
+        "status": "技术方案介绍",
         "target": ""
       },
       "evidence": {
         "confirmed_facts": [
           "所述栅极驱动与检测方案改善GaN GIT HEMT的短路性能",
-          "应用场景为电机驱动"
+          "应用背景为电机驱动"
         ],
         "source_claims": [],
         "inferences": [],
-        "unknowns": []
+        "unknowns": [
+          "驱动电压",
+          "检测阈值",
+          "短路耐受时间",
+          "实验数据"
+        ]
       },
       "sources": [],
       "summary_raw": "The gate driver and sense scheme described in this article improves the SC performance of the GIT version of the GaN HEMT device. The post Improved Short-Circuit Performance for GaN GIT HEMTs in Motor Drive Applications appeared first on Power Electronics News .",
@@ -177,15 +248,15 @@
           "SiC/GaN"
         ]
       },
-      "heat_score": 67,
+      "heat_score": 60,
       "heat_factors": {
-        "freshness": 85,
+        "freshness": 70,
         "multi_source": 45,
         "source_authority": 58
       },
       "technical_depth_score": 62,
-      "radar_score": 59,
-      "radar_rank": 3
+      "radar_score": 58,
+      "radar_rank": 4
     },
     {
       "id": "261208-01",
@@ -240,18 +311,18 @@
         "engineering_usability": 80,
         "matched_topics": []
       },
-      "heat_score": 67,
+      "heat_score": 60,
       "heat_factors": {
-        "freshness": 85,
+        "freshness": 70,
         "multi_source": 45,
         "source_authority": 58
       },
       "technical_depth_score": 35,
-      "radar_score": 50,
-      "radar_rank": 4
+      "radar_score": 48,
+      "radar_rank": 5
     },
     {
-      "id": "261209-04",
+      "id": "261210-04",
       "title": "Onsemi EliteSiC M4 Moves to Trench SiC MOSFET Architecture",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -261,8 +332,8 @@
         "sic"
       ],
       "importance": "重点",
-      "plain_summary": "Onsemi的EliteSiC M4平台从平面SiC MOSFET转向沟槽（trench）架构。报道指出，这一转变在沟道密度、开关电容与栅氧化层可靠性之间带来新的权衡。该信息来自订阅摘要，未披露具体电学参数或量产时间。",
-      "technical_summary": "本条仅依据订阅摘要，未获取全文。摘要显示Onsemi EliteSiC M4由平面（planar）SiC MOSFET转向沟槽（trench）SiC MOSFET架构。架构变化涉及沟道密度、开关电容与栅氧化层可靠性之间的权衡关系。摘要未给出导通电阻、击穿电压、栅极电荷或可靠性测试数据。也未说明该平台的量产状态或具体应用导入情况。",
+      "plain_summary": "Power Electronics News报道，Onsemi的EliteSiC M4从平面SiC MOSFET转向沟槽（trench）SiC MOSFET架构。报道指出这一转变带来沟道密度、开关电容与栅氧化层可靠性之间的权衡。该消息仅来自订阅摘要，未给出具体参数或量产信息。",
+      "technical_summary": "本条仅依据RSS订阅摘要，未获取全文。摘要表明EliteSiC M4由平面架构转为沟槽SiC MOSFET架构，并指出该架构变化涉及沟道密度、开关电容与栅氧化层可靠性之间的权衡。摘要未披露耐压等级、导通电阻、栅极电压、开关频率或可靠性测试数据。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -277,17 +348,22 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "平台架构由平面转向沟槽",
+        "status": "产品平台架构转向沟槽SiC MOSFET",
         "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "Onsemi EliteSiC M4从平面SiC MOSFET转向沟槽SiC MOSFET架构",
-          "该转变涉及沟道密度、开关电容与栅氧化层可靠性的权衡"
+          "EliteSiC M4从平面转向沟槽SiC MOSFET架构",
+          "架构变化涉及沟道密度、开关电容与栅氧化层可靠性的权衡"
         ],
         "source_claims": [],
         "inferences": [],
-        "unknowns": []
+        "unknowns": [
+          "耐压等级",
+          "导通电阻",
+          "可靠性测试数据",
+          "量产状态"
+        ]
       },
       "sources": [],
       "summary_raw": "Onsemi's EliteSiC M4 shifts from planar to trench SiC MOSFETs, raising trade-offs among channel density, switching capacitance, and gate oxide reliability. The post Onsemi EliteSiC M4 Moves to Trench SiC MOSFET Architecture appeared first on Power Electronics News .",
@@ -303,18 +379,18 @@
           "SiC/GaN"
         ]
       },
-      "heat_score": 60,
+      "heat_score": 53,
       "heat_factors": {
-        "freshness": 70,
+        "freshness": 55,
         "multi_source": 45,
         "source_authority": 58
       },
       "technical_depth_score": 44,
-      "radar_score": 54,
-      "radar_rank": 5
+      "radar_score": 52,
+      "radar_rank": 6
     },
     {
-      "id": "261209-06",
+      "id": "261210-06",
       "title": "Solid-State Transformer Industry Growth: From Billions to Hundreds of Billions Market Size, 10+ to 500+ Enterprises – How Businesses Break Through Competition & Gain Competitive Edge - 36Kr",
       "source_type": "国际资讯",
       "primary_source": "36Kr",
@@ -324,8 +400,8 @@
         "sst"
       ],
       "importance": "一般",
-      "plain_summary": "36Kr刊文讨论固态变压器行业的增长态势，标题称市场规模从数十亿级迈向数千亿级，企业数量从10余家增至500余家。该信息来自订阅摘要，仅呈现标题层面的市场描述，未提供数据来源、统计口径或时间区间。",
-      "technical_summary": "本条仅依据订阅摘要，未获取全文。摘要以标题形式给出固态变压器行业的市场规模与企业数量变化描述，即从数十亿到数千亿、从10余家企业到500余家企业。摘要未披露固态变压器所采用的拓扑、器件、电压等级或功率等级。也未说明市场数据的统计机构、口径与时间范围。",
+      "plain_summary": "36Kr刊文讨论固态变压器行业的增长，标题称市场规模从数十亿走向数千亿、参与企业从10余家增至500余家，并探讨企业如何突破竞争、获取竞争优势。该消息仅来自订阅摘要，市场规模与企业数量均为标题表述，未提供统计口径或来源。",
+      "technical_summary": "本条仅依据RSS订阅摘要，未获取全文。摘要仅涉及固态变压器行业的市场规模与企业数量增长及竞争格局讨论，未出现具体拓扑、器件、电压等级、功率等级或控制方案等技术信息。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -340,17 +416,23 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "",
-        "target": "固态变压器"
+        "status": "行业市场分析报道",
+        "target": ""
       },
       "evidence": {
-        "confirmed_facts": [],
+        "confirmed_facts": [
+          "报道主题为固态变压器行业增长与竞争格局"
+        ],
         "source_claims": [
-          "标题称固态变压器市场规模从数十亿迈向数千亿",
-          "标题称企业数量从10余家增至500余家"
+          "市场规模从数十亿走向数千亿",
+          "参与企业从10余家增至500余家"
         ],
         "inferences": [],
-        "unknowns": []
+        "unknowns": [
+          "统计口径",
+          "数据来源",
+          "技术细节"
+        ]
       },
       "sources": [],
       "summary_raw": "Solid-State Transformer Industry Growth: From Billions to Hundreds of Billions Market Size, 10+ to 500+ Enterprises – How Businesses Break Through Competition & Gain Competitive Edge 36Kr",
@@ -366,18 +448,18 @@
           "SST"
         ]
       },
-      "heat_score": 60,
+      "heat_score": 53,
       "heat_factors": {
-        "freshness": 70,
+        "freshness": 55,
         "multi_source": 45,
         "source_authority": 58
       },
       "technical_depth_score": 35,
-      "radar_score": 52,
-      "radar_rank": 6
+      "radar_score": 50,
+      "radar_rank": 7
     },
     {
-      "id": "261209-05",
+      "id": "261210-05",
       "title": "Indium Corporation Expert to Examine Gallium-Based Alloys for Power Electronics Thermal Management at PCIM India - Electronic Engineering Journal",
       "source_type": "国际资讯",
       "primary_source": "Electronic Engineering Journal",
@@ -385,8 +467,8 @@
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNOVRSTUM1TTlEaXhaTnlEUGVaOTRmTTVMSW9MZ2ZveWhBMG9kUE4yR2RXR3Jic25XRHpIenRZcWNYSjdtYkV1OF9lNEJvOW9iLUttMlZjZDVoQk5GWWt6dGJ2aHpXU1YtLWhCaC1icDBWWkhtQUZwc3pDNEpsak01amlEUGJnZ2Z5Y1hvVk1DenBLWk82RGpjcnhPOVN4T3NOeURpWEhrcXhBc3NGR0hJYnl1TXNpd1Y2WkNaSFdZV2JvVi11OVBTQ211RmE2UHNKdjJ5RHR5NkZPOTFnVjl5S1FVMjNQTEdL?oc=5&hl=en-US&gl=US&ceid=US:en",
       "category": [],
       "importance": "一般",
-      "plain_summary": "Indium Corporation的专家将在PCIM India会议上探讨镓基合金在电力电子热管理中的应用。该信息来自订阅摘要，仅披露会议演讲主题与机构，未提供材料配方、热性能数据或产品信息。",
-      "technical_summary": "本条仅依据订阅摘要，未获取全文。摘要显示Indium Corporation专家将在PCIM India就镓基合金用于电力电子热管理进行演讲。主题属于热管理材料方向，涉及镓基合金。摘要未披露合金成分、导热系数、界面热阻或与功率模块的集成方式。也未说明是否已有对应产品或应用案例。",
+      "plain_summary": "据Electronic Engineering Journal报道，Indium Corporation的一位专家将在PCIM India上探讨用于电力电子热管理的镓基合金。该消息仅来自订阅摘要，未提供合金成分、热性能参数或应用案例等细节。",
+      "technical_summary": "本条仅依据RSS订阅摘要，未获取全文。摘要显示议题为镓基合金在电力电子热管理中的应用，场合为PCIM India。摘要未披露导热系数、界面材料形式、适用功率等级或测试数据。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -401,7 +483,7 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "会议演讲",
+        "status": "会议演讲议题",
         "target": ""
       },
       "evidence": {
@@ -410,7 +492,11 @@
         ],
         "source_claims": [],
         "inferences": [],
-        "unknowns": []
+        "unknowns": [
+          "合金成分",
+          "热性能参数",
+          "应用案例"
+        ]
       },
       "sources": [],
       "summary_raw": "Indium Corporation Expert to Examine Gallium-Based Alloys for Power Electronics Thermal Management at PCIM India Electronic Engineering Journal",
@@ -424,15 +510,15 @@
         "engineering_usability": 80,
         "matched_topics": []
       },
-      "heat_score": 60,
+      "heat_score": 53,
       "heat_factors": {
-        "freshness": 70,
+        "freshness": 55,
         "multi_source": 45,
         "source_authority": 58
       },
       "technical_depth_score": 44,
-      "radar_score": 49,
-      "radar_rank": 7
+      "radar_score": 48,
+      "radar_rank": 8
     },
     {
       "id": "261209-07",
@@ -487,15 +573,15 @@
           "800V/AI DC"
         ]
       },
-      "heat_score": 47,
+      "heat_score": 40,
       "heat_factors": {
-        "freshness": 40,
+        "freshness": 25,
         "multi_source": 45,
         "source_authority": 58
       },
       "technical_depth_score": 53,
-      "radar_score": 52,
-      "radar_rank": 8
+      "radar_score": 50,
+      "radar_rank": 9
     },
     {
       "id": "261207-01",
@@ -560,15 +646,15 @@
           "DAB/CLLC/LLC"
         ]
       },
-      "heat_score": 47,
+      "heat_score": 40,
       "heat_factors": {
-        "freshness": 40,
+        "freshness": 25,
         "multi_source": 45,
         "source_authority": 58
       },
       "technical_depth_score": 44,
-      "radar_score": 50,
-      "radar_rank": 9
+      "radar_score": 48,
+      "radar_rank": 10
     },
     {
       "id": "261207-02",
@@ -624,15 +710,15 @@
           "SST"
         ]
       },
-      "heat_score": 47,
+      "heat_score": 40,
       "heat_factors": {
-        "freshness": 40,
+        "freshness": 25,
         "multi_source": 45,
         "source_authority": 58
       },
       "technical_depth_score": 35,
-      "radar_score": 48,
-      "radar_rank": 10
+      "radar_score": 47,
+      "radar_rank": 11
     },
     {
       "id": "261205-01",
@@ -700,18 +786,18 @@
           "GFM/PCS"
         ]
       },
-      "heat_score": 40,
+      "heat_score": 38,
       "heat_factors": {
-        "freshness": 25,
+        "freshness": 20,
         "multi_source": 45,
         "source_authority": 58
       },
       "technical_depth_score": 89,
-      "radar_score": 60,
-      "radar_rank": 11
+      "radar_score": 59,
+      "radar_rank": 12
     },
     {
-      "id": "261209-10",
+      "id": "261210-09",
       "title": "TDK Expands i1C DC-DC Converter Series for Physical AI Systems",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -720,13 +806,13 @@
       "category": [
         "sic"
       ],
-      "importance": "一般",
-      "plain_summary": "TDK为其i1C系列新增两款升降压（buck-boost）转换器，输出功率最高300W，效率可达98%，面向紧凑型电池供电系统。该信息来自订阅摘要，未披露输入电压范围、封装尺寸或量产状态。",
-      "technical_summary": "本条仅依据订阅摘要，未获取全文。摘要显示TDK在i1C系列中新增两款buck-boost转换器。产品输出功率最高300W，效率可达98%。目标应用为紧凑型电池供电系统，报道将其与物理AI系统关联。摘要未给出输入电压范围、开关频率、封装尺寸或热性能数据。也未说明量产状态与价格。",
+      "importance": "重点",
+      "plain_summary": "Power Electronics News报道，TDK为i1C系列新增两款升降压（buck-boost）转换器，输出功率最高300W、效率达98%，面向紧凑型电池供电系统。该消息仅来自订阅摘要，输入电压范围、封装与量产状态未披露。",
+      "technical_summary": "本条仅依据RSS订阅摘要，未获取全文。摘要显示TDK i1C系列新增两款buck-boost转换器，输出功率最高300W，效率98%，面向紧凑型电池供电系统。摘要未披露输入/输出电压范围、开关频率、拓扑细节、封装尺寸或隔离方式。",
       "technical": {
         "voltage": "",
         "power": "最高300W输出",
-        "topology": "buck-boost",
+        "topology": "buck-boost（升降压）",
         "device": "",
         "switching_frequency": "",
         "efficiency": "98%",
@@ -737,19 +823,24 @@
       },
       "industrialization": {
         "stage": "产品发布",
-        "status": "i1C系列新增两款转换器",
+        "status": "i1C系列新增两款buck-boost转换器",
         "target": "紧凑型电池供电系统"
       },
       "evidence": {
         "confirmed_facts": [
-          "TDK在i1C系列新增两款buck-boost转换器",
+          "TDK i1C系列新增两款buck-boost转换器",
           "输出功率最高300W",
-          "效率可达98%",
+          "效率98%",
           "面向紧凑型电池供电系统"
         ],
         "source_claims": [],
         "inferences": [],
-        "unknowns": []
+        "unknowns": [
+          "输入/输出电压范围",
+          "开关频率",
+          "封装尺寸",
+          "隔离方式"
+        ]
       },
       "sources": [],
       "summary_raw": "TDK adds two buck-boost converters to its i1C series, offering up to 300W output and 98% efficiency for compact battery-powered systems. The post TDK Expands i1C DC-DC Converter Series for Physical AI Systems appeared first on Power Electronics News .",
@@ -765,18 +856,18 @@
           "SiC/GaN"
         ]
       },
-      "heat_score": 40,
+      "heat_score": 38,
       "heat_factors": {
-        "freshness": 25,
+        "freshness": 20,
         "multi_source": 45,
         "source_authority": 58
       },
       "technical_depth_score": 71,
-      "radar_score": 55,
-      "radar_rank": 12
+      "radar_score": 54,
+      "radar_rank": 13
     },
     {
-      "id": "261209-09",
+      "id": "261210-08",
       "title": "Electronica 2026: Onsemi Takes on Trench For SiC",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -787,36 +878,40 @@
         "sic"
       ],
       "importance": "重点",
-      "plain_summary": "在Electronica 2026上，Onsemi介绍了EliteSiC M4，这是该公司首个基于沟槽结构的SiC平台。报道还提到该平台面向电动汽车牵引逆变器和AI数据中心的路线图。该信息来自订阅摘要，未披露具体参数或量产节点。",
-      "technical_summary": "本条仅依据订阅摘要，未获取全文。摘要显示Onsemi在Electronica 2026介绍EliteSiC M4，并称其为公司首个基于沟槽（trench）的SiC平台。摘要提到该平台面向电动汽车牵引逆变器与AI数据中心的路线图。摘要未给出电压等级、导通电阻、开关频率或可靠性数据。也未说明各应用方向的导入时间与量产状态。",
+      "plain_summary": "Power Electronics News在Electronica 2026相关报道中称，Onsemi介绍了EliteSiC M4，这是该公司首个基于沟槽的SiC平台，并介绍了面向电动汽车牵引逆变器和AI数据中心的产品路线图。该消息仅来自订阅摘要，具体参数与时间节点未披露。",
+      "technical_summary": "本条仅依据RSS订阅摘要，未获取全文。摘要表明EliteSiC M4为Onsemi首个沟槽基SiC平台，路线图面向电动汽车牵引逆变器与AI数据中心。摘要未披露耐压、导通电阻、开关频率、封装或量产时间等细节。",
       "technical": {
         "voltage": "",
         "power": "",
         "topology": "",
-        "device": "沟槽SiC MOSFET",
+        "device": "沟槽SiC MOSFET平台",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": "电动汽车牵引逆变器；AI数据中心"
+        "application": "电动汽车牵引逆变器、AI数据中心"
       },
       "industrialization": {
         "stage": "未知",
         "status": "平台发布与路线图介绍",
-        "target": "电动汽车牵引逆变器；AI数据中心"
+        "target": "电动汽车牵引逆变器、AI数据中心"
       },
       "evidence": {
         "confirmed_facts": [
-          "Onsemi在Electronica 2026介绍EliteSiC M4",
-          "EliteSiC M4被描述为公司首个基于沟槽的SiC平台",
-          "该平台有面向电动汽车牵引逆变器与AI数据中心的路线图"
+          "EliteSiC M4为Onsemi首个沟槽基SiC平台",
+          "路线图面向电动汽车牵引逆变器与AI数据中心"
         ],
         "source_claims": [
-          "EliteSiC M4为公司首个基于沟槽的SiC平台"
+          "首个沟槽基SiC平台（来源声称）"
         ],
         "inferences": [],
-        "unknowns": []
+        "unknowns": [
+          "耐压",
+          "导通电阻",
+          "量产时间",
+          "封装"
+        ]
       },
       "sources": [],
       "summary_raw": "Onsemi discuss EliteSiC M4, the company's first trench-based SiC platform, and its roadmap for EV traction inverters and AI data centers. The post Electronica 2026: Onsemi Takes on Trench For SiC appeared first on Power Electronics News .",
@@ -833,15 +928,15 @@
           "SiC/GaN"
         ]
       },
-      "heat_score": 40,
+      "heat_score": 38,
       "heat_factors": {
-        "freshness": 25,
+        "freshness": 20,
         "multi_source": 45,
         "source_authority": 58
       },
       "technical_depth_score": 53,
-      "radar_score": 54,
-      "radar_rank": 13
+      "radar_score": 53,
+      "radar_rank": 14
     },
     {
       "id": "261205-02",
@@ -905,18 +1000,18 @@
           "SiC/GaN"
         ]
       },
-      "heat_score": 40,
+      "heat_score": 38,
       "heat_factors": {
-        "freshness": 25,
+        "freshness": 20,
         "multi_source": 45,
         "source_authority": 58
       },
       "technical_depth_score": 62,
-      "radar_score": 53,
-      "radar_rank": 14
+      "radar_score": 52,
+      "radar_rank": 15
     },
     {
-      "id": "261209-08",
+      "id": "261210-07",
       "title": "Smart Coils Balance Voltage Stress in SiC-Driven Motors, PCIM India 2026, Rotor Accuracy Drives Motor Performance: Power Electronics Week Insights",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -926,13 +1021,13 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "这是Power Electronics News的一期周报汇总，列出本周重点文章主题，包括智能线圈平衡SiC驱动电机中的电压应力、PCIM India 2026，以及转子精度影响电机性能。该信息仅基于订阅摘要，未获取各篇文章全文，因此不展开具体技术细节。",
-      "technical_summary": "本条仅依据订阅摘要，未获取全文。摘要为周报导读，列出三个主题：智能线圈用于平衡SiC驱动电机中的电压应力；PCIM India 2026展会；转子精度对电机性能的影响。摘要未提供智能线圈的结构、SiC驱动下的电压应力数值、转子精度指标或相关实验数据。各主题的具体技术内容需以对应原文为准。",
+      "plain_summary": "Power Electronics News发布本周文章汇总，涉及智能线圈平衡SiC驱动电机中的电压应力、PCIM India 2026以及转子精度对电机性能的影响等主题。该消息仅来自订阅摘要，各主题的具体内容未展开。",
+      "technical_summary": "本条仅依据RSS订阅摘要，未获取全文。摘要列出的主题包括智能线圈用于平衡SiC驱动电机中的电压应力、PCIM India 2026展会以及转子精度对电机性能的影响。摘要未提供线圈结构、电压应力数值、SiC器件参数或实验数据。",
       "technical": {
         "voltage": "",
         "power": "",
         "topology": "",
-        "device": "SiC",
+        "device": "SiC器件（用于电机驱动）",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
@@ -942,18 +1037,20 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "周报导读",
+        "status": "文章汇总",
         "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "周报导读列出智能线圈平衡SiC驱动电机电压应力主题",
-          "周报导读列出PCIM India 2026主题",
-          "周报导读列出转子精度影响电机性能主题"
+          "汇总主题包括智能线圈平衡SiC驱动电机电压应力、PCIM India 2026、转子精度影响电机性能"
         ],
         "source_claims": [],
         "inferences": [],
-        "unknowns": []
+        "unknowns": [
+          "线圈结构",
+          "电压应力数值",
+          "SiC器件参数"
+        ]
       },
       "sources": [],
       "summary_raw": "Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on Smart Coils Balance Voltage Stress in SiC-Driven Motors, PCIM India 2026, and Rotor Accuracy Drives Motor Performance! The post Smart Coils Balance Voltage Stress in SiC-Driven Motors, PCIM India 2026, Rotor Accuracy Drives Motor Performance: Power Electronics Week Insights appeared first on Power Electronics News .",
@@ -969,18 +1066,18 @@
           "SiC/GaN"
         ]
       },
-      "heat_score": 40,
+      "heat_score": 38,
       "heat_factors": {
-        "freshness": 25,
+        "freshness": 20,
         "multi_source": 45,
         "source_authority": 58
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 15
+      "radar_rank": 16
     },
     {
-      "id": "261209-11",
+      "id": "261210-10",
       "title": "AI data centre boom fuels interest in emerging solid-state transformer technologies, BNEF panel hears - Energy-Storage.News",
       "source_type": "国际资讯",
       "primary_source": "Energy-Storage.News",
@@ -990,8 +1087,8 @@
         "sst"
       ],
       "importance": "一般",
-      "plain_summary": "据Energy-Storage.News报道，BNEF的一场专题讨论会上提到，AI数据中心的快速扩张正在推高业界对固态变压器这一新兴技术的兴趣。该报道仅给出会议主题层面的信息，未披露具体技术参数或项目细节。本条依据订阅摘要，未获取全文。",
-      "technical_summary": "本条仅依据RSS摘要，未获取全文。摘要显示，BNEF专题讨论会讨论了AI数据中心建设热潮与固态变压器技术关注度之间的关系。摘要未给出固态变压器所采用的器件、拓扑、电压等级、功率等级、控制方式或效率等参数，也未提及具体产品或示范项目。",
+      "plain_summary": "据Energy-Storage.News报道，在BNEF的一场小组讨论中，与会者表示AI数据中心热潮正推动业界对新兴固态变压器技术的兴趣上升。该消息仅来自订阅摘要，未提供具体技术方案、项目或数据。",
+      "technical_summary": "本条仅依据RSS订阅摘要，未获取全文。摘要仅表明AI数据中心需求带动对新兴固态变压器技术的关注，场合为BNEF小组讨论。摘要未披露拓扑、器件、电压等级、功率等级或示范项目信息。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -1006,18 +1103,19 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "",
+        "status": "行业讨论观点",
         "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "BNEF专题讨论会讨论了AI数据中心热潮与固态变压器技术关注度上升的关系"
+          "BNEF小组讨论认为AI数据中心热潮推动对新兴固态变压器技术的关注"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "固态变压器具体技术参数",
-          "相关产品或项目进展"
+          "具体技术方案",
+          "项目",
+          "数据"
         ]
       },
       "sources": [],
@@ -1034,18 +1132,18 @@
           "SST"
         ]
       },
-      "heat_score": 40,
+      "heat_score": 38,
       "heat_factors": {
-        "freshness": 25,
+        "freshness": 20,
         "multi_source": 45,
         "source_authority": 58
       },
       "technical_depth_score": 44,
-      "radar_score": 48,
-      "radar_rank": 16
+      "radar_score": 47,
+      "radar_rank": 17
     },
     {
-      "id": "261209-13",
+      "id": "261210-12",
       "title": "onsemi Expands Automotive Power Collaboration with Toyota Industries and Nidec Mobility",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -1055,8 +1153,8 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "据Power Electronics News报道，onsemi与丰田自动织机在电动压缩机方面开展合作，并向尼得科移动供应EliteSiC JFET，用于混合动力汽车变换器。本条依据订阅摘要，未获取全文，具体器件参数与供货规模未披露。",
-      "technical_summary": "本条仅依据RSS摘要，未获取全文。摘要显示，onsemi与丰田自动织机围绕电动压缩机展开合作，并向尼得科移动提供EliteSiC JFET，用于混合动力汽车变换器。摘要未给出器件耐压、导通电阻、变换器拓扑、开关频率或效率等参数。",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。onsemi与Toyota Industries在电动压缩机方面开展合作，并向Nidec Mobility供应EliteSiC JFET，用于混合动力汽车变换器。摘要未给出器件规格、供货规模或时间节点。",
+      "technical_summary": "本条仅依据RSS摘要，未获取全文。摘要明确：onsemi与Toyota Industries围绕电动压缩机展开合作；onsemi向Nidec Mobility供应EliteSiC JFET，用于混合动力汽车变换器。器件类型为SiC JFET，应用场景为车用电动压缩机与混动变换器。摘要未披露电压/电流等级、拓扑、开关频率、效率或封装形式，也未说明量产或定点状态。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -1067,23 +1165,24 @@
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": "电动压缩机、混合动力汽车变换器"
+        "application": "电动压缩机；混合动力汽车变换器"
       },
       "industrialization": {
         "stage": "未知",
-        "status": "",
-        "target": ""
+        "status": "摘要称合作扩大与器件供应",
+        "target": "Toyota Industries电动压缩机；Nidec Mobility混动变换器"
       },
       "evidence": {
         "confirmed_facts": [
-          "onsemi与丰田自动织机在电动压缩机方面合作",
-          "onsemi向尼得科移动供应EliteSiC JFET用于混动汽车变换器"
+          "onsemi与Toyota Industries在电动压缩机上合作",
+          "onsemi向Nidec Mobility供应EliteSiC JFET用于混动变换器"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "器件具体参数",
-          "供货规模与时间"
+          "器件电压/电流规格",
+          "供货量与合作期限",
+          "量产状态"
         ]
       },
       "sources": [],
@@ -1108,10 +1207,10 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 17
+      "radar_rank": 18
     },
     {
-      "id": "261209-12",
+      "id": "261210-11",
       "title": "Power Corner: Empower’s Mukund Krishna on IVRs, Silicon Capacitors, and Vertical Power",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -1119,13 +1218,13 @@
       "link": "https://www.powerelectronicsnews.com/power-corner-empowers-mukund-krishna-on-ivrs-silicon-capacitors-and-vertical-power/",
       "category": [],
       "importance": "一般",
-      "plain_summary": "Power Electronics News刊发对Empower的Mukund Krishna的访谈，介绍FinFast IVR与ECAP硅电容如何改变AI供电方式。Empower目前隶属ADI。本条依据订阅摘要，未获取全文，具体性能数据未披露。",
-      "technical_summary": "本条仅依据RSS摘要，未获取全文。摘要提到Empower（现属ADI）的FinFast IVR（集成电压调节器）与ECAP硅电容，讨论其对AI供电的影响，并涉及垂直供电概念。摘要未给出输入输出电压、电流、效率、开关频率、拓扑结构或封装形式等具体参数。",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。Empower现已并入ADI，其Mukund Krishna在访谈中介绍FinFast IVR与ECAP如何改变AI供电方式。摘要未给出具体参数、产品状态或验证结果。",
+      "technical_summary": "本条仅依据RSS摘要，未获取全文。摘要明确出现FinFast IVR（集成电压调节器）与ECAP（硅电容）两类器件，讨论主题为AI供电架构的改造，并涉及垂直供电概念。Empower现为ADI的一部分。摘要未披露拓扑、输入输出电压、电流等级、开关频率、效率或封装集成方式，也未说明样品或量产状态。",
       "technical": {
         "voltage": "",
         "power": "",
         "topology": "",
-        "device": "",
+        "device": "FinFast IVR；ECAP硅电容",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
@@ -1135,18 +1234,20 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "",
+        "status": "仅摘要提及Empower已并入ADI",
         "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "Empower现隶属ADI",
-          "访谈涉及FinFast IVR与ECAP硅电容及垂直供电"
+          "Empower现为ADI的一部分",
+          "访谈主题为FinFast IVR与ECAP对AI供电的影响"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "IVR与硅电容的具体参数与性能"
+          "IVR拓扑与电气参数",
+          "ECAP具体规格",
+          "产品化状态"
         ]
       },
       "sources": [],
@@ -1154,10 +1255,10 @@
       "source_text": "Now part of ADI, Empower's Mukund Krishna explains how FinFast IVRs and ECAPs reshape AI power delivery. The post Power Corner: Empower’s Mukund Krishna on IVRs, Silicon Capacitors, and Vertical Power appeared first on Power Electronics News .",
       "source_content_status": "rss_only",
       "published_date": "2026-12-03",
-      "relevance_score": 44,
+      "relevance_score": 46,
       "relevance_factors": {
         "focus_match": 35,
-        "technical_density": 35,
+        "technical_density": 43,
         "engineering_usability": 80,
         "matched_topics": []
       },
@@ -1167,12 +1268,12 @@
         "multi_source": 45,
         "source_authority": 58
       },
-      "technical_depth_score": 44,
-      "radar_score": 44,
-      "radar_rank": 18
+      "technical_depth_score": 53,
+      "radar_score": 46,
+      "radar_rank": 19
     },
     {
-      "id": "261209-15",
+      "id": "261210-14",
       "title": "Smart Coils: A Solution to Uneven Voltage Stress Distribution in SiC-Driven AC Motors",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -1183,13 +1284,13 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "Power Electronics News刊文介绍一种采用快速GaN开关的智能线圈，作为自适应缓解手段，用于改善SiC驱动交流电机中的电压应力分布不均问题。本条依据订阅摘要，未获取全文，具体电路结构与实验数据未披露。",
-      "technical_summary": "本条仅依据RSS摘要，未获取全文。摘要显示，文章讨论以智能线圈实现的自适应缓解技术，用于应对SiC驱动交流电机中电压应力分布不均的问题，智能线圈内含快速GaN开关。摘要未给出线圈结构、开关参数、控制策略或实验验证结果。",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。文章讨论一种自适应缓解技术，用带快速GaN开关的智能线圈来改善SiC驱动交流电机中的电压应力分布。摘要未给出实验数据、电机功率等级或验证结论。",
+      "technical_summary": "本条仅依据RSS摘要，未获取全文。摘要明确：针对SiC驱动交流电机中电压应力分布不均的问题，采用带快速GaN开关的智能线圈作为自适应缓解手段。涉及器件为SiC（驱动侧）与GaN开关（线圈侧），方法属性为应力分布的自适应抑制。摘要未披露线圈结构、开关频率、电压等级、电机功率、实验平台或效果量化数据。",
       "technical": {
         "voltage": "",
         "power": "",
         "topology": "",
-        "device": "GaN开关",
+        "device": "GaN开关；SiC驱动",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
@@ -1199,18 +1300,20 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "",
+        "status": "文章介绍技术方案",
         "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "文章讨论用含快速GaN开关的智能线圈缓解SiC驱动交流电机电压应力分布不均"
+          "方案使用带快速GaN开关的智能线圈",
+          "目标为SiC驱动交流电机的电压应力分布不均"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "智能线圈结构与控制细节",
-          "实验数据"
+          "实验验证与量化效果",
+          "电机功率与电压等级",
+          "线圈结构与控制细节"
         ]
       },
       "sources": [],
@@ -1235,10 +1338,10 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 19
+      "radar_rank": 20
     },
     {
-      "id": "261209-14",
+      "id": "261210-13",
       "title": "Toshiba Introduces 80V eFuse IC for 48V Power Line Protection",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -1246,36 +1349,37 @@
       "link": "https://www.powerelectronicsnews.com/toshiba-introduces-80v-efuse-ic-for-48v-power-line-protection/",
       "category": [],
       "importance": "一般",
-      "plain_summary": "东芝推出型号为TCKE1401NM的80V eFuse IC，集成多种保护与监测功能，面向紧凑型24V、48V和54V电源系统。本条依据订阅摘要，未获取全文，具体保护阈值与响应时间未披露。",
-      "technical_summary": "本条仅依据RSS摘要，未获取全文。摘要显示，东芝TCKE1401NM为80V eFuse IC，集成多种保护与监测功能，目标应用为紧凑型24V、48V和54V电源系统的线路保护。摘要未给出额定电流、保护阈值、响应时间、封装或通信接口等参数。",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。Toshiba推出型号TCKE1401NM的80V eFuse IC，集成多种保护与监测功能，面向紧凑的24V、48V和54V电源系统。摘要未给出电流能力、保护类型细节或上市时间。",
+      "technical_summary": "本条仅依据RSS摘要，未获取全文。摘要明确器件为Toshiba TCKE1401NM，额定80V的eFuse IC，集成多项保护与监测功能，目标系统电压为24V、48V、54V，定位为紧凑型电源线路保护。摘要未披露额定电流、导通电阻、保护阈值、响应时间、封装或认证信息，也未说明量产与价格。",
       "technical": {
-        "voltage": "80V（器件耐压）；应用系统24V/48V/54V",
+        "voltage": "80V（器件额定）；24V/48V/54V系统",
         "power": "",
         "topology": "",
-        "device": "eFuse IC（TCKE1401NM）",
+        "device": "TCKE1401NM eFuse IC",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": "24V/48V/54V电源线保护"
+        "application": "48V等电源线路保护"
       },
       "industrialization": {
         "stage": "产品发布",
-        "status": "",
-        "target": ""
+        "status": "摘要称Toshiba推出该器件",
+        "target": "24V/48V/54V紧凑电源系统"
       },
       "evidence": {
         "confirmed_facts": [
-          "东芝推出80V eFuse IC TCKE1401NM",
-          "该器件集成多种保护与监测功能",
-          "面向24V、48V、54V紧凑型电源系统"
+          "TCKE1401NM为80V eFuse IC",
+          "集成多种保护与监测功能",
+          "面向24V、48V、54V系统"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "额定电流与保护阈值",
-          "封装与接口"
+          "额定电流与导通电阻",
+          "保护功能清单",
+          "量产与价格"
         ]
       },
       "sources": [],
@@ -1298,7 +1402,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 49,
-      "radar_rank": 20
+      "radar_rank": 21
     },
     {
       "id": "261203-02",
@@ -1368,7 +1472,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 48,
-      "radar_rank": 21
+      "radar_rank": 22
     },
     {
       "id": "261209-14",
@@ -1435,7 +1539,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 49,
-      "radar_rank": 22
+      "radar_rank": 23
     },
     {
       "id": "261202-02",
@@ -1503,7 +1607,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 48,
-      "radar_rank": 23
+      "radar_rank": 24
     },
     {
       "id": "261208-14",
@@ -1566,7 +1670,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 24
+      "radar_rank": 25
     },
     {
       "id": "261207-14",
@@ -1631,7 +1735,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 25
+      "radar_rank": 26
     },
     {
       "id": "261203-08",
@@ -1698,7 +1802,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 47,
-      "radar_rank": 26
+      "radar_rank": 27
     },
     {
       "id": "261204-09",
@@ -1758,7 +1862,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 46,
-      "radar_rank": 27
+      "radar_rank": 28
     },
     {
       "id": "261204-10",
@@ -1820,7 +1924,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 49,
-      "radar_rank": 28
+      "radar_rank": 29
     },
     {
       "id": "261204-11",
@@ -1887,7 +1991,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 44,
-      "radar_rank": 29
+      "radar_rank": 30
     },
     {
       "id": "261203-12",
@@ -1949,7 +2053,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 50,
-      "radar_rank": 30
+      "radar_rank": 31
     },
     {
       "id": "261201-09",
@@ -2016,7 +2120,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 48,
-      "radar_rank": 31
+      "radar_rank": 32
     },
     {
       "id": "261203-11",
@@ -2081,7 +2185,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 46,
-      "radar_rank": 32
+      "radar_rank": 33
     },
     {
       "id": "261202-13",
@@ -2146,7 +2250,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 33
+      "radar_rank": 34
     },
     {
       "id": "261201-12",
@@ -2213,7 +2317,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 34
+      "radar_rank": 35
     },
     {
       "id": "261202-12",
@@ -2280,7 +2384,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 44,
-      "radar_rank": 35
+      "radar_rank": 36
     },
     {
       "id": "261201-14",
@@ -2341,7 +2445,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 44,
-      "radar_rank": 36
+      "radar_rank": 37
     },
     {
       "id": "261201-13",
@@ -2404,7 +2508,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 37
+      "radar_rank": 38
     },
     {
       "id": "261202-14",
@@ -2473,10 +2577,10 @@
       },
       "technical_depth_score": 53,
       "radar_score": 53,
-      "radar_rank": 38
+      "radar_rank": 39
     },
     {
-      "id": "261208-16",
+      "id": "261210-15",
       "title": "Tesla Unveils Powercore Medium-Voltage Platform, With 7.4MW Solid-State Transformer Feeding AI Data Centers Directly - BigGo Finance",
       "source_type": "国际资讯",
       "primary_source": "BigGo Finance",
@@ -2487,11 +2591,11 @@
         "sst"
       ],
       "importance": "重点",
-      "plain_summary": "本条仅依据订阅摘要，未获取全文。摘要称Tesla发布Powercore中压平台，其中包含7.4MW固态变压器，可直接为AI数据中心供电。摘要未披露电压等级、效率、拓扑或部署时间。",
-      "technical_summary": "本条仅依据RSS摘要，非全文。摘要明确：Tesla发布Powercore中压平台，包含额定7.4MW的固态变压器（SST），应用指向直接为AI数据中心供电。摘要未给出中压侧电压等级、输出直流电压、拓扑结构、器件类型、开关频率、效率或控制方式。",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。标题称Tesla发布Powercore中压平台，其中包含7.4MW固态变压器，可直接为AI数据中心供电。摘要未提供效率、电压等级、拓扑或部署时间等细节。",
+      "technical_summary": "本条仅依据RSS摘要，未获取全文。摘要明确出现：Tesla Powercore中压平台；7.4MW固态变压器；应用为直接向AI数据中心供电。涉及技术类别为中压平台与固态变压器（SST）。摘要未披露中压侧电压等级、输出直流电压、变换级数、器件类型、开关频率、效率、隔离方式或控制策略，也未说明发布、试点或量产状态。",
       "technical": {
-        "voltage": "中压（未给出具体数值）",
-        "power": "7.4MW（固态变压器）",
+        "voltage": "中压（未给具体值）",
+        "power": "7.4MW",
         "topology": "固态变压器",
         "device": "",
         "switching_frequency": "",
@@ -2499,25 +2603,27 @@
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": "AI数据中心供电"
+        "application": "AI数据中心直供"
       },
       "industrialization": {
         "stage": "产品发布",
-        "status": "摘要表述为Tesla发布该平台",
+        "status": "标题称Tesla发布该平台",
         "target": "AI数据中心"
       },
       "evidence": {
         "confirmed_facts": [
-          "Tesla发布Powercore中压平台",
-          "包含7.4MW固态变压器",
-          "面向AI数据中心直接供电"
+          "标题提及Tesla Powercore中压平台",
+          "标题提及7.4MW固态变压器",
+          "应用指向AI数据中心直接供电"
         ],
-        "source_claims": [],
+        "source_claims": [
+          "Tesla发布Powercore平台（来源标题声称）"
+        ],
         "inferences": [],
         "unknowns": [
-          "中压电压等级",
-          "拓扑与器件",
-          "效率与部署时间"
+          "电压等级与拓扑细节",
+          "效率与器件",
+          "部署与量产状态"
         ]
       },
       "sources": [],
@@ -2543,7 +2649,7 @@
       },
       "technical_depth_score": 71,
       "radar_score": 58,
-      "radar_rank": 39
+      "radar_rank": 40
     },
     {
       "id": "261206-16",
@@ -2611,10 +2717,10 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 40
+      "radar_rank": 41
     },
     {
-      "id": "261209-16",
+      "id": "261210-16",
       "title": "Comparison of Electromagnetic Fields in LV/MV and HV Power Substations",
       "source_type": "国际资讯",
       "primary_source": "Electrical Engineering Portal",
@@ -2625,47 +2731,49 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "Electrical Engineering Portal刊文比较高压变电站与低压/中压变电站产生的极低频电磁场。文章指出电场由电压驱动且易于屏蔽，磁场由电流驱动且穿透性强，并讨论AIS、GIS及城市LV/MV变电站的暴露差异、ICNIRP与IEEE监管框架及缓解措施。",
-      "technical_summary": "文章基于50Hz/60Hz极低频（3Hz–3kHz）环境，指出电场（V/m）与导体电压成正比、磁场（A/m或µT）与电流成正比，二者在ELF频段不耦合。HV空气绝缘变电站（AIS）产生强电场，存在微电击风险；气体绝缘开关设备（GIS）与金属外壳可完全消除外部电场，但使磁场局部集中。城市LV/MV配电变电站电压较低但二次电流大，产生强且未屏蔽的磁场。文章还比较ICNIRP与IEEE对职业人员与公众的限值框架，并介绍相序紧凑化与铁磁屏蔽等缓解措施。",
+      "plain_summary": "本文比较高压变电站与低压/中压变电站产生的极低频电磁场。电场由电压驱动且易屏蔽，磁场由电流驱动且穿透性强。高压空气绝缘变电站电场强，而GIS与金属外壳可消除外部电场；城市低压/中压站虽电压低，但二次电流大，产生较强无屏蔽磁场。文章还讨论ICNIRP与IEEE的限值框架及相序紧凑化、铁磁屏蔽等缓解措施。",
+      "technical_summary": "文章在50/60Hz极低频（3Hz–3kHz）范围内分析变电站电磁场，指出该频段电场与磁场不耦合，需分别评估。电场（V/m）与导体电压成正比，可被屏蔽；磁场（A/m或µT）与电流成正比，穿透性强且随负荷波动。高压空气绝缘变电站（AIS）产生强电场，存在微电击职业风险；气体绝缘开关设备（GIS）与金属外壳消除外部电场并将磁场集中于局部。城市低压/中压变电站电压较低但二次电流大，产生强无屏蔽磁场，且嵌入住宅地下室时直接辐射邻近公寓。文章对比ICNIRP与IEEE针对职业人员与公众的限值框架，并给出相序紧凑化与铁磁屏蔽等工程缓解手段。",
       "technical": {
-        "voltage": "HV、LV/MV",
+        "voltage": "高压、低压/中压（未给具体数值）",
         "power": "",
-        "topology": "",
+        "topology": "AIS、GIS、LV/MV配电变电站",
         "device": "",
-        "switching_frequency": "50Hz/60Hz（工频）",
+        "switching_frequency": "50/60Hz（ELF 3Hz–3kHz）",
         "efficiency": "",
         "power_density": "",
-        "isolation": "",
+        "isolation": "气体绝缘、金属外壳屏蔽",
         "control": "",
-        "application": "变电站电磁场暴露评估"
+        "application": "变电站电磁环境与职业/公众暴露评估"
       },
       "industrialization": {
         "stage": "未知",
-        "status": "",
+        "status": "技术综述文章",
         "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "ELF频段定义为3Hz–3kHz，电力系统主要为50Hz/60Hz",
-          "电场与电压成正比且易屏蔽，磁场与电流成正比且穿透性强",
-          "GIS与金属外壳可消除外部电场但使磁场局部集中",
-          "城市LV/MV变电站因大电流产生强未屏蔽磁场",
-          "文章比较ICNIRP与IEEE的暴露限值框架",
-          "缓解措施包括相序紧凑化与铁磁屏蔽"
+          "电场由电压驱动且易屏蔽，磁场由电流驱动且穿透性强",
+          "GIS与金属外壳可消除外部电场并集中磁场",
+          "LV/MV城市变电站因大电流产生强无屏蔽磁场",
+          "文章对比ICNIRP与IEEE限值框架",
+          "缓解手段包括相序紧凑化与铁磁屏蔽"
         ],
         "source_claims": [],
         "inferences": [],
-        "unknowns": []
+        "unknowns": [
+          "具体场强测量数值",
+          "各标准限值具体数字"
+        ]
       },
       "sources": [],
       "summary_raw": "This article provides a comprehensive comparative analysis of Extremely Low Frequency (ELF) electromagnetic fields generated by High Voltage (HV) and Low/Medium Voltage (LV/MV) electrical substations. We explore the fundamental physics of these environments, establishing that electric fields are driven by... Read more The post Comparison of Electromagnetic Fields in LV/MV and HV Power Substations appeared first on EEP - Electrical Engineering Portal .",
       "source_text": "Comparison of Electromagnetic Fields in LV/MV and HV Power Substations | EEP Premium Membership ♕ Join EEP PREMIUM today to unlock professional articles, specialized guides, and 50% discount on academy courses (lifetime access included) More Information » High Voltage / Low Voltage / Medium Voltage / Power Substation / Protection Comparison of Electromagnetic Fields in LV/MV and HV Power Substations By Edvard Csanyi | Published on November 3rd, 2026 | No comments | rators & Neighbours This article provides a comprehensive comparative analysis of Extremely Low Frequency (ELF) electromagnetic fields generated by High Voltage (HV) and Low/Medium Voltage (LV/MV) electrical substations. We explore the fundamental physics of these environments, establishing that electric fields are driven by voltage and easily shielded, whereas magnetic fields are driven by current and are highly penetrating. Comparison of Electromagnetic Fields in LV/MV and HV Power Substations The discussion breaks down HV Air Insulated Substations (AIS), where immense voltages produce formidable electric fields that pose acute micro-shock hazards to occupational personnel. In contrast, we examine how Gas Insulated Switchgear (GIS) and metallic enclosures completely eradicate external electric fields while concentrating magnetic forces locally. We then shift focus to urban LV/MV distribution substations, which operate at lower voltages but generate large secondary currents that create severe, unshielded magnetic fields. The article evaluates the differing regulatory frameworks established by ICNIRP and IEEE for both trained occupational workers and the more vulnerable general public. We analyze how substation operators safely navigate high-voltage zones using specialized safety protocols and equipment, such as full-body conductive Faraday suits . For neighboring residents, we address the epidemiological concerns regarding chronic magnetic field exposure and the global application of the precautionary principle. A central irony explored is that large HV transmission yards rarely expose neighbors to significant fields, whereas compact LV/MV substations embedded in residential basements directly radiate into adjacent apartments. Finally, we detail practical engineering mitigation strategies, highlighting how phase compaction and specialized ferromagnetic shielding are utilized to harmonize dense electrical distribution with human health guidelines. Table of Contents: Introduction to Extremely Low Frequency (ELF) Environments The Physics of Substation Electromagnetic Fields: Electric Field Generation and Attenuation Magnetic Field Generation and Permeation HV Substations: Field Topologies and Exposures: Air Insulated Substations (AIS) Gas Insulated Substations (GIS) Low and Medium Voltage (LV/MV) Substations: Urban Integration: Field Profiles in LV/MV Environments Influence on Substation Operators (Occupational Exposure): Occupational Regulatory Frameworks Practical Occupational Effects in HV Substations Practical Occupational Effects in LV/MV Substations Influence on Neighbours (Public Exposure): Public Regulatory Frameworks Epidemiological Concerns and the “Precautionary Principle” Exposure from HV Substations for Neighbours Exposure from LV/MV Substations for Neighbours Engineering Mitigation Strategies: Electric Field Mitigation Magnetic Field Mitigation Measurement and Dosimetry Conclusion Attachment (PDF) 🔗 Download ‘Design handbook For Electric Machines, Transformers, and Power Systems (11.4 MB)’ 1. Introduction to Extremely Low Frequency (ELF) Environments The global infrastructure for electricity generation, transmission, and distribution operates predominantly at power frequencies of 50 Hz or 60 Hz. These frequencies fall into the Extremely Low Frequency (ELF) spectrum (defined as 3 Hz to 3 kHz). Within this spectrum, electric and magnetic fields are uncoupled , meaning they exist independently of one another and must be analyzed as separate physical phenomena. The environment in and around electrical substations presents a complex spatial distribution of these fields, varying significantly depending on the voltage level, current magnitude, phase arrangement, and physical geometry of the busbars and switchgear. Understanding the distinction between High Voltage (HV) transmission substations and Low/Medium Voltage (LV/MV) distribution substations is critical for evaluating exposure profiles. Electric fields (measured in Volts per meter, V/m) are directly proportional to the voltage of the energized conductors. Magnetic fields (measured in Amperes per meter, A/m, or expressed in terms of magnetic flux density in microTeslas, µT) are directly proportional to the current flowing through the conductors. Because power systems operate under varying load conditions, magnetic fields are highly dynamic, fluctuating with daily and seasonal demand cycles, whereas electric fields remain relatively constant as long as the equipment is energized. Figure",
       "source_content_status": "full_article",
       "published_date": "2026-11-03",
-      "relevance_score": 55,
+      "relevance_score": 57,
       "relevance_factors": {
         "focus_match": 48,
-        "technical_density": 51,
+        "technical_density": 59,
         "engineering_usability": 80,
         "matched_topics": [
           "SiC/GaN"
@@ -2677,9 +2785,9 @@
         "multi_source": 45,
         "source_authority": 58
       },
-      "technical_depth_score": 62,
-      "radar_score": 52,
-      "radar_rank": 41
+      "technical_depth_score": 80,
+      "radar_score": 56,
+      "radar_rank": 42
     },
     {
       "id": "261201-14",
@@ -2747,10 +2855,10 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 42
+      "radar_rank": 43
     },
     {
-      "id": "261209-17",
+      "id": "261210-17",
       "title": "‘Advancing grid-forming energy storage’: Sungrow wins Hazelwood BESS 2 PCS and BESS order in Australia - Energy-Storage.News",
       "source_type": "国际资讯",
       "primary_source": "Energy-Storage.News",
@@ -2761,35 +2869,35 @@
         "pcs"
       ],
       "importance": "一般",
-      "plain_summary": "据Energy-Storage.News报道，阳光电源获得澳大利亚Hazelwood BESS 2项目的PCS与BESS订单，报道以“推进构网型储能”为标题表述。本条依据订阅摘要，未获取全文，项目规模、构网控制细节与交付时间未披露。",
-      "technical_summary": "本条仅依据RSS摘要，未获取全文。摘要显示，阳光电源获得澳大利亚Hazelwood BESS 2项目的PCS与BESS订单，标题提及构网型储能。摘要未给出PCS功率等级、拓扑、控制策略、电池容量或并网参数。",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。标题称Sungrow获得澳大利亚Hazelwood BESS 2项目的PCS与BESS订单，并提及构网型储能。摘要未给出容量、PCS规格、交付时间或构网功能细节。",
+      "technical_summary": "本条仅依据RSS摘要，未获取全文。摘要明确：Sungrow获得澳大利亚Hazelwood BESS 2项目的PCS与电池储能系统（BESS）订单，标题以“推进构网型储能”表述。涉及设备类别为PCS与BESS，功能定位为构网型（grid-forming）。摘要未披露功率容量、直流侧配置、拓扑、控制策略、并网标准或交付节点。",
       "technical": {
         "voltage": "",
         "power": "",
         "topology": "",
-        "device": "",
+        "device": "PCS；BESS",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
         "isolation": "",
         "control": "构网型（标题表述）",
-        "application": "电池储能系统（BESS）"
+        "application": "澳大利亚Hazelwood BESS 2储能项目"
       },
       "industrialization": {
         "stage": "商业部署",
-        "status": "获得PCS与BESS订单",
-        "target": "澳大利亚Hazelwood BESS 2"
+        "status": "摘要称获得订单",
+        "target": "Hazelwood BESS 2"
       },
       "evidence": {
         "confirmed_facts": [
-          "阳光电源获得澳大利亚Hazelwood BESS 2的PCS与BESS订单"
+          "Sungrow获得Hazelwood BESS 2的PCS与BESS订单"
         ],
         "source_claims": [
-          "标题称该项目为推进构网型储能"
+          "标题称该项目推进构网型储能"
         ],
         "inferences": [],
         "unknowns": [
-          "项目规模与PCS参数",
+          "容量与PCS规格",
           "构网控制细节",
           "交付时间"
         ]
@@ -2799,10 +2907,10 @@
       "source_text": "‘Advancing grid-forming energy storage’: Sungrow wins Hazelwood BESS 2 PCS and BESS order in Australia Energy-Storage.News",
       "source_content_status": "rss_only",
       "published_date": "2026-11-02",
-      "relevance_score": 53,
+      "relevance_score": 55,
       "relevance_factors": {
         "focus_match": 48,
-        "technical_density": 43,
+        "technical_density": 51,
         "engineering_usability": 80,
         "matched_topics": [
           "GFM/PCS"
@@ -2814,9 +2922,9 @@
         "multi_source": 45,
         "source_authority": 58
       },
-      "technical_depth_score": 53,
-      "radar_score": 50,
-      "radar_rank": 43
+      "technical_depth_score": 62,
+      "radar_score": 52,
+      "radar_rank": 44
     },
     {
       "id": "261209-17",
@@ -2882,10 +2990,10 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 44
+      "radar_rank": 45
     },
     {
-      "id": "261209-18",
+      "id": "261210-18",
       "title": "Earthed vs. Unearthed Cables in LV and MV Applications",
       "source_type": "国际资讯",
       "primary_source": "Electrical Engineering Portal",
@@ -2895,45 +3003,48 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "Electrical Engineering Portal刊文比较低压与中压应用中的接地电缆与非接地电缆。文章指出，接地与非接地的区分本质上是依据电网接地方式确定的绝缘等级设计参数，直接影响投资成本、运行可靠性与电缆介质层设计，并讨论单相接地故障下的电压偏移与绝缘配合。",
-      "technical_summary": "文章以IEC的U0/U(Um)标注体系说明电缆绝缘设计：U0为导体对地额定工频电压，U为相间额定工频电压，Um为设备最高系统电压。在接地系统中，故障被快速切除，绝缘只需长期承受U0；在非接地系统中，单相接地故障时非故障相的对地电压升至线电压U，绝缘需承受约173%的电压应力。文章还涉及LV的TN、TT、IT接地拓扑、IEC 60183绝缘配合分类、中压接地与非接地电缆的结构设计、终端安装、局部放电诊断及IEEE 400.2/IEC 60502-2测试参数。",
+      "plain_summary": "文章说明“有接地”与“无接地”电缆的区别取决于电网接地方式，而非是否带金属屏蔽。有接地系统故障快速切除，绝缘按相对地电压U0设计；无接地系统允许带故障运行，非故障相电压升至线电压U，绝缘需承受约173%的应力。文章还涉及IEC 60183分类、局部放电诊断与IEEE 400.2/IEC 60502-2测试。",
+      "technical_summary": "文章以IEC的U0/U(Um)标注体系界定电缆绝缘等级：U0为相与地（或金属屏蔽）间额定工频电压，U为相间额定工频电压，Um为设备最高系统电压。有接地系统故障瞬时清除，绝缘仅需长期承受U0；无接地系统在单相接地故障下继续运行，非故障相相对地电压升至线电压U，绝缘须承受约173%的应力。低压按TN、TT、IT接地拓扑区分，TN与TT为直接接地。中压部分讨论IEC 60183绝缘配合分类、有接地与无接地中压电缆的设计与结构、安装与终端挑战，以及局部放电诊断和IEEE 400.2/IEC 60502-2测试参数。",
       "technical": {
-        "voltage": "LV（≤1000V AC）、MV；U0/U(Um)标注体系",
+        "voltage": "低压≤1000V AC；中压（U0/U(Um)标注）",
         "power": "",
         "topology": "TN、TT、IT接地系统",
         "device": "",
-        "switching_frequency": "",
+        "switching_frequency": "工频",
         "efficiency": "",
         "power_density": "",
-        "isolation": "接地/非接地电缆绝缘配合",
+        "isolation": "XLPE挤包绝缘；有接地/无接地绝缘分级",
         "control": "",
-        "application": "LV/MV电力电缆选型"
+        "application": "低压与中压电力电缆选型"
       },
       "industrialization": {
         "stage": "未知",
-        "status": "",
+        "status": "技术综述文章",
         "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "电缆按U0/U(Um)标注，U0为对地电压、U为相间电压、Um为最高系统电压",
-          "非接地系统单相接地故障时非故障相对地电压升至线电压，绝缘需承受约173%应力",
-          "LV接地拓扑包括TN、TT、IT",
-          "文章涉及IEC 60183绝缘配合分类与IEEE 400.2/IEC 60502-2测试参数"
+          "有接地与无接地指绝缘分级而非是否带金属屏蔽",
+          "无接地系统单相接地故障时非故障相电压升至线电压，应力约增173%",
+          "低压按TN、TT、IT拓扑区分",
+          "涉及IEC 60183、IEEE 400.2、IEC 60502-2"
         ],
         "source_claims": [],
         "inferences": [],
-        "unknowns": []
+        "unknowns": [
+          "具体绝缘厚度数值",
+          "各电压等级测试参数细节"
+        ]
       },
       "sources": [],
       "summary_raw": "The selection between earthed and unearthed cables is not merely a material choice, but a fundamental system design parameter dictated by the network’s grounding topology. This distinction directly governs capital expenditure, ongoing operational reliability, and the physical characteristics of the... Read more The post Earthed vs. Unearthed Cables in LV and MV Applications appeared first on EEP - Electrical Engineering Portal .",
       "source_text": "Earthed vs. Unearthed Cables in LV and MV Applications | EEP Premium Membership ♕ Join EEP PREMIUM today to unlock professional articles, specialized guides, and 50% discount on academy courses (lifetime access included) More Information » Cables / Low Voltage / Medium Voltage / Power Substation / Testing and Commissioning Earthed vs. Unearthed Cables in LV and MV Applications By Edvard Csanyi | Published on October 19th, 2026 | No comments | . Unearthed Cables in LV and MV Applications Estimated Study Time: 32 minutes Earthed and Unearthed Cables Differences and Applications The selection between earthed and unearthed cables is not merely a material choice, but a fundamental system design parameter dictated by the network’s grounding topology. This distinction directly governs capital expenditure, ongoing operational reliability, and the physical characteristics of the cable’s dielectric layers. Earthed vs. Unearthed Cables in LV and MV Applications Understanding how transient overvoltages behave during asymmetric fault conditions is extremely important for specifying the correct insulation thickness and shielding configuration to prevent catastrophic dielectric breakdown. In electrical power distribution, the terminology distinguishing “ earthed ” from “ unearthed ” cables frequently causes confusion, as it does not typically refer to whether the cable possesses a physical metallic earth screen or armor. Instead, it defines the cable’s insulation grading based on the operational grounding philosophy of the wider electrical network. The central responsibility of any power cable is twofold: its metallic core must conduct the required ampacity with minimal I 2 R thermal losses, while its polymeric dielectric insulation must continuously withstand the prevailing electrical stress without succumbing to partial discharge or electrical treeing. This design challenge becomes critically complex during a single-line-to-ground fault (SLGF) . Under balanced, healthy conditions, the insulation of a three-phase cable system is only subjected to the standard phase-to-ground voltage. However, when an asymmetric fault occurs, the fundamental geometry of the system’s voltage vectors shifts. The ability of the cable’s dielectric to withstand this violent vector shift without rupturing is entirely dependent on whether it was specified as an earthed or unearthed cable. Table of Contents: Fundamental Definitions: U 0 , U, and U m Low Voltage Applications and Grounding Topologies Medium Voltage Systems: The Physics of Voltage Shift IEC 60183 Categories and Insulation Coordination Design and Construction of Earthed MV Cables Design and Construction of Unearthed MV Cables Practical Installation and Termination Challenges Advanced Diagnostics and Partial Discharge (PD) Regulatory Standard Testing Parameters (IEEE 400.2 / IEC 60502-2) Economic Considerations: CapEx vs OpEx Final Notes on Earthed vs. Unearthed Cables BONUS (PDF) 🔗 Download ‘Power Cable Handbook’ 1. Fundamental Definitions: U 0 , U, and U m To navigate the engineering specifications of Low Voltage and Medium Voltage cables, one must first establish the internationally recognized voltage designation format codified by the International Electrotechnical Commission (IEC). It’s worth mentioning that power cables are universally specified by the syntax U 0 / U (U m ) , where each parameter defines a specific dielectric threshold. U 0 represents the rated power-frequency voltage between any phase conductor and earth (or the metallic screen). U represents the rated power-frequency voltage between any two phase conductors. Finally, U m signifies the maximum highest system voltage for which the equipment is designed, accounting for grid fluctuations and light transients. For an earthed system where faults are cleared instantaneously, the cable insulation only needs to be radially thick enough to handle U 0 indefinitely . Conversely, in an unearthed system designed to continue operating despite an active ground fault, the phase-to-ground voltage on the un-faulted phases immediately elevates to the full line-to-line voltage (U). Thus, the cable’s dielectric barrier must be physically engineered to withstand this 173% increase in electrical stress for prolonged durations. Figure 1 – Cross-section of a standard MV cable, showcasing the central copper core, translucent XLPE Figure 1 – Cross-section of a standard MV cable, showcasing the central copper core, translucent XLPE Go back to Content Table ↑ 2. Low Voltage (LV) Applications and Grounding Topologies In Low Voltage applications (defined by IEC standards as operating at or below 1000V AC) the concepts of earthed versus unearthed architectures are explicitly categorized by grounding topologies: TN, TT, and IT systems. The behavior of the electrical installation under a fault condition strictly dictates the dielectric stress placed upon the LV cable infrastructure. TN and TT systems are solidly earthed topologies. In these con",
       "source_content_status": "full_article",
       "published_date": "2026-10-19",
-      "relevance_score": 55,
+      "relevance_score": 57,
       "relevance_factors": {
         "focus_match": 48,
-        "technical_density": 51,
+        "technical_density": 59,
         "engineering_usability": 80,
         "matched_topics": [
           "SiC/GaN"
@@ -2945,9 +3056,9 @@
         "multi_source": 45,
         "source_authority": 58
       },
-      "technical_depth_score": 71,
-      "radar_score": 53,
-      "radar_rank": 45
+      "technical_depth_score": 80,
+      "radar_score": 56,
+      "radar_rank": 46
     },
     {
       "id": "261201-15",
@@ -3013,7 +3124,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 47,
-      "radar_rank": 46
+      "radar_rank": 47
     },
     {
       "id": "261207-19",
@@ -3075,7 +3186,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 44,
-      "radar_rank": 47
+      "radar_rank": 48
     },
     {
       "id": "260920-07",
@@ -3146,7 +3257,7 @@
       },
       "technical_depth_score": 71,
       "radar_score": 58,
-      "radar_rank": 48
+      "radar_rank": 49
     },
     {
       "id": "260919-04",
@@ -3218,7 +3329,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 49
+      "radar_rank": 50
     },
     {
       "id": "260919-03",
@@ -3305,7 +3416,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 47,
-      "radar_rank": 50
+      "radar_rank": 51
     },
     {
       "id": "260920-08",
@@ -3376,7 +3487,7 @@
       },
       "technical_depth_score": 71,
       "radar_score": 54,
-      "radar_rank": 51
+      "radar_rank": 52
     },
     {
       "id": "260918-08",
@@ -3435,7 +3546,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 52
+      "radar_rank": 53
     },
     {
       "id": "260920-14",
@@ -3505,7 +3616,7 @@
       },
       "technical_depth_score": 80,
       "radar_score": 57,
-      "radar_rank": 53
+      "radar_rank": 54
     },
     {
       "id": "260920-15",
@@ -3573,7 +3684,7 @@
       },
       "technical_depth_score": 71,
       "radar_score": 54,
-      "radar_rank": 54
+      "radar_rank": 55
     },
     {
       "id": "260920-11",
@@ -3638,7 +3749,7 @@
       },
       "technical_depth_score": 71,
       "radar_score": 54,
-      "radar_rank": 55
+      "radar_rank": 56
     },
     {
       "id": "260920-04",
@@ -3707,7 +3818,7 @@
       },
       "technical_depth_score": 71,
       "radar_score": 54,
-      "radar_rank": 56
+      "radar_rank": 57
     },
     {
       "id": "260920-13",
@@ -3778,7 +3889,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 53,
-      "radar_rank": 57
+      "radar_rank": 58
     },
     {
       "id": "260919-08",
@@ -3848,7 +3959,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 53,
-      "radar_rank": 58
+      "radar_rank": 59
     },
     {
       "id": "260917-07",
@@ -3901,7 +4012,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 53,
-      "radar_rank": 59,
+      "radar_rank": 60,
       "sources": [
         {
           "source": "Pragativadi",
@@ -3977,7 +4088,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 60
+      "radar_rank": 61
     },
     {
       "id": "260918-09",
@@ -4044,7 +4155,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 61
+      "radar_rank": 62
     },
     {
       "id": "260917-01",
@@ -4113,7 +4224,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 51,
-      "radar_rank": 62
+      "radar_rank": 63
     },
     {
       "id": "260920-12",
@@ -4181,7 +4292,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 63
+      "radar_rank": 64
     },
     {
       "id": "260920-10",
@@ -4250,7 +4361,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 64
+      "radar_rank": 65
     },
     {
       "id": "260920-09",
@@ -4314,7 +4425,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 65
+      "radar_rank": 66
     },
     {
       "id": "260917-20",
@@ -4381,7 +4492,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 66
+      "radar_rank": 67
     },
     {
       "id": "260917-18",
@@ -4464,7 +4575,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 49,
-      "radar_rank": 67
+      "radar_rank": 68
     },
     {
       "id": "260917-25",
@@ -4532,7 +4643,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 48,
-      "radar_rank": 68
+      "radar_rank": 69
     },
     {
       "id": "260917-23",
@@ -4600,7 +4711,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 48,
-      "radar_rank": 69
+      "radar_rank": 70
     },
     {
       "id": "260917-09",
@@ -4649,7 +4760,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 48,
-      "radar_rank": 70,
+      "radar_rank": 71,
       "sources": [
         {
           "source": "tathya.in",
@@ -4723,7 +4834,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 47,
-      "radar_rank": 71
+      "radar_rank": 72
     },
     {
       "id": "260917-10",
@@ -4791,7 +4902,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 47,
-      "radar_rank": 72
+      "radar_rank": 73
     },
     {
       "id": "260917-15",
@@ -4831,7 +4942,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 46,
-      "radar_rank": 73,
+      "radar_rank": 74,
       "sources": [
         {
           "source": "scanx.trade",
@@ -4901,7 +5012,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 44,
-      "radar_rank": 74
+      "radar_rank": 75
     },
     {
       "id": "260918-16",
@@ -4961,7 +5072,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 75
+      "radar_rank": 76
     },
     {
       "id": "260918-09",
@@ -5021,7 +5132,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 76
+      "radar_rank": 77
     },
     {
       "id": "260920-16",
@@ -5096,7 +5207,7 @@
       },
       "technical_depth_score": 98,
       "radar_score": 65,
-      "radar_rank": 77
+      "radar_rank": 78
     },
     {
       "id": "260920-18",
@@ -5172,7 +5283,7 @@
       },
       "technical_depth_score": 80,
       "radar_score": 64,
-      "radar_rank": 78
+      "radar_rank": 79
     },
     {
       "id": "260917-27",
@@ -5238,7 +5349,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 53,
-      "radar_rank": 79
+      "radar_rank": 80
     },
     {
       "id": "260917-26",
@@ -5306,7 +5417,78 @@
       },
       "technical_depth_score": 53,
       "radar_score": 53,
-      "radar_rank": 80
+      "radar_rank": 81
+    },
+    {
+      "id": "261210-19",
+      "title": "Bloom Energy’s 800V DC-Native Power Can Cut Billions from AI Data Center Costs, Reduce Power Use, and Eliminate Need for Transformers - Bloom Energy",
+      "source_type": "国际资讯",
+      "primary_source": "Bloom Energy",
+      "published_at": "2026-09-16T07:00:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQdndGU1BvUHZxM1NnMHFyd3BXcmJOdVZIZ3FIUlpneGhHdjZkX0xoZTQ5Wk1HWGF5d0Vqdm1tMzJrZE5vakZvUHlobVhtZUJleHNRc0RVdEpVYTRCNElxaDBSN1hHWndOcUhNNU1UVVZ2UmFZX0tlT205SGl3d04tT2dXd1ZLS2ljMXpZalZidTdtR2pTbl9lR2NieUsxbmFoMmV1WjZkWnFWWHFsU2ZPNXVtYlh2UFpvQ1Zwb1FVWGl6TWxYN3FUNlJDZE9lT0lkbHY5TnZIMGEwUENhTTdtbkViVHgxb0FHbnNZYU02V21LTkR4TVBaaTJnOE82RjdHT1ZSUU1qcWxUTFZNMVdJWDJIdUpvTWxsQlhhdVFmbkhfSXpja1lBUndfby1yVGNJWmJEdzJDUUY3Y2c2SnVV?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": [
+        "800v",
+        "ai_dc"
+      ],
+      "importance": "重点",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。Bloom Energy声称其800V直流原生供电方案可为AI数据中心节省数十亿美元成本、降低用电量，并省去变压器。上述均为企业宣传口径，摘要未给出效率、功率等级或部署案例。",
+      "technical_summary": "本条仅依据RSS摘要，未获取全文。摘要明确出现：800V直流原生（DC-native）供电架构；应用为AI数据中心；声称可削减成本、降低用电并消除变压器环节。涉及技术方向为800V直流配电与AI数据中心供电。摘要未披露电源类型、变换拓扑、效率、功率容量、保护与配电方案，也未说明示范或商用状态。",
+      "technical": {
+        "voltage": "800V DC",
+        "power": "",
+        "topology": "直流原生供电（省去变压器）",
+        "device": "",
+        "switching_frequency": "",
+        "efficiency": "",
+        "power_density": "",
+        "isolation": "",
+        "control": "",
+        "application": "AI数据中心"
+      },
+      "industrialization": {
+        "stage": "未知",
+        "status": "企业宣传性表述",
+        "target": "AI数据中心"
+      },
+      "evidence": {
+        "confirmed_facts": [
+          "方案为800V直流原生供电",
+          "应用指向AI数据中心"
+        ],
+        "source_claims": [
+          "可节省数十亿美元成本",
+          "可降低用电量",
+          "可省去变压器"
+        ],
+        "inferences": [],
+        "unknowns": [
+          "效率与功率等级",
+          "部署案例与验证数据"
+        ]
+      },
+      "sources": [],
+      "summary_raw": "Bloom Energy’s 800V DC-Native Power Can Cut Billions from AI Data Center Costs, Reduce Power Use, and Eliminate Need for Transformers Bloom Energy",
+      "source_text": "Bloom Energy’s 800V DC-Native Power Can Cut Billions from AI Data Center Costs, Reduce Power Use, and Eliminate Need for Transformers Bloom Energy",
+      "source_content_status": "rss_only",
+      "published_date": "2026-09-16",
+      "relevance_score": 55,
+      "relevance_factors": {
+        "focus_match": 48,
+        "technical_density": 51,
+        "engineering_usability": 80,
+        "matched_topics": [
+          "800V/AI DC"
+        ]
+      },
+      "heat_score": 38,
+      "heat_factors": {
+        "freshness": 20,
+        "multi_source": 45,
+        "source_authority": 58
+      },
+      "technical_depth_score": 62,
+      "radar_score": 52,
+      "radar_rank": 82
     },
     {
       "id": "260920-17",
@@ -5372,75 +5554,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 81
-    },
-    {
-      "id": "261209-19",
-      "title": "Bloom Energy’s 800V DC-Native Power Can Cut Billions from AI Data Center Costs, Reduce Power Use, and Eliminate Need for Transformers - Bloom Energy",
-      "source_type": "国际资讯",
-      "primary_source": "Bloom Energy",
-      "published_at": "2026-09-16T07:00:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQdndGU1BvUHZxM1NnMHFyd3BXcmJOdVZIZ3FIUlpneGhHdjZkX0xoZTQ5Wk1HWGF5d0Vqdm1tMzJrZE5vakZvUHlobVhtZUJleHNRc0RVdEpVYTRCNElxaDBSN1hHWndOcUhNNU1UVVZ2UmFZX0tlT205SGl3d04tT2dXd1ZLS2ljMXpZalZidTdtR2pTbl9lR2NieUsxbmFoMmV1WjZkWnFWWHFsU2ZPNXVtYlh2UFpvQ1Zwb1FVWGl6TWxYN3FUNlJDZE9lT0lkbHY5TnZIMGEwUENhTTdtbkViVHgxb0FHbnNZYU02V21LTkR4TVBaaTJnOE82RjdHT1ZSUU1qcWxUTFZNMVdJWDJIdUpvTWxsQlhhdVFmbkhfSXpja1lBUndfby1yVGNJWmJEdzJDUUY3Y2c2SnVV?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "category": [
-        "800v",
-        "ai_dc"
-      ],
-      "importance": "一般",
-      "plain_summary": "Bloom Energy发布消息称，其800V直流原生供电方案可削减AI数据中心数十亿美元成本、降低用电量，并省去对变压器的需求。上述表述来自企业自身宣传。本条依据订阅摘要，未获取全文，具体方案构成与验证数据未披露。",
-      "technical_summary": "本条仅依据RSS摘要，未获取全文。摘要显示，Bloom Energy提出800V直流原生供电方案，声称可降低AI数据中心成本与用电量，并省去变压器。摘要未给出方案拓扑、变换级数、效率、功率等级或验证数据。",
-      "technical": {
-        "voltage": "800V DC",
-        "power": "",
-        "topology": "",
-        "device": "",
-        "switching_frequency": "",
-        "efficiency": "",
-        "power_density": "",
-        "isolation": "",
-        "control": "",
-        "application": "AI数据中心供电"
-      },
-      "industrialization": {
-        "stage": "未知",
-        "status": "",
-        "target": ""
-      },
-      "evidence": {
-        "confirmed_facts": [
-          "Bloom Energy提出800V直流原生供电方案，面向AI数据中心"
-        ],
-        "source_claims": [
-          "声称可削减数十亿美元成本、降低用电量并省去变压器"
-        ],
-        "inferences": [],
-        "unknowns": [
-          "方案拓扑与效率",
-          "验证数据"
-        ]
-      },
-      "sources": [],
-      "summary_raw": "Bloom Energy’s 800V DC-Native Power Can Cut Billions from AI Data Center Costs, Reduce Power Use, and Eliminate Need for Transformers Bloom Energy",
-      "source_text": "Bloom Energy’s 800V DC-Native Power Can Cut Billions from AI Data Center Costs, Reduce Power Use, and Eliminate Need for Transformers Bloom Energy",
-      "source_content_status": "rss_only",
-      "published_date": "2026-09-16",
-      "relevance_score": 53,
-      "relevance_factors": {
-        "focus_match": 48,
-        "technical_density": 43,
-        "engineering_usability": 80,
-        "matched_topics": [
-          "800V/AI DC"
-        ]
-      },
-      "heat_score": 38,
-      "heat_factors": {
-        "freshness": 20,
-        "multi_source": 45,
-        "source_authority": 58
-      },
-      "technical_depth_score": 53,
-      "radar_score": 50,
-      "radar_rank": 82
+      "radar_rank": 83
     },
     {
       "id": "260917-33",
@@ -5505,7 +5619,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 83
+      "radar_rank": 84
     },
     {
       "id": "260917-18",
@@ -5571,7 +5685,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 84
+      "radar_rank": 85
     },
     {
       "id": "260920-19",
@@ -5639,7 +5753,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 44,
-      "radar_rank": 85
+      "radar_rank": 86
     },
     {
       "id": "260920-20",
@@ -5719,7 +5833,7 @@
       },
       "technical_depth_score": 100,
       "radar_score": 70,
-      "radar_rank": 86
+      "radar_rank": 87
     },
     {
       "id": "260920-06",
@@ -5805,7 +5919,7 @@
       },
       "technical_depth_score": 89,
       "radar_score": 70,
-      "radar_rank": 87
+      "radar_rank": 88
     },
     {
       "id": "260917-35",
@@ -5873,7 +5987,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 88
+      "radar_rank": 89
     },
     {
       "id": "260917-27",
@@ -5923,7 +6037,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 48,
-      "radar_rank": 89,
+      "radar_rank": 90,
       "sources": [
         {
           "source": "eetasia.com",
@@ -6005,7 +6119,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 47,
-      "radar_rank": 90
+      "radar_rank": 91
     },
     {
       "id": "260918-23",
@@ -6065,7 +6179,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 91
+      "radar_rank": 92
     },
     {
       "id": "260917-35",
@@ -6120,7 +6234,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 56,
-      "radar_rank": 92,
+      "radar_rank": 93,
       "sources": [
         {
           "source": "semivision",
@@ -6206,7 +6320,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 55,
-      "radar_rank": 93
+      "radar_rank": 94
     },
     {
       "id": "260917-32",
@@ -6258,7 +6372,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 94,
+      "radar_rank": 95,
       "sources": [
         {
           "source": "finance.biggo.com",
@@ -6306,7 +6420,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 95,
+      "radar_rank": 96,
       "sources": [
         {
           "source": "tradingview.com",
@@ -6370,7 +6484,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 55,
-      "radar_rank": 96,
+      "radar_rank": 97,
       "sources": [
         {
           "source": "The Economic Times",
@@ -6428,7 +6542,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 97,
+      "radar_rank": 98,
       "sources": [
         {
           "source": "电子工程专辑",
@@ -6487,7 +6601,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 98,
+      "radar_rank": 99,
       "sources": [
         {
           "source": "Inspenet",
@@ -6552,7 +6666,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 40,
-      "radar_rank": 99
+      "radar_rank": 100
     },
     {
       "id": "260917-27",
@@ -6627,7 +6741,7 @@
       },
       "technical_depth_score": 89,
       "radar_score": 66,
-      "radar_rank": 100
+      "radar_rank": 101
     },
     {
       "id": "260920-24",
@@ -6698,7 +6812,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 101
+      "radar_rank": 102
     },
     {
       "id": "260917-40",
@@ -6745,7 +6859,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 44,
-      "radar_rank": 102,
+      "radar_rank": 103,
       "sources": [
         {
           "source": "IndexBox",
@@ -6828,7 +6942,7 @@
       },
       "technical_depth_score": 89,
       "radar_score": 63,
-      "radar_rank": 103
+      "radar_rank": 104
     },
     {
       "id": "260919-21",
@@ -6898,7 +7012,7 @@
       },
       "technical_depth_score": 89,
       "radar_score": 61,
-      "radar_rank": 104
+      "radar_rank": 105
     },
     {
       "id": "261204-21",
@@ -6965,7 +7079,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 51,
-      "radar_rank": 105
+      "radar_rank": 106
     },
     {
       "id": "260919-22",
@@ -7035,7 +7149,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 106
+      "radar_rank": 107
     },
     {
       "id": "260920-26",
@@ -7106,7 +7220,7 @@
       },
       "technical_depth_score": 98,
       "radar_score": 63,
-      "radar_rank": 107
+      "radar_rank": 108
     },
     {
       "id": "260920-27",
@@ -7182,7 +7296,7 @@
       },
       "technical_depth_score": 98,
       "radar_score": 64,
-      "radar_rank": 108
+      "radar_rank": 109
     },
     {
       "id": "260920-28",
@@ -7256,7 +7370,7 @@
       },
       "technical_depth_score": 80,
       "radar_score": 57,
-      "radar_rank": 109
+      "radar_rank": 110
     },
     {
       "id": "260920-29",
@@ -7326,7 +7440,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 110
+      "radar_rank": 111
     },
     {
       "id": "260918-33",
@@ -7388,7 +7502,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 111
+      "radar_rank": 112
     },
     {
       "id": "260920-31",
@@ -7457,7 +7571,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 53,
-      "radar_rank": 112
+      "radar_rank": 113
     },
     {
       "id": "260920-30",
@@ -7525,7 +7639,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 113
+      "radar_rank": 114
     },
     {
       "id": "260920-32",
@@ -7601,7 +7715,7 @@
       },
       "technical_depth_score": 89,
       "radar_score": 63,
-      "radar_rank": 114
+      "radar_rank": 115
     },
     {
       "id": "260918-36",
@@ -7660,7 +7774,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 115
+      "radar_rank": 116
     },
     {
       "id": "260918-37",
@@ -7729,7 +7843,7 @@
       },
       "technical_depth_score": 71,
       "radar_score": 54,
-      "radar_rank": 116
+      "radar_rank": 117
     },
     {
       "id": "260920-33",
@@ -7800,7 +7914,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 56,
-      "radar_rank": 117
+      "radar_rank": 118
     },
     {
       "id": "260918-38",
@@ -7860,7 +7974,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 118
+      "radar_rank": 119
     },
     {
       "id": "261209-20",
@@ -7926,10 +8040,10 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 119
+      "radar_rank": 120
     },
     {
-      "id": "261209-21",
+      "id": "261210-20",
       "title": "NC State, New York Power Authority and EPRI Demonstrate Solid State Transformer Success Under Real World Conditions - NC State News",
       "source_type": "国际资讯",
       "primary_source": "NC State News",
@@ -7939,40 +8053,37 @@
         "sst"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，未获取全文。NC State News 的标题称，北卡罗来纳州立大学、纽约电力局与EPRI三方在真实工况条件下演示了固态变压器。摘要未给出电压等级、容量、效率或示范地点等细节。",
-      "technical_summary": "本条仅依据RSS订阅摘要，非全文。摘要明确出现的主体为NC State、New York Power Authority与EPRI，事件为固态变压器在真实工况条件下的演示。摘要未披露拓扑、器件、电压、功率、控制方式、效率或测试数据。",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。标题称NC State、纽约电力局（NYPA）与EPRI在真实工况下演示了固态变压器的成功运行。摘要未给出电压等级、容量、效率或示范地点等细节。",
+      "technical_summary": "本条仅依据RSS摘要，未获取全文。摘要明确：参与方为NC State、New York Power Authority与EPRI；对象为固态变压器（SST）；验证条件为真实工况下的演示。摘要未披露电压等级、功率容量、变换拓扑、器件类型、开关频率、效率或并网配置，也未说明示范持续时间与后续推广计划。",
       "technical": {
         "voltage": "",
         "power": "",
-        "topology": "",
+        "topology": "固态变压器",
         "device": "",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": ""
+        "application": "配电网真实工况演示"
       },
       "industrialization": {
         "stage": "试点/示范",
-        "status": "标题称在真实工况下完成固态变压器演示",
+        "status": "摘要称在真实工况下演示成功",
         "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "NC State、New York Power Authority与EPRI联合开展固态变压器演示",
-          "演示被描述为在真实工况条件下进行"
+          "NC State、NYPA与EPRI联合开展固态变压器真实工况演示"
         ],
         "source_claims": [
-          "标题声称固态变压器演示取得成功"
+          "演示取得成功（来源标题声称）"
         ],
         "inferences": [],
         "unknowns": [
-          "电压等级",
-          "功率容量",
-          "拓扑与器件",
-          "效率与测试数据",
-          "示范地点与时间"
+          "电压等级与容量",
+          "效率与拓扑",
+          "示范地点与时长"
         ]
       },
       "sources": [],
@@ -7980,10 +8091,10 @@
       "source_text": "NC State, New York Power Authority and EPRI Demonstrate Solid State Transformer Success Under Real World Conditions NC State News",
       "source_content_status": "rss_only",
       "published_date": "2026-08-18",
-      "relevance_score": 51,
+      "relevance_score": 53,
       "relevance_factors": {
         "focus_match": 48,
-        "technical_density": 35,
+        "technical_density": 43,
         "engineering_usability": 80,
         "matched_topics": [
           "SST"
@@ -7995,9 +8106,9 @@
         "multi_source": 45,
         "source_authority": 58
       },
-      "technical_depth_score": 35,
-      "radar_score": 46,
-      "radar_rank": 120
+      "technical_depth_score": 53,
+      "radar_score": 50,
+      "radar_rank": 121
     },
     {
       "id": "260920-05",
@@ -8080,7 +8191,7 @@
       },
       "technical_depth_score": 98,
       "radar_score": 68,
-      "radar_rank": 121
+      "radar_rank": 122
     },
     {
       "id": "260920-35",
@@ -8154,7 +8265,7 @@
       },
       "technical_depth_score": 71,
       "radar_score": 54,
-      "radar_rank": 122
+      "radar_rank": 123
     },
     {
       "id": "260919-32",
@@ -8232,7 +8343,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 123
+      "radar_rank": 124
     },
     {
       "id": "260920-01",
@@ -8309,7 +8420,7 @@
       },
       "technical_depth_score": 100,
       "radar_score": 65,
-      "radar_rank": 124
+      "radar_rank": 125
     },
     {
       "id": "260920-36",
@@ -8391,7 +8502,7 @@
       },
       "technical_depth_score": 80,
       "radar_score": 64,
-      "radar_rank": 125
+      "radar_rank": 126
     },
     {
       "id": "260920-37",
@@ -8473,7 +8584,7 @@
       },
       "technical_depth_score": 100,
       "radar_score": 69,
-      "radar_rank": 126
+      "radar_rank": 127
     },
     {
       "id": "261209-22",
@@ -8540,7 +8651,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 46,
-      "radar_rank": 127
+      "radar_rank": 128
     },
     {
       "id": "261207-23",
@@ -8608,7 +8719,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 128
+      "radar_rank": 129
     },
     {
       "id": "260920-38",
@@ -8686,7 +8797,7 @@
       },
       "technical_depth_score": 89,
       "radar_score": 59,
-      "radar_rank": 129
+      "radar_rank": 130
     },
     {
       "id": "260919-37",
@@ -8765,7 +8876,7 @@
       },
       "technical_depth_score": 80,
       "radar_score": 59,
-      "radar_rank": 130
+      "radar_rank": 131
     },
     {
       "id": "260919-36",
@@ -8846,7 +8957,7 @@
       },
       "technical_depth_score": 80,
       "radar_score": 56,
-      "radar_rank": 131
+      "radar_rank": 132
     },
     {
       "id": "261204-03",
@@ -8913,7 +9024,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 51,
-      "radar_rank": 132
+      "radar_rank": 133
     },
     {
       "id": "260917-04",
@@ -8983,7 +9094,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 133
+      "radar_rank": 134
     },
     {
       "id": "261209-23",
@@ -9051,7 +9162,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 48,
-      "radar_rank": 134
+      "radar_rank": 135
     },
     {
       "id": "260917-05",
@@ -9121,7 +9232,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 135
+      "radar_rank": 136
     },
     {
       "id": "261204-25",
@@ -9187,35 +9298,43 @@
       },
       "technical_depth_score": 44,
       "radar_score": 48,
-      "radar_rank": 136
+      "radar_rank": 137
     }
   ],
   "directions": {
-    "sic": "Onsemi在Electronica 2026介绍EliteSiC M4沟槽SiC平台，并给出面向电动汽车牵引逆变器与AI数据中心的路线图；另有报道指出该平台由平面转向沟槽架构，涉及沟道密度、开关电容与栅氧化层可靠性的权衡。",
-    "gan": "三星电子计划启动GaN功率半导体量产，扩展代工布局。",
-    "800v": "有市场研究标题称AI数据中心向800 VDC架构转变，并给出电力电子市场2034年规模预测。",
-    "sst": "固态变压器在真实工况下的示范进展，细节待全文验证。",
-    "ai_dc": "AI数据中心作为SiC平台与800 VDC架构的相关应用方向被提及。",
-    "固态变压器（SST）": "BNEF讨论会显示AI数据中心热潮带动对固态变压器技术的关注，但摘要未披露技术细节。",
-    "AI数据中心供电": "Empower（ADI）的FinFast IVR与ECAP硅电容、Bloom Energy的800V直流原生方案均指向AI数据中心供电架构演进；功率GaN市场增长亦将数据中心列为主要驱动。",
-    "SiC车用功率器件": "onsemi向尼得科移动供应EliteSiC JFET用于混动汽车变换器，并与丰田自动织机合作电动压缩机。",
-    "构网型储能": "阳光电源获澳大利亚Hazelwood BESS 2的PCS与BESS订单，标题表述为推进构网型储能。",
-    "功率GaN市场": "预计35%年复合增长率，2031年达35亿美元。",
-    "gfm": "构网型储能厂商发布白皮书与新一代方案，参数未披露。"
+    "sic_trench": "Onsemi EliteSiC M4由平面转向沟槽SiC MOSFET架构，并给出面向电动汽车牵引逆变器与AI数据中心的路线图（来源声称首个沟槽基SiC平台）。",
+    "gan_reliability": "GaN GIT HEMT通过栅极驱动与检测方案改善电机驱动场景下的短路性能。",
+    "sst": "固态变压器方向出现行业增长与AI数据中心需求驱动的关注度讨论，均停留在市场与观点层面。",
+    "thermal_management": "镓基合金被提出用于电力电子热管理，处于会议议题阶段。",
+    "dc_dc": "TDK i1C系列新增两款buck-boost转换器，最高300W输出、98%效率，面向紧凑型电池供电系统。",
+    "AI数据中心供电架构": "本期多条事件指向AI数据中心供电：Empower/ADI的FinFast IVR与ECAP硅电容、Tesla Powercore中压平台配7.4MW固态变压器直供、Bloom Energy的800V直流原生方案。三者分别涉及板级供电、中压变换与直流配电层级，但均仅有摘要级信息。",
+    "SiC与GaN在电机驱动与车用场景的渗透": "onsemi向Nidec Mobility供应EliteSiC JFET用于混动变换器并与Toyota Industries合作电动压缩机；智能线圈方案以GaN开关缓解SiC驱动交流电机的电压应力分布不均。",
+    "固态变压器工程化验证": "Tesla Powercore的7.4MW SST与NC State/NYPA/EPRI的真实工况SST演示同期出现，反映SST从中压直供到配电示范的推进。",
+    "48V及宽压线路保护器件": "Toshiba TCKE1401NM以80V额定覆盖24V/48V/54V系统的保护与监测集成。"
   },
   "observations": [
-    "本期多数条目为RSS订阅摘要，未获取全文，技术参数与产业化细节普遍缺失。",
-    "Onsemi沟槽SiC平台在两条独立报道中同时出现，分别侧重架构转变与产品路线图。",
-    "TDK i1C系列条目给出了明确的功率与效率指标，是本批中参数最具体的产品信息。",
-    "多条事件为RSS摘要，技术参数与项目细节普遍缺失，结论仅限标题层面。",
-    "AI数据中心成为固态变压器、IVR/硅电容、800V直流供电与GaN市场等多个方向的共同驱动因素。",
-    "企业宣传性表述（如Bloom Energy的成本削减与省去变压器）应视为来源声称而非已验证事实。",
-    "三条事件均仅有RSS订阅摘要，无全文，技术参数与结论细节缺失。",
-    "企业或机构宣传性表述（如演示成功、量产计划）仅作为来源声称记录。"
+    "本期多数条目为RSS订阅摘要，缺少全文参数与实验数据，技术结论应视为来源声称。",
+    "SiC沟槽架构与GaN短路保护构成本期器件层面的主要技术动向。",
+    "固态变压器相关两条均为市场/观点类信息，无工程参数。",
+    "本期10条事件中9条为RSS摘要级信息，仅261210-16与261210-18为全文，技术参数覆盖度整体偏低。",
+    "涉及“发布/订单/演示成功”的表述多来自标题或企业宣传，需以来源声称对待。",
+    "固态变压器与800V直流两条路线同时指向AI数据中心，但均未披露效率与容量等关键指标。"
   ],
-  "quality_notes": "全部事件source_content_status为rss_only，仅依据标题级摘要，未验证全文；技术参数、实验数据与产业化细节均未在SOURCE_TEXT中出现，故相应字段留空。",
-  "daily_summary": "2026-12-10 今日技术简报：共 0 条已验证事件。该时间范围暂无已验证事件。",
-  "daily_highlights": [],
+  "quality_notes": "除261210-16、261210-18为全文外，其余事件均为RSS摘要，摘要中未出现的参数、拓扑与产业化状态一律留空，未作推断。企业宣传性表述（Bloom Energy成本与节电声称、Tesla发布、Sungrow构网型、NC State演示成功）已归入source_claims。",
+  "daily_summary": "2026-12-10 今日技术简报：共 1 条已验证事件。来源构成：国际资讯1条。重点条目：JBM Group, Haryana government and Fraunhofer IISB partner for semiconductor, power electronics and BESS centres - Powerline Magazine。技术观察：Powerline Magazine：JBM Group、哈里亚纳邦政府与Fraunhofer IISB建立合作",
+  "daily_highlights": [
+    {
+      "rank": 1,
+      "title": "JBM Group, Haryana government and Fraunhofer IISB partner for semiconductor, power electronics and BESS centres - Powerline Magazine",
+      "source_type": "国际资讯",
+      "source": "Powerline Magazine",
+      "published_date": "2026-12-10",
+      "radar_score": 52,
+      "relevance_score": 44,
+      "heat_score": 74,
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTHNiMXV6dTYzZFQ5UzhOX1pGV2JXdDJlaWZzNUNFMlhTcGdsdFlkTDFndS1nRGNiVzVJT3NVZnRJQno1VWZtNnB3MGxHMFh2eTRwejBKSkt2dWpERjkwYjVrcE1yM2xXcDhVNjJ0ZjlBYjYxVGNmX3plT1Q5SjEtMDJkRlhLNkw3WnB2YUMxdDhfcXB3SFozLVp5YWZEZWlJV0R3QlFmVlBGeEhUVklfS0dQTlpYZEV3M0RSaGxZVFNUX3FJdDJSaEdwQnlPR0MzLWtEZ21peldKUks1N28waG9R?oc=5&hl=en-US&gl=US&ceid=US:en"
+    }
+  ],
   "daily_focus": [
     {
       "topic": "SiC/GaN",
@@ -9243,16 +9362,19 @@
     }
   ],
   "daily_stats": {
-    "event_count": 136,
-    "today_count": 0,
-    "today_source_types": {},
+    "event_count": 137,
+    "today_count": 1,
+    "today_source_types": {
+      "国际资讯": 1
+    },
     "yesterday_count": 2,
-    "seven_day_count": 16,
+    "seven_day_count": 17,
     "source_types": {
-      "国际资讯": 133,
+      "国际资讯": 134,
       "国内资讯": 3
     },
     "dates": {
+      "2026-12-10": 1,
       "2026-12-09": 2,
       "2026-12-08": 2,
       "2026-12-07": 3,
@@ -9310,9 +9432,9 @@
       "2026-01-29": 1,
       "2026-01-27": 1
     },
-    "scored_events": 136
+    "scored_events": 137
   },
   "scoring_note": "热度为可解释的站内信号分数（发布时间新鲜度、多源出现、来源权威度）；相关度为与预设电力电子技术重点方向及技术信息密度的匹配分数，不代表外部平台热搜排名。",
-  "history_count": 134,
+  "history_count": 136,
   "history_merged": true
 }
