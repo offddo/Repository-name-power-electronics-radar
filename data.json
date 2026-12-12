@@ -1,11 +1,11 @@
 {
   "schema_version": "3.4",
-  "updated": "2026-12-12T12:50:39.713480+08:00",
-  "report_date": "2026-12-12",
-  "event_count": 147,
+  "updated": "2026-12-13T05:19:38.383055+08:00",
+  "report_date": "2026-12-13",
+  "event_count": 148,
   "events": [
     {
-      "id": "261212-02",
+      "id": "261212-03",
       "title": "Enphase Demonstrates 34.5 kV SST for AI Data Centers",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -17,37 +17,37 @@
         "sst"
       ],
       "importance": "重点",
-      "plain_summary": "Enphase 宣布其 342 模块的 IQ SST 架构已在 34.5 kV 下完成验证。该架构面向 AI 数据中心的 800 VDC 配电。本条仅依据订阅摘要，未获取全文，因此验证方式、效率等细节未披露。",
-      "technical_summary": "Enphase 的 IQ SST 采用 342 模块架构，并在 34.5 kV 电压等级完成验证。其目标应用为 AI 数据中心的 800 VDC 配电。摘要未给出拓扑细节、器件类型、开关频率、效率或功率等级。本条仅依据订阅摘要，验证的具体条件与结果指标未在摘要中体现。",
+      "plain_summary": "据Power Electronics News报道，Enphase已在34.5 kV电压下验证其342模块的IQ SST架构，目标是为AI数据中心提供800 VDC配电。该架构采用模块化固态变压器（SST）方案，将中压交流直接转换为直流供电。本条仅依据订阅摘要，未获取全文，模块内部拓扑、效率与验证条件未在摘要中说明。",
+      "technical_summary": "SOURCE_TEXT显示Enphase验证了342模块的IQ SST架构，验证电压为34.5 kV，目标应用为AI数据中心的800 VDC配电。摘要未披露单个模块的功率等级、所用功率器件（如SiC或GaN）、AC/DC与DC/DC级拓扑、开关频率、效率、功率密度或隔离方式。也未说明该验证属于实验室演示、工程样机还是现场试点，以及342模块之间的均压/均流控制策略。本条为RSS摘要，上述细节均未在SOURCE_TEXT中出现。",
       "technical": {
-        "voltage": "34.5 kV；800 VDC",
+        "voltage": "34.5 kV；目标800 VDC配电",
         "power": "",
-        "topology": "IQ SST（342 模块架构）",
+        "topology": "模块化SST（IQ SST，342模块）",
         "device": "",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": "AI 数据中心 800 VDC 配电"
+        "application": "AI数据中心800 VDC配电"
       },
       "industrialization": {
-        "stage": "试点/示范",
-        "status": "已完成 34.5 kV 下的架构验证（来源声称）",
-        "target": "AI 数据中心 800 VDC 配电"
+        "stage": "未知",
+        "status": "SOURCE_TEXT称已验证（validated）该架构，未说明具体阶段",
+        "target": "AI数据中心800 VDC配电"
       },
       "evidence": {
         "confirmed_facts": [
-          "Enphase 的 IQ SST 架构包含 342 个模块",
-          "该架构在 34.5 kV 下完成验证",
-          "目标为 AI 数据中心的 800 VDC 配电"
+          "Enphase验证了342模块的IQ SST架构",
+          "验证电压为34.5 kV",
+          "目标为AI数据中心800 VDC配电"
         ],
-        "source_claims": [
-          "Enphase 已对其 342 模块 IQ SST 架构在 34.5 kV 下完成验证"
-        ],
+        "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "拓扑细节、器件、效率、功率等级未在摘要中出现"
+          "模块功率等级与器件类型",
+          "拓扑、效率、功率密度",
+          "验证阶段与均压均流控制"
         ]
       },
       "sources": [],
@@ -55,14 +55,15 @@
       "source_text": "Enphase has validated its 342-module IQ SST architecture at 34.5 kV, targeting 800 VDC power distribution for AI data centers. The post Enphase Demonstrates 34.5 kV SST for AI Data Centers appeared first on Power Electronics News .",
       "source_content_status": "rss_only",
       "published_date": "2026-12-12",
-      "relevance_score": 62,
+      "relevance_score": 69,
       "relevance_factors": {
-        "focus_match": 61,
+        "focus_match": 74,
         "technical_density": 51,
         "engineering_usability": 80,
         "matched_topics": [
           "800V/AI DC",
-          "SST"
+          "SST",
+          "SiC/GaN"
         ]
       },
       "heat_score": 74,
@@ -72,11 +73,80 @@
         "source_authority": 58
       },
       "technical_depth_score": 62,
-      "radar_score": 65,
+      "radar_score": 68,
       "radar_rank": 1
     },
     {
       "id": "261212-01",
+      "title": "Sineng Electric enables Black Start of 330 MW coal-fired generating unit with grid-forming technology - Energy-Storage.News",
+      "source_type": "国际资讯",
+      "primary_source": "Energy-Storage.News",
+      "published_at": "2026-12-12T11:33:07+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSHBkUkNLUmdnbkR2UndackRLZXlXNkRmOUNOSG5UNkNnZGpEd2ItRk5wVEc5c2NIZm9tM3hPanhzbVBBRXptcjVTb2Y3NEtSZ29tTzczVUN3VTVOZ0JkRWtMWmFpbFVNODVpRnFnd3pGdFBlRkNlanpMeXZYekhiQWRaR2U4d1haN08wMUZvYjB3UW94emtIb0tzOHFxekRuQ281UDFfcVJndXZFVi1YWWNLNkFnNzRiRjJELTZGUzVrLW1YUF94UEpBeWszNVVXLWkzR3JScVBxQnEwTGhnbmVPaHRnUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": [
+        "gfm"
+      ],
+      "importance": "一般",
+      "plain_summary": "据Energy-Storage.News报道，Sineng Electric（上能电气）利用构网型（grid-forming）技术，使一台330 MW燃煤发电机组实现了黑启动。黑启动指在电网全黑、无外部电源支撑的情况下，依靠自身或储能系统重新启动发电机组。该报道标题将这一能力归因于构网型技术。本条仅依据订阅摘要，未获取全文，具体技术细节与验证条件未在摘要中说明。",
+      "technical_summary": "SOURCE_TEXT仅显示Sineng Electric以构网型技术实现330 MW燃煤机组的黑启动，来源为Energy-Storage.News。摘要未披露构网型变流器的拓扑、控制策略、储能配置容量、电压等级、并网接口或黑启动过程中的电压/频率建立方式。也未说明该黑启动是示范验证、现场试验还是商业运行，以及机组启动时间、负载阶跃响应等指标。本条为RSS摘要，未获取全文，上述技术细节均未在SOURCE_TEXT中出现。",
+      "technical": {
+        "voltage": "",
+        "power": "330 MW（燃煤发电机组）",
+        "topology": "",
+        "device": "",
+        "switching_frequency": "",
+        "efficiency": "",
+        "power_density": "",
+        "isolation": "",
+        "control": "构网型（grid-forming）技术",
+        "application": "燃煤发电机组黑启动"
+      },
+      "industrialization": {
+        "stage": "未知",
+        "status": "SOURCE_TEXT仅报道该黑启动事件，未说明所处阶段",
+        "target": ""
+      },
+      "evidence": {
+        "confirmed_facts": [
+          "Sineng Electric以构网型技术实现330 MW燃煤发电机组黑启动",
+          "来源为Energy-Storage.News"
+        ],
+        "source_claims": [
+          "标题声称该黑启动由构网型技术实现"
+        ],
+        "inferences": [],
+        "unknowns": [
+          "构网型变流器拓扑与控制策略",
+          "储能配置与电压等级",
+          "黑启动验证阶段与运行指标"
+        ]
+      },
+      "sources": [],
+      "summary_raw": "Sineng Electric enables Black Start of 330 MW coal-fired generating unit with grid-forming technology Energy-Storage.News",
+      "source_text": "Sineng Electric enables Black Start of 330 MW coal-fired generating unit with grid-forming technology Energy-Storage.News",
+      "source_content_status": "rss_only",
+      "published_date": "2026-12-12",
+      "relevance_score": 55,
+      "relevance_factors": {
+        "focus_match": 48,
+        "technical_density": 51,
+        "engineering_usability": 80,
+        "matched_topics": [
+          "GFM/PCS"
+        ]
+      },
+      "heat_score": 74,
+      "heat_factors": {
+        "freshness": 100,
+        "multi_source": 45,
+        "source_authority": 58
+      },
+      "technical_depth_score": 62,
+      "radar_score": 61,
+      "radar_rank": 2
+    },
+    {
+      "id": "261212-02",
       "title": "Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC M4 Shifts to Trench SiC MOSFETs, QSPICE Course Episode 21: Power Electronics Week Insights",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -87,13 +157,13 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "这是 Power Electronics News 的一期每周文章汇总，仅列出本周重点选题的标题。涉及的主题包括提升 GaN GIT HEMT 的短路鲁棒性、安森美 EliteSiC M4 转向沟槽 SiC MOSFET，以及 QSPICE 课程第21集。本条仅依据订阅摘要，未获取全文，因此不包含具体参数或结论。",
-      "technical_summary": "该条目为周报式汇总，仅提及三个主题方向：GaN GIT HEMT 的短路鲁棒性提升、安森美 EliteSiC M4 向沟槽 SiC MOSFET 的转变、QSPICE 课程第21集。摘要未给出任何器件参数、拓扑、控制方案或实验数据。本条仅依据订阅摘要，未抓取全文，因此不能据此判断具体技术路线或性能结论。",
+      "plain_summary": "Power Electronics News的每周汇总列出了三篇本周文章：提升GaN GIT HEMT的短路鲁棒性、Onsemi EliteSiC M4转向沟槽型SiC MOSFET，以及QSPICE课程第21集。该汇总仅提供文章标题与导语，未展开具体技术内容。本条为RSS摘要，未获取全文，因此各主题的具体参数与结论无法确认。",
+      "technical_summary": "SOURCE_TEXT为Power Electronics News每周文章汇总的订阅摘要，仅列出三个主题：GaN GIT HEMT的短路鲁棒性提升、Onsemi EliteSiC M4转向沟槽（trench）SiC MOSFET、QSPICE课程第21集。摘要未给出任何器件参数、短路耐受时间、沟槽SiC MOSFET的结构细节、性能数据或产品状态。由于未获取全文，不能据此推断Onsemi M4的具体规格或GaN GIT的改进方法。",
       "technical": {
         "voltage": "",
         "power": "",
         "topology": "",
-        "device": "GaN GIT HEMT；SiC MOSFET（EliteSiC M4，沟槽结构）",
+        "device": "GaN GIT HEMT；沟槽型SiC MOSFET（Onsemi EliteSiC M4）",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
@@ -103,17 +173,18 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "仅作为周报选题列出，无产业化状态信息",
+        "status": "仅为文章汇总，未说明产业化状态",
         "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "周报列出三个主题：GaN GIT HEMT 短路鲁棒性、安森美 EliteSiC M4 转向沟槽 SiC MOSFET、QSPICE 课程第21集"
+          "Power Electronics News每周汇总列出三个主题：GaN GIT HEMT短路鲁棒性、Onsemi EliteSiC M4转向沟槽SiC MOSFET、QSPICE课程第21集"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "各主题的具体技术内容、参数与结论均未在摘要中出现"
+          "各主题的具体参数与结论",
+          "Onsemi M4产品状态"
         ]
       },
       "sources": [],
@@ -138,10 +209,10 @@
       },
       "technical_depth_score": 44,
       "radar_score": 57,
-      "radar_rank": 2
+      "radar_rank": 3
     },
     {
-      "id": "261212-04",
+      "id": "261212-05",
       "title": "GaNext Unveils a 12 kW GaN AI Server PSU Reference Design for 19-Inch Racks",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -151,10 +222,10 @@
         "gan"
       ],
       "importance": "重点",
-      "plain_summary": "GaNext 发布了一款 12 kW 的 GaN AI 服务器电源参考设计，面向 19 英寸机架。摘要提到其采用 650 V GaN，模块尺寸为 68 mm，针对 GPU 负载瞬变与满载保持时间。本条仅依据订阅摘要，未获取全文，拓扑与效率等细节未披露。",
-      "technical_summary": "GaNext 的参考设计额定功率 12 kW，面向 19 英寸机架 AI 服务器电源。摘要称其采用 650 V GaN 器件，模块尺寸为 68 mm，设计关注 GPU 负载瞬变响应与满载保持时间。摘要未给出拓扑结构、开关频率、效率或功率密度数据。本条仅依据订阅摘要，具体电路方案与实测性能未在摘要中体现。",
+      "plain_summary": "据Power Electronics News报道，GaNext发布了一款面向19英寸机架的12 kW GaN AI服务器电源参考设计。该设计采用650 V GaN器件，模块尺寸为68 mm，针对GPU负载瞬变与满载保持时间进行优化。本条仅依据订阅摘要，未获取全文，拓扑、效率与具体控制方式未在摘要中说明。",
+      "technical_summary": "SOURCE_TEXT显示GaNext的参考设计为12 kW、面向19英寸机架的AI服务器PSU，采用650 V GaN器件，模块尺寸68 mm，设计目标包括应对GPU负载瞬变与满载保持时间（hold-up）。摘要未披露AC/DC与DC/DC级拓扑（如图腾柱PFC、LLC等）、开关频率、效率、功率密度、隔离方式或保持时间的电容配置。也未说明该参考设计的发布状态与可供货情况。本条为RSS摘要，上述细节均未在SOURCE_TEXT中出现。",
       "technical": {
-        "voltage": "650 V（GaN 器件）",
+        "voltage": "650 V（GaN器件）",
         "power": "12 kW",
         "topology": "",
         "device": "650 V GaN",
@@ -163,26 +234,26 @@
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": "AI 服务器电源（19 英寸机架）"
+        "application": "AI服务器PSU，19英寸机架"
       },
       "industrialization": {
         "stage": "产品发布",
-        "status": "发布参考设计（来源声称）",
-        "target": "19 英寸机架 AI 服务器电源"
+        "status": "SOURCE_TEXT称发布（unveils）参考设计",
+        "target": "AI服务器电源"
       },
       "evidence": {
         "confirmed_facts": [
-          "参考设计功率为 12 kW",
-          "采用 650 V GaN",
-          "模块尺寸为 68 mm",
-          "面向 19 英寸机架"
+          "GaNext发布12 kW GaN AI服务器PSU参考设计",
+          "采用650 V GaN器件",
+          "模块尺寸68 mm",
+          "面向19英寸机架",
+          "设计针对GPU负载瞬变与满载保持时间"
         ],
-        "source_claims": [
-          "该设计针对 GPU 负载瞬变与满载保持时间"
-        ],
+        "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "拓扑、开关频率、效率、功率密度未在摘要中出现"
+          "拓扑、开关频率、效率、功率密度",
+          "保持时间电容配置"
         ]
       },
       "sources": [],
@@ -190,12 +261,13 @@
       "source_text": "A 68 mm module built with 650 V GaN for GPU load transients and full-load hold-up. The post GaNext Unveils a 12 kW GaN AI Server PSU Reference Design for 19-Inch Racks appeared first on Power Electronics News .",
       "source_content_status": "rss_only",
       "published_date": "2026-12-11",
-      "relevance_score": 57,
+      "relevance_score": 64,
       "relevance_factors": {
-        "focus_match": 48,
+        "focus_match": 61,
         "technical_density": 59,
         "engineering_usability": 80,
         "matched_topics": [
+          "DAB/CLLC/LLC",
           "SiC/GaN"
         ]
       },
@@ -206,11 +278,11 @@
         "source_authority": 58
       },
       "technical_depth_score": 71,
-      "radar_score": 62,
-      "radar_rank": 3
+      "radar_score": 65,
+      "radar_rank": 4
     },
     {
-      "id": "261212-05",
+      "id": "261212-06",
       "title": "NVIDIA's 800V DC Shift: South Korean Parts Makers Target Inside the Rack — Aetum Aims at AI Servers With Ultra-Slim Magnetic Components - BigGo Finance",
       "source_type": "国际资讯",
       "primary_source": "BigGo Finance",
@@ -220,10 +292,10 @@
         "800v"
       ],
       "importance": "一般",
-      "plain_summary": "标题显示在 NVIDIA 推动 800V 直流架构的背景下，韩国零部件厂商将目标瞄准机架内部，Aetum 以超薄磁性元件面向 AI 服务器。本条仅依据订阅摘要，摘要中只有标题信息，未包含产品规格或合作细节。",
-      "technical_summary": "该条目仅提供标题信息：在 NVIDIA 800V 直流架构趋势下，韩国零部件厂商瞄准机架内部市场，Aetum 以超薄磁性元件面向 AI 服务器。摘要未给出磁性元件的规格、材料、频率范围或功率等级。本条仅依据订阅摘要，不能据此判断具体产品性能或产业化进度。",
+      "plain_summary": "据BigGo Finance报道，在NVIDIA推动800 VDC供电转变的背景下，韩国零部件厂商正瞄准机架内部市场，其中Aetum以超薄磁性元件面向AI服务器。报道聚焦于800 VDC架构对机架内磁性元件的需求变化。本条仅依据订阅摘要，未获取全文，具体产品参数与客户关系未在摘要中说明。",
+      "technical_summary": "SOURCE_TEXT仅显示NVIDIA的800 VDC转变背景下，韩国零部件厂商瞄准机架内部市场，Aetum以超薄磁性元件面向AI服务器。摘要未披露磁性元件的具体规格（如电感量、电流等级、尺寸、材料）、适配的变换器拓扑或工作频率。也未说明Aetum的产品状态、供货关系或与NVIDIA 800 VDC架构的配套验证情况。本条为RSS摘要，上述细节均未在SOURCE_TEXT中出现。",
       "technical": {
-        "voltage": "800V 直流（架构背景）",
+        "voltage": "800 VDC（背景）",
         "power": "",
         "topology": "",
         "device": "超薄磁性元件",
@@ -232,22 +304,24 @@
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": "AI 服务器机架内部"
+        "application": "AI服务器机架内"
       },
       "industrialization": {
         "stage": "未知",
-        "status": "标题称韩国零部件厂商瞄准机架内部市场",
-        "target": "AI 服务器"
+        "status": "SOURCE_TEXT仅描述厂商瞄准该市场，未说明产品阶段",
+        "target": "AI服务器机架内磁性元件"
       },
       "evidence": {
         "confirmed_facts": [
-          "标题提及 NVIDIA 的 800V 直流转向与韩国零部件厂商瞄准机架内部",
-          "Aetum 以超薄磁性元件面向 AI 服务器"
+          "NVIDIA推动800 VDC供电转变",
+          "韩国零部件厂商瞄准机架内部市场",
+          "Aetum以超薄磁性元件面向AI服务器"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "产品规格、材料、频率范围、合作细节未在摘要中出现"
+          "磁性元件具体规格",
+          "产品状态与配套验证"
         ]
       },
       "sources": [],
@@ -272,73 +346,6 @@
       },
       "technical_depth_score": 62,
       "radar_score": 59,
-      "radar_rank": 4
-    },
-    {
-      "id": "261212-06",
-      "title": "Solid-State Transformer Market to Hit USD 378.56 Million by 2031 Driven by Smart Grids and EV Charging, Says Mordor Intelligence - PR Newswire",
-      "source_type": "国际资讯",
-      "primary_source": "PR Newswire",
-      "published_at": "2026-12-10T17:30:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNUDZMU29hQjBFc0NNV0ZQMnlmYTg2YURpRjZLZUtyblFjbU1WSW1ybnlmeUJ6QmRwVkdfRGdYcHhwNGxSX0ZRRVFmS001RW96TWthaG1VeHpjeGpORzhROVp3cWJTS1Q5TlU0ZG5tcmJDeld6cFlhQkpQTEtBU0htaUpZTkN6Nk5YNTZPRGVEdWtCZXVwMWloY3N0REdxdHRvdkt1N2Z0QWgzTXIxbkNYdzJ5b01vdE9LbHBkclhvMnJ4TWp6ek9DMVllbElHbjNqRGZYUG1uang2akNPeFZSZDNkSTJuZkVQeWxVMWg1dURzR1Z4QjZ0M0VGRW8xN2FUVFNWUEYwUDFRMlgtVDJDVQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "category": [
-        "sst"
-      ],
-      "importance": "一般",
-      "plain_summary": "Mordor Intelligence 预测固态变压器市场到 2031 年将达到 3.7856 亿美元，驱动力为智能电网与电动汽车充电。本条仅依据订阅摘要，摘要中只有标题信息，未包含细分市场或增长率等细节。",
-      "technical_summary": "该条目为市场预测信息：Mordor Intelligence 预计固态变压器市场到 2031 年规模达 3.7856 亿美元，主要驱动因素为智能电网与电动汽车充电。摘要未给出技术路线、电压等级或细分应用数据。本条仅依据订阅摘要，不涉及具体产品与技术参数。",
-      "technical": {
-        "voltage": "",
-        "power": "",
-        "topology": "固态变压器",
-        "device": "",
-        "switching_frequency": "",
-        "efficiency": "",
-        "power_density": "",
-        "isolation": "",
-        "control": "",
-        "application": "智能电网；电动汽车充电"
-      },
-      "industrialization": {
-        "stage": "未知",
-        "status": "市场预测（来源声称）",
-        "target": ""
-      },
-      "evidence": {
-        "confirmed_facts": [
-          "Mordor Intelligence 预测固态变压器市场到 2031 年达 3.7856 亿美元",
-          "驱动因素为智能电网与电动汽车充电"
-        ],
-        "source_claims": [
-          "该市场规模预测由 Mordor Intelligence 给出"
-        ],
-        "inferences": [],
-        "unknowns": [
-          "细分市场、增长率、技术路线未在摘要中出现"
-        ]
-      },
-      "sources": [],
-      "summary_raw": "Solid-State Transformer Market to Hit USD 378.56 Million by 2031 Driven by Smart Grids and EV Charging, Says Mordor Intelligence PR Newswire",
-      "source_text": "Solid-State Transformer Market to Hit USD 378.56 Million by 2031 Driven by Smart Grids and EV Charging, Says Mordor Intelligence PR Newswire",
-      "source_content_status": "rss_only",
-      "published_date": "2026-12-11",
-      "relevance_score": 53,
-      "relevance_factors": {
-        "focus_match": 48,
-        "technical_density": 43,
-        "engineering_usability": 80,
-        "matched_topics": [
-          "SST"
-        ]
-      },
-      "heat_score": 67,
-      "heat_factors": {
-        "freshness": 85,
-        "multi_source": 45,
-        "source_authority": 58
-      },
-      "technical_depth_score": 53,
-      "radar_score": 57,
       "radar_rank": 5
     },
     {
@@ -413,7 +420,7 @@
       "radar_rank": 6
     },
     {
-      "id": "261212-03",
+      "id": "261212-04",
       "title": "India Moves Upstream: How the $141M CUMI-Infineon Silicon Carbide Wafer Manufacturing Deal Reshapes Global Power Electronics - Bisinfotech",
       "source_type": "国际资讯",
       "primary_source": "Bisinfotech",
@@ -423,13 +430,13 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "标题显示 CUMI 与 Infineon 达成一项价值 1.41 亿美元的碳化硅晶圆制造协议，报道将其描述为印度向产业链上游延伸。本条仅依据订阅摘要，摘要中只有标题信息，未包含协议条款、产能或时间表等细节。",
-      "technical_summary": "该条目仅提供标题信息：CUMI 与 Infineon 之间涉及 1.41 亿美元的碳化硅晶圆制造协议，报道将其定位为印度向电力电子产业链上游延伸。摘要未给出晶圆尺寸、衬底或外延工艺、产能规划、时间节点等任何技术或商务细节。本条仅依据订阅摘要，不能据此判断具体制造环节与技术参数。",
+      "plain_summary": "据Bisinfotech报道，CUMI与Infineon达成一项价值1.41亿美元的碳化硅晶圆制造协议，报道将其描述为印度向产业链上游延伸的举措。该交易涉及碳化硅晶圆制造环节，而非器件设计或封装。本条仅依据订阅摘要，未获取全文，协议的具体产能、时间表与分工未在摘要中说明。",
+      "technical_summary": "SOURCE_TEXT仅显示CUMI与Infineon之间一项价值1.41亿美元的碳化硅晶圆制造协议，来源为Bisinfotech，报道框架为印度向产业链上游延伸。摘要未披露晶圆尺寸（如150 mm或200 mm）、衬底与外延的具体分工、规划产能、投产时间或工厂选址。也未说明该协议是合资、供货合同还是技术授权。本条为RSS摘要，上述细节均未在SOURCE_TEXT中出现。",
       "technical": {
         "voltage": "",
         "power": "",
         "topology": "",
-        "device": "碳化硅晶圆",
+        "device": "碳化硅（SiC）晶圆",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
@@ -439,19 +446,21 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "标题称达成 1.41 亿美元碳化硅晶圆制造协议",
+        "status": "SOURCE_TEXT仅报道协议签署，未说明建设或投产状态",
         "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "标题提及 CUMI 与 Infineon 的碳化硅晶圆制造协议，金额为 1.41 亿美元"
+          "CUMI与Infineon达成价值1.41亿美元的碳化硅晶圆制造协议",
+          "报道来源为Bisinfotech"
         ],
         "source_claims": [
-          "该协议被视为印度向产业链上游延伸"
+          "报道称该交易使印度向产业链上游延伸"
         ],
         "inferences": [],
         "unknowns": [
-          "协议条款、产能、时间表、晶圆规格均未在摘要中出现"
+          "晶圆尺寸与产能",
+          "协议形式与时间表"
         ]
       },
       "sources": [],
@@ -479,7 +488,75 @@
       "radar_rank": 7
     },
     {
-      "id": "261212-08",
+      "id": "261212-07",
+      "title": "Solid-State Transformer Market to Hit USD 378.56 Million by 2031 Driven by Smart Grids and EV Charging, Says Mordor Intelligence - PR Newswire",
+      "source_type": "国际资讯",
+      "primary_source": "PR Newswire",
+      "published_at": "2026-12-10T17:30:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNUDZMU29hQjBFc0NNV0ZQMnlmYTg2YURpRjZLZUtyblFjbU1WSW1ybnlmeUJ6QmRwVkdfRGdYcHhwNGxSX0ZRRVFmS001RW96TWthaG1VeHpjeGpORzhROVp3cWJTS1Q5TlU0ZG5tcmJDeld6cFlhQkpQTEtBU0htaUpZTkN6Nk5YNTZPRGVEdWtCZXVwMWloY3N0REdxdHRvdkt1N2Z0QWgzTXIxbkNYdzJ5b01vdE9LbHBkclhvMnJ4TWp6ek9DMVllbElHbjNqRGZYUG1uang2akNPeFZSZDNkSTJuZkVQeWxVMWg1dURzR1Z4QjZ0M0VGRW8xN2FUVFNWUEYwUDFRMlgtVDJDVQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": [
+        "sst"
+      ],
+      "importance": "一般",
+      "plain_summary": "据PR Newswire发布的Mordor Intelligence报告，固态变压器（SST）市场规模预计到2031年达到3.7856亿美元，驱动力为智能电网与电动汽车充电。该内容为市场预测，而非具体产品或技术进展。本条仅依据订阅摘要，未获取全文，统计口径与细分市场未在摘要中说明。",
+      "technical_summary": "SOURCE_TEXT仅显示Mordor Intelligence的市场预测：固态变压器市场到2031年将达3.7856亿美元，驱动因素为智能电网与电动汽车充电。摘要未披露SST的技术路线、电压等级、功率等级、所用器件或具体厂商份额。该内容属于市场研究结论，不涉及任何拓扑、控制或实验数据。本条为RSS摘要，上述细节均未在SOURCE_TEXT中出现。",
+      "technical": {
+        "voltage": "",
+        "power": "",
+        "topology": "",
+        "device": "",
+        "switching_frequency": "",
+        "efficiency": "",
+        "power_density": "",
+        "isolation": "",
+        "control": "",
+        "application": "智能电网；电动汽车充电"
+      },
+      "industrialization": {
+        "stage": "未知",
+        "status": "市场预测，非产品状态",
+        "target": ""
+      },
+      "evidence": {
+        "confirmed_facts": [
+          "Mordor Intelligence预测固态变压器市场到2031年达3.7856亿美元",
+          "驱动因素为智能电网与电动汽车充电"
+        ],
+        "source_claims": [
+          "该预测由Mordor Intelligence提出"
+        ],
+        "inferences": [],
+        "unknowns": [
+          "统计口径与细分市场",
+          "技术路线与厂商份额"
+        ]
+      },
+      "sources": [],
+      "summary_raw": "Solid-State Transformer Market to Hit USD 378.56 Million by 2031 Driven by Smart Grids and EV Charging, Says Mordor Intelligence PR Newswire",
+      "source_text": "Solid-State Transformer Market to Hit USD 378.56 Million by 2031 Driven by Smart Grids and EV Charging, Says Mordor Intelligence PR Newswire",
+      "source_content_status": "rss_only",
+      "published_date": "2026-12-11",
+      "relevance_score": 51,
+      "relevance_factors": {
+        "focus_match": 48,
+        "technical_density": 35,
+        "engineering_usability": 80,
+        "matched_topics": [
+          "SST"
+        ]
+      },
+      "heat_score": 67,
+      "heat_factors": {
+        "freshness": 85,
+        "multi_source": 45,
+        "source_authority": 58
+      },
+      "technical_depth_score": 44,
+      "radar_score": 55,
+      "radar_rank": 8
+    },
+    {
+      "id": "261212-09",
       "title": "Power Corner: WeEn Semiconductors Discusses its SiC SST Power Modules",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -490,34 +567,35 @@
         "sst"
       ],
       "importance": "一般",
-      "plain_summary": "WeEn Semiconductors 的 Thomas Kimmer 介绍了其 1.2–2.3 kV WMSC SiC 模块如何对应固态变压器的各个级。本条仅依据订阅摘要，摘要中只有标题与一句概述，未包含模块的具体参数或拓扑细节。",
-      "technical_summary": "WeEn Semiconductors 的 Thomas Kimmer 说明其 1.2–2.3 kV WMSC SiC 模块与固态变压器各级的对应关系。摘要仅提及模块电压范围为 1.2–2.3 kV，未给出拓扑结构、电流等级、开关频率或封装信息。本条仅依据订阅摘要，具体映射方案与性能数据未在摘要中体现。",
+      "plain_summary": "据Power Electronics News报道，WeEn Semiconductors的Thomas Kimmer介绍了其1.2–2.3 kV WMSC系列SiC模块如何对应固态变压器（SST）的各个级。该内容聚焦于SiC模块在SST不同变换级中的选型映射。本条仅依据订阅摘要，未获取全文，模块的具体电流等级、封装与拓扑适配未在摘要中说明。",
+      "technical_summary": "SOURCE_TEXT显示WeEn Semiconductors的WMSC系列SiC模块电压范围为1.2–2.3 kV，并说明这些模块如何映射到SST的各个级。摘要未披露模块的电流等级、封装形式、内部拓扑（如半桥模块）、开关频率或损耗数据。也未说明SST各具体级（如AC/DC、DC/DC、隔离级）与模块电压等级的对应关系细节。本条为RSS摘要，上述细节均未在SOURCE_TEXT中出现。",
       "technical": {
         "voltage": "1.2–2.3 kV",
         "power": "",
-        "topology": "固态变压器各级",
-        "device": "WMSC SiC 模块",
+        "topology": "",
+        "device": "WMSC系列SiC模块",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": "固态变压器"
+        "application": "固态变压器（SST）各级"
       },
       "industrialization": {
         "stage": "未知",
-        "status": "介绍模块与 SST 各级的对应关系",
-        "target": ""
+        "status": "SOURCE_TEXT为技术介绍，未说明产品阶段",
+        "target": "SST功率模块"
       },
       "evidence": {
         "confirmed_facts": [
-          "WeEn 的 WMSC SiC 模块电压范围为 1.2–2.3 kV",
-          "该模块对应固态变压器各级"
+          "WeEn的WMSC系列SiC模块电压范围为1.2–2.3 kV",
+          "该模块映射到SST的各个级"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "拓扑、电流等级、开关频率、封装未在摘要中出现"
+          "电流等级、封装与内部拓扑",
+          "SST各级与模块的对应细节"
         ]
       },
       "sources": [],
@@ -525,10 +603,10 @@
       "source_text": "WeEn's Thomas Kimmer explains how its 1.2–2.3 kV WMSC SiC modules map to each SST stage. The post Power Corner: WeEn Semiconductors Discusses its SiC SST Power Modules appeared first on Power Electronics News .",
       "source_content_status": "rss_only",
       "published_date": "2026-12-10",
-      "relevance_score": 64,
+      "relevance_score": 62,
       "relevance_factors": {
         "focus_match": 61,
-        "technical_density": 59,
+        "technical_density": 51,
         "engineering_usability": 80,
         "matched_topics": [
           "SST",
@@ -541,12 +619,12 @@
         "multi_source": 45,
         "source_authority": 58
       },
-      "technical_depth_score": 71,
-      "radar_score": 63,
-      "radar_rank": 8
+      "technical_depth_score": 62,
+      "radar_score": 61,
+      "radar_rank": 9
     },
     {
-      "id": "261212-07",
+      "id": "261212-08",
       "title": "Vishay Adds Axial and Radial MLCCs for Automotive Electronics",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -554,13 +632,13 @@
       "link": "https://www.powerelectronicsnews.com/vishay-adds-axial-and-radial-mlccs-for-automotive-electronics/",
       "category": [],
       "importance": "一般",
-      "plain_summary": "Vishay 新增面向汽车电子的轴向与径向 MLCC。摘要称这些产品具备 AEC-Q200 认证、支持灵活安装，并降低了对机械应力的敏感性。本条仅依据订阅摘要，未获取全文，容量与耐压等规格未披露。",
-      "technical_summary": "Vishay 新增轴向与径向封装的 MLCC，面向汽车电子应用。摘要称其通过 AEC-Q200 认证，支持灵活安装方式，并降低对机械应力的敏感性。摘要未给出容量、额定电压、温度特性或封装尺寸等参数。本条仅依据订阅摘要，具体规格未在摘要中体现。",
+      "plain_summary": "据Power Electronics News报道，Vishay新增面向汽车电子的轴向与径向引线MLCC（多层陶瓷电容）。新产品具备AEC-Q200认证，支持灵活安装，并降低了对机械应力的敏感性。本条仅依据订阅摘要，未获取全文，具体容值、耐压与系列型号未在摘要中说明。",
+      "technical_summary": "SOURCE_TEXT显示Vishay新增轴向与径向引线MLCC，面向汽车电子，具备AEC-Q200认证，特点是安装灵活、对机械应力敏感性降低。摘要未披露容值范围、额定电压、温度特性（如X7R等）、封装尺寸或具体系列型号。也未说明这些MLCC在电力电子变换器中的具体应用位置。本条为RSS摘要，上述细节均未在SOURCE_TEXT中出现。",
       "technical": {
         "voltage": "",
         "power": "",
         "topology": "",
-        "device": "轴向与径向 MLCC",
+        "device": "轴向与径向引线MLCC",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
@@ -570,19 +648,20 @@
       },
       "industrialization": {
         "stage": "产品发布",
-        "status": "新增轴向与径向 MLCC 产品（来源声称）",
+        "status": "SOURCE_TEXT称Vishay新增该产品线",
         "target": "汽车电子"
       },
       "evidence": {
         "confirmed_facts": [
-          "Vishay 新增轴向与径向 MLCC",
-          "产品具备 AEC-Q200 认证",
-          "支持灵活安装并降低机械应力敏感性"
+          "Vishay新增轴向与径向引线MLCC",
+          "面向汽车电子",
+          "具备AEC-Q200认证",
+          "降低对机械应力敏感性"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "容量、额定电压、温度特性、封装尺寸未在摘要中出现"
+          "容值、耐压、温度特性与型号"
         ]
       },
       "sources": [],
@@ -605,7 +684,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 52,
-      "radar_rank": 9
+      "radar_rank": 10
     },
     {
       "id": "261210-01",
@@ -669,10 +748,10 @@
       },
       "technical_depth_score": 35,
       "radar_score": 48,
-      "radar_rank": 10
+      "radar_rank": 11
     },
     {
-      "id": "261212-09",
+      "id": "261212-10",
       "title": "Power Electronics Course with QSPICE (Episode 21): SCRs",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -680,35 +759,35 @@
       "link": "https://www.powerelectronicsnews.com/power-electronics-course-with-qspice-episode-21-scrs/",
       "category": [],
       "importance": "一般",
-      "plain_summary": "这是 QSPICE 电力电子课程第21集，主题为 SCR。摘要称仿真展示了 SCR 如何通过门极脉冲导通锁存，以及在直流电路中关断，并以按钮灯电路为例。本条仅依据订阅摘要，未获取全文。",
-      "technical_summary": "该课程第21集以 SCR 为主题，使用 QSPICE 仿真展示 SCR 在门极脉冲作用下导通锁存的行为，以及在直流电路中的关断过程，示例为按钮灯电路。摘要未给出具体器件型号、电压电流参数或仿真设置。本条仅依据订阅摘要，属于教学演示内容。",
+      "plain_summary": "据Power Electronics News报道，QSPICE电力电子课程第21集以SCR（晶闸管）为主题。该集通过QSPICE仿真展示SCR如何借助门极脉冲导通（latch on），以及在直流电路中如何关断，并以按钮灯电路为例。该内容属于教学性质，不涉及新产品或产业化进展。",
+      "technical_summary": "SOURCE_TEXT显示QSPICE课程第21集讨论SCR，通过仿真展示SCR在门极脉冲作用下导通（latch on），以及在直流电路中的关断行为，示例为按钮灯电路。摘要未披露SCR的电压/电流额定、门极驱动参数、关断电路的具体形式或仿真模型细节。该内容为教学演示，不涉及具体产品或拓扑创新。本条为RSS摘要，上述细节均未在SOURCE_TEXT中出现。",
       "technical": {
         "voltage": "",
         "power": "",
         "topology": "",
-        "device": "SCR",
+        "device": "SCR（晶闸管）",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
         "isolation": "",
-        "control": "门极脉冲触发",
-        "application": "教学演示（按钮灯电路）"
+        "control": "门极脉冲触发导通",
+        "application": "教学示例（按钮灯电路）"
       },
       "industrialization": {
         "stage": "未知",
-        "status": "教学课程内容",
+        "status": "教学课程内容，非产品状态",
         "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "课程第21集主题为 SCR",
-          "使用 QSPICE 仿真展示门极脉冲导通锁存与直流关断",
+          "QSPICE课程第21集主题为SCR",
+          "仿真展示SCR门极脉冲导通与直流电路关断",
           "示例为按钮灯电路"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "器件型号、电压电流参数、仿真设置未在摘要中出现"
+          "SCR额定参数与门极驱动细节"
         ]
       },
       "sources": [],
@@ -731,7 +810,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 11
+      "radar_rank": 12
     },
     {
       "id": "261209-02",
@@ -790,10 +869,10 @@
       },
       "technical_depth_score": 35,
       "radar_score": 46,
-      "radar_rank": 12
+      "radar_rank": 13
     },
     {
-      "id": "261212-10",
+      "id": "261212-11",
       "title": "Improved Short-Circuit Performance for GaN GIT HEMTs in Motor Drive Applications",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -802,9 +881,9 @@
       "category": [
         "gan"
       ],
-      "importance": "重点",
-      "plain_summary": "文章介绍了一种栅极驱动与检测方案，用于改善 GaN HEMT 中 GIT 版本的短路性能，应用方向为电机驱动。本条仅依据订阅摘要，未获取全文，方案细节与实验数据未披露。",
-      "technical_summary": "文章提出一种栅极驱动与检测（sense）方案，用于改善 GaN HEMT 中 GIT 版本的短路性能，目标应用为电机驱动。摘要未给出具体电路结构、检测阈值、响应时间或实验波形。本条仅依据订阅摘要，方案的有效性数据未在摘要中体现。",
+      "importance": "一般",
+      "plain_summary": "本文介绍了一种栅极驱动与检测方案，用于改善GaN HEMT器件中GIT版本的短路性能。文章面向电机驱动应用场景讨论该方案。本条仅依据订阅摘要，未获取全文，具体电路细节与实验数据未经验证。",
+      "technical_summary": "文章聚焦GaN GIT HEMT在电机驱动应用中的短路（SC）性能改善。所述方案由栅极驱动与检测（sense）电路构成，用于提升GIT型GaN HEMT的短路表现。摘要未给出具体拓扑、电压等级、开关频率或实验波形。本条仅依据RSS订阅摘要，未获取全文，方案的具体实现与验证条件无法确认。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -819,19 +898,18 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "技术方案介绍",
+        "status": "",
         "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "文章描述一种栅极驱动与检测方案",
-          "该方案用于改善 GaN GIT HEMT 的短路性能",
-          "应用方向为电机驱动"
+          "文章讨论GaN GIT HEMT在电机驱动应用中的短路性能改善",
+          "所述方案包含栅极驱动与检测电路"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "电路结构、检测阈值、响应时间、实验数据未在摘要中出现"
+          "具体拓扑、参数与实验数据未在摘要中给出"
         ]
       },
       "sources": [],
@@ -856,7 +934,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 54,
-      "radar_rank": 13
+      "radar_rank": 14
     },
     {
       "id": "261208-01",
@@ -919,10 +997,10 @@
       },
       "technical_depth_score": 35,
       "radar_score": 45,
-      "radar_rank": 14
+      "radar_rank": 15
     },
     {
-      "id": "261212-11",
+      "id": "261212-12",
       "title": "Onsemi EliteSiC M4 Moves to Trench SiC MOSFET Architecture",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -931,14 +1009,14 @@
       "category": [
         "sic"
       ],
-      "importance": "一般",
-      "plain_summary": "安森美（Onsemi）的 EliteSiC M4 平台从平面结构转向沟槽结构的碳化硅 MOSFET。报道指出，这一转变会在沟道密度、开关电容和栅氧化层可靠性之间带来新的权衡。该消息来自订阅摘要，未包含具体参数或产品化细节。",
-      "technical_summary": "EliteSiC M4 由平面 SiC MOSFET 架构转向沟槽（trench）架构。SOURCE_TEXT 明确指出该转变涉及沟道密度、开关电容与栅氧化层可靠性三者的权衡关系。沟槽结构提升沟道密度的同时会改变开关电容特性，并对栅氧化层可靠性提出新的考量。SOURCE_TEXT 未给出电压等级、导通电阻、开关频率或效率等具体参数。",
+      "importance": "重点",
+      "plain_summary": "安森美EliteSiC M4平台由平面结构转向沟槽结构SiC MOSFET。报道指出这一转变带来沟道密度、开关电容与栅氧可靠性之间的权衡。本条仅依据订阅摘要，未获取全文，具体参数与产品状态未经验证。",
+      "technical_summary": "安森美EliteSiC M4从平面SiC MOSFET架构转向沟槽（trench）SiC MOSFET架构。该架构变化涉及沟道密度、开关电容与栅氧可靠性三方面的权衡关系。摘要未给出具体导通电阻、耐压、开关频率或可靠性测试数据。本条仅依据RSS订阅摘要，未获取全文，架构细节与量化指标无法确认。",
       "technical": {
         "voltage": "",
         "power": "",
         "topology": "",
-        "device": "沟槽 SiC MOSFET",
+        "device": "沟槽SiC MOSFET",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
@@ -948,22 +1026,18 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "EliteSiC M4 平台由平面转向沟槽 SiC MOSFET 架构",
+        "status": "",
         "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "EliteSiC M4 从平面 SiC MOSFET 转向沟槽 SiC MOSFET",
-          "该转变涉及沟道密度、开关电容与栅氧化层可靠性之间的权衡"
+          "安森美EliteSiC M4由平面SiC MOSFET转向沟槽SiC MOSFET架构",
+          "报道指出该转变涉及沟道密度、开关电容与栅氧可靠性的权衡"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "电压等级",
-          "导通电阻",
-          "开关频率",
-          "效率",
-          "量产状态"
+          "具体电学参数与可靠性数据未在摘要中给出"
         ]
       },
       "sources": [],
@@ -988,10 +1062,10 @@
       },
       "technical_depth_score": 44,
       "radar_score": 49,
-      "radar_rank": 15
+      "radar_rank": 16
     },
     {
-      "id": "261212-13",
+      "id": "261212-14",
       "title": "Solid-State Transformer Industry Growth: From Billions to Hundreds of Billions Market Size, 10+ to 500+ Enterprises – How Businesses Break Through Competition & Gain Competitive Edge - 36Kr",
       "source_type": "国际资讯",
       "primary_source": "36Kr",
@@ -1001,8 +1075,8 @@
         "sst"
       ],
       "importance": "一般",
-      "plain_summary": "36Kr 的一篇报道以标题形式描述固态变压器行业的增长，称市场规模从数十亿级迈向数千亿级，参与企业从10余家增至500余家。该消息仅来自订阅摘要，未提供具体年份、统计口径或企业名单。",
-      "technical_summary": "SOURCE_TEXT 仅以标题形式给出固态变压器行业的市场规模与参与企业数量的增长描述，未涉及具体拓扑、器件、电压等级、控制方式或示范项目。",
+      "plain_summary": "36Kr报道固态变压器行业规模从数十亿级向数千亿级增长，参与企业从10余家扩展到500余家。文章讨论企业如何在竞争中突围并获取竞争优势。本条仅依据订阅摘要，未获取全文，市场规模数据的具体口径与来源未经验证。",
+      "technical_summary": "该报道聚焦固态变压器（SST）行业的市场规模增长与企业数量扩张，称市场从数十亿级走向数千亿级，企业数量从10余家增至500余家。摘要未涉及具体拓扑、电压等级、器件选型或控制方案。本条仅依据RSS订阅摘要，未获取全文，市场数据的统计口径与出处无法确认。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -1017,20 +1091,21 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "行业规模与参与企业数量增长的报道",
+        "status": "",
         "target": ""
       },
       "evidence": {
-        "confirmed_facts": [],
+        "confirmed_facts": [
+          "报道称固态变压器市场规模从数十亿级增长至数千亿级",
+          "报道称参与企业从10余家扩展至500余家"
+        ],
         "source_claims": [
-          "固态变压器市场规模从数十亿级迈向数千亿级",
-          "参与企业从10余家增至500余家"
+          "固态变压器行业规模从数十亿向数千亿增长",
+          "企业数量从10+增至500+"
         ],
         "inferences": [],
         "unknowns": [
-          "统计年份",
-          "统计口径",
-          "企业名单"
+          "市场数据统计口径与来源未在摘要中给出"
         ]
       },
       "sources": [],
@@ -1055,10 +1130,10 @@
       },
       "technical_depth_score": 35,
       "radar_score": 47,
-      "radar_rank": 16
+      "radar_rank": 17
     },
     {
-      "id": "261212-12",
+      "id": "261212-13",
       "title": "Indium Corporation Expert to Examine Gallium-Based Alloys for Power Electronics Thermal Management at PCIM India - Electronic Engineering Journal",
       "source_type": "国际资讯",
       "primary_source": "Electronic Engineering Journal",
@@ -1066,8 +1141,8 @@
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNOVRSTUM1TTlEaXhaTnlEUGVaOTRmTTVMSW9MZ2ZveWhBMG9kUE4yR2RXR3Jic25XRHpIenRZcWNYSjdtYkV1OF9lNEJvOW9iLUttMlZjZDVoQk5GWWt6dGJ2aHpXU1YtLWhCaC1icDBWWkhtQUZwc3pDNEpsak01amlEUGJnZ2Z5Y1hvVk1DenBLWk82RGpjcnhPOVN4T3NOeURpWEhrcXhBc3NGR0hJYnl1TXNpd1Y2WkNaSFdZV2JvVi11OVBTQ211RmE2UHNKdjJ5RHR5NkZPOTFnVjl5S1FVMjNQTEdL?oc=5&hl=en-US&gl=US&ceid=US:en",
       "category": [],
       "importance": "一般",
-      "plain_summary": "Indium Corporation 的一位专家将在 PCIM India 会议上介绍用于电力电子热管理的镓基合金。该消息仅来自订阅摘要，未提供合金成分、热性能参数或应用细节。",
-      "technical_summary": "SOURCE_TEXT 仅表明 Indium Corporation 专家将在 PCIM India 上探讨镓基合金用于电力电子热管理。未给出合金成分、导热率、界面材料形式、适用功率等级或测试数据。",
+      "plain_summary": "Indium Corporation的专家将在PCIM India会议上探讨用于电力电子热管理的镓基合金。本条仅依据订阅摘要，未获取全文，具体材料性能与应用细节未经验证。",
+      "technical_summary": "Indium Corporation的专家计划在PCIM India会议上介绍镓基合金在电力电子热管理方面的应用。摘要仅给出会议议题方向，未涉及具体合金成分、热导率、界面材料形式或测试结果。本条仅依据RSS订阅摘要，未获取全文，技术细节无法确认。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -1082,19 +1157,17 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "会议报告计划",
+        "status": "",
         "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "Indium Corporation 专家将在 PCIM India 探讨镓基合金用于电力电子热管理"
+          "Indium Corporation专家将在PCIM India探讨镓基合金用于电力电子热管理"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "合金成分",
-          "热性能参数",
-          "应用形式"
+          "合金成分、热性能数据与应用细节未在摘要中给出"
         ]
       },
       "sources": [],
@@ -1117,7 +1190,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 44,
-      "radar_rank": 17
+      "radar_rank": 18
     },
     {
       "id": "261207-01",
@@ -1190,7 +1263,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 47,
-      "radar_rank": 18
+      "radar_rank": 19
     },
     {
       "id": "261207-02",
@@ -1254,7 +1327,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 46,
-      "radar_rank": 19
+      "radar_rank": 20
     },
     {
       "id": "261205-01",
@@ -1330,7 +1403,7 @@
       },
       "technical_depth_score": 89,
       "radar_score": 59,
-      "radar_rank": 20
+      "radar_rank": 21
     },
     {
       "id": "261211-15",
@@ -1398,10 +1471,10 @@
       },
       "technical_depth_score": 71,
       "radar_score": 54,
-      "radar_rank": 21
+      "radar_rank": 22
     },
     {
-      "id": "261212-16",
+      "id": "261212-17",
       "title": "Electronica 2026: Onsemi Takes on Trench For SiC",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -1412,41 +1485,37 @@
         "sic"
       ],
       "importance": "重点",
-      "plain_summary": "在 Electronica 2026 上，Onsemi 介绍了 EliteSiC M4，这是该公司首个基于沟槽结构的 SiC 平台。报道称该平台面向电动汽车牵引逆变器和 AI 数据中心。该消息仅来自订阅摘要，未提供具体参数或量产时间。",
-      "technical_summary": "SOURCE_TEXT 表明 Onsemi 在 Electronica 2026 上讨论 EliteSiC M4，并将其描述为公司首个沟槽基 SiC 平台。该平台的应用路线图指向电动汽车牵引逆变器与 AI 数据中心。SOURCE_TEXT 未给出电压等级、导通电阻、开关频率、效率或封装信息。",
+      "plain_summary": "安森美在Electronica 2026上介绍EliteSiC M4，这是该公司首个基于沟槽结构的SiC平台。报道称该平台面向电动汽车牵引逆变器与AI数据中心。本条仅依据订阅摘要，未获取全文，产品参数与量产状态未经验证。",
+      "technical_summary": "安森美在Electronica 2026上介绍EliteSiC M4，称其为公司首个基于沟槽（trench）的SiC平台。报道提及该平台面向电动汽车牵引逆变器与AI数据中心的应用路线图。摘要未给出耐压、导通电阻、开关频率或可靠性数据。本条仅依据RSS订阅摘要，未获取全文，平台参数与产业化进度无法确认。",
       "technical": {
         "voltage": "",
         "power": "",
         "topology": "",
-        "device": "沟槽 SiC 平台",
+        "device": "沟槽SiC MOSFET",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": "电动汽车牵引逆变器、AI 数据中心"
+        "application": "电动汽车牵引逆变器、AI数据中心"
       },
       "industrialization": {
-        "stage": "产品发布",
-        "status": "在 Electronica 2026 上介绍 EliteSiC M4 平台",
-        "target": "电动汽车牵引逆变器、AI 数据中心"
+        "stage": "未知",
+        "status": "",
+        "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "Onsemi 在 Electronica 2026 讨论 EliteSiC M4",
-          "EliteSiC M4 被描述为公司首个沟槽基 SiC 平台",
-          "路线图面向电动汽车牵引逆变器与 AI 数据中心"
+          "安森美在Electronica 2026介绍EliteSiC M4",
+          "报道称EliteSiC M4是安森美首个基于沟槽的SiC平台",
+          "报道提及该平台面向EV牵引逆变器与AI数据中心的路线图"
         ],
         "source_claims": [
-          "EliteSiC M4 是公司首个沟槽基 SiC 平台"
+          "EliteSiC M4是安森美首个基于沟槽的SiC平台"
         ],
         "inferences": [],
         "unknowns": [
-          "电压等级",
-          "导通电阻",
-          "开关频率",
-          "效率",
-          "量产时间"
+          "平台电学参数与量产状态未在摘要中给出"
         ]
       },
       "sources": [],
@@ -1472,7 +1541,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 53,
-      "radar_rank": 22
+      "radar_rank": 23
     },
     {
       "id": "261205-02",
@@ -1544,10 +1613,10 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 23
+      "radar_rank": 24
     },
     {
-      "id": "261212-15",
+      "id": "261212-16",
       "title": "Smart Coils Balance Voltage Stress in SiC-Driven Motors, PCIM India 2026, Rotor Accuracy Drives Motor Performance: Power Electronics Week Insights",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -1557,35 +1626,34 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "这是 Power Electronics News 的一期周报汇总，标题提到智能线圈平衡 SiC 驱动电机中的电压应力、PCIM India 2026 以及转子精度影响电机性能。该条仅依据订阅摘要，未抓取全文，具体内容无法核实。",
-      "technical_summary": "SOURCE_TEXT 为周报汇总的订阅摘要，仅列出主题：智能线圈平衡 SiC 驱动电机中的电压应力、PCIM India 2026、转子精度影响电机性能。未提供线圈结构、电压应力数值、SiC 器件参数或控制方法。",
+      "plain_summary": "这是Power Electronics News的一周文章汇总，涵盖智能线圈平衡SiC驱动电机中的电压应力、PCIM India 2026以及转子精度影响电机性能等主题。本条仅依据订阅摘要，未获取全文，各主题的具体内容与数据未经验证。",
+      "technical_summary": "该周报汇总提及三个方向：智能线圈用于平衡SiC驱动电机中的电压应力、PCIM India 2026会议动态、以及转子精度对电机性能的影响。摘要未给出线圈结构、电压应力数值、SiC器件参数或实验条件。本条仅依据RSS订阅摘要，未获取全文，各主题的技术细节无法确认。",
       "technical": {
         "voltage": "",
         "power": "",
         "topology": "",
-        "device": "SiC 器件（驱动电机场景）",
+        "device": "SiC器件",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": "SiC 驱动电机"
+        "application": "电机驱动"
       },
       "industrialization": {
         "stage": "未知",
-        "status": "周报汇总条目",
+        "status": "",
         "target": ""
       },
       "evidence": {
-        "confirmed_facts": [],
-        "source_claims": [
-          "智能线圈可平衡 SiC 驱动电机中的电压应力"
+        "confirmed_facts": [
+          "周报汇总提及智能线圈平衡SiC驱动电机电压应力",
+          "周报汇总提及PCIM India 2026与转子精度对电机性能的影响"
         ],
+        "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "线圈结构",
-          "电压应力数值",
-          "控制方法"
+          "各主题的具体技术内容与数据未在摘要中给出"
         ]
       },
       "sources": [],
@@ -1610,10 +1678,10 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 24
+      "radar_rank": 25
     },
     {
-      "id": "261212-14",
+      "id": "261212-15",
       "title": "Power Electronics Market to Hit USD 83.59 Billion by 2034 as AI Data Centres Shift to 800 VDC: Maximize Market Research - PR Newswire",
       "source_type": "国际资讯",
       "primary_source": "PR Newswire",
@@ -1623,8 +1691,8 @@
         "800v"
       ],
       "importance": "一般",
-      "plain_summary": "Maximize Market Research 通过 PR Newswire 发布预测，称电力电子市场到2034年将达到835.9亿美元，驱动力之一是 AI 数据中心向 800 VDC 转变。该消息仅来自订阅摘要，未提供细分市场数据或技术路线细节。",
-      "technical_summary": "SOURCE_TEXT 仅给出市场预测结论：电力电子市场到2034年达835.9亿美元，并将 AI 数据中心向 800 VDC 的转变列为驱动因素。未涉及具体供电架构、变换拓扑、器件选型或效率指标。",
+      "plain_summary": "Maximize Market Research预测到2034年电力电子市场规模将达到835.9亿美元，驱动力之一是AI数据中心向800 VDC供电转变。本条仅依据订阅摘要，未获取全文，预测方法与细分数据未经验证。",
+      "technical_summary": "该市场研究称电力电子市场到2034年将达835.9亿美元，并将AI数据中心向800 VDC供电架构转变列为驱动因素之一。摘要未涉及具体变换器拓扑、器件类型或效率指标。本条仅依据RSS订阅摘要，未获取全文，预测模型与细分口径无法确认。",
       "technical": {
         "voltage": "800 VDC",
         "power": "",
@@ -1635,23 +1703,25 @@
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": "AI 数据中心"
+        "application": "AI数据中心"
       },
       "industrialization": {
         "stage": "未知",
-        "status": "市场预测",
+        "status": "",
         "target": ""
       },
       "evidence": {
-        "confirmed_facts": [],
+        "confirmed_facts": [
+          "研究预测电力电子市场到2034年达835.9亿美元",
+          "AI数据中心向800 VDC转变被列为驱动因素"
+        ],
         "source_claims": [
-          "电力电子市场到2034年将达835.9亿美元",
-          "AI 数据中心向 800 VDC 转变是驱动因素之一"
+          "电力电子市场2034年将达835.9亿美元",
+          "AI数据中心正转向800 VDC"
         ],
         "inferences": [],
         "unknowns": [
-          "细分市场数据",
-          "供电架构细节"
+          "预测方法与细分数据未在摘要中给出"
         ]
       },
       "sources": [],
@@ -1676,10 +1746,10 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 25
+      "radar_rank": 26
     },
     {
-      "id": "261212-17",
+      "id": "261212-18",
       "title": "AI data centre boom fuels interest in emerging solid-state transformer technologies, BNEF panel hears - Energy-Storage.News",
       "source_type": "国际资讯",
       "primary_source": "Energy-Storage.News",
@@ -1689,8 +1759,8 @@
         "sst"
       ],
       "importance": "一般",
-      "plain_summary": "据 Energy-Storage.News 报道，BNEF 的一场座谈会提到，AI 数据中心热潮正在推动业界对新兴固态变压器技术的兴趣。该消息仅来自订阅摘要，未提供具体技术方案或项目信息。",
-      "technical_summary": "SOURCE_TEXT 仅表明 BNEF 座谈会讨论了 AI 数据中心热潮对新兴固态变压器技术兴趣的推动作用。未涉及拓扑、器件、电压等级、功率等级或示范应用。",
+      "plain_summary": "在BNEF的一场专题讨论中，与会者指出AI数据中心的快速增长带动了对新兴固态变压器技术的关注。本条仅依据订阅摘要，未获取全文，讨论中的具体技术路线与数据未经验证。",
+      "technical_summary": "BNEF专题讨论提到，AI数据中心的扩张正在提升业界对新兴固态变压器（SST）技术的兴趣。摘要未涉及具体SST拓扑、电压等级、器件或效率指标。本条仅依据RSS订阅摘要，未获取全文，讨论细节无法确认。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -1701,22 +1771,21 @@
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": "AI 数据中心"
+        "application": "AI数据中心"
       },
       "industrialization": {
         "stage": "未知",
-        "status": "行业座谈会讨论",
+        "status": "",
         "target": ""
       },
       "evidence": {
-        "confirmed_facts": [],
-        "source_claims": [
-          "AI 数据中心热潮推动对新兴固态变压器技术的兴趣"
+        "confirmed_facts": [
+          "BNEF讨论指出AI数据中心增长带动对固态变压器技术的兴趣"
         ],
+        "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "技术方案",
-          "项目信息"
+          "具体技术路线与数据未在摘要中给出"
         ]
       },
       "sources": [],
@@ -1741,7 +1810,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 47,
-      "radar_rank": 26
+      "radar_rank": 27
     },
     {
       "id": "261210-12",
@@ -1808,7 +1877,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 27
+      "radar_rank": 28
     },
     {
       "id": "261211-17",
@@ -1870,7 +1939,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 44,
-      "radar_rank": 28
+      "radar_rank": 29
     },
     {
       "id": "261210-14",
@@ -1938,7 +2007,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 29
+      "radar_rank": 30
     },
     {
       "id": "261210-13",
@@ -2002,7 +2071,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 49,
-      "radar_rank": 30
+      "radar_rank": 31
     },
     {
       "id": "261203-02",
@@ -2072,7 +2141,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 48,
-      "radar_rank": 31
+      "radar_rank": 32
     },
     {
       "id": "261209-14",
@@ -2139,7 +2208,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 49,
-      "radar_rank": 32
+      "radar_rank": 33
     },
     {
       "id": "261202-02",
@@ -2207,7 +2276,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 48,
-      "radar_rank": 33
+      "radar_rank": 34
     },
     {
       "id": "261208-14",
@@ -2270,7 +2339,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 34
+      "radar_rank": 35
     },
     {
       "id": "261207-14",
@@ -2335,7 +2404,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 35
+      "radar_rank": 36
     },
     {
       "id": "261203-08",
@@ -2402,7 +2471,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 47,
-      "radar_rank": 36
+      "radar_rank": 37
     },
     {
       "id": "261204-09",
@@ -2462,7 +2531,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 46,
-      "radar_rank": 37
+      "radar_rank": 38
     },
     {
       "id": "261204-10",
@@ -2524,7 +2593,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 49,
-      "radar_rank": 38
+      "radar_rank": 39
     },
     {
       "id": "261204-11",
@@ -2591,7 +2660,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 44,
-      "radar_rank": 39
+      "radar_rank": 40
     },
     {
       "id": "261203-12",
@@ -2653,7 +2722,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 50,
-      "radar_rank": 40
+      "radar_rank": 41
     },
     {
       "id": "261201-09",
@@ -2720,7 +2789,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 48,
-      "radar_rank": 41
+      "radar_rank": 42
     },
     {
       "id": "261203-11",
@@ -2785,7 +2854,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 46,
-      "radar_rank": 42
+      "radar_rank": 43
     },
     {
       "id": "261202-13",
@@ -2850,7 +2919,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 43
+      "radar_rank": 44
     },
     {
       "id": "261201-12",
@@ -2917,7 +2986,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 44
+      "radar_rank": 45
     },
     {
       "id": "261202-12",
@@ -2984,7 +3053,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 44,
-      "radar_rank": 45
+      "radar_rank": 46
     },
     {
       "id": "261201-14",
@@ -3045,7 +3114,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 44,
-      "radar_rank": 46
+      "radar_rank": 47
     },
     {
       "id": "261201-13",
@@ -3108,7 +3177,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 47
+      "radar_rank": 48
     },
     {
       "id": "261202-14",
@@ -3177,7 +3246,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 53,
-      "radar_rank": 48
+      "radar_rank": 49
     },
     {
       "id": "261210-15",
@@ -3249,10 +3318,10 @@
       },
       "technical_depth_score": 71,
       "radar_score": 58,
-      "radar_rank": 49
+      "radar_rank": 50
     },
     {
-      "id": "261212-18",
+      "id": "261212-19",
       "title": "Data Center High-density Power Market to Top $42 Billion by 2030 as AI Racks Move to 800 Vdc, According to Dell'Oro Group - Yahoo Finance",
       "source_type": "国际资讯",
       "primary_source": "Yahoo Finance",
@@ -3263,10 +3332,10 @@
         "ai_dc"
       ],
       "importance": "一般",
-      "plain_summary": "Dell'Oro Group 通过 Yahoo Finance 发布预测，称随着 AI 机架转向 800 Vdc，数据中心高密度电源市场到2030年将超过420亿美元。该消息仅来自订阅摘要，未提供细分数据或技术路线细节。",
-      "technical_summary": "SOURCE_TEXT 仅给出市场预测：数据中心高密度电源市场到2030年将超420亿美元，并将 AI 机架向 800 Vdc 的转变列为背景。未涉及具体供电架构、变换拓扑、器件或效率指标。",
+      "plain_summary": "Dell'Oro Group预测，随着AI机架转向800 VDC，数据中心高密度电源市场到2030年将超过420亿美元。本条仅依据订阅摘要，未获取全文，预测方法与细分数据未经验证。",
+      "technical_summary": "Dell'Oro Group预测数据中心高密度电源市场到2030年将超过420亿美元，并将AI机架向800 VDC供电转变列为背景因素。摘要未涉及具体电源拓扑、器件或效率指标。本条仅依据RSS订阅摘要，未获取全文，预测模型与细分口径无法确认。",
       "technical": {
-        "voltage": "800 Vdc",
+        "voltage": "800 VDC",
         "power": "",
         "topology": "",
         "device": "",
@@ -3275,23 +3344,25 @@
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": "AI 数据中心高密度电源"
+        "application": "AI数据中心"
       },
       "industrialization": {
         "stage": "未知",
-        "status": "市场预测",
+        "status": "",
         "target": ""
       },
       "evidence": {
-        "confirmed_facts": [],
+        "confirmed_facts": [
+          "Dell'Oro Group预测数据中心高密度电源市场2030年超420亿美元",
+          "AI机架向800 VDC转变被列为背景因素"
+        ],
         "source_claims": [
-          "数据中心高密度电源市场到2030年将超420亿美元",
-          "AI 机架转向 800 Vdc"
+          "数据中心高密度电源市场2030年将超420亿美元",
+          "AI机架正转向800 VDC"
         ],
         "inferences": [],
         "unknowns": [
-          "细分数据",
-          "技术路线"
+          "预测方法与细分数据未在摘要中给出"
         ]
       },
       "sources": [],
@@ -3316,7 +3387,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 50
+      "radar_rank": 51
     },
     {
       "id": "261206-16",
@@ -3384,10 +3455,10 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 51
+      "radar_rank": 52
     },
     {
-      "id": "261212-19",
+      "id": "261212-20",
       "title": "Comparison of Electromagnetic Fields in LV/MV and HV Power Substations",
       "source_type": "国际资讯",
       "primary_source": "Electrical Engineering Portal",
@@ -3398,14 +3469,14 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "Electrical Engineering Portal 发表文章，比较高压变电站与低压/中压变电站产生的极低频电磁场。文章指出电场由电压驱动且易于屏蔽，磁场由电流驱动且穿透性强，并讨论了职业与公众暴露限值及缓解措施。",
-      "technical_summary": "文章比较高压（HV）与低压/中压（LV/MV）变电站的极低频（ELF，3 Hz–3 kHz）电磁场。电场以 V/m 计量、与导体电压成正比且易屏蔽；磁场以 A/m 或 µT 计量、与电流成正比且穿透性强。高压空气绝缘变电站（AIS）产生强电场，存在微电击风险；气体绝缘开关设备（GIS）与金属外壳可消除外部电场并将磁场集中于局部。城市 LV/MV 配电变电站电压较低但二次电流大，产生强且未屏蔽的磁场。文章还涉及 ICNIRP 与 IEEE 的暴露限值框架、法拉第服等职业防护，以及相序紧凑化与铁磁屏蔽等缓解措施。",
+      "plain_summary": "文章对高压变电站与低压/中压变电站产生的极低频电磁场进行比较分析。文中指出电场由电压驱动且易于屏蔽，磁场由电流驱动且穿透性强。文章还讨论AIS、GIS以及城市LV/MV变电站的暴露差异、ICNIRP与IEEE的监管框架和工程缓解措施。",
+      "technical_summary": "文章比较高压（HV）与低压/中压（LV/MV）变电站的极低频（ELF，3 Hz至3 kHz）电磁场。文中指出电场与电压成正比且易屏蔽，磁场与电流成正比且穿透性强，二者在ELF频段不耦合。HV空气绝缘变电站（AIS）产生强电场，存在微电击风险；气体绝缘开关设备（GIS）与金属外壳可消除外部电场并将磁场集中于局部。城市LV/MV变电站电压较低但二次电流大，产生较强且未屏蔽的磁场。文章还讨论ICNIRP与IEEE针对职业人员与公众的监管框架、预防原则，以及相序紧凑化与铁磁屏蔽等缓解措施。",
       "technical": {
         "voltage": "高压、低压/中压",
         "power": "",
         "topology": "",
         "device": "",
-        "switching_frequency": "50 Hz 或 60 Hz",
+        "switching_frequency": "50 Hz或60 Hz（ELF 3 Hz至3 kHz）",
         "efficiency": "",
         "power_density": "",
         "isolation": "",
@@ -3414,22 +3485,20 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "技术综述文章",
+        "status": "",
         "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "ELF 频段为 3 Hz 至 3 kHz",
-          "电场与电压成正比且易屏蔽，磁场与电流成正比且穿透性强",
-          "GIS 与金属外壳可消除外部电场并集中磁场",
-          "文章讨论 ICNIRP 与 IEEE 暴露限值框架",
-          "缓解措施包括相序紧凑化与铁磁屏蔽"
+          "文章比较HV与LV/MV变电站的ELF电磁场",
+          "电场由电压驱动且易屏蔽，磁场由电流驱动且穿透性强",
+          "GIS与金属外壳可消除外部电场并将磁场集中于局部",
+          "城市LV/MV变电站因二次电流大产生较强未屏蔽磁场",
+          "文章讨论ICNIRP与IEEE的监管框架及相序紧凑化、铁磁屏蔽等缓解措施"
         ],
         "source_claims": [],
         "inferences": [],
-        "unknowns": [
-          "具体场强测量数值"
-        ]
+        "unknowns": []
       },
       "sources": [],
       "summary_raw": "This article provides a comprehensive comparative analysis of Extremely Low Frequency (ELF) electromagnetic fields generated by High Voltage (HV) and Low/Medium Voltage (LV/MV) electrical substations. We explore the fundamental physics of these environments, establishing that electric fields are driven by... Read more The post Comparison of Electromagnetic Fields in LV/MV and HV Power Substations appeared first on EEP - Electrical Engineering Portal .",
@@ -3453,7 +3522,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 52
+      "radar_rank": 53
     },
     {
       "id": "261201-14",
@@ -3521,10 +3590,10 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 53
+      "radar_rank": 54
     },
     {
-      "id": "261212-20",
+      "id": "261212-21",
       "title": "‘Advancing grid-forming energy storage’: Sungrow wins Hazelwood BESS 2 PCS and BESS order in Australia - Energy-Storage.News",
       "source_type": "国际资讯",
       "primary_source": "Energy-Storage.News",
@@ -3534,9 +3603,9 @@
         "gfm",
         "pcs"
       ],
-      "importance": "重点",
-      "plain_summary": "据 Energy-Storage.News 报道，阳光电源（Sungrow）获得澳大利亚 Hazelwood BESS 2 项目的 PCS 与 BESS 订单，报道以“推进构网型储能”为标题。该消息仅来自订阅摘要，未提供功率容量、构网控制细节或交付时间。",
-      "technical_summary": "SOURCE_TEXT 表明阳光电源获得澳大利亚 Hazelwood BESS 2 的 PCS 与 BESS 订单，标题将其与构网型（grid-forming）储能相关联。未给出 PCS 功率等级、拓扑、控制策略、电池容量或并网参数。",
+      "importance": "一般",
+      "plain_summary": "据订阅摘要，阳光电源获得澳大利亚Hazelwood电池储能项目第二期（BESS 2）的储能变流器（PCS）与电池储能系统订单。报道以“推进构网型储能”为标题角度，将该项目与构网型技术关联。本条仅依据RSS摘要，未包含项目容量、交付时间、技术参数等细节。",
+      "technical_summary": "本条仅依据RSS订阅摘要，未提供全文技术细节。摘要明确出现的关键要素为：阳光电源获得澳大利亚Hazelwood BESS 2项目的PCS与BESS订单，报道标题以“Advancing grid-forming energy storage”（推进构网型储能）为表述角度。摘要未给出变流器拓扑、控制策略、电压等级、功率容量、并网性能指标或构网功能的具体实现方式。构网型相关表述属于报道标题层面的来源声称，具体技术内涵无法从本条摘要确认。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -3546,26 +3615,24 @@
         "efficiency": "",
         "power_density": "",
         "isolation": "",
-        "control": "构网型（标题表述）",
-        "application": "电池储能系统（BESS）"
+        "control": "",
+        "application": ""
       },
       "industrialization": {
         "stage": "商业部署",
-        "status": "获得 PCS 与 BESS 订单",
-        "target": "澳大利亚 Hazelwood BESS 2 项目"
+        "status": "据RSS摘要，阳光电源获得澳大利亚Hazelwood BESS 2项目的PCS与BESS订单",
+        "target": "澳大利亚Hazelwood电池储能项目第二期"
       },
       "evidence": {
         "confirmed_facts": [
-          "阳光电源获得 Hazelwood BESS 2 的 PCS 与 BESS 订单"
+          "阳光电源获得澳大利亚Hazelwood BESS 2的PCS与BESS订单"
         ],
         "source_claims": [
-          "该订单与构网型储能相关"
+          "报道以“推进构网型储能”为标题表述角度"
         ],
         "inferences": [],
         "unknowns": [
-          "功率容量",
-          "构网控制细节",
-          "交付时间"
+          "项目容量、交付时间、构网控制实现方式、并网性能指标均未在摘要中出现"
         ]
       },
       "sources": [],
@@ -3573,10 +3640,10 @@
       "source_text": "‘Advancing grid-forming energy storage’: Sungrow wins Hazelwood BESS 2 PCS and BESS order in Australia Energy-Storage.News",
       "source_content_status": "rss_only",
       "published_date": "2026-11-02",
-      "relevance_score": 53,
+      "relevance_score": 51,
       "relevance_factors": {
         "focus_match": 48,
-        "technical_density": 43,
+        "technical_density": 35,
         "engineering_usability": 80,
         "matched_topics": [
           "GFM/PCS"
@@ -3588,9 +3655,9 @@
         "multi_source": 45,
         "source_authority": 58
       },
-      "technical_depth_score": 53,
-      "radar_score": 50,
-      "radar_rank": 54
+      "technical_depth_score": 35,
+      "radar_score": 46,
+      "radar_rank": 55
     },
     {
       "id": "261209-17",
@@ -3656,10 +3723,10 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 55
+      "radar_rank": 56
     },
     {
-      "id": "261212-21",
+      "id": "261212-22",
       "title": "Earthed vs. Unearthed Cables in LV and MV Applications",
       "source_type": "国际资讯",
       "primary_source": "Electrical Engineering Portal",
@@ -3669,31 +3736,31 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "文章指出，接地电缆与非接地电缆的选择并非单纯的选材问题，而是由电网接地方式决定的系统设计参数，直接影响投资成本、运行可靠性和电缆绝缘层结构。在发生单相接地故障时，非接地系统中非故障相的相地电压会升高到线电压水平，因此绝缘必须按更高电压设计。文章按IEC的U0/U(Um)电压标注体系解释了低压与中压电缆的绝缘配合，并讨论了安装、局部放电诊断、标准试验以及成本方面的考量。",
-      "technical_summary": "文章以IEC的U0/U(Um)标注体系界定电缆绝缘等级：U0为导体对地额定工频电压，U为相间额定工频电压，Um为设备最高系统电压。在接地系统中，故障被瞬时清除，绝缘只需长期承受U0；在非接地系统中，发生单相接地故障（SLGF）后，非故障相的相地电压升至线电压U，绝缘需长期承受约173%的电压应力。低压侧按TN、TT、IT接地拓扑区分，其中TN与TT为直接接地系统。中压部分涉及IEC 60183的绝缘配合分类，以及接地与非接地中压电缆的结构设计差异。文章还涵盖终端安装挑战、局部放电诊断，以及IEEE 400.2与IEC 60502-2规定的试验参数，并从资本支出与运营支出角度进行比较。",
+      "plain_summary": "文章指出，电缆选“有接地”还是“无接地”并非单纯材料问题，而是由电网接地方式决定的系统设计参数，直接影响投资成本、运行可靠性和电缆绝缘层设计。文中强调，单相接地故障时电压矢量会发生偏移，绝缘能否承受取决于电缆按有接地还是无接地规范选型。文章还介绍了IEC的U0/U(Um)电压标注体系，以及低压TN、TT、IT接地拓扑的分类。",
+      "technical_summary": "文章围绕IEC的U0/U(Um)电压标注体系展开：U0为导体对地（或金属屏蔽）额定工频电压，U为相间额定工频电压，Um为设备最高系统电压。有接地系统中故障可瞬时清除，绝缘只需长期承受U0；无接地系统需在接地故障持续期间运行，非故障相的对地电压升至线电压U，绝缘需承受约173%的电气应力。低压（IEC定义为1000V AC及以下）按TN、TT、IT接地拓扑区分，其中TN与TT为直接接地系统。中压部分涉及单相接地故障下的电压偏移物理机理、IEC 60183分类与绝缘配合、有接地与无接地中压电缆的设计与结构、安装与终端处理、局部放电诊断，以及IEEE 400.2与IEC 60502-2标准试验参数。文章还讨论了投资成本与运行成本的权衡。",
       "technical": {
-        "voltage": "U0/U(Um)标注体系；低压定义为1000V AC及以下；非接地系统故障时相地电压升至线电压U（约173%应力）",
+        "voltage": "低压为IEC定义的1000V AC及以下；中压电缆按U0/U(Um)标注",
         "power": "",
-        "topology": "TN、TT、IT接地系统；单相接地故障（SLGF）工况",
-        "device": "电力电缆（铜芯、XLPE绝缘）",
+        "topology": "低压接地拓扑TN、TT、IT；中压区分有接地与无接地系统",
+        "device": "电力电缆（含XLPE绝缘中压电缆）",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
-        "isolation": "按网络接地方式确定绝缘厚度与屏蔽配置；接地系统按U0，非接地系统按线电压U设计",
+        "isolation": "绝缘按有接地/无接地分级；无接地系统非故障相承受约173%电压应力",
         "control": "",
         "application": "低压与中压配电、变电站"
       },
       "industrialization": {
         "stage": "未知",
-        "status": "",
+        "status": "技术综述类文章，非产品化事件",
         "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "电缆按U0/U(Um)标注，U0为导体对地电压，U为相间电压，Um为最高系统电压",
-          "非接地系统发生单相接地故障时，非故障相相地电压升至线电压，绝缘应力约增加173%",
-          "低压接地拓扑分为TN、TT、IT，其中TN与TT为直接接地",
-          "文章涉及IEC 60183绝缘配合分类及IEEE 400.2、IEC 60502-2试验参数"
+          "有接地与无接地电缆的区分依据是电网接地方式下的绝缘分级，而非是否具备金属屏蔽或铠装",
+          "无接地系统中非故障相对地电压在接地故障时升至线电压U，约为U0的173%",
+          "低压按TN、TT、IT接地拓扑分类，TN与TT为直接接地",
+          "文章涉及IEC 60183、IEEE 400.2、IEC 60502-2等标准"
         ],
         "source_claims": [],
         "inferences": [],
@@ -3721,7 +3788,7 @@
       },
       "technical_depth_score": 80,
       "radar_score": 56,
-      "radar_rank": 56
+      "radar_rank": 57
     },
     {
       "id": "261201-15",
@@ -3787,7 +3854,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 47,
-      "radar_rank": 57
+      "radar_rank": 58
     },
     {
       "id": "261207-19",
@@ -3849,7 +3916,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 44,
-      "radar_rank": 58
+      "radar_rank": 59
     },
     {
       "id": "260920-07",
@@ -3920,7 +3987,7 @@
       },
       "technical_depth_score": 71,
       "radar_score": 58,
-      "radar_rank": 59
+      "radar_rank": 60
     },
     {
       "id": "260919-04",
@@ -3992,7 +4059,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 60
+      "radar_rank": 61
     },
     {
       "id": "260919-03",
@@ -4079,7 +4146,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 47,
-      "radar_rank": 61
+      "radar_rank": 62
     },
     {
       "id": "260920-08",
@@ -4150,7 +4217,7 @@
       },
       "technical_depth_score": 71,
       "radar_score": 54,
-      "radar_rank": 62
+      "radar_rank": 63
     },
     {
       "id": "260918-08",
@@ -4209,7 +4276,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 63
+      "radar_rank": 64
     },
     {
       "id": "260920-14",
@@ -4279,7 +4346,7 @@
       },
       "technical_depth_score": 80,
       "radar_score": 57,
-      "radar_rank": 64
+      "radar_rank": 65
     },
     {
       "id": "260920-15",
@@ -4347,7 +4414,7 @@
       },
       "technical_depth_score": 71,
       "radar_score": 54,
-      "radar_rank": 65
+      "radar_rank": 66
     },
     {
       "id": "260920-11",
@@ -4412,7 +4479,7 @@
       },
       "technical_depth_score": 71,
       "radar_score": 54,
-      "radar_rank": 66
+      "radar_rank": 67
     },
     {
       "id": "260920-04",
@@ -4481,7 +4548,7 @@
       },
       "technical_depth_score": 71,
       "radar_score": 54,
-      "radar_rank": 67
+      "radar_rank": 68
     },
     {
       "id": "260920-13",
@@ -4552,7 +4619,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 53,
-      "radar_rank": 68
+      "radar_rank": 69
     },
     {
       "id": "260919-08",
@@ -4622,7 +4689,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 53,
-      "radar_rank": 69
+      "radar_rank": 70
     },
     {
       "id": "260917-07",
@@ -4675,7 +4742,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 53,
-      "radar_rank": 70,
+      "radar_rank": 71,
       "sources": [
         {
           "source": "Pragativadi",
@@ -4751,7 +4818,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 71
+      "radar_rank": 72
     },
     {
       "id": "260918-09",
@@ -4818,7 +4885,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 72
+      "radar_rank": 73
     },
     {
       "id": "260917-01",
@@ -4887,7 +4954,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 51,
-      "radar_rank": 73
+      "radar_rank": 74
     },
     {
       "id": "260920-12",
@@ -4955,7 +5022,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 74
+      "radar_rank": 75
     },
     {
       "id": "260920-10",
@@ -5024,7 +5091,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 75
+      "radar_rank": 76
     },
     {
       "id": "260920-09",
@@ -5088,7 +5155,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 76
+      "radar_rank": 77
     },
     {
       "id": "260917-20",
@@ -5155,7 +5222,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 77
+      "radar_rank": 78
     },
     {
       "id": "260917-18",
@@ -5238,7 +5305,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 49,
-      "radar_rank": 78
+      "radar_rank": 79
     },
     {
       "id": "260917-25",
@@ -5306,7 +5373,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 48,
-      "radar_rank": 79
+      "radar_rank": 80
     },
     {
       "id": "260917-23",
@@ -5374,7 +5441,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 48,
-      "radar_rank": 80
+      "radar_rank": 81
     },
     {
       "id": "260917-09",
@@ -5423,7 +5490,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 48,
-      "radar_rank": 81,
+      "radar_rank": 82,
       "sources": [
         {
           "source": "tathya.in",
@@ -5497,7 +5564,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 47,
-      "radar_rank": 82
+      "radar_rank": 83
     },
     {
       "id": "260917-10",
@@ -5565,7 +5632,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 47,
-      "radar_rank": 83
+      "radar_rank": 84
     },
     {
       "id": "260917-15",
@@ -5605,7 +5672,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 46,
-      "radar_rank": 84,
+      "radar_rank": 85,
       "sources": [
         {
           "source": "scanx.trade",
@@ -5675,7 +5742,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 44,
-      "radar_rank": 85
+      "radar_rank": 86
     },
     {
       "id": "260918-16",
@@ -5735,7 +5802,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 86
+      "radar_rank": 87
     },
     {
       "id": "260918-09",
@@ -5795,7 +5862,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 87
+      "radar_rank": 88
     },
     {
       "id": "260920-16",
@@ -5870,7 +5937,7 @@
       },
       "technical_depth_score": 98,
       "radar_score": 65,
-      "radar_rank": 88
+      "radar_rank": 89
     },
     {
       "id": "260920-18",
@@ -5946,7 +6013,7 @@
       },
       "technical_depth_score": 80,
       "radar_score": 64,
-      "radar_rank": 89
+      "radar_rank": 90
     },
     {
       "id": "260917-27",
@@ -6012,7 +6079,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 53,
-      "radar_rank": 90
+      "radar_rank": 91
     },
     {
       "id": "260917-26",
@@ -6080,7 +6147,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 53,
-      "radar_rank": 91
+      "radar_rank": 92
     },
     {
       "id": "260920-17",
@@ -6146,24 +6213,23 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 92
+      "radar_rank": 93
     },
     {
-      "id": "261212-22",
+      "id": "261212-23",
       "title": "Bloom Energy’s 800V DC-Native Power Can Cut Billions from AI Data Center Costs, Reduce Power Use, and Eliminate Need for Transformers - Bloom Energy",
       "source_type": "国际资讯",
       "primary_source": "Bloom Energy",
       "published_at": "2026-09-16T07:00:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQdndGU1BvUHZxM1NnMHFyd3BXcmJOdVZIZ3FIUlpneGhHdjZkX0xoZTQ5Wk1HWGF5d0Vqdm1tMzJrZE5vakZvUHlobVhtZUJleHNRc0RVdEpVYTRCNElxaDBSN1hHWndOcUhNNU1UVVZ2UmFZX0tlT205SGl3d04tT2dXd1ZLS2ljMXpZalZidTdtR2pTbl9lR2NieUsxbmFoMmV1WjZkWnFWWHFsU2ZPNXVtYlh2UFpvQ1Zwb1FVWGl6TWxYN3FUNlJDZE9lT0lkbHY5TnZIMGEwUENhTTdtbkViVHgxb0FHbnNZYU02V21LTkR4TVBaaTJnOE82RjdHT1ZSUU1qcWxUTFZNMVdJWDJIdUpvTWxsQlhhdVFmbkhfSXpja1lBUndfby1yVGNJWmJEdzJDUUY3Y2c2SnVV?oc=5&hl=en-US&gl=US&ceid=US:en",
       "category": [
         "800v",
         "ai_dc"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据RSS订阅摘要，未获取全文，以下内容仅为标题层面的信息。Bloom Energy发布消息称，其800V直流原生供电方案可削减AI数据中心数十亿美元成本、降低用电量，并省去变压器。摘要未给出技术细节、验证数据或部署情况。",
-      "technical_summary": "本条仅依据RSS订阅摘要，未获取全文。摘要仅提及Bloom Energy的800V直流原生供电方案面向AI数据中心，声称可降低成本、减少用电并省去变压器。摘要未披露拓扑、器件、效率、功率密度、控制方式或实验数据，因此不作技术展开。",
+      "plain_summary": "据订阅摘要，Bloom Energy宣称其800V直流原生供电方案可为AI数据中心节省数十亿美元成本、降低用电量，并省去变压器环节。该表述来自企业自身发布，属于来源声称。本条仅依据RSS摘要，未包含方案架构、效率数据或部署案例等细节。",
+      "technical_summary": "本条仅依据RSS订阅摘要，可确认的信息为：Bloom Energy提出面向AI数据中心的800V直流原生供电方案，并声称可削减数十亿美元成本、降低电力消耗、免除变压器需求。摘要未给出该方案的电路架构、变换级数、效率数值、功率等级、保护与配电方式，也未说明与现有数据中心供电体系的接口细节。上述成本与省去变压器等表述均为企业宣传口径，属于来源声称，缺乏摘要层面的技术参数支撑。",
       "technical": {
-        "voltage": "800V DC（据标题）",
+        "voltage": "800V DC",
         "power": "",
         "topology": "",
         "device": "",
@@ -6176,20 +6242,25 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "",
-        "target": ""
+        "status": "企业发布方案宣称，摘要未说明部署或量产状态",
+        "target": "AI数据中心"
       },
       "evidence": {
-        "confirmed_facts": [],
+        "confirmed_facts": [
+          "Bloom Energy提出800V直流原生供电方案，面向AI数据中心"
+        ],
         "source_claims": [
-          "Bloom Energy声称其800V直流原生供电可削减AI数据中心数十亿美元成本、降低用电并省去变压器"
+          "可削减数十亿美元成本",
+          "可降低用电量",
+          "可省去变压器需求"
         ],
         "inferences": [],
         "unknowns": [
-          "技术细节、验证数据与部署状态均未在摘要中出现"
+          "方案架构、效率、功率等级、部署状态均未在摘要中出现"
         ]
       },
       "sources": [],
+      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQdndGU1BvUHZxM1NnMHFyd3BXcmJOdVZIZ3FIUlpneGhHdjZkX0xoZTQ5Wk1HWGF5d0Vqdm1tMzJrZE5vakZvUHlobVhtZUJleHNRc0RVdEpVYTRCNElxaDBSN1hHWndOcUhNNU1UVVZ2UmFZX0tlT205SGl3d04tT2dXd1ZLS2ljMXpZalZidTdtR2pTbl9lR2NieUsxbmFoMmV1WjZkWnFWWHFsU2ZPNXVtYlh2UFpvQ1Zwb1FVWGl6TWxYN3FUNlJDZE9lT0lkbHY5TnZIMGEwUENhTTdtbkViVHgxb0FHbnNZYU02V21LTkR4TVBaaTJnOE82RjdHT1ZSUU1qcWxUTFZNMVdJWDJIdUpvTWxsQlhhdVFmbkhfSXpja1lBUndfby1yVGNJWmJEdzJDUUY3Y2c2SnVV?oc=5&hl=en-US&gl=US&ceid=US:en",
       "summary_raw": "Bloom Energy’s 800V DC-Native Power Can Cut Billions from AI Data Center Costs, Reduce Power Use, and Eliminate Need for Transformers Bloom Energy",
       "source_text": "Bloom Energy’s 800V DC-Native Power Can Cut Billions from AI Data Center Costs, Reduce Power Use, and Eliminate Need for Transformers Bloom Energy",
       "source_content_status": "rss_only",
@@ -6211,7 +6282,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 93
+      "radar_rank": 94
     },
     {
       "id": "260917-33",
@@ -6276,7 +6347,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 94
+      "radar_rank": 95
     },
     {
       "id": "260917-18",
@@ -6342,7 +6413,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 95
+      "radar_rank": 96
     },
     {
       "id": "260920-19",
@@ -6410,7 +6481,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 44,
-      "radar_rank": 96
+      "radar_rank": 97
     },
     {
       "id": "260920-20",
@@ -6490,7 +6561,7 @@
       },
       "technical_depth_score": 100,
       "radar_score": 70,
-      "radar_rank": 97
+      "radar_rank": 98
     },
     {
       "id": "260920-06",
@@ -6576,7 +6647,7 @@
       },
       "technical_depth_score": 89,
       "radar_score": 70,
-      "radar_rank": 98
+      "radar_rank": 99
     },
     {
       "id": "260917-35",
@@ -6644,7 +6715,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 99
+      "radar_rank": 100
     },
     {
       "id": "260917-27",
@@ -6694,7 +6765,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 48,
-      "radar_rank": 100,
+      "radar_rank": 101,
       "sources": [
         {
           "source": "eetasia.com",
@@ -6776,7 +6847,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 47,
-      "radar_rank": 101
+      "radar_rank": 102
     },
     {
       "id": "260918-23",
@@ -6836,7 +6907,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 102
+      "radar_rank": 103
     },
     {
       "id": "260917-35",
@@ -6891,7 +6962,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 56,
-      "radar_rank": 103,
+      "radar_rank": 104,
       "sources": [
         {
           "source": "semivision",
@@ -6977,7 +7048,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 55,
-      "radar_rank": 104
+      "radar_rank": 105
     },
     {
       "id": "260917-32",
@@ -7029,7 +7100,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 105,
+      "radar_rank": 106,
       "sources": [
         {
           "source": "finance.biggo.com",
@@ -7077,7 +7148,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 106,
+      "radar_rank": 107,
       "sources": [
         {
           "source": "tradingview.com",
@@ -7141,7 +7212,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 55,
-      "radar_rank": 107,
+      "radar_rank": 108,
       "sources": [
         {
           "source": "The Economic Times",
@@ -7199,7 +7270,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 108,
+      "radar_rank": 109,
       "sources": [
         {
           "source": "电子工程专辑",
@@ -7258,7 +7329,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 109,
+      "radar_rank": 110,
       "sources": [
         {
           "source": "Inspenet",
@@ -7323,7 +7394,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 40,
-      "radar_rank": 110
+      "radar_rank": 111
     },
     {
       "id": "260917-27",
@@ -7398,7 +7469,7 @@
       },
       "technical_depth_score": 89,
       "radar_score": 66,
-      "radar_rank": 111
+      "radar_rank": 112
     },
     {
       "id": "260920-24",
@@ -7469,7 +7540,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 112
+      "radar_rank": 113
     },
     {
       "id": "260917-40",
@@ -7516,7 +7587,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 44,
-      "radar_rank": 113,
+      "radar_rank": 114,
       "sources": [
         {
           "source": "IndexBox",
@@ -7599,7 +7670,7 @@
       },
       "technical_depth_score": 89,
       "radar_score": 63,
-      "radar_rank": 114
+      "radar_rank": 115
     },
     {
       "id": "260919-21",
@@ -7669,7 +7740,7 @@
       },
       "technical_depth_score": 89,
       "radar_score": 61,
-      "radar_rank": 115
+      "radar_rank": 116
     },
     {
       "id": "261204-21",
@@ -7736,7 +7807,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 51,
-      "radar_rank": 116
+      "radar_rank": 117
     },
     {
       "id": "260919-22",
@@ -7806,7 +7877,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 117
+      "radar_rank": 118
     },
     {
       "id": "260920-26",
@@ -7877,7 +7948,7 @@
       },
       "technical_depth_score": 98,
       "radar_score": 63,
-      "radar_rank": 118
+      "radar_rank": 119
     },
     {
       "id": "260920-27",
@@ -7953,7 +8024,7 @@
       },
       "technical_depth_score": 98,
       "radar_score": 64,
-      "radar_rank": 119
+      "radar_rank": 120
     },
     {
       "id": "260920-28",
@@ -8027,7 +8098,7 @@
       },
       "technical_depth_score": 80,
       "radar_score": 57,
-      "radar_rank": 120
+      "radar_rank": 121
     },
     {
       "id": "260920-29",
@@ -8097,7 +8168,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 121
+      "radar_rank": 122
     },
     {
       "id": "260918-33",
@@ -8159,7 +8230,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 122
+      "radar_rank": 123
     },
     {
       "id": "260920-31",
@@ -8228,7 +8299,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 53,
-      "radar_rank": 123
+      "radar_rank": 124
     },
     {
       "id": "260920-30",
@@ -8296,7 +8367,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 124
+      "radar_rank": 125
     },
     {
       "id": "260920-32",
@@ -8372,7 +8443,7 @@
       },
       "technical_depth_score": 89,
       "radar_score": 63,
-      "radar_rank": 125
+      "radar_rank": 126
     },
     {
       "id": "260918-36",
@@ -8431,7 +8502,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 126
+      "radar_rank": 127
     },
     {
       "id": "260918-37",
@@ -8500,7 +8571,7 @@
       },
       "technical_depth_score": 71,
       "radar_score": 54,
-      "radar_rank": 127
+      "radar_rank": 128
     },
     {
       "id": "260920-33",
@@ -8571,7 +8642,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 56,
-      "radar_rank": 128
+      "radar_rank": 129
     },
     {
       "id": "260918-38",
@@ -8631,7 +8702,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 129
+      "radar_rank": 130
     },
     {
       "id": "261209-20",
@@ -8697,57 +8768,59 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 130
+      "radar_rank": 131
     },
     {
-      "id": "261212-23",
+      "id": "261212-24",
       "title": "NC State, New York Power Authority and EPRI Demonstrate Solid State Transformer Success Under Real World Conditions - NC State News",
       "source_type": "国际资讯",
       "primary_source": "NC State News",
       "published_at": "2026-08-18T07:00:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZSkxYLU9qY1pWYlFGY1lDMEt4RDFnd0lLQzliZjRGRk1QWWxIWUhzbm8zandfS1NyS1FKZnNZXzNmS19QNjJEVWl3VjNJU2hKenFrbzVDR0ZsWElqVDJYaDV5S3k1Ulc1U1hwUUg3SQ?oc=5&hl=en-US&gl=US&ceid=US:en",
       "category": [
         "sst"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据RSS订阅摘要，未获取全文。摘要显示，NC State、纽约电力局与EPRI联合在真实工况条件下演示了固态变压器的成功运行。摘要未提供电压等级、容量、效率或部署规模等细节。",
-      "technical_summary": "本条仅依据RSS订阅摘要，未获取全文。摘要仅说明NC State、纽约电力局（NYPA）与EPRI在真实工况下对固态变压器（SST）进行了演示并取得成功。摘要未披露拓扑、器件类型、电压与功率等级、效率、控制策略或试验参数，因此不作技术展开。",
+      "plain_summary": "据订阅摘要，北卡罗来纳州立大学、纽约电力局与EPRI联合在真实工况条件下演示了固态变压器，并称演示取得成功。本条仅依据RSS摘要，未包含电压等级、容量、拓扑或测试数据等细节。",
+      "technical_summary": "本条仅依据RSS订阅摘要，可确认的信息为：NC State、纽约电力局（NYPA）与EPRI三方合作，在真实世界工况下对固态变压器（SST）进行了演示，标题表述为演示成功。摘要未披露固态变压器的拓扑结构、所用功率器件、电压与功率等级、开关频率、隔离方式、效率或控制策略，也未说明演示地点与运行时长。相关性能结论无法从本条摘要中确认。",
       "technical": {
         "voltage": "",
         "power": "",
-        "topology": "固态变压器（SST）",
+        "topology": "",
         "device": "",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": "电力系统真实工况演示"
+        "application": ""
       },
       "industrialization": {
         "stage": "试点/示范",
-        "status": "在真实工况下完成演示（据标题）",
+        "status": "据RSS摘要，三方在真实工况下完成固态变压器演示",
         "target": ""
       },
       "evidence": {
-        "confirmed_facts": [],
+        "confirmed_facts": [
+          "NC State、纽约电力局与EPRI在真实世界条件下演示了固态变压器"
+        ],
         "source_claims": [
-          "NC State、纽约电力局与EPRI在真实工况下演示固态变压器成功运行"
+          "演示取得成功"
         ],
         "inferences": [],
         "unknowns": [
-          "电压等级、容量、效率、拓扑细节与部署规模均未在摘要中出现"
+          "电压等级、容量、拓扑、器件、效率、演示地点与时长均未在摘要中出现"
         ]
       },
       "sources": [],
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZSkxYLU9qY1pWYlFGY1lDMEt4RDFnd0lLQzliZjRGRk1QWWxIWUhzbm8zandfS1NyS1FKZnNZXzNmS19QNjJEVWl3VjNJU2hKenFrbzVDR0ZsWElqVDJYaDV5S3k1Ulc1U1hwUUg3SQ?oc=5&hl=en-US&gl=US&ceid=US:en",
       "summary_raw": "NC State, New York Power Authority and EPRI Demonstrate Solid State Transformer Success Under Real World Conditions NC State News",
       "source_text": "NC State, New York Power Authority and EPRI Demonstrate Solid State Transformer Success Under Real World Conditions NC State News",
       "source_content_status": "rss_only",
       "published_date": "2026-08-18",
-      "relevance_score": 53,
+      "relevance_score": 51,
       "relevance_factors": {
         "focus_match": 48,
-        "technical_density": 43,
+        "technical_density": 35,
         "engineering_usability": 80,
         "matched_topics": [
           "SST"
@@ -8759,9 +8832,9 @@
         "multi_source": 45,
         "source_authority": 58
       },
-      "technical_depth_score": 53,
-      "radar_score": 50,
-      "radar_rank": 131
+      "technical_depth_score": 35,
+      "radar_score": 46,
+      "radar_rank": 132
     },
     {
       "id": "260920-05",
@@ -8844,7 +8917,7 @@
       },
       "technical_depth_score": 98,
       "radar_score": 68,
-      "radar_rank": 132
+      "radar_rank": 133
     },
     {
       "id": "260920-35",
@@ -8918,7 +8991,7 @@
       },
       "technical_depth_score": 71,
       "radar_score": 54,
-      "radar_rank": 133
+      "radar_rank": 134
     },
     {
       "id": "260919-32",
@@ -8996,7 +9069,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 134
+      "radar_rank": 135
     },
     {
       "id": "260920-01",
@@ -9073,7 +9146,7 @@
       },
       "technical_depth_score": 100,
       "radar_score": 65,
-      "radar_rank": 135
+      "radar_rank": 136
     },
     {
       "id": "260920-36",
@@ -9155,7 +9228,7 @@
       },
       "technical_depth_score": 80,
       "radar_score": 64,
-      "radar_rank": 136
+      "radar_rank": 137
     },
     {
       "id": "260920-37",
@@ -9237,7 +9310,7 @@
       },
       "technical_depth_score": 100,
       "radar_score": 69,
-      "radar_rank": 137
+      "radar_rank": 138
     },
     {
       "id": "261209-22",
@@ -9304,21 +9377,20 @@
       },
       "technical_depth_score": 35,
       "radar_score": 46,
-      "radar_rank": 138
+      "radar_rank": 139
     },
     {
-      "id": "261207-23",
+      "id": "261212-25",
       "title": "Grid-forming technology explored and explained: Download our white paper, with Kehua Digital Energy & TÜV Rheinland - Energy-Storage.News",
       "source_type": "国际资讯",
       "primary_source": "Energy-Storage.News",
       "published_at": "2026-06-24T07:00:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQmF3SU83WGJzak1kbFNIcDVrRjd3YTc1dHREN3pobDJaLVBxeFdHcTU0Yl9uQ0FIT0FkVFlkN280Z1BoVExYRFJTZXJuVzc5TFJhV3FQVjlzQ3RxMG4xMUhjN0g2eTg0TUZYbWtOUFJybW9yR0p5ZlY1MUhJZXhQSlRUdVNrMFhPMGUxa2tsbzJZZzFMVVgxOXM5RzAwdkpyNEthZjh5QlRSelI5cU9JYXlOWEZFVTZFZlAtSHBvTjFXcG5ZMzE3Qi1WRHFYU0RoQ1VxTmxRdjBGVXR0?oc=5&hl=en-US&gl=US&ceid=US:en",
       "category": [
         "gfm"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非文章全文。摘要称Energy-Storage.News发布了一份关于构网型技术的白皮书，合作方为科华数能与TÜV莱茵。摘要未披露白皮书中的技术参数、测试结果或认证结论。摘要未说明构网型技术的具体控制方法或应用场景细节。",
-      "technical_summary": "本条仅依据RSS摘要，未提供构网型变流器的控制策略、响应时间、短路比或惯量支撑能力等参数。摘要未说明白皮书涉及的拓扑、功率等级或储能配置。摘要未给出TÜV莱茵的认证范围或测试标准。摘要仅表明该白皮书由Energy-Storage.News发布，科华数能与TÜV莱茵参与。摘要未涉及并网标准符合性或示范项目数据。",
+      "plain_summary": "据订阅摘要，Energy-Storage.News联合科华数能与TÜV莱茵推出一份关于构网型技术的白皮书，内容对构网型技术进行了解读与说明，并提供下载。本条仅依据RSS摘要，未包含白皮书中的具体技术内容或结论。",
+      "technical_summary": "本条仅依据RSS订阅摘要，可确认的信息为：Energy-Storage.News与科华数字能源（Kehua Digital Energy）、TÜV Rheinland合作发布一份构网型（grid-forming）技术白皮书，定位为对构网型技术的解读与说明，并提供下载。摘要未披露白皮书涉及的控制策略、拓扑、并网标准条款、测试验证方法或认证框架等具体内容，因此无法就构网型技术细节作出事实性描述。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -9328,37 +9400,34 @@
         "efficiency": "",
         "power_density": "",
         "isolation": "",
-        "control": "构网型控制（摘要仅提及技术主题）",
-        "application": "储能并网"
+        "control": "",
+        "application": ""
       },
       "industrialization": {
         "stage": "未知",
-        "status": "白皮书发布，未披露产品化状态",
+        "status": "技术白皮书发布，非产品化事件",
         "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "Energy-Storage.News发布构网型技术白皮书",
-          "合作方为科华数能与TÜV莱茵"
+          "Energy-Storage.News与科华数字能源、TÜV Rheinland联合发布构网型技术白皮书并提供下载"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "控制策略细节",
-          "功率等级",
-          "认证范围",
-          "测试数据"
+          "白皮书具体技术内容、控制策略、标准与认证框架均未在摘要中出现"
         ]
       },
       "sources": [],
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQmF3SU83WGJzak1kbFNIcDVrRjd3YTc1dHREN3pobDJaLVBxeFdHcTU0Yl9uQ0FIT0FkVFlkN280Z1BoVExYRFJTZXJuVzc5TFJhV3FQVjlzQ3RxMG4xMUhjN0g2eTg0TUZYbWtOUFJybW9yR0p5ZlY1MUhJZXhQSlRUdVNrMFhPMGUxa2tsbzJZZzFMVVgxOXM5RzAwdkpyNEthZjh5QlRSelI5cU9JYXlOWEZFVTZFZlAtSHBvTjFXcG5ZMzE3Qi1WRHFYU0RoQ1VxTmxRdjBGVXR0?oc=5&hl=en-US&gl=US&ceid=US:en",
       "summary_raw": "Grid-forming technology explored and explained: Download our white paper, with Kehua Digital Energy & TÜV Rheinland Energy-Storage.News",
       "source_text": "Grid-forming technology explored and explained: Download our white paper, with Kehua Digital Energy & TÜV Rheinland Energy-Storage.News",
       "source_content_status": "rss_only",
       "published_date": "2026-06-24",
-      "relevance_score": 53,
+      "relevance_score": 51,
       "relevance_factors": {
         "focus_match": 48,
-        "technical_density": 43,
+        "technical_density": 35,
         "engineering_usability": 80,
         "matched_topics": [
           "GFM/PCS"
@@ -9370,9 +9439,9 @@
         "multi_source": 45,
         "source_authority": 58
       },
-      "technical_depth_score": 53,
-      "radar_score": 50,
-      "radar_rank": 139
+      "technical_depth_score": 35,
+      "radar_score": 46,
+      "radar_rank": 140
     },
     {
       "id": "260920-38",
@@ -9450,7 +9519,7 @@
       },
       "technical_depth_score": 89,
       "radar_score": 59,
-      "radar_rank": 140
+      "radar_rank": 141
     },
     {
       "id": "260919-37",
@@ -9529,7 +9598,7 @@
       },
       "technical_depth_score": 80,
       "radar_score": 59,
-      "radar_rank": 141
+      "radar_rank": 142
     },
     {
       "id": "260919-36",
@@ -9610,7 +9679,7 @@
       },
       "technical_depth_score": 80,
       "radar_score": 56,
-      "radar_rank": 142
+      "radar_rank": 143
     },
     {
       "id": "261204-03",
@@ -9677,7 +9746,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 51,
-      "radar_rank": 143
+      "radar_rank": 144
     },
     {
       "id": "260917-04",
@@ -9747,7 +9816,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 144
+      "radar_rank": 145
     },
     {
       "id": "261209-23",
@@ -9815,7 +9884,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 48,
-      "radar_rank": 145
+      "radar_rank": 146
     },
     {
       "id": "260917-05",
@@ -9885,7 +9954,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 146
+      "radar_rank": 147
     },
     {
       "id": "261204-25",
@@ -9951,60 +10020,43 @@
       },
       "technical_depth_score": 44,
       "radar_score": 48,
-      "radar_rank": 147
+      "radar_rank": 148
     }
   ],
   "directions": {
-    "gan": "GaN 方向本周出现两条：GaNext 的 12 kW GaN AI 服务器电源参考设计（650 V GaN、68 mm 模块），以及面向电机驱动的 GaN GIT HEMT 短路性能改进方案（栅极驱动与检测）。",
-    "sic": "安森美 EliteSiC M4 由平面转向沟槽 SiC MOSFET 架构，涉及沟道密度、开关电容与栅氧化层可靠性的权衡，路线图指向电动汽车牵引逆变器与 AI 数据中心。",
-    "sst": "固态变压器方向出现行业规模增长报道，以及 BNEF 座谈会关于 AI 数据中心热潮推动对新兴固态变压器技术兴趣的讨论。",
-    "800v": "多份市场预测将 AI 数据中心/AI 机架向 800 VDC/Vdc 的转变列为电力电子与数据中心高密度电源市场的驱动因素。",
-    "ai_dc": "AI 数据中心方向包括 Enphase 的 800 VDC SST 方案、GaNext 的 12 kW AI 服务器电源参考设计，以及 Aetum 超薄磁性元件面向 AI 服务器（标题信息）。",
-    "gfm": "阳光电源获得澳大利亚 Hazelwood BESS 2 的 PCS 与 BESS 订单，标题将其与构网型储能相关联。",
-    "固态变压器": "NC State、NYPA与EPRI在真实工况下演示SST运行，但摘要未披露技术参数。",
-    "800V直流数据中心供电": "Bloom Energy声称800V直流原生方案可省去变压器并降低成本，细节未披露。",
-    "电缆绝缘配合": "IEC U0/U(Um)体系下，接地与非接地系统的绝缘设计差异显著，非接地系统故障时相地电压升至线电压。"
+    "gfm": "Sineng Electric以构网型技术实现330 MW燃煤机组黑启动（RSS摘要，细节未披露）",
+    "sst": "Enphase验证34.5 kV、342模块IQ SST架构面向AI数据中心800 VDC；WeEn介绍1.2–2.3 kV SiC模块映射SST各级；Mordor Intelligence预测SST市场2031年达3.7856亿美元",
+    "gan": "GaNext发布12 kW、650 V GaN AI服务器PSU参考设计；Power Electronics News汇总提及GaN GIT HEMT短路鲁棒性提升",
+    "sic": "Onsemi EliteSiC M4转向沟槽SiC MOSFET（汇总标题）；CUMI-Infineon 1.41亿美元SiC晶圆制造协议；WeEn 1.2–2.3 kV SiC SST模块",
+    "800v": "Enphase SST目标800 VDC配电；NVIDIA 800 VDC转变带动韩国厂商机架内磁性元件布局",
+    "ai_dc": "Enphase SST与GaNext 12 kW PSU均面向AI数据中心供电",
+    "sic沟槽化": "安森美EliteSiC M4由平面转向沟槽SiC MOSFET，报道同时提及沟道密度、开关电容与栅氧可靠性的权衡，并指向EV牵引逆变器与AI数据中心应用。",
+    "800VDC数据中心供电": "两份市场研究均将AI数据中心/AI机架向800 VDC转变列为电力电子与高密度电源市场的驱动因素。",
+    "固态变压器": "NC State、纽约电力局与EPRI在真实工况下演示固态变压器，摘要未披露参数。",
+    "GaN电机驱动短路保护": "报道介绍栅极驱动与检测方案改善GaN GIT HEMT在电机驱动中的短路性能。",
+    "电力电子热管理材料": "Indium Corporation将在PCIM India探讨镓基合金用于电力电子热管理。",
+    "构网型储能": "阳光电源获澳大利亚Hazelwood BESS 2的PCS与BESS订单，报道以构网型为角度；科华数能与TÜV莱茵联合发布构网型技术白皮书。两条均为摘要级信息，缺乏技术参数。",
+    "数据中心直流供电": "Bloom Energy宣称800V直流原生供电可省去变压器并降低成本，属企业声称。",
+    "电缆绝缘配合": "有接地与无接地电缆选型由电网接地方式决定，无接地系统绝缘需承受约173%电压应力。"
   },
   "observations": [
-    "本周多条事件仅依据订阅摘要，缺少全文参数与实验数据，技术结论需谨慎对待。",
-    "AI 数据中心供电成为集中主题，涉及 SST、服务器电源参考设计与机架内磁性元件。",
-    "SiC 与 GaN 在固态变压器、服务器电源与电机驱动等场景同时出现。",
-    "多条事件为 RSS 订阅摘要，缺少参数、拓扑与实验数据，结论应视为来源声称。",
-    "安森美沟槽 SiC 平台在两条独立报道中同时出现，均未给出具体电学参数。",
-    "市场预测类事件（835.9亿美元、420亿美元）来自研究机构，属来源声称而非已验证事实。",
-    "三条事件中两条仅有RSS摘要，技术细节缺失，结论仅停留在标题层面。",
-    "Bloom Energy与NC State相关条目的性能与成本表述均为来源声称，未经独立验证。"
+    "本期多条事件为RSS摘要，未获取全文，技术参数与验证阶段普遍缺失，结论应谨慎引用。",
+    "AI数据中心供电成为SST、GaN PSU与800 VDC磁性元件的共同应用牵引。",
+    "SiC产业链出现上游晶圆制造投资（CUMI-Infineon）与SST模块（WeEn）并行的动向。",
+    "多条事件为RSS订阅摘要，未获取全文，技术参数与结论需以全文核实。",
+    "安森美沟槽SiC平台在两条独立报道中出现，均提及沟槽架构与相关权衡。",
+    "800 VDC与固态变压器两条方向均由市场研究或会议讨论提出，属来源声称。",
+    "本批5条事件中4条为RSS摘要级信息，仅电缆选型一条为全文，技术参数可得性差异明显。",
+    "构网型储能方向出现两条独立信息，但均停留在订单与白皮书层面，缺少控制与并网性能细节。",
+    "企业宣传性表述（Bloom Energy成本与省变压器、阳光电源构网角度）应作为来源声称处理。"
   ],
-  "quality_notes": "261212-22与261212-23的source_content_status为rss_only，仅依据订阅摘要，未获取全文；261212-21为全文但内容在低压部分截断。",
-  "daily_summary": "2026-12-12 今日技术简报：共 2 条已验证事件。来源构成：国际资讯2条。技术方向：800V/AI DC（1）、SST（1）、SiC/GaN（1）。重点条目：Enphase Demonstrates 34.5 kV SST for AI Data Centers；Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC M4 Shifts to Trench SiC MOSFETs, QSPICE Course Episode 21: Power Electronics Week Insights。技术观察：Power Electronics News：Enphase 的 IQ SST 架构包含 342 个模块 Power Electronics News：周报列出三个主题：GaN GIT HEMT 短路鲁棒性、安森美 EliteSiC M4 转向沟槽 SiC MOSFET、QSPICE 课程第21集",
-  "daily_highlights": [
-    {
-      "rank": 1,
-      "title": "Enphase Demonstrates 34.5 kV SST for AI Data Centers",
-      "source_type": "国际资讯",
-      "source": "Power Electronics News",
-      "published_date": "2026-12-12",
-      "radar_score": 65,
-      "relevance_score": 62,
-      "heat_score": 74,
-      "link": "https://www.powerelectronicsnews.com/enphase-demonstrates-34-5-kv-sst-for-ai-data-centers/"
-    },
-    {
-      "rank": 2,
-      "title": "Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC M4 Shifts to Trench SiC MOSFETs, QSPICE Course Episode 21: Power Electronics Week Insights",
-      "source_type": "国际资讯",
-      "source": "Power Electronics News",
-      "published_date": "2026-12-12",
-      "radar_score": 57,
-      "relevance_score": 53,
-      "heat_score": 74,
-      "link": "https://www.powerelectronicsnews.com/boosting-short-circuit-robustness-in-gan-git-hemts-onsemi-elitesic-m4-shifts-to-trench-sic-mosfets-qspice-course-episode-21-power-electronics-week-insights/"
-    }
-  ],
+  "quality_notes": "261212-21、261212-23、261212-24、261212-25均为rss_only，仅依据订阅摘要，未验证全文细节；261212-22为full_article，技术信息相对完整。所有技术参数均严格取自SOURCE_TEXT，未作补充推断。",
+  "daily_summary": "2026-12-13 今日技术简报：共 0 条已验证事件。该时间范围暂无已验证事件。",
+  "daily_highlights": [],
   "daily_focus": [
     {
       "topic": "SiC/GaN",
-      "count": 61
+      "count": 62
     },
     {
       "topic": "800V/AI DC",
@@ -10016,7 +10068,7 @@
     },
     {
       "topic": "GFM/PCS",
-      "count": 15
+      "count": 16
     },
     {
       "topic": "Magnetics",
@@ -10024,23 +10076,21 @@
     },
     {
       "topic": "DAB/CLLC/LLC",
-      "count": 2
+      "count": 3
     }
   ],
   "daily_stats": {
-    "event_count": 147,
-    "today_count": 2,
-    "today_source_types": {
-      "国际资讯": 2
-    },
-    "yesterday_count": 5,
-    "seven_day_count": 17,
+    "event_count": 148,
+    "today_count": 0,
+    "today_source_types": {},
+    "yesterday_count": 3,
+    "seven_day_count": 18,
     "source_types": {
-      "国际资讯": 144,
+      "国际资讯": 145,
       "国内资讯": 3
     },
     "dates": {
-      "2026-12-12": 2,
+      "2026-12-12": 3,
       "2026-12-11": 5,
       "2026-12-10": 3,
       "2026-12-09": 2,
@@ -10101,9 +10151,9 @@
       "2026-01-29": 1,
       "2026-01-27": 1
     },
-    "scored_events": 147
+    "scored_events": 148
   },
   "scoring_note": "热度为可解释的站内信号分数（发布时间新鲜度、多源出现、来源权威度）；相关度为与预设电力电子技术重点方向及技术信息密度的匹配分数，不代表外部平台热搜排名。",
-  "history_count": 143,
+  "history_count": 147,
   "history_merged": true
 }
