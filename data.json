@@ -1,6 +1,6 @@
 {
   "schema_version": "3.4",
-  "updated": "2026-12-21T00:32:27.286710+08:00",
+  "updated": "2026-12-21T04:56:06.823751+08:00",
   "report_date": "2026-12-21",
   "event_count": 179,
   "events": [
@@ -17,8 +17,8 @@
         "sst"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要显示，Power Electronics News 的本周资讯汇总涉及 PCIM India 2026 上的印度铁路高压模块、面向 AI 数据中心的储能、Enphase 的 IQ SST 以及 GaN Supercluster 演示。摘要未提供这些项目的具体参数、性能或进展细节。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要列出的技术主题包括印度铁路用高压模块、AI 数据中心储能、Enphase IQ SST 与 GaN Supercluster 演示。摘要未给出器件型号、电压等级、拓扑结构、控制方式或实验数据。上述内容仅作为本周资讯汇总的主题出现，不能据此判断具体技术方案或产业化状态。",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要显示，这是一篇每周资讯汇总，主题涉及PCIM India 2026上的印度铁路高压模块、面向AI数据中心的储能、Enphase的IQ SST以及GaN Supercluster演示。摘要未提供这些主题的具体技术细节或结论。",
+      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要列出的主题包括PCIM India 2026相关的高压模块、面向AI数据中心的储能、Enphase的IQ SST以及GaN Supercluster演示。摘要未给出器件型号、电压等级、拓扑、控制方式或实验数据。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -39,12 +39,12 @@
       "evidence": {
         "confirmed_facts": [
           "本条仅依据订阅摘要，未能抓取全文。",
-          "摘要提及 PCIM India 2026 上的印度铁路高压模块、AI 数据中心储能、Enphase IQ SST 与 GaN Supercluster 演示。"
+          "摘要为每周资讯汇总，提及PCIM India 2026、印度铁路高压模块、AI数据中心储能、Enphase IQ SST与GaN Supercluster演示等主题。"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "摘要未提供具体器件、参数、拓扑、控制、实验或产业化细节。"
+          "各主题的具体技术内容与结论"
         ]
       },
       "sources": [],
@@ -84,8 +84,8 @@
         "ai_dc"
       ],
       "importance": "一般",
-      "plain_summary": "Future Electronics 启动季度能源创新活动，活动聚焦800 V AI数据中心电力电子。该信息来自订阅摘要，未提供活动内容、产品、技术参数或时间安排的进一步细节。",
-      "technical_summary": "SOURCE_TEXT 仅说明 Future Electronics 启动季度能源创新活动，并突出800 V AI数据中心电力电子这一主题。摘要未给出具体器件、拓扑、控制方案、效率或功率密度数据，也未说明相关产品或项目的实施状态。",
+      "plain_summary": "Future Electronics宣布启动季度能源创新活动，活动聚焦800-V AI数据中心电力电子。该信息来自RSS摘要，未包含活动具体内容。",
+      "technical_summary": "本条仅依据RSS摘要。摘要明确提及Future Electronics的季度能源创新活动，主题为800-V AI数据中心电力电子。摘要未给出具体器件、拓扑、控制或性能参数。",
       "technical": {
         "voltage": "800 V",
         "power": "",
@@ -105,13 +105,13 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "Future Electronics 启动季度能源创新活动。",
-          "活动聚焦800 V AI数据中心电力电子。"
+          "Future Electronics启动季度能源创新活动。",
+          "活动聚焦800-V AI数据中心电力电子。"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "摘要未提供活动内容、产品、技术参数或时间安排。"
+          "活动具体内容与技术细节"
         ]
       },
       "sources": [],
@@ -213,34 +213,35 @@
       "link": "https://www.powerelectronicsnews.com/power-integrations-introduces-compact-gate-driver-for-railway-systems/",
       "category": [],
       "importance": "一般",
-      "plain_summary": "Power Integrations 推出面向铁路系统的紧凑型栅极驱动器 1SP0330V2M1R。该器件通过 EN50155 认证，用于驱动铁路逆变器系统中的4.5 kV和6.5 kV IGBT。该信息来自订阅摘要，未提供其他性能参数。",
-      "technical_summary": "SOURCE_TEXT 明确，1SP0330V2M1R 是一款通过 EN50155 认证的紧凑型栅极驱动器，用于驱动铁路逆变器系统中的4.5 kV和6.5 kV IGBT。摘要未给出开关频率、隔离参数、保护功能或效率数据。",
+      "plain_summary": "Power Integrations推出紧凑型栅极驱动器1SP0330V2M1R，通过EN50155认证，用于驱动铁路逆变系统中的4.5 kV和6.5 kV IGBT。该信息来自RSS摘要。",
+      "technical_summary": "本条仅依据RSS摘要。摘要明确1SP0330V2M1R为紧凑型栅极驱动器，通过EN50155认证，可驱动4.5 kV和6.5 kV IGBT，应用于铁路逆变系统。摘要未给出开关频率、隔离或保护等参数。",
       "technical": {
         "voltage": "4.5 kV、6.5 kV IGBT",
         "power": "",
         "topology": "",
-        "device": "1SP0330V2M1R栅极驱动器；4.5 kV和6.5 kV IGBT",
+        "device": "IGBT",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
         "isolation": "",
         "control": "栅极驱动",
-        "application": "铁路逆变器系统"
+        "application": "铁路逆变系统"
       },
       "industrialization": {
         "stage": "产品发布",
         "status": "",
-        "target": "铁路逆变器系统"
+        "target": "铁路逆变系统"
       },
       "evidence": {
         "confirmed_facts": [
-          "1SP0330V2M1R 是通过 EN50155 认证的紧凑型栅极驱动器。",
-          "该驱动器用于驱动铁路逆变器系统中的4.5 kV和6.5 kV IGBT。"
+          "1SP0330V2M1R为紧凑型栅极驱动器。",
+          "该驱动器通过EN50155认证。",
+          "该驱动器可驱动4.5 kV和6.5 kV IGBT，用于铁路逆变系统。"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "摘要未提供开关频率、隔离参数、保护功能或效率数据。"
+          "开关频率、隔离与保护参数"
         ]
       },
       "sources": [],
@@ -276,8 +277,8 @@
         "ai_dc"
       ],
       "importance": "一般",
-      "plain_summary": "STMicroelectronics 推出 ST Lumiere 光学平台。该平台结合四项半导体技术与 Almae 的 InP 激光器，用于推进 AI 数据中心的光互连。该信息来自订阅摘要，未提供平台性能或部署细节。",
-      "technical_summary": "SOURCE_TEXT 明确，ST Lumiere 结合四项半导体技术与 Almae 的 InP 激光器，面向 AI 数据中心光互连。摘要未说明四项半导体技术的具体内容、互连速率、功耗或部署状态。",
+      "plain_summary": "STMicroelectronics推出ST Lumiere光学平台。该平台结合四项半导体技术与Almae的InP激光器，用于推进AI数据中心的光互连。该信息来自RSS摘要。",
+      "technical_summary": "本条仅依据RSS摘要。摘要明确ST Lumiere平台结合四项半导体技术与Almae的InP激光器，面向AI数据中心光互连。摘要未给出具体半导体技术名称、速率或性能参数。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -297,14 +298,14 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "STMicroelectronics 推出 ST Lumiere 光学平台。",
-          "ST Lumiere 结合四项半导体技术与 Almae 的 InP 激光器。",
-          "该平台面向 AI 数据中心光互连。"
+          "STMicroelectronics推出ST Lumiere光学平台。",
+          "该平台结合四项半导体技术与Almae的InP激光器。",
+          "平台面向AI数据中心光互连。"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "摘要未说明四项半导体技术的具体内容、互连速率、功耗或部署状态。"
+          "具体半导体技术名称与性能参数"
         ]
       },
       "sources": [],
@@ -610,8 +611,8 @@
       "link": "https://www.powerelectronicsnews.com/renesas-to-convert-sharp-lcd-plant-into-power-semiconductor-facility/",
       "category": [],
       "importance": "一般",
-      "plain_summary": "Renesas 将把 Sharp 的 Kameyama 工厂改造为300 mm半导体制造基地，目标产品为功率芯片和模拟芯片。该信息来自订阅摘要，未提供改造时间表、投资额或产能细节。",
-      "technical_summary": "SOURCE_TEXT 明确，Renesas 将把 Sharp 的 Kameyama 工厂改造为300 mm半导体制造基地，目标产品为功率芯片和模拟芯片。摘要未给出具体器件类型、工艺节点、产能、投资或投产时间。",
+      "plain_summary": "Renesas将把Sharp的Kameyama工厂改造为300 mm半导体制造基地，目标产品为功率芯片和模拟芯片。该信息来自RSS摘要。",
+      "technical_summary": "本条仅依据RSS摘要。摘要明确Renesas将把Sharp的Kameyama工厂改造为300 mm半导体制造基地，目标为功率芯片和模拟芯片。摘要未给出具体器件类型、工艺或产能信息。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -631,13 +632,13 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "Renesas 将把 Sharp 的 Kameyama 工厂改造为300 mm半导体制造基地。",
-          "该基地目标产品为功率芯片和模拟芯片。"
+          "Renesas将把Sharp的Kameyama工厂改造为300 mm半导体制造基地。",
+          "目标产品为功率芯片和模拟芯片。"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "摘要未提供改造时间表、投资额、产能或具体器件类型。"
+          "具体器件类型、工艺与产能"
         ]
       },
       "sources": [],
@@ -816,13 +817,13 @@
       "link": "https://www.powerelectronicsnews.com/pcim-india-2026-gate-drivers-6-5-kv-modules-and-the-long-road-to-indian-railways/",
       "category": [],
       "importance": "一般",
-      "plain_summary": "PCIM India 2026 参展商展示了用于印度铁路牵引变流器的高压 IGBT 模块和栅极驱动器。该信息来自订阅摘要，未提供具体厂商、型号或参数。",
-      "technical_summary": "SOURCE_TEXT 明确，PCIM India 2026 参展商展示了用于印度铁路牵引变流器的高压 IGBT 模块和栅极驱动器。摘要未给出具体电压等级、型号、拓扑或控制细节。",
+      "plain_summary": "PCIM India 2026参展商展示了用于印度铁路牵引变流器的高压IGBT模块和栅极驱动器。该信息来自RSS摘要。",
+      "technical_summary": "本条仅依据RSS摘要。摘要明确PCIM India 2026参展商展示了高压IGBT模块和栅极驱动器，面向印度铁路牵引变流器。摘要未给出具体型号、电压等级或性能参数。",
       "technical": {
         "voltage": "",
         "power": "",
         "topology": "",
-        "device": "高压IGBT模块；栅极驱动器",
+        "device": "IGBT模块",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
@@ -833,16 +834,17 @@
       "industrialization": {
         "stage": "未知",
         "status": "",
-        "target": ""
+        "target": "印度铁路牵引变流器"
       },
       "evidence": {
         "confirmed_facts": [
-          "PCIM India 2026 参展商展示了用于印度铁路牵引变流器的高压 IGBT 模块和栅极驱动器。"
+          "PCIM India 2026参展商展示了高压IGBT模块和栅极驱动器。",
+          "这些产品面向印度铁路牵引变流器。"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "摘要未提供具体厂商、型号、电压等级或控制细节。"
+          "具体型号、电压等级与性能参数"
         ]
       },
       "sources": [],
@@ -878,8 +880,8 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "CUMI 计划在印度建设一座投资1.41亿美元的碳化硅晶圆厂。Infineon 将提供制造经验，并成为该厂的关键客户。该信息来自订阅摘要，未提供产能或投产时间。",
-      "technical_summary": "SOURCE_TEXT 明确，CUMI 计划在印度建设投资1.41亿美元的 SiC 晶圆厂，Infineon 提供制造经验并成为关键客户。摘要未给出晶圆尺寸、产能、工艺或投产时间。",
+      "plain_summary": "CUMI计划在印度建设投资1.41亿美元的SiC晶圆厂，Infineon提供制造专长并成为关键客户。该信息来自RSS摘要。",
+      "technical_summary": "本条仅依据RSS摘要。摘要明确CUMI计划在印度建设投资1.41亿美元的SiC晶圆厂，Infineon提供制造专长并成为关键客户。摘要未给出晶圆尺寸、产能或工艺细节。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -894,18 +896,18 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "CUMI计划建设SiC晶圆厂；Infineon提供制造经验并成为关键客户",
-        "target": "印度SiC晶圆生产"
+        "status": "",
+        "target": "SiC晶圆"
       },
       "evidence": {
         "confirmed_facts": [
-          "CUMI 计划在印度建设投资1.41亿美元的 SiC 晶圆厂。",
-          "Infineon 提供制造经验并成为该厂关键客户。"
+          "CUMI计划在印度建设投资1.41亿美元的SiC晶圆厂。",
+          "Infineon提供制造专长并成为关键客户。"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "摘要未提供晶圆尺寸、产能、工艺或投产时间。"
+          "晶圆尺寸、产能与工艺细节"
         ]
       },
       "sources": [],
@@ -943,8 +945,8 @@
         "ai_dc"
       ],
       "importance": "一般",
-      "plain_summary": "Yole 的 Milan Rosina 在 Power Corner 中解释为何 AI 数据中心标志着电力电子的第三波浪潮，并讨论后续发展。该信息来自订阅摘要，未提供具体技术路线或数据。",
-      "technical_summary": "SOURCE_TEXT 仅说明 Yole 的 Milan Rosina 讨论了 AI 数据中心作为电力电子第三波浪潮的原因及后续发展。摘要未给出具体器件、拓扑、参数或产业化信息。",
+      "plain_summary": "Yole的Milan Rosina在Power Corner中解释为何AI数据中心标志电力电子的第三波浪潮，并讨论后续发展。该信息来自RSS摘要。",
+      "technical_summary": "本条仅依据RSS摘要。摘要仅说明Yole的Milan Rosina讨论了AI数据中心作为电力电子第三波浪潮的原因及后续方向。摘要未给出具体器件、拓扑或参数。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -964,12 +966,12 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "Yole 的 Milan Rosina 讨论了 AI 数据中心为何标志电力电子第三波浪潮及后续发展。"
+          "Yole的Milan Rosina讨论了AI数据中心作为电力电子第三波浪潮的原因及后续方向。"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "摘要未提供具体技术路线、器件、参数或产业化信息。"
+          "具体技术内容与参数"
         ]
       },
       "sources": [],
@@ -1005,8 +1007,8 @@
       "link": "https://www.powerelectronicsnews.com/high-reliability-capacitors-for-improved-automotive-thermal-management/",
       "category": [],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要指出，电动水泵、电动油泵和冷却风扇是汽车热管理系统中的关键执行器，并提到随着车辆电动化推进，热管理正在扩展。摘要未提供电容器具体型号或性能数据。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要指出电动水泵、电动油泵和冷却风扇是汽车热管理系统中的关键执行器，并提到车辆电动化推进下热管理正在扩展。摘要未给出电容器类型、参数、可靠性指标或具体应用电路。",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要指出电动水泵、电动油泵和冷却风扇是汽车热管理系统中的关键执行器，并提到随着车辆电动化推进，热管理正在扩展。摘要未提供电容器具体参数。",
+      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要提及电动水泵、电动油泵和冷却风扇作为汽车热管理系统中的执行器，并指出车辆电动化推进下热管理正在扩展。摘要未给出电容器型号、参数或应用细节。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -1017,7 +1019,7 @@
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": "汽车热管理系统"
+        "application": "汽车热管理"
       },
       "industrialization": {
         "stage": "未知",
@@ -1027,13 +1029,13 @@
       "evidence": {
         "confirmed_facts": [
           "本条仅依据订阅摘要，未能抓取全文。",
-          "摘要指出电动水泵、电动油泵和冷却风扇是汽车热管理系统中的关键执行器。",
-          "摘要提到随着车辆电动化推进，热管理正在扩展。"
+          "摘要指出电动水泵、电动油泵和冷却风扇是汽车热管理系统中的执行器。",
+          "摘要提到车辆电动化推进下热管理正在扩展。"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "摘要未提供电容器类型、参数、可靠性指标或具体应用电路。"
+          "电容器型号、参数与应用细节"
         ]
       },
       "sources": [],
@@ -1067,8 +1069,8 @@
       "link": "https://www.powerelectronicsnews.com/power-corner-navitas-on-claros-ivrs-and-the-6-v-to-core-path/",
       "category": [],
       "importance": "一般",
-      "plain_summary": "Navitas 首席营销官 Llew Vaughan-Edmunds 讨论了 Navitas 2.0、Claros IVR 收购以及从电网到 xPU 的供电路线图。该信息来自订阅摘要，未提供具体技术参数或产品状态。",
-      "technical_summary": "SOURCE_TEXT 仅说明 Navitas 首席营销官讨论了 Navitas 2.0、Claros IVR 收购以及从电网到 xPU 的供电路线图。摘要未给出 IVR 的拓扑、电压转换细节、效率或产品状态。",
+      "plain_summary": "Navitas首席营销官Llew Vaughan-Edmunds讨论Navitas 2.0、Claros IVR收购以及从电网到xPU的供电路线图。该信息来自RSS摘要。",
+      "technical_summary": "本条仅依据RSS摘要。摘要明确Navitas首席营销官Llew Vaughan-Edmunds讨论了Navitas 2.0、Claros IVR收购以及从电网到xPU的供电路线图。摘要未给出具体拓扑、电压或性能参数。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -1088,12 +1090,12 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "Navitas 首席营销官 Llew Vaughan-Edmunds 讨论了 Navitas 2.0、Claros IVR 收购以及从电网到 xPU 的供电路线图。"
+          "Navitas首席营销官Llew Vaughan-Edmunds讨论了Navitas 2.0、Claros IVR收购以及从电网到xPU的供电路线图。"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "摘要未提供 IVR 拓扑、电压转换细节、效率或产品状态。"
+          "具体拓扑、电压与性能参数"
         ]
       },
       "sources": [],
@@ -1197,8 +1199,8 @@
         "sst"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称，Eaton推出了一款中压固态变压器，并将其称为业界首款获得UL认证的中压固态变压器。摘要将其定位为面向灵活电力基础设施的产品。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确出现中压固态变压器这一产品类别，并称其获得UL认证。摘要将“业界首款”作为Eaton方面的表述，未提供拓扑、电压等级、功率容量、效率或控制方式等细节。",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称，Eaton推出了一款中压固态变压器，并将其描述为业界首款获UL认证的此类产品。摘要将其定位为面向灵活电力基础设施的进展。",
+      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确出现中压固态变压器这一产品类别，并称其获得UL认证。Eaton将该产品描述为业界首款获UL认证的中压固态变压器，这属于来源声称。摘要未给出拓扑、电压等级、功率、效率或控制方式。",
       "technical": {
         "voltage": "中压",
         "power": "",
@@ -1213,18 +1215,22 @@
       },
       "industrialization": {
         "stage": "产品发布",
-        "status": "摘要称产品已推出并获得UL认证",
+        "status": "推出产品",
         "target": ""
       },
       "evidence": {
-        "confirmed_facts": [],
-        "source_claims": [
+        "confirmed_facts": [
+          "本条仅依据订阅摘要，而非全文",
           "Eaton推出中压固态变压器",
-          "摘要称其为业界首款获UL认证的中压固态变压器"
+          "摘要称该产品获UL认证"
+        ],
+        "source_claims": [
+          "业界首款获UL认证的中压固态变压器"
         ],
         "inferences": [],
         "unknowns": [
-          "本条仅依据订阅摘要，未提供全文细节"
+          "拓扑与电气参数",
+          "认证范围与产品规格"
         ]
       },
       "sources": [],
@@ -1262,8 +1268,8 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称，Navitas计划与X-FAB共同投资至多1亿美元，用于扩大得克萨斯州的碳化硅产能。摘要给出的目标是到2030年达到每月1.4万片晶圆投片量。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确涉及碳化硅晶圆制造产能扩张，合作方为Navitas与X-FAB，地点为得克萨斯州。摘要给出的投资规模为至多1亿美元，产能目标为2030年每月1.4万片晶圆投片量。摘要未披露器件结构、工艺节点、产线设备或产品规格。",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称，Navitas计划与X-FAB共同投资至多1亿美元，用于扩大得克萨斯州的碳化硅生产。摘要给出的目标是到2030年达到每月1.4万片晶圆投片量。",
+      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确涉及碳化硅晶圆生产，并给出Navitas与X-FAB在得克萨斯州扩产的合作安排。投资规模为至多1亿美元，产能目标为2030年每月1.4万片晶圆投片。摘要未披露器件结构、电压等级、工艺节点或产品型号。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -1278,18 +1284,21 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "计划扩大碳化硅产能",
-        "target": "2030年达到每月1.4万片晶圆投片量"
+        "status": "计划投资扩产",
+        "target": "2030年每月1.4万片晶圆投片"
       },
       "evidence": {
-        "confirmed_facts": [],
-        "source_claims": [
-          "Navitas计划与X-FAB共同投资至多1亿美元，用于扩大得克萨斯州碳化硅产能",
-          "目标为到2030年达到每月1.4万片晶圆投片量"
+        "confirmed_facts": [
+          "本条仅依据订阅摘要，而非全文",
+          "Navitas计划与X-FAB共同投资至多1亿美元",
+          "扩产地点为得克萨斯州",
+          "目标为2030年每月1.4万片晶圆投片"
         ],
+        "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "本条仅依据订阅摘要，未提供全文细节"
+          "具体器件与工艺参数",
+          "项目当前建设或投产状态"
         ]
       },
       "sources": [],
@@ -2134,8 +2143,8 @@
         "gfm"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称，Sineng Electric利用构网技术实现了330 MW燃煤机组的黑启动。摘要未说明所用设备、系统配置或现场条件。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确涉及构网技术与330 MW燃煤机组黑启动。摘要未披露构网变流器拓扑、控制策略、储能配置、电压等级或并网参数。",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称，Sineng Electric利用构网技术实现了330 MW燃煤机组的黑启动。摘要未说明所用设备、控制细节或现场条件。",
+      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确涉及构网技术与330 MW燃煤机组的黑启动。构网技术在此作为实现黑启动的手段出现。摘要未披露变流器拓扑、控制算法、储能配置或并网参数。",
       "technical": {
         "voltage": "",
         "power": "330 MW燃煤机组",
@@ -2149,18 +2158,20 @@
         "application": "燃煤机组黑启动"
       },
       "industrialization": {
-        "stage": "未知",
-        "status": "摘要称已实现330 MW燃煤机组黑启动",
-        "target": ""
+        "stage": "试点/示范",
+        "status": "实现黑启动",
+        "target": "330 MW燃煤机组"
       },
       "evidence": {
-        "confirmed_facts": [],
-        "source_claims": [
+        "confirmed_facts": [
+          "本条仅依据订阅摘要，而非全文",
           "Sineng Electric以构网技术实现330 MW燃煤机组黑启动"
         ],
+        "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "本条仅依据订阅摘要，未提供全文细节"
+          "构网设备类型与配置",
+          "控制策略与现场验证细节"
         ]
       },
       "sources": [],
@@ -2471,7 +2482,7 @@
       ],
       "importance": "一般",
       "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称，CUMI与Infineon达成一项金额为1.41亿美元的碳化硅晶圆制造合作。摘要将这一合作与印度向上游制造环节延伸联系起来。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确涉及碳化硅晶圆制造合作，合作方为CUMI与Infineon，金额为1.41亿美元。摘要未披露晶圆尺寸、工艺节点、产能、器件类型或产线建设安排。",
+      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确涉及碳化硅晶圆制造合作，合作方为CUMI与Infineon，金额为1.41亿美元。摘要未披露晶圆尺寸、器件类型、产能、工艺或项目时间表。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -2486,17 +2497,20 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "摘要称达成碳化硅晶圆制造合作",
+        "status": "达成合作",
         "target": ""
       },
       "evidence": {
-        "confirmed_facts": [],
-        "source_claims": [
-          "CUMI与Infineon达成1.41亿美元碳化硅晶圆制造合作"
+        "confirmed_facts": [
+          "本条仅依据订阅摘要，而非全文",
+          "CUMI与Infineon达成碳化硅晶圆制造合作",
+          "合作金额为1.41亿美元"
         ],
+        "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "本条仅依据订阅摘要，未提供全文细节"
+          "晶圆尺寸与产能",
+          "项目进度与产品范围"
         ]
       },
       "sources": [],
@@ -3677,8 +3691,8 @@
         "sst"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称，BNEF的一场讨论会关注AI数据中心热潮对新兴固态变压器技术兴趣的推动。摘要未给出具体产品或项目信息。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确涉及固态变压器技术与AI数据中心。摘要未披露拓扑、电压等级、功率容量、控制方式或示范项目细节。",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称，BNEF的一场讨论会关注AI数据中心热潮对新兴固态变压器技术兴趣的推动。摘要未给出具体产品或技术参数。",
+      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确将AI数据中心热潮与对新兴固态变压器技术的兴趣联系起来，信息来源为BNEF讨论会。摘要未披露固态变压器的拓扑、电压等级、功率或应用验证情况。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -3697,13 +3711,15 @@
         "target": ""
       },
       "evidence": {
-        "confirmed_facts": [],
-        "source_claims": [
+        "confirmed_facts": [
+          "本条仅依据订阅摘要，而非全文",
           "BNEF讨论会关注AI数据中心热潮对新兴固态变压器技术兴趣的推动"
         ],
+        "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "本条仅依据订阅摘要，未提供全文细节"
+          "具体技术路线与产品",
+          "产业化进展"
         ]
       },
       "sources": [],
@@ -3741,8 +3757,8 @@
         "800v"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称，Maximize Market Research预计电力电子市场到2034年达到835.9亿美元，并将AI数据中心向800 VDC转变列为相关背景。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确出现800 VDC与AI数据中心两个关键词，并给出电力电子市场到2034年835.9亿美元的市场预测。摘要未披露800 VDC供电架构、变换器拓扑、器件或效率参数。",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称，Maximize Market Research预计电力电子市场到2034年将达到835.9亿美元，并将AI数据中心向800 VDC的转变列为相关趋势。",
+      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确出现800 VDC与AI数据中心，并给出电力电子市场到2034年835.9亿美元的预测。该预测来自Maximize Market Research，属于市场研究机构观点。摘要未提供具体供电架构、变换器拓扑或效率数据。",
       "technical": {
         "voltage": "800 VDC",
         "power": "",
@@ -3757,18 +3773,22 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "市场研究预测",
+        "status": "市场预测",
         "target": "2034年电力电子市场835.9亿美元"
       },
       "evidence": {
-        "confirmed_facts": [],
+        "confirmed_facts": [
+          "本条仅依据订阅摘要，而非全文",
+          "摘要称AI数据中心转向800 VDC",
+          "摘要给出2034年电力电子市场835.9亿美元的预测"
+        ],
         "source_claims": [
-          "Maximize Market Research预计电力电子市场到2034年达到835.9亿美元",
-          "摘要称AI数据中心转向800 VDC"
+          "Maximize Market Research的市场预测"
         ],
         "inferences": [],
         "unknowns": [
-          "本条仅依据订阅摘要，未提供全文细节"
+          "800 VDC供电架构细节",
+          "市场预测方法与细分数据"
         ]
       },
       "sources": [],
@@ -5174,8 +5194,8 @@
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMndoLVpRdmFacjhFbmZMWjduaVlYbmRuNk1BUnUwcnZUWklKRWdvZDc0YjcwY0xHdmZSTUhtdHA0MFlCYkNWaTc5TE1JN1U3eE5Wbk1XY1B3WGNoenNidERxUjVZcmVnTXFTay1rMjNBT05SamN5VVgwZGplM0txdmJOUjY5U2RQb2lPeWNOYjBTZDlWZHRsbzJPdw?oc=5&hl=en-US&gl=US&ceid=US:en",
       "category": [],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称，MarketsandMarkets预计电力电子市场到2030年达到674.2亿美元，年复合增长率为5.4%。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要仅给出电力电子市场规模预测与增长率，未涉及具体器件、拓扑、控制或应用技术细节。",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称，MarketsandMarkets预计电力电子市场到2030年将达到674.2亿美元，年复合增长率为5.4%。",
+      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要仅给出电力电子市场的规模预测与增长率，未涉及具体器件、拓扑、控制、实验或产品信息。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -5190,18 +5210,20 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "市场研究预测",
-        "target": "2030年电力电子市场674.2亿美元，年复合增长率5.4%"
+        "status": "市场预测",
+        "target": "2030年电力电子市场674.2亿美元"
       },
       "evidence": {
-        "confirmed_facts": [],
+        "confirmed_facts": [
+          "本条仅依据订阅摘要，而非全文",
+          "摘要给出2030年电力电子市场674.2亿美元、5.4%年复合增长率的预测"
+        ],
         "source_claims": [
-          "MarketsandMarkets预计电力电子市场到2030年达到674.2亿美元",
-          "年复合增长率为5.4%"
+          "MarketsandMarkets的市场预测"
         ],
         "inferences": [],
         "unknowns": [
-          "本条仅依据订阅摘要，未提供全文细节"
+          "市场细分与预测方法"
         ]
       },
       "sources": [],
@@ -5516,8 +5538,8 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "该文比较高压与低压/中压变电站产生的极低频电磁场。文章指出，电场由电压驱动且易于屏蔽，磁场由电流驱动且穿透性强。文章还讨论了职业与公众暴露、监管框架及工程缓解措施。",
-      "technical_summary": "文章讨论50 Hz或60 Hz电力系统变电站的极低频电磁场，电场以V/m计量并与带电导体电压成正比，磁场以A/m或µT计量并与导体电流成正比。文章区分高压空气绝缘变电站、气体绝缘开关设备与金属外壳，以及城市低压/中压配电变电站的场分布。文章提到ICNIRP与IEEE针对职业人员和公众的监管框架，并讨论相间紧凑化与铁磁屏蔽等缓解措施。",
+      "plain_summary": "该文比较高压与低压/中压变电站产生的极低频电磁场。文章指出，电场由电压驱动且易于屏蔽，磁场由电流驱动且穿透性较强。文章还讨论空气绝缘与气体绝缘开关设备、城市低压/中压变电站、职业与公众暴露限值及缓解措施。",
+      "technical_summary": "文章讨论50 Hz或60 Hz电力系统变电站中的极低频电磁场，电场以V/m计量并与带电导体电压相关，磁场以A/m或µT计量并与导体电流相关。文章区分高压空气绝缘变电站与气体绝缘开关设备：前者可产生较强电场，后者金属外壳可消除外部电场并将磁场集中于局部。文章指出，城市低压/中压变电站虽电压较低，但较大二次电流可产生较强且未屏蔽的磁场。文章还涉及ICNIRP与IEEE的暴露框架、全身导电法拉第服、相间紧凑化与铁磁屏蔽等缓解措施。",
       "technical": {
         "voltage": "高压、低压/中压",
         "power": "",
@@ -5528,22 +5550,26 @@
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": "变电站电磁场暴露与缓解"
+        "application": "变电站电磁场评估"
       },
       "industrialization": {
         "stage": "未知",
-        "status": "技术综述",
+        "status": "技术文章",
         "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "电场由电压驱动且易于屏蔽，磁场由电流驱动且穿透性强",
-          "文章比较高压空气绝缘变电站、气体绝缘开关设备与低压/中压配电变电站的电磁场",
-          "文章提到ICNIRP与IEEE监管框架及相间紧凑化、铁磁屏蔽等缓解措施"
+          "文章比较高压与低压/中压变电站的极低频电磁场",
+          "电场由电压驱动且易于屏蔽，磁场由电流驱动且穿透性较强",
+          "气体绝缘开关设备和金属外壳可消除外部电场并集中局部磁场",
+          "城市低压/中压变电站可因较大二次电流产生较强未屏蔽磁场",
+          "文章涉及ICNIRP与IEEE暴露框架及相间紧凑化、铁磁屏蔽等缓解措施"
         ],
         "source_claims": [],
         "inferences": [],
-        "unknowns": []
+        "unknowns": [
+          "具体测量数据与限值数值"
+        ]
       },
       "sources": [],
       "summary_raw": "This article provides a comprehensive comparative analysis of Extremely Low Frequency (ELF) electromagnetic fields generated by High Voltage (HV) and Low/Medium Voltage (LV/MV) electrical substations. We explore the fundamental physics of these environments, establishing that electric fields are driven by... Read more The post Comparison of Electromagnetic Fields in LV/MV and HV Power Substations appeared first on EEP - Electrical Engineering Portal .",
@@ -5785,34 +5811,37 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "该文讨论低压与中压电缆中“接地”与“非接地”的区别，指出这取决于电网接地方式而非电缆是否带金属屏蔽。文章说明单相接地故障下非故障相电压会升高，并影响绝缘设计。文章还涉及IEC电压标识、绝缘配合、安装终端与局部放电诊断。",
-      "technical_summary": "文章说明电缆按U0/U(Um)标识，U0为相导体对地额定工频电压，U为相间额定工频电压，Um为设备最高系统电压。文章指出，在瞬时清除故障的接地系统中，绝缘需承受U0；在允许带接地故障运行的非接地系统中，非故障相对地电压升至线电压U，电应力增加173%。文章讨论低压TN、TT与IT接地拓扑，以及中压电缆绝缘配合、终端安装和局部放电诊断。",
+      "plain_summary": "该文讨论低压与中压电缆中“接地”与“非接地”的区别，指出这取决于电网接地方式而非仅指电缆是否带金属屏蔽或铠装。文章说明单相接地故障下绝缘承受的电压应力不同，并涉及IEC电压标识、绝缘配合、安装终端、局部放电诊断及标准测试。",
+      "technical_summary": "文章指出，电缆按U0/U(Um)标识，U0为相导体对地或金属屏蔽的额定工频电压，U为相间额定工频电压，Um为设备设计的最高系统电压。在接地系统中，若故障瞬时清除，绝缘需持续承受U0；在非接地系统中，若需在接地故障下继续运行，非故障相的对地电压可升至线电压U，文章称电应力增加173%。文章还讨论TN、TT与IT接地拓扑、IEC 60183绝缘配合类别、接地与非接地中压电缆的设计构造、终端安装、局部放电诊断及IEEE 400.2/IEC 60502-2测试参数。",
       "technical": {
-        "voltage": "低压（IEC定义为1000 V AC及以下）、中压",
+        "voltage": "U0/U(Um)；低压定义为1000 V AC及以下",
         "power": "",
-        "topology": "TN、TT、IT接地系统",
-        "device": "电力电缆",
+        "topology": "TN、TT、IT接地拓扑",
+        "device": "低压与中压电缆",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
-        "isolation": "绝缘配合",
+        "isolation": "绝缘配合与屏蔽配置",
         "control": "",
         "application": "低压与中压配电"
       },
       "industrialization": {
         "stage": "未知",
-        "status": "技术综述",
+        "status": "技术文章",
         "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "电缆按U0/U(Um)标识，U0为相导体对地额定工频电压，U为相间额定工频电压，Um为设备最高系统电压",
-          "非接地系统中非故障相对地电压升至线电压U，电应力增加173%",
-          "低压接地拓扑包括TN、TT与IT系统"
+          "电缆按U0/U(Um)标识",
+          "非接地系统中非故障相对地电压可升至线电压U，文章称电应力增加173%",
+          "文章讨论TN、TT与IT接地拓扑",
+          "文章涉及IEC 60183、IEEE 400.2与IEC 60502-2"
         ],
         "source_claims": [],
         "inferences": [],
-        "unknowns": []
+        "unknowns": [
+          "具体电缆型号与测试结果"
+        ]
       },
       "sources": [],
       "summary_raw": "The selection between earthed and unearthed cables is not merely a material choice, but a fundamental system design parameter dictated by the network’s grounding topology. This distinction directly governs capital expenditure, ongoing operational reliability, and the physical characteristics of the... Read more The post Earthed vs. Unearthed Cables in LV and MV Applications appeared first on EEP - Electrical Engineering Portal .",
@@ -8277,8 +8306,8 @@
         "ai_dc"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称，Bloom Energy的800V直流原生供电可降低AI数据中心成本、减少用电，并省去变压器。上述表述来自Bloom Energy。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确出现800V直流原生供电、AI数据中心、降低成本和减少用电等表述，并称可省去变压器。摘要未披露供电架构、变换器拓扑、效率或功率容量参数。",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称，Bloom Energy的800V直流原生供电可降低AI数据中心成本、减少用电并省去变压器。这些表述来自Bloom Energy。",
+      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确出现800V直流原生供电、AI数据中心以及省去变压器的表述。Bloom Energy声称该方案可降低数十亿美元成本并减少用电。摘要未给出供电架构、变换器拓扑、效率或验证数据。",
       "technical": {
         "voltage": "800 VDC",
         "power": "",
@@ -8297,13 +8326,19 @@
         "target": ""
       },
       "evidence": {
-        "confirmed_facts": [],
+        "confirmed_facts": [
+          "本条仅依据订阅摘要，而非全文",
+          "摘要出现Bloom Energy的800V直流原生供电与AI数据中心应用"
+        ],
         "source_claims": [
-          "Bloom Energy称800V直流原生供电可降低AI数据中心成本、减少用电并省去变压器"
+          "可降低数十亿美元成本",
+          "可减少用电",
+          "可省去变压器"
         ],
         "inferences": [],
         "unknowns": [
-          "本条仅依据订阅摘要，未提供全文细节"
+          "供电架构与设备组成",
+          "成本与用电节省的验证数据"
         ]
       },
       "sources": [],
@@ -11437,8 +11472,8 @@
         "gfm"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要显示，Energy-Storage.News 发布了一则关于构网型（grid-forming）技术的介绍，并邀请读者下载由 Kehua Digital Energy 与 TÜV Rheinland 参与的白皮书。摘要未给出白皮书的具体技术内容或结论。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确出现的关键词为 grid-forming technology，并说明该内容以白皮书形式提供下载，参与方为 Kehua Digital Energy 与 TÜV Rheinland。摘要未披露具体器件、拓扑、控制策略、参数、实验或产品信息，因此不对构网型技术的实现方式与性能作进一步描述。",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要显示，Energy-Storage.News 发布了一则关于构网型（grid-forming）技术的介绍，并提到可下载由 Kehua Digital Energy 与 TÜV Rheinland 参与的白皮书。摘要未给出白皮书的具体技术内容或结论。",
+      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确出现的关键词为 grid-forming technology，并说明该内容以白皮书形式提供下载，涉及 Kehua Digital Energy 与 TÜV Rheinland。摘要未披露具体器件、拓扑、控制策略、参数、实验或产品信息，因此不对构网型技术的实现方式或性能作进一步描述。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -11458,8 +11493,8 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "摘要显示该内容为关于 grid-forming technology 的介绍，并提供白皮书下载。",
-          "摘要显示白皮书涉及 Kehua Digital Energy 与 TÜV Rheinland。"
+          "摘要标题提及 grid-forming technology 的探索与解释。",
+          "摘要标题提及可下载白皮书，并列出 Kehua Digital Energy 与 TÜV Rheinland。"
         ],
         "source_claims": [],
         "inferences": [],
@@ -12074,53 +12109,72 @@
     }
   ],
   "directions": {
-    "ai_dc": "多条资讯涉及AI数据中心电力电子与光互连，包括800 V主题、ST Lumiere光学平台及Navitas供电路线图讨论。",
-    "railway": "多条资讯涉及印度铁路牵引变流器用高压IGBT模块与栅极驱动器。",
-    "sic": "CUMI计划在印度建设SiC晶圆厂，Infineon提供制造经验并成为关键客户。",
-    "gan": "PCIM India 2026资讯汇总提及GaN Supercluster演示。",
-    "碳化硅供应链": {
-      "summary": "Navitas与X-FAB计划扩大得克萨斯州碳化硅产能，CUMI与Infineon达成碳化硅晶圆制造合作。",
+    "ai_dc": {
+      "summary": "AI数据中心与800 VDC、固态变压器技术兴趣及Bloom Energy供电方案相关。",
+      "event_ids": [
+        "261220-15",
+        "261220-16",
+        "261220-20"
+      ]
+    },
+    "railway": "多条资讯涉及铁路牵引变流器用高压IGBT模块与栅极驱动器。",
+    "sic": {
+      "summary": "Navitas与X-FAB计划扩大得克萨斯州碳化硅晶圆产能，CUMI与Infineon达成碳化硅晶圆制造合作。",
       "event_ids": [
         "261220-11",
         "261220-14"
       ]
     },
-    "固态变压器": {
-      "summary": "Eaton推出其称为业界首款获UL认证的中压固态变压器；BNEF讨论会关注AI数据中心对固态变压器技术的推动。",
+    "gan": "PCIM India 2026资讯汇总提及GaN Supercluster演示。",
+    "sst": {
+      "summary": "Eaton推出其称为业界首款获UL认证的中压固态变压器；BNEF讨论会关注AI数据中心热潮对新兴固态变压器技术兴趣的推动。",
       "event_ids": [
         "261220-12",
         "261220-16"
       ]
     },
-    "800V直流与AI数据中心": {
-      "summary": "市场研究将AI数据中心向800 VDC转变列为背景；Bloom Energy宣传800V直流原生供电。",
-      "event_ids": [
-        "261220-15",
-        "261220-20"
-      ]
-    },
-    "构网与黑启动": {
+    "gfm": {
       "summary": "Sineng Electric以构网技术实现330 MW燃煤机组黑启动。",
       "event_ids": [
         "261220-13"
       ]
     },
-    "变电站电磁场与电缆绝缘": {
-      "summary": "两篇技术文章分别讨论变电站极低频电磁场暴露与低压/中压电缆接地方式对绝缘的影响。",
+    "800v": {
+      "summary": "市场研究将AI数据中心向800 VDC的转变列为趋势；Bloom Energy宣传800V直流原生供电方案。",
       "event_ids": [
-        "261220-18",
+        "261220-15",
+        "261220-20"
+      ]
+    },
+    "market": {
+      "summary": "两份市场研究分别给出电力电子市场到2030年和2034年的规模预测。",
+      "event_ids": [
+        "261220-15",
+        "261220-17"
+      ]
+    },
+    "substation_emf": {
+      "summary": "文章比较高压与低压/中压变电站的极低频电磁场及缓解措施。",
+      "event_ids": [
+        "261220-18"
+      ]
+    },
+    "cable_grounding": {
+      "summary": "文章比较低压与中压接地与非接地电缆的绝缘应力、接地拓扑及测试。",
+      "event_ids": [
         "261220-19"
       ]
     }
   },
   "observations": [
-    "多条事件仅基于RSS订阅摘要，未获取全文，技术细节有限。",
-    "铁路牵引与AI数据中心是本期资讯中反复出现的应用方向。",
-    "多条国际资讯仅提供RSS订阅摘要，未提供全文，相关技术细节有限。",
-    "市场预测类条目仅给出市场规模与增长率，未涉及具体技术参数。",
-    "本条 source_content_status 为 rss_only，仅能依据订阅摘要定位，不能作为全文事实依据。"
+    "多数条目为RSS摘要，未包含全文技术细节。",
+    "261220-01与261220-10明确标注仅依据订阅摘要。",
+    "多条事件为RSS摘要，技术细节有限，相关结论仅限摘要明确内容。",
+    "Eaton的“业界首款”与Bloom Energy的成本、用电及省去变压器表述均为来源声称。",
+    "市场预测来自研究机构，属于来源观点。",
+    "本条为 RSS 订阅摘要，仅能确认标题层面的信息，不能作为构网型技术细节的事实依据。"
   ],
-  "quality_notes": "本条仅依据订阅摘要，未获取全文；摘要未包含可提取的技术参数、拓扑、控制或产业化信息。",
+  "quality_notes": "SOURCE_TEXT 仅为 RSS 摘要，未包含全文；技术参数、拓扑、控制与产业化信息均未在摘要中明确出现，故未填写。",
   "daily_summary": "2026-12-21 今日技术简报：共 0 条已验证事件。该时间范围暂无已验证事件。",
   "daily_highlights": [],
   "daily_focus": [
