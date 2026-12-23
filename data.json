@@ -1,6 +1,6 @@
 {
   "schema_version": "3.4",
-  "updated": "2026-12-23T12:07:06.291873+08:00",
+  "updated": "2026-12-23T20:54:40.961425+08:00",
   "report_date": "2026-12-23",
   "event_count": 188,
   "events": [
@@ -18,18 +18,18 @@
       ],
       "importance": "一般",
       "plain_summary": "本条仅依据订阅摘要而非全文。摘要指出，GPU功耗上升使传统48 V配电在高密度AI数据中心中难以持续。摘要还提到600 kW规模下的配电问题，但相关内容在摘要中被截断。",
-      "technical_summary": "订阅摘要指出，GPU功耗增加使传统48 V配电在高密度AI数据中心中面临可持续性挑战。摘要提及600 kW规模下的配电，但后续内容被截断，未给出GaN与SiC的具体选型结论、拓扑或参数。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。摘要指出，GPU功耗上升使传统48 V配电在高密度AI数据中心中难以持续。摘要提到600 kW规模下的配电问题，但后续内容被截断。标题涉及800 V AI数据中心中的GaN与SiC选择，摘要未给出具体器件选型结论。",
       "technical": {
         "voltage": "48 V；800 V（标题）",
         "power": "600 kW",
         "topology": "",
-        "device": "GaN、SiC",
+        "device": "GaN、SiC（标题）",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": "高密度AI数据中心配电"
+        "application": "高密度AI数据中心"
       },
       "industrialization": {
         "stage": "未知",
@@ -39,13 +39,13 @@
       "evidence": {
         "confirmed_facts": [
           "GPU功耗上升使传统48 V配电在高密度AI数据中心中难以持续",
-          "摘要提及600 kW规模下的配电"
+          "摘要提到600 kW规模下的配电问题"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "GaN与SiC的具体选型结论",
-          "800 V配电的具体方案与参数"
+          "本条仅依据订阅摘要，未获取全文",
+          "摘要内容在600 kW配电处截断"
         ]
       },
       "sources": [],
@@ -85,8 +85,8 @@
         "sic"
       ],
       "importance": "重点",
-      "plain_summary": "Micron与Wolfspeed宣布一项金额为6亿美元的半导体协议。双方计划在该协议下推进300 mm SiC开发、GaN合作以及先进封装扩展。本条信息来自订阅摘要，未包含协议细节或时间安排。",
-      "technical_summary": "该协议明确涉及300 mm SiC开发、GaN合作和先进封装扩展三项内容。来源仅给出合作方向与6亿美元协议金额，未披露具体器件结构、工艺节点、封装形式或性能指标。",
+      "plain_summary": "Micron与Wolfspeed计划通过一项6亿美元协议开展合作。合作内容包括300毫米碳化硅开发、氮化镓协作以及先进封装扩展。本条信息仅来自订阅摘要，未获取全文。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确提到Micron与Wolfspeed计划开展300 mm SiC开发。双方还计划进行GaN协作。协议同时涉及先进封装扩展。摘要给出的协议金额为6亿美元。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -101,19 +101,18 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "宣布6亿美元协议，计划推进300 mm SiC开发、GaN合作与先进封装扩展",
-        "target": "300 mm SiC、GaN及先进封装"
+        "status": "计划开展300 mm SiC开发、GaN协作和先进封装扩展",
+        "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "Micron与Wolfspeed宣布一项6亿美元协议",
-          "协议内容包括300 mm SiC开发、GaN合作和先进封装扩展"
+          "Micron与Wolfspeed计划通过6亿美元协议开展合作",
+          "合作内容包括300 mm SiC开发、GaN协作和先进封装扩展"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "协议具体条款与时间安排",
-          "300 mm SiC与GaN合作的具体技术内容"
+          "本条仅依据订阅摘要，未获取全文"
         ]
       },
       "sources": [],
@@ -141,19 +140,19 @@
       "radar_rank": 2
     },
     {
-      "id": "261222-05",
-      "title": "EPC Announces Mass Production of EPC2375 100 V GaN FET for AI Data Center, Industrial, and Motor Drive Power Systems - EIN News",
+      "id": "261223-06",
+      "title": "EPC Announces Mass Production of EPC2375 100 V GaN FET for AI Data Center, Industrial, and Motor Drive Power Systems - The Detroit News",
       "source_type": "国际资讯",
-      "primary_source": "EIN News",
-      "published_at": "2026-12-21T08:00:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYjhDTDZ4SUNnRkUzU0JzbEpSYllKeHZVRlVWWVZ2V1EwRnp3eko0R1VKdzFWQS10dEpRUzA5bzgwTmZBd010ZUprVjZHX21NMUUzVFk4ZHluWm5YVnZzOVdqTm5NOVdQYjlDcEVLaHlOMmd4cnlRV0tGZExCdHBaRzAzNHp0QWN2dmNnbXNmSmc3dlNfUnA4Q3JGaGhjZjVHelJLVzdmaTgxN0Fidkt0aUpGU0dwa01ScjdVRW8zaVB2MXljU2ZsandDZU1ZaTU4RlZ1X3paamRtTXp3aVoxUllCVlg5OVg0Z3dGTw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "primary_source": "The Detroit News",
+      "published_at": "2026-12-21T09:17:22+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZWdHQ3ZEa1E4d2J1R1lyVWt3QzUwTXM4XzlkVjBESy1qYXcwQWh5aHFvbklYNjZBSDFTN3psNHNnV2FsTmpLSDkwV3RwVWFJcjFqeWI0UDVnNGctUy1OMmpNZ1Q2cVZEQURvX0tFb3VHV1RWcng0Nm4wTVNsbDJTVnhtcE5UNGJzRGFETEtXNjJfU3dvaHB4T1M3SkZVeVdDQzZUbjV6bnJxNmUtOTRxSmFyS2VqME5zRVp2LXZrQkNGYjFEblRJMzczb2x5aDFLb0o0WXdMV2JqRld1eHN0dko3LW8tWWVVdGVaWFFVMTlBLXhYQ2FtQy1oZmp1aUE?oc=5&hl=en-US&gl=US&ceid=US:en",
       "category": [
         "ai_dc",
         "gan"
       ],
-      "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称EPC宣布EPC2375 100 V GaN FET进入量产。该器件面向AI数据中心、工业和电机驱动电源系统。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确的器件为EPC2375 100 V GaN FET。摘要称EPC宣布该器件进入量产，目标应用包括AI数据中心、工业和电机驱动电源系统。摘要未给出导通电阻、开关频率、效率或封装信息。",
+      "importance": "重点",
+      "plain_summary": "本条仅依据订阅摘要而非全文。EPC宣布EPC2375 100 V GaN FET进入量产。该器件面向AI数据中心、工业和电机驱动电源系统。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。EPC宣布EPC2375 100 V GaN FET进入量产。摘要列出的目标应用包括AI数据中心、工业和电机驱动电源系统。摘要未给出拓扑、开关频率或效率参数。",
       "technical": {
         "voltage": "100 V",
         "power": "",
@@ -168,36 +167,34 @@
       },
       "industrialization": {
         "stage": "量产",
-        "status": "EPC宣布EPC2375 100 V GaN FET进入量产",
+        "status": "EPC宣布EPC2375进入量产",
         "target": "AI数据中心、工业、电机驱动电源系统"
       },
       "evidence": {
         "confirmed_facts": [
-          "本条仅依据订阅摘要，而非全文。",
-          "摘要称EPC宣布EPC2375 100 V GaN FET进入量产。",
-          "摘要称该器件面向AI数据中心、工业和电机驱动电源系统。"
+          "EPC宣布EPC2375 100 V GaN FET进入量产",
+          "目标应用包括AI数据中心、工业和电机驱动电源系统"
         ],
-        "source_claims": [],
+        "source_claims": [
+          "EPC宣布量产"
+        ],
         "inferences": [],
         "unknowns": [
-          "导通电阻",
-          "开关频率与效率数据",
-          "封装信息"
+          "本条仅依据订阅摘要，未获取全文"
         ]
       },
       "sources": [],
-      "summary_raw": "EPC Announces Mass Production of EPC2375 100 V GaN FET for AI Data Center, Industrial, and Motor Drive Power Systems EIN News",
-      "source_text": "EPC Announces Mass Production of EPC2375 100 V GaN FET for AI Data Center, Industrial, and Motor Drive Power Systems EIN News",
+      "summary_raw": "EPC Announces Mass Production of EPC2375 100 V GaN FET for AI Data Center, Industrial, and Motor Drive Power Systems The Detroit News",
+      "source_text": "EPC Announces Mass Production of EPC2375 100 V GaN FET for AI Data Center, Industrial, and Motor Drive Power Systems The Detroit News",
       "source_content_status": "rss_only",
       "published_date": "2026-12-21",
-      "relevance_score": 69,
+      "relevance_score": 62,
       "relevance_factors": {
-        "focus_match": 74,
+        "focus_match": 61,
         "technical_density": 51,
         "engineering_usability": 80,
         "matched_topics": [
           "800V/AI DC",
-          "DAB/CLLC/LLC",
           "SiC/GaN"
         ]
       },
@@ -208,7 +205,7 @@
         "source_authority": 58
       },
       "technical_depth_score": 62,
-      "radar_score": 65,
+      "radar_score": 61,
       "radar_rank": 3
     },
     {
@@ -222,8 +219,8 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "本条信息来自订阅摘要。摘要称，沟槽侧壁与沟道Al注入使半超结SiC MOSFET在仿真中降低3.3 kV导通电阻。摘要未提供实测结果或具体数值。",
-      "technical_summary": "摘要明确提到采用沟槽侧壁与沟道Al注入的半超结SiC MOSFET。该结构在仿真中降低了3.3 kV器件的导通电阻。相关结论限于仿真层面，摘要未给出导通电阻数值、开关特性或实验验证信息。",
+      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称，沟槽侧壁与沟道Al注入可实现半超结SiC MOSFET。仿真结果显示，这类器件降低了3.3 kV下的导通电阻。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确提到沟槽侧壁和沟道Al注入。该工艺用于实现半超结SiC MOSFET。仿真结果显示，3.3 kV器件的导通电阻降低。摘要未给出具体电阻数值或实验验证结果。",
       "technical": {
         "voltage": "3.3 kV",
         "power": "",
@@ -238,19 +235,18 @@
       },
       "industrialization": {
         "stage": "研发阶段",
-        "status": "仿真中降低3.3 kV导通电阻",
+        "status": "仿真结果显示3.3 kV导通电阻降低",
         "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "沟槽侧壁与沟道Al注入用于半超结SiC MOSFET",
-          "仿真中降低3.3 kV导通电阻"
+          "沟槽侧壁和沟道Al注入可实现半超结SiC MOSFET",
+          "仿真结果显示3.3 kV导通电阻降低"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "导通电阻具体数值",
-          "实测验证结果"
+          "本条仅依据订阅摘要，未获取全文"
         ]
       },
       "sources": [],
@@ -288,8 +284,8 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "AOS推出AOZ73456QV总线监测器。该器件将四条电源轨的电压与电流遥测复用到一路差分输出，面向AI与图形系统。本条信息来自订阅摘要。",
-      "technical_summary": "AOZ73456QV将四条电源轨的电压与电流遥测复用到一路差分输出。其目标应用为AI与图形系统。摘要未给出精度数值、接口细节或采样速率。",
+      "plain_summary": "本条仅依据订阅摘要而非全文。AOS推出AOZ73456QV总线监测器。该器件将四条电源轨的电压和电流遥测信号复用为一路差分输出，面向AI和图形系统。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。AOS推出AOZ73456QV总线监测器。该器件将四条电源轨的电压和电流遥测信号复用为一路差分输出。其目标应用为AI和图形系统。摘要未给出精度数值或接口参数。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -299,23 +295,24 @@
         "efficiency": "",
         "power_density": "",
         "isolation": "",
-        "control": "四路电源轨电压与电流遥测复用至一路差分输出",
-        "application": "AI与图形系统"
+        "control": "电压和电流遥测复用为一路差分输出",
+        "application": "AI和图形系统"
       },
       "industrialization": {
         "stage": "产品发布",
-        "status": "推出AOZ73456QV",
-        "target": "AI与图形系统"
+        "status": "推出AOZ73456QV总线监测器",
+        "target": "AI和图形系统"
       },
       "evidence": {
         "confirmed_facts": [
-          "AOZ73456QV将四条电源轨的电压与电流遥测复用到一路差分输出",
-          "面向AI与图形系统"
+          "AOS推出AOZ73456QV总线监测器",
+          "该器件将四条电源轨的电压和电流遥测信号复用为一路差分输出",
+          "目标应用为AI和图形系统"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "精度数值与采样速率"
+          "本条仅依据订阅摘要，未获取全文"
         ]
       },
       "sources": [],
@@ -353,8 +350,8 @@
         "gan"
       ],
       "importance": "一般",
-      "plain_summary": "Infineon推出100 V CoolGaN G5晶体管。来源称其比导通电阻降低40%，面向高效率功率转换。本条信息来自订阅摘要。",
-      "technical_summary": "该产品为100 V CoolGaN G5晶体管。来源声称其比导通电阻降低40%，目标应用为高效率功率转换。摘要未给出开关频率、效率数值或封装信息。",
+      "plain_summary": "本条仅依据订阅摘要而非全文。Infineon推出100 V CoolGaN G5晶体管。摘要称其比导通电阻降低40%，面向高效率功率转换。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。Infineon推出100 V CoolGaN G5晶体管。摘要称其比导通电阻降低40%。该器件面向高效率功率转换。摘要未给出具体应用拓扑或效率数值。",
       "technical": {
         "voltage": "100 V",
         "power": "",
@@ -374,16 +371,16 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "Infineon推出100 V CoolGaN G5晶体管"
+          "Infineon推出100 V CoolGaN G5晶体管",
+          "摘要称其比导通电阻降低40%",
+          "面向高效率功率转换"
         ],
         "source_claims": [
-          "比导通电阻降低40%",
-          "面向高效率功率转换"
+          "比导通电阻降低40%"
         ],
         "inferences": [],
         "unknowns": [
-          "开关频率与效率数值",
-          "封装信息"
+          "本条仅依据订阅摘要，未获取全文"
         ]
       },
       "sources": [],
@@ -619,7 +616,7 @@
       "radar_rank": 9
     },
     {
-      "id": "261223-06",
+      "id": "261223-07",
       "title": "PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -631,8 +628,8 @@
         "sst"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要而非全文。摘要为PCIM India 2026相关文章的周度汇总，提及印度铁路高压模块、AI数据中心储能、Enphase IQ SST以及GaN Supercluster演示等主题。摘要未展开各主题的技术细节。",
-      "technical_summary": "订阅摘要列出的主题包括印度铁路高压模块、AI数据中心储能、Enphase IQ SST和GaN Supercluster演示。摘要未给出这些主题的拓扑、参数、性能或演示结果。",
+      "plain_summary": "本条仅依据订阅摘要而非全文。摘要为PCIM India 2026周度文章汇总。摘要列出的主题包括印度铁路高压模块、AI数据中心储能、Enphase IQ SST和GaN超级集群演示。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。摘要为PCIM India 2026周度文章汇总。摘要列出的主题包括印度铁路高压模块、AI数据中心储能、Enphase IQ SST和GaN超级集群演示。摘要未给出这些主题的具体参数或结论。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -652,13 +649,13 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "摘要为PCIM India 2026相关文章的周度汇总",
-          "摘要提及印度铁路高压模块、AI数据中心储能、Enphase IQ SST与GaN Supercluster演示"
+          "摘要为PCIM India 2026周度文章汇总",
+          "摘要列出印度铁路高压模块、AI数据中心储能、Enphase IQ SST和GaN超级集群演示等主题"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "各主题的技术细节与演示结果"
+          "本条仅依据订阅摘要，未获取全文"
         ]
       },
       "sources": [],
@@ -821,7 +818,7 @@
       "radar_rank": 12
     },
     {
-      "id": "261223-09",
+      "id": "261223-10",
       "title": "Power Integrations Introduces Compact Gate Driver for Railway Systems",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -829,10 +826,10 @@
       "link": "https://www.powerelectronicsnews.com/power-integrations-introduces-compact-gate-driver-for-railway-systems/",
       "category": [],
       "importance": "一般",
-      "plain_summary": "Power Integrations推出1SP0330V2M1R栅极驱动器。该器件通过EN50155认证，用于驱动铁路逆变系统中的4.5 kV与6.5 kV IGBT。本条信息来自订阅摘要。",
-      "technical_summary": "1SP0330V2M1R为通过EN50155认证的栅极驱动器，可驱动4.5 kV与6.5 kV IGBT。其应用为铁路逆变系统。摘要未给出隔离电压、驱动电流或保护功能等参数。",
+      "plain_summary": "本条仅依据订阅摘要而非全文。Power Integrations推出1SP0330V2M1R栅极驱动器。摘要称该器件通过EN50155认证，可驱动铁路逆变系统中的4.5 kV和6.5 kV IGBT。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。Power Integrations推出1SP0330V2M1R栅极驱动器。摘要称该器件通过EN50155认证。它可驱动4.5 kV和6.5 kV IGBT，应用于铁路逆变系统。摘要未给出驱动电流或隔离参数。",
       "technical": {
-        "voltage": "4.5 kV、6.5 kV（所驱动IGBT）",
+        "voltage": "4.5 kV、6.5 kV",
         "power": "",
         "topology": "",
         "device": "IGBT",
@@ -845,19 +842,22 @@
       },
       "industrialization": {
         "stage": "产品发布",
-        "status": "推出EN50155认证的1SP0330V2M1R栅极驱动器",
+        "status": "推出1SP0330V2M1R栅极驱动器",
         "target": "铁路逆变系统"
       },
       "evidence": {
         "confirmed_facts": [
-          "1SP0330V2M1R通过EN50155认证",
-          "可驱动4.5 kV与6.5 kV IGBT",
+          "Power Integrations推出1SP0330V2M1R栅极驱动器",
+          "该器件通过EN50155认证",
+          "可驱动4.5 kV和6.5 kV IGBT",
           "应用于铁路逆变系统"
         ],
-        "source_claims": [],
+        "source_claims": [
+          "通过EN50155认证"
+        ],
         "inferences": [],
         "unknowns": [
-          "隔离电压与驱动电流等参数"
+          "本条仅依据订阅摘要，未获取全文"
         ]
       },
       "sources": [],
@@ -883,7 +883,7 @@
       "radar_rank": 13
     },
     {
-      "id": "261223-08",
+      "id": "261223-09",
       "title": "STMicroelectronics Launches ST Lumiere Optical Platform",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -893,8 +893,8 @@
         "ai_dc"
       ],
       "importance": "一般",
-      "plain_summary": "STMicroelectronics推出ST Lumiere光学平台。该平台结合四项半导体技术与Almae的InP激光器，面向AI数据中心光互连。本条信息来自订阅摘要。",
-      "technical_summary": "ST Lumiere平台结合四项半导体技术与Almae的InP激光器。其目标应用为AI数据中心的光互连。摘要未给出具体半导体技术名称、速率或链路参数。",
+      "plain_summary": "本条仅依据订阅摘要而非全文。STMicroelectronics推出ST Lumiere光学平台。摘要称该平台结合四种半导体技术和Almae的InP激光器，用于推进AI数据中心光互连。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。STMicroelectronics推出ST Lumiere光学平台。摘要称该平台结合四种半导体技术和Almae的InP激光器。其目标是推进AI数据中心的光互连。摘要未给出具体互连速率或器件参数。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -914,14 +914,14 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "ST Lumiere结合四项半导体技术与Almae的InP激光器",
-          "面向AI数据中心光互连"
+          "STMicroelectronics推出ST Lumiere光学平台",
+          "该平台结合四种半导体技术和Almae的InP激光器",
+          "目标为推进AI数据中心光互连"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "四项半导体技术的具体名称",
-          "速率与链路参数"
+          "本条仅依据订阅摘要，未获取全文"
         ]
       },
       "sources": [],
@@ -1219,7 +1219,7 @@
       "radar_rank": 18
     },
     {
-      "id": "261223-07",
+      "id": "261223-08",
       "title": "Renesas to Convert Sharp LCD Plant into Power Semiconductor Facility",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -1227,8 +1227,8 @@
       "link": "https://www.powerelectronicsnews.com/renesas-to-convert-sharp-lcd-plant-into-power-semiconductor-facility/",
       "category": [],
       "importance": "一般",
-      "plain_summary": "Renesas将把Sharp的龟山工厂改造为300 mm半导体制造基地。该基地面向功率与模拟芯片。本条信息来自订阅摘要。",
-      "technical_summary": "Renesas计划将Sharp的龟山工厂改造为300 mm半导体制造基地，目标产品为功率与模拟芯片。摘要未给出改造时间表、产能或具体产品类型。",
+      "plain_summary": "本条仅依据订阅摘要而非全文。Renesas将把Sharp的Kameyama工厂改造为300毫米半导体制造基地。该基地面向功率芯片和模拟芯片。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。Renesas将把Sharp的Kameyama工厂改造为300 mm半导体制造基地。该基地面向功率芯片和模拟芯片。摘要未给出具体器件类型或产能信息。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -1239,22 +1239,22 @@
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": "功率与模拟芯片"
+        "application": "功率芯片、模拟芯片"
       },
       "industrialization": {
         "stage": "未知",
-        "status": "计划将龟山工厂改造为300 mm半导体制造基地",
-        "target": "功率与模拟芯片"
+        "status": "计划将Kameyama工厂改造为300 mm半导体制造基地",
+        "target": "功率芯片和模拟芯片"
       },
       "evidence": {
         "confirmed_facts": [
-          "Renesas将把Sharp的龟山工厂改造为300 mm半导体制造基地",
-          "目标为功率与模拟芯片"
+          "Renesas将把Sharp的Kameyama工厂改造为300 mm半导体制造基地",
+          "该基地面向功率芯片和模拟芯片"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "改造时间表与产能"
+          "本条仅依据订阅摘要，未获取全文"
         ]
       },
       "sources": [],
@@ -1557,7 +1557,7 @@
       "radar_rank": 23
     },
     {
-      "id": "261223-10",
+      "id": "261223-11",
       "title": "Power Corner: AI Data Centers and the Third Wave of Power Electronics",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -1567,8 +1567,8 @@
         "ai_dc"
       ],
       "importance": "一般",
-      "plain_summary": "本条信息来自订阅摘要。Yole的Milan Rosina在文中解释为何AI数据中心标志电力电子的第三波浪潮，并讨论后续发展。摘要未展开具体观点。",
-      "technical_summary": "订阅摘要仅说明Yole的Milan Rosina将AI数据中心视为电力电子的第三波浪潮并讨论后续发展。摘要未给出具体技术路线、器件或参数。",
+      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称，Yole的Milan Rosina将AI数据中心描述为电力电子发展的“第三波”，并讨论后续方向。摘要未展开具体技术、产品或市场细节。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确提及Yole的Milan Rosina，以及AI数据中心作为电力电子“第三波”的表述。摘要还称其讨论“what's next”，但未给出具体器件、拓扑、控制、参数或应用方案。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -1588,12 +1588,14 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "Yole的Milan Rosina将AI数据中心视为电力电子的第三波浪潮"
+          "摘要称Yole的Milan Rosina解释AI数据中心为何标志电力电子第三波，并讨论后续方向。"
         ],
-        "source_claims": [],
+        "source_claims": [
+          "AI数据中心标志电力电子第三波。"
+        ],
         "inferences": [],
         "unknowns": [
-          "具体技术路线与后续发展观点"
+          "摘要未提供具体技术、产品或市场细节。"
         ]
       },
       "sources": [],
@@ -2701,7 +2703,7 @@
       "radar_rank": 40
     },
     {
-      "id": "261223-11",
+      "id": "261223-12",
       "title": "Sineng Electric enables Black Start of 330 MW coal-fired generating unit with grid-forming technology - Energy-Storage.News",
       "source_type": "国际资讯",
       "primary_source": "Energy-Storage.News",
@@ -2710,9 +2712,9 @@
       "category": [
         "gfm"
       ],
-      "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称，Sineng Electric 以构网型技术使一台330 MW燃煤发电机组实现黑启动。摘要未提供项目地点、设备配置或验证结果等细节。",
-      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确出现构网型技术、黑启动以及330 MW燃煤发电机组。摘要将Sineng Electric表述为相关技术的提供方。摘要未给出变流器拓扑、控制策略、电压等级或实验数据。",
+      "importance": "重点",
+      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称，Sineng Electric利用构网型技术实现了330 MW燃煤发电机组的黑启动。摘要未说明具体设备配置、控制方式或项目阶段。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确出现Sineng Electric、构网型技术、黑启动以及330 MW燃煤发电机组。摘要未给出变流器拓扑、控制策略、电压等级、效率或其他实验参数。",
       "technical": {
         "voltage": "",
         "power": "330 MW燃煤发电机组",
@@ -2727,22 +2729,19 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "摘要称Sineng Electric以构网型技术使330 MW燃煤发电机组实现黑启动",
-        "target": "330 MW燃煤发电机组"
+        "status": "",
+        "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "SOURCE_TEXT为RSS摘要，非全文。",
-          "摘要出现Sineng Electric、构网型技术、黑启动和330 MW燃煤发电机组。"
+          "摘要称Sineng Electric利用构网型技术实现330 MW燃煤发电机组黑启动。"
         ],
         "source_claims": [
-          "Sineng Electric enables Black Start of 330 MW coal-fired generating unit with grid-forming technology"
+          "Sineng Electric enables Black Start of 330 MW coal-fired generating unit with grid-forming technology。"
         ],
         "inferences": [],
         "unknowns": [
-          "项目地点",
-          "设备配置",
-          "验证结果"
+          "摘要未说明具体设备配置、控制方式或项目阶段。"
         ]
       },
       "sources": [],
@@ -3700,7 +3699,7 @@
       "radar_rank": 55
     },
     {
-      "id": "261223-12",
+      "id": "261223-13",
       "title": "Solid-State Transformer Industry Growth: From Billions to Hundreds of Billions Market Size, 10+ to 500+ Enterprises – How Businesses Break Through Competition & Gain Competitive Edge - 36Kr",
       "source_type": "国际资讯",
       "primary_source": "36Kr",
@@ -3710,8 +3709,8 @@
         "sst"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要而非全文。摘要以标题形式讨论固态变压器行业的市场规模增长和企业数量变化。摘要提到市场规模从数十亿向数千亿增长，以及企业数量从10余家向500余家变化。摘要未给出具体年份、统计口径或数据来源。",
-      "technical_summary": "本条仅依据订阅摘要而非全文。摘要涉及固态变压器行业增长，并出现市场规模从数十亿向数千亿、企业数量从10余家向500余家的表述。摘要未出现具体拓扑、器件、控制、参数或产品信息。",
+      "plain_summary": "本条仅依据订阅摘要而非全文。摘要以标题形式称，固态变压器行业市场规模从数十亿增长至数千亿，企业数量从10多家增至500多家。摘要未提供统计口径、时间范围或具体企业信息。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。摘要仅涉及固态变压器行业增长、市场规模和企业数量，未出现器件、拓扑、控制、参数、实验或产品信息。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -3726,22 +3725,19 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "摘要讨论固态变压器行业市场规模和企业数量增长",
+        "status": "",
         "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "SOURCE_TEXT为RSS摘要，非全文。",
-          "摘要出现固态变压器行业增长、市场规模从数十亿向数千亿、企业数量从10余家向500余家。"
+          "摘要标题称固态变压器行业市场规模从数十亿增长至数千亿，企业数量从10多家增至500多家。"
         ],
         "source_claims": [
-          "Solid-State Transformer Industry Growth: From Billions to Hundreds of Billions Market Size, 10+ to 500+ Enterprises"
+          "Solid-State Transformer Industry Growth: From Billions to Hundreds of Billions Market Size, 10+ to 500+ Enterprises。"
         ],
         "inferences": [],
         "unknowns": [
-          "具体年份",
-          "统计口径",
-          "数据来源"
+          "摘要未提供统计口径、时间范围或具体企业信息。"
         ]
       },
       "sources": [],
@@ -4254,7 +4250,7 @@
       "radar_rank": 63
     },
     {
-      "id": "261222-18",
+      "id": "261223-14",
       "title": "Power Electronics Market to Hit USD 83.59 Billion by 2034 as AI Data Centres Shift to 800 VDC: Maximize Market Research - Yahoo Finance",
       "source_type": "国际资讯",
       "primary_source": "Yahoo Finance",
@@ -4264,8 +4260,8 @@
         "800v"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要标题称，Maximize Market Research 预计电力电子市场到 2034 年达到 835.9 亿美元，并提到 AI 数据中心向 800 VDC 转变。摘要未提供具体技术方案或产品信息。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要提到 AI 数据中心向 800 VDC 转变，以及电力电子市场到 2034 年达到 835.9 亿美元的预测。摘要未给出拓扑、器件、控制或效率等参数。",
+      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称，Maximize Market Research预计到2034年电力电子市场规模将达到835.9亿美元，并将AI数据中心向800 VDC转变列为背景。摘要未提供预测方法或具体技术方案。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确出现AI数据中心向800 VDC转变，以及2034年电力电子市场规模835.9亿美元的预测。摘要未给出800 VDC架构的器件、拓扑、控制或效率参数。",
       "technical": {
         "voltage": "800 VDC",
         "power": "",
@@ -4276,24 +4272,24 @@
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": "AI 数据中心"
+        "application": "AI数据中心"
       },
       "industrialization": {
         "stage": "未知",
-        "status": "市场预测（来源标题声称）",
-        "target": "AI 数据中心 800 VDC 供电"
+        "status": "",
+        "target": ""
       },
       "evidence": {
-        "confirmed_facts": [],
+        "confirmed_facts": [
+          "摘要称Maximize Market Research预计到2034年电力电子市场规模达到835.9亿美元。",
+          "摘要称AI数据中心向800 VDC转变。"
+        ],
         "source_claims": [
-          "标题称电力电子市场到 2034 年将达到 835.9 亿美元。",
-          "标题称 AI 数据中心向 800 VDC 转变。"
+          "Power Electronics Market to Hit USD 83.59 Billion by 2034 as AI Data Centres Shift to 800 VDC。"
         ],
         "inferences": [],
         "unknowns": [
-          "具体技术方案",
-          "产品与产业化状态",
-          "预测方法"
+          "摘要未提供预测方法或具体技术方案。"
         ]
       },
       "sources": [],
@@ -6100,7 +6096,7 @@
       "radar_rank": 91
     },
     {
-      "id": "261223-14",
+      "id": "261223-15",
       "title": "Comparison of Electromagnetic Fields in LV/MV and HV Power Substations",
       "source_type": "国际资讯",
       "primary_source": "Electrical Engineering Portal",
@@ -6111,8 +6107,8 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "本文比较高压变电站与低压/中压变电站产生的极低频电磁场。文章指出，电场由电压驱动且易于屏蔽，磁场由电流驱动且穿透性强。高压空气绝缘变电站的强电场对作业人员构成微电击风险，而气体绝缘开关设备和金属外壳可消除外部电场并将磁场集中在局部。城市低压/中压变电站虽电压较低，但大二次电流会产生较强的无屏蔽磁场。文章还讨论ICNIRP与IEEE的暴露限值框架、职业与公众暴露、流行病学关注、预防原则，以及相序紧凑化和铁磁屏蔽等缓解措施。",
-      "technical_summary": "文章讨论50 Hz或60 Hz电力系统变电站的极低频电磁场，并指出在该频段电场与磁场不耦合，需分别分析。电场以V/m计量，与带电导体电压成正比；磁场以A/m或µT计量，与导体电流成正比，并随负荷动态变化。高压空气绝缘变电站的强电场带来微电击风险；气体绝缘开关设备和金属外壳可消除外部电场并将磁场集中在局部。城市低压/中压变电站因大二次电流产生较强的无屏蔽磁场。文章比较ICNIRP与IEEE针对职业人员和公众的监管框架，并讨论全身导电法拉第服、相序紧凑化和铁磁屏蔽等缓解措施。",
+      "plain_summary": "该文比较高压与低压/中压变电站的极低频电磁场。文章指出，电场由电压驱动且易于屏蔽，磁场由电流驱动且穿透性强；高压空气绝缘变电站的电场可能带来微电击风险，而城市低压/中压变电站因二次电流较大可产生较强磁场。文章还讨论ICNIRP与IEEE监管框架、职业与公众暴露，以及相间紧凑化和铁磁屏蔽等缓解措施。",
+      "technical_summary": "文章讨论50 Hz或60 Hz电力设施中的极低频电磁场，并指出在该频段电场与磁场不耦合，需分别分析。电场以V/m计量并与带电导体电压成正比，磁场以A/m或µT计量并与导体电流成正比；电场相对稳定，磁场随负荷动态变化。高压空气绝缘变电站（AIS）可产生较强电场，气体绝缘开关设备（GIS）和金属外壳可消除外部电场并将磁场集中于局部。城市低压/中压变电站虽电压较低，但较大二次电流可形成未屏蔽磁场。文章还涉及ICNIRP与IEEE对职业人员和公众的监管框架、全身导电法拉第服、相间紧凑化和铁磁屏蔽等缓解措施。",
       "technical": {
         "voltage": "高压、低压/中压",
         "power": "",
@@ -6123,7 +6119,7 @@
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": "变电站电磁场暴露评估与缓解"
+        "application": "变电站电磁场暴露与缓解"
       },
       "industrialization": {
         "stage": "未知",
@@ -6132,13 +6128,12 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "文章比较高压变电站与低压/中压变电站的极低频电磁场。",
-          "电场由电压驱动且易于屏蔽，磁场由电流驱动且穿透性强。",
-          "高压空气绝缘变电站的强电场对作业人员构成微电击风险。",
-          "气体绝缘开关设备和金属外壳可消除外部电场并将磁场集中在局部。",
-          "城市低压/中压变电站因大二次电流产生较强的无屏蔽磁场。",
-          "文章讨论ICNIRP与IEEE的暴露限值框架、职业与公众暴露、流行病学关注和预防原则。",
-          "文章提到全身导电法拉第服、相序紧凑化和铁磁屏蔽等缓解措施。"
+          "文章比较高压与低压/中压变电站的极低频电磁场。",
+          "文章指出电场由电压驱动且易于屏蔽，磁场由电流驱动且穿透性强。",
+          "文章指出高压空气绝缘变电站的电场可能带来微电击风险。",
+          "文章指出气体绝缘开关设备和金属外壳可消除外部电场并将磁场集中于局部。",
+          "文章指出城市低压/中压变电站因较大二次电流可产生未屏蔽磁场。",
+          "文章讨论ICNIRP与IEEE监管框架、职业与公众暴露，以及相间紧凑化和铁磁屏蔽等缓解措施。"
         ],
         "source_claims": [],
         "inferences": [],
@@ -6249,9 +6244,9 @@
         "gfm",
         "pcs"
       ],
-      "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称，Sungrow获得澳大利亚Hazelwood BESS 2的PCS和BESS订单。摘要以“推进构网型储能”为标题表述。摘要未提供订单规模、项目容量或交付时间。",
-      "technical_summary": "本条仅依据订阅摘要而非全文。摘要出现构网型储能、PCS、BESS以及澳大利亚Hazelwood BESS 2项目。摘要将Sungrow表述为PCS和BESS订单的获得方。摘要未给出变流器拓扑、控制策略、电压等级或性能参数。",
+      "importance": "重点",
+      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称，Sungrow获得澳大利亚Hazelwood BESS 2的PCS和BESS订单，并以“推进构网型储能”为标题表述。摘要未提供订单规模、设备参数或项目进度。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确出现Sungrow、澳大利亚Hazelwood BESS 2、PCS和BESS订单，以及构网型储能表述。摘要未给出PCS拓扑、控制策略、电压、功率或效率参数。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -6262,26 +6257,24 @@
         "power_density": "",
         "isolation": "",
         "control": "构网型储能",
-        "application": "澳大利亚Hazelwood BESS 2项目"
+        "application": "电池储能系统"
       },
       "industrialization": {
         "stage": "未知",
-        "status": "摘要称Sungrow获得Hazelwood BESS 2的PCS和BESS订单",
-        "target": "澳大利亚Hazelwood BESS 2项目"
+        "status": "",
+        "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "SOURCE_TEXT为RSS摘要，非全文。",
-          "摘要出现Sungrow、Hazelwood BESS 2、PCS、BESS、澳大利亚和构网型储能。"
+          "摘要称Sungrow获得澳大利亚Hazelwood BESS 2的PCS和BESS订单。",
+          "摘要标题出现“Advancing grid-forming energy storage”。"
         ],
         "source_claims": [
-          "Sungrow wins Hazelwood BESS 2 PCS and BESS order in Australia"
+          "Sungrow wins Hazelwood BESS 2 PCS and BESS order in Australia。"
         ],
         "inferences": [],
         "unknowns": [
-          "订单规模",
-          "项目容量",
-          "交付时间"
+          "摘要未提供订单规模、设备参数或项目进度。"
         ]
       },
       "sources": [],
@@ -8948,11 +8941,11 @@
         "800v",
         "ai_dc"
       ],
-      "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称，Bloom Energy的800V直流原生供电可削减AI数据中心数十亿美元成本、降低用电并消除对变压器的需求。上述表述来自Bloom Energy。摘要未提供具体项目、性能数据或部署状态。",
-      "technical_summary": "本条仅依据订阅摘要而非全文。摘要出现Bloom Energy、800V直流原生供电、AI数据中心、成本削减、降低用电和消除变压器需求等表述。摘要未给出电源拓扑、器件、控制策略或具体参数。",
+      "importance": "重点",
+      "plain_summary": "本条仅依据订阅摘要而非全文。Bloom Energy在标题中声称，其800V直流原生供电可减少AI数据中心数十亿美元成本、降低用电量并省去变压器。上述内容属于来源声称，摘要未提供验证数据或具体产品信息。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确出现Bloom Energy、800V DC-Native Power、AI数据中心，以及减少成本、降低用电量和省去变压器的声称。摘要未给出器件、拓扑、控制、效率或其他参数。",
       "technical": {
-        "voltage": "800 V DC",
+        "voltage": "800V DC",
         "power": "",
         "topology": "",
         "device": "",
@@ -8965,22 +8958,19 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "Bloom Energy在摘要中声称其800V直流原生供电可削减AI数据中心成本、降低用电并消除变压器需求",
-        "target": "AI数据中心"
+        "status": "",
+        "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "SOURCE_TEXT为RSS摘要，非全文。",
-          "摘要出现Bloom Energy、800V直流原生供电、AI数据中心、成本削减、降低用电和消除变压器需求。"
+          "摘要标题称Bloom Energy的800V DC-Native Power可减少AI数据中心数十亿美元成本、降低用电量并省去变压器。"
         ],
         "source_claims": [
-          "Bloom Energy’s 800V DC-Native Power Can Cut Billions from AI Data Center Costs, Reduce Power Use, and Eliminate Need for Transformers"
+          "Bloom Energy’s 800V DC-Native Power Can Cut Billions from AI Data Center Costs, Reduce Power Use, and Eliminate Need for Transformers。"
         ],
         "inferences": [],
         "unknowns": [
-          "具体项目",
-          "性能数据",
-          "部署状态"
+          "摘要未提供验证数据或具体产品信息。"
         ]
       },
       "sources": [],
@@ -12744,61 +12734,33 @@
     }
   ],
   "directions": {
-    "sic": {
-      "summary": "300 mm SiC开发合作、3.3 kV半超结SiC MOSFET仿真以及800 V AI数据中心中的SiC选型讨论构成本期SiC相关方向。",
-      "events": [
-        "261223-01",
-        "261223-02",
-        "261223-03"
-      ]
-    },
-    "gan": {
-      "summary": "GaN相关内容包括Micron与Wolfspeed的GaN合作、800 V AI数据中心中的GaN选型讨论、Infineon 100 V CoolGaN G5晶体管以及GaN Supercluster演示主题。",
-      "events": [
-        "261223-01",
-        "261223-02",
-        "261223-04",
-        "261223-06"
-      ]
-    },
-    "ai_dc": {
-      "summary": "AI数据中心相关内容包括800 V配电与GaN/SiC选型、储能与SST演示主题、ST Lumiere光互连平台以及AI数据中心作为电力电子第三波浪潮的讨论。",
-      "events": [
-        "261223-02",
-        "261223-06",
-        "261223-08",
-        "261223-10"
-      ]
-    },
-    "sst": "固态变压器行业增长相关事件涉及市场规模和企业数量变化。",
-    "railway": {
-      "summary": "铁路相关内容包括印度铁路高压模块主题以及面向铁路逆变系统的EN50155认证栅极驱动器。",
-      "events": [
-        "261223-06",
-        "261223-09"
-      ]
-    },
-    "manufacturing": {
-      "summary": "制造相关内容包括Micron与Wolfspeed的300 mm SiC开发合作，以及Renesas将Sharp龟山工厂改造为300 mm功率与模拟芯片制造基地的计划。",
-      "events": [
-        "261223-01",
-        "261223-07"
-      ]
-    },
-    "gfm": "构网型技术相关事件包括Sineng Electric的330 MW燃煤发电机组黑启动和Sungrow的Hazelwood BESS 2 PCS与BESS订单。",
-    "800v_ai_dc": "800V直流供电相关事件包括中国大型AI数据中心的800伏直流供电系统部署，以及Bloom Energy的800V直流原生供电方案。",
-    "market": "电力电子市场预测到2030年达到674.2亿美元，复合年增长率5.4%。",
-    "emf": "变电站极低频电磁场比较涉及高压与低压/中压变电站的电场、磁场、暴露限值和缓解措施。"
+    "sic": [
+      "261223-01",
+      "261223-02",
+      "261223-03"
+    ],
+    "gan": [
+      "261223-01",
+      "261223-02",
+      "261223-04",
+      "261223-06",
+      "261223-07"
+    ],
+    "ai_dc": "AI数据中心相关事件涉及电力电子“第三波”表述、800 VDC转变及800V直流原生供电声称。",
+    "sst": "固态变压器相关事件仅涉及行业市场规模和企业数量增长的摘要标题。",
+    "gfm": "构网型技术相关事件涉及330 MW燃煤发电机组黑启动，以及澳大利亚Hazelwood BESS 2的PCS和BESS订单。",
+    "800v": "800 VDC相关事件涉及AI数据中心向800 VDC转变的市场预测，以及Bloom Energy的800V直流原生供电声称。",
+    "pcs": "PCS相关事件涉及Sungrow获得Hazelwood BESS 2的PCS和BESS订单。"
   },
   "observations": [
-    "本期多条信息来自订阅摘要，技术细节有限，相关结论应视为摘要层面信息。",
-    "SiC与GaN相关事件集中在材料合作、器件发布与数据中心选型讨论。",
-    "AI数据中心是本期多个事件共同涉及的应用方向。",
-    "多条事件仅依据RSS摘要而非全文，技术细节有限。",
-    "“世界首个”等表述作为来源声称保留。",
-    "变电站电磁场文章为全文，提供了较完整的技术讨论。"
+    "本期多条信息仅来自订阅摘要，未获取全文，技术细节有限。",
+    "SiC相关动态涉及300 mm开发、800 V AI数据中心选型讨论和半超结器件仿真。",
+    "GaN相关动态涉及100 V器件发布与量产声明，以及AI数据中心应用。",
+    "产业侧动态包括6亿美元半导体协议和300 mm功率半导体工厂改造计划。",
+    "除261223-15为全文外，其余事件均仅依据订阅摘要，未验证细节不应视为事实。",
+    "261223-17中的成本、用电量和省去变压器表述属于Bloom Energy来源声称。"
   ],
-  "quality_notes": "除261223-14为全文外，其余事件均为RSS摘要，仅能依据摘要中的有限信息。",
+  "quality_notes": "多条事件为RSS摘要，技术参数和产业化阶段信息有限；261223-15为全文，包含较完整的电磁场比较与缓解措施。",
   "daily_summary": "2026-12-23 今日技术简报：共 0 条已验证事件。该时间范围暂无已验证事件。",
   "daily_highlights": [],
   "daily_focus": [
@@ -12820,7 +12782,7 @@
     },
     {
       "topic": "DAB/CLLC/LLC",
-      "count": 5
+      "count": 4
     },
     {
       "topic": "Magnetics",
