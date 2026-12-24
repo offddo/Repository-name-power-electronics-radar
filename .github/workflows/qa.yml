@@ -9,6 +9,7 @@ on:
       - "tests/**"
       - "pwa.js"
       - "sw.js"
+      - "worker.js"
       - "manifest.webmanifest"
       - "requirements.txt"
       - ".github/workflows/qa.yml"
@@ -53,6 +54,7 @@ jobs:
           node --check scripts/project-radar.js
           node --check pwa.js
           node --check sw.js
+          node --input-type=module --check < worker.js
       - name: UI smoke checks
         run: python scripts/ui_smoke.py
       - name: Unit tests
