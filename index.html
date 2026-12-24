@@ -46,7 +46,7 @@
 </section>
 <script src="./scripts/project-radar.js?v=20261201-v2reform"></script>
 <script>
-let DATA=null,current='全部',query='',timeMode='all',qualityFilter='all',monthMode='all';
+let DATA=null,current='全部',query='',timeMode='yesterday',qualityFilter='all',monthMode='all';
 const navs=['全部','国内资讯','国际资讯'];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function typeOf(e){return e.source_type||'国际资讯'}
