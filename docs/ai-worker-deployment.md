@@ -1,25 +1,31 @@
 # AI Worker deployment
 
-The project radar frontend now uses a short-lived signed session after Turnstile verification. The session lasts 8 hours and is kept in the current browser tab's session storage. Cached summaries still load without a network request.
+The two sites currently share one Cloudflare Worker: `github-trending.offddo.workers.dev`. The Worker source in this repository is a backward-compatible combined version. It supports both the original GitHub Trending request flow and the Power Electronics Radar 8-hour session flow.
 
-## Deploy the Worker update
+## Deploy the shared Worker update
 
 1. Open Cloudflare Dashboard → **Workers & Pages**.
-2. Select the **dedicated Worker used by Power Electronics Radar** (do not update the GitHub Trending Worker unless both sites intentionally share that service).
+2. Select the existing **github-trending** Worker. This is intentional: both sites share it.
 3. Open **Edit code / Quick edit**.
-4. Replace the Worker source with the repository's `worker.js`, then save and deploy.
+4. Replace the Worker source with this repository's `worker.js`, then save and deploy.
 5. Keep the existing runtime configuration:
    - Secret `DEEPSEEK_API_KEY`
    - Secret `TURNSTILE_SECRET`
    - Rate Limiting binding `AI_RATE_LIMITER`
-6. Do not add secrets to this GitHub repository. The Worker uses the existing `TURNSTILE_SECRET` as the HMAC signing key; no additional secret is required.
+6. Do not add secrets to either GitHub repository. The Worker uses the existing `TURNSTILE_SECRET` as the HMAC signing key; no additional secret is required.
 
-The Worker accepts:
-- `POST /` with `Authorization: Bearer <sessionToken>` and the AI messages.
-- `POST /session` with a one-time `turnstileToken`; returns a signed session token valid for 8 hours.
+## Supported request flows
 
-CORS and Turnstile hostname checks are restricted to `https://offddo.github.io`. If the site is moved to a different hostname, update `ALLOWED_ORIGIN` and `EXPECTED_HOSTNAME` in `worker.js` and the Turnstile widget's allowed hostnames.
+- **GitHub Trending (legacy-compatible):** `POST /` with `messages` and a one-time `turnstileToken`. Its existing per-request verification behavior remains supported.
+- **Power Electronics Radar:** `POST /session` with a one-time `turnstileToken`; the Worker returns a signed session token valid for 8 hours. Subsequent `POST /` AI requests use `Authorization: Bearer <sessionToken>` and do not need another Turnstile challenge during that session.
 
-## Compatibility note
+CORS and Turnstile hostname checks remain restricted to `https://offddo.github.io`. If either site moves to a different hostname, review `ALLOWED_ORIGIN` and `EXPECTED_HOSTNAME` in `worker.js` and the Turnstile widget's allowed hostnames.
 
-The new frontend and Worker must be deployed together. An old Worker that only accepts `turnstileToken` on every AI request will reject the new session flow (typically HTTP 401/403). Keep the old Worker deployed until the replacement source is ready, then deploy the new Worker and verify one Turnstile challenge followed by multiple project summaries in the same tab.
+## Deployment and acceptance checks
+
+The frontend and Worker changes must both be deployed. After deploying the Worker, verify:
+1. GitHub Trending AI requests still succeed with its existing Turnstile flow.
+2. Power Electronics Radar requires one Turnstile challenge to establish a session.
+3. A second project summary in the same browser tab does not show another challenge.
+4. Refreshing the same tab reuses the session until it expires (8 hours).
+5. An expired or invalid session prompts for verification again.
