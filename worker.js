@@ -98,9 +98,22 @@ export default {
       }
     }
 
+    // Backward compatibility: GitHub Trending still sends a one-time Turnstile
+    // token with each request. Power Electronics Radar uses the 8-hour session.
     const authorization = request.headers.get("Authorization") || "";
     const sessionToken = authorization.startsWith("Bearer ") ? authorization.slice(7) : "";
-    if (!await verifySession(sessionToken, env.TURNSTILE_SECRET)) return reply({ error: "AI 会话已过期，请重新完成人机验证" }, 401);
+    const hasValidSession = await verifySession(sessionToken, env.TURNSTILE_SECRET);
+    if (!hasValidSession) {
+      if (typeof payload.turnstileToken !== "string" || !payload.turnstileToken) {
+        return reply({ error: "AI 会话已过期，请重新完成人机验证" }, 401);
+      }
+      try {
+        const ok = await verifyTurnstile(payload.turnstileToken, ip, env.TURNSTILE_SECRET);
+        if (!ok) return reply({ error: "人机验证未通过，请重新验证后再试" }, 403);
+      } catch {
+        return reply({ error: "无法完成安全验证，请稍后重试" }, 502);
+      }
+    }
 
     if (!Array.isArray(payload.messages) || payload.messages.length < 1 || payload.messages.length > MAX_MESSAGES) return reply({ error: "Invalid messages" }, 400);
     const messages = payload.messages.map(m => ({
