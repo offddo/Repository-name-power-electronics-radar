@@ -34,7 +34,6 @@
   <div class="project-hero"><div><div class="crumb">OPEN SOURCE DISCOVERY / PERSONAL LEARNING</div><h1>GitHub 开源项目雷达</h1><p>按电力电子、控制理论、嵌入式、FPGA、仿真、科学计算及机器人等方向发现工程项目。发现分仅用于排序参考，综合项目文档、源码和实际运行结果再决定是否学习。</p></div><div class="hero-meta">DAILY · GITHUB API<br><span id="projectScanTime">等待首次采集</span></div></div>
   <section class="project-ai" id="projectAI" hidden><div style="display:flex;justify-content:space-between;gap:12px;align-items:center"><h2 id="projectAIHeading">AI 中文总结</h2><button id="projectCloseAI">收起</button></div>
     <p>中文总结基于仓库 README 内容；它是初步概览，不等同于源码审查。涉及运行、依赖、测试和安全性请以实际仓库文件为准。</p>
-    <label class="project-summary-toggle"><input id="projectChineseSummary" type="checkbox" > 生成中文总结（按需勾选）</label>
     <div id="projectTurnstile" style="margin:12px 0"></div><div id="projectAIStatus" class="small-note">首次生成需验证；生成成功后会在本机缓存，重复打开不再验证。</div>
     <button id="projectGenerateSummary" type="button" class="primary" disabled>生成中文总结</button>
     <div class="project-ai-result" id="projectAIResult">选择项目卡片上的「中文总结」开始。</div>
@@ -44,7 +43,7 @@
   <div class="section-title"><h2>发现的开源项目</h2><span id="projectCount">等待数据</span></div><div class="project-grid" id="projectGrid"><div class="project-empty">首次采集完成后，这里会显示项目列表。</div></div><button id="projectLoadMore" class="project-load-more" type="button" hidden>加载更多项目</button>
   
 </section>
-<script src="./scripts/project-radar.js?v=20261224-session-v2"></script>
+<script src="./scripts/project-radar.js?v=20261224-auto-summary-v1"></script>
 <script>
 let DATA=null,current='全部',query='',timeMode='yesterday',qualityFilter='all',monthMode='all';
 const navs=['全部','国内资讯','国际资讯'];
