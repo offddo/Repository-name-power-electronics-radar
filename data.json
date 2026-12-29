@@ -1,11 +1,72 @@
 {
   "schema_version": "3.4",
-  "updated": "2026-12-29T09:23:06.971531+08:00",
+  "updated": "2026-12-29T22:16:30.841067+08:00",
   "report_date": "2026-12-29",
-  "event_count": 198,
+  "event_count": 199,
   "events": [
     {
       "id": "261229-01",
+      "title": "High-Current Motor Drives in Compact Humanoid Joints",
+      "source_type": "国际资讯",
+      "primary_source": "Power Electronics News",
+      "published_at": "2026-12-29T13:00:00+00:00",
+      "link": "https://www.powerelectronicsnews.com/high-current-motor-drives-in-compact-humanoid-joints/",
+      "category": [],
+      "importance": "一般",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要指出，缩小逆变器并不会降低相电流，因此人形机器人关节驱动器需要处理集中产生的损耗和热量。",
+      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确涉及人形机器人关节中的高电流电机驱动器。其核心表述是：缩小逆变器尺寸不会降低相电流。因此，关节驱动器必须管理集中损耗与热量。摘要未给出具体器件、拓扑、参数或实验数据。",
+      "technical": {
+        "voltage": "",
+        "power": "",
+        "topology": "",
+        "device": "",
+        "switching_frequency": "",
+        "efficiency": "",
+        "power_density": "",
+        "isolation": "",
+        "control": "",
+        "application": "人形机器人关节电机驱动"
+      },
+      "industrialization": {
+        "stage": "未知",
+        "status": "",
+        "target": ""
+      },
+      "evidence": {
+        "confirmed_facts": [
+          "缩小逆变器不会降低相电流",
+          "人形机器人关节驱动器必须管理集中损耗和热量"
+        ],
+        "source_claims": [],
+        "inferences": [],
+        "unknowns": [
+          "具体器件、拓扑、参数、实验与产业化信息"
+        ]
+      },
+      "sources": [],
+      "summary_raw": "Shrinking inverters doesn’t reduce phase current, so humanoid joint drives must manage concentrated losses and heat. The post High-Current Motor Drives in Compact Humanoid Joints appeared first on Power Electronics News .",
+      "source_text": "Shrinking inverters doesn’t reduce phase current, so humanoid joint drives must manage concentrated losses and heat. The post High-Current Motor Drives in Compact Humanoid Joints appeared first on Power Electronics News .",
+      "source_content_status": "rss_only",
+      "published_date": "2026-12-29",
+      "relevance_score": 44,
+      "relevance_factors": {
+        "focus_match": 35,
+        "technical_density": 35,
+        "engineering_usability": 80,
+        "matched_topics": []
+      },
+      "heat_score": 74,
+      "heat_factors": {
+        "freshness": 100,
+        "multi_source": 45,
+        "source_authority": 58
+      },
+      "technical_depth_score": 44,
+      "radar_score": 53,
+      "radar_rank": 1
+    },
+    {
+      "id": "261229-02",
       "title": "Optimizing Power Density and Robustness in a Flying Capacitor Multi-level Converter",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -15,8 +76,8 @@
         "gan"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要指出，飞跨电容多电平变换器通过低压GaN开关、主动均衡和夹层式布局来提升功率密度。摘要未给出具体参数、实验数据或产品化信息。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确提到飞跨电容多电平变换器采用低压GaN开关。摘要还提到主动均衡与夹层式布局，作为提升功率密度的手段。摘要未给出电压、功率、开关频率、效率或功率密度数值。摘要未说明控制策略细节、实验验证或产业化状态。",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称，飞跨电容多电平变换器通过低压GaN开关、主动均衡和夹层布局提升功率密度。",
+      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确讨论飞跨电容多电平变换器。其提升功率密度的要素包括低压GaN开关、主动均衡以及夹层布局。摘要未给出电压、功率、开关频率、效率或实验数据。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -36,15 +97,12 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "本条仅依据订阅摘要，而非全文。",
-          "摘要称飞跨电容多电平变换器通过低压GaN开关、主动均衡和夹层式布局提升功率密度。"
+          "飞跨电容多电平变换器通过低压GaN开关、主动均衡和夹层布局提升功率密度"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "具体电压、功率、开关频率、效率与功率密度数值",
-          "控制策略细节",
-          "实验验证与产业化状态"
+          "具体电压、功率、开关频率、效率与实验数据"
         ]
       },
       "sources": [],
@@ -69,10 +127,10 @@
       },
       "technical_depth_score": 62,
       "radar_score": 60,
-      "radar_rank": 1
+      "radar_rank": 2
     },
     {
-      "id": "261229-03",
+      "id": "261229-04",
       "title": "Solterra Technologies, CWIPL Set Up Joint Venture to Strengthen EV and Power Electronics Business - Electronics For You BUSINESS",
       "source_type": "国际资讯",
       "primary_source": "Electronics For You BUSINESS",
@@ -80,8 +138,8 @@
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNV9qSElwZDFBdzBLYWlDbVRqb1BGRF9CRFR4UmNXUjNMQkUyeXFjVFlYdVNEbW9VQVU0dE1ISnFfZ0JTTmpGclFrUXl1U1FDRV9UVTR4RnBOcGpuUkxkOWNwcVdNSlZJZDVJLVhlZFBKV21xN0FweW1LQ05XZnlPM0tpYm83cllENHVHS0NOV2FSeWpkNV9xSG5qdFdTRWFOTDh3OE5JMmVDVkdlVmg2VDNDZEdQd0kyYlhOeVQ1ZGVROXFCbElLdjRNSkRsNmpCQzd4SVRIQzJ5RUJ0SEE?oc=5&hl=en-US&gl=US&ceid=US:en",
       "category": [],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称Solterra Technologies与CWIPL成立合资企业，以加强电动汽车和电力电子业务。摘要未提供合资结构、投资金额或具体产品信息。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确Solterra Technologies与CWIPL成立合资企业。摘要称该合资企业旨在加强电动汽车和电力电子业务。摘要未涉及具体器件、拓扑、控制、参数或实验信息。",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称，Solterra Technologies与CWIPL设立合资企业，以加强电动汽车和电力电子业务。",
+      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确涉及Solterra Technologies与CWIPL设立合资企业。其表述目标为加强电动汽车和电力电子业务。摘要未给出产品、技术参数或实施细节。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -96,18 +154,18 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "成立合资企业",
+        "status": "设立合资企业",
         "target": "加强电动汽车和电力电子业务"
       },
       "evidence": {
         "confirmed_facts": [
-          "本条仅依据订阅摘要，而非全文。",
-          "摘要称Solterra Technologies与CWIPL成立合资企业，以加强电动汽车和电力电子业务。"
+          "Solterra Technologies与CWIPL设立合资企业",
+          "合资企业目标为加强电动汽车和电力电子业务"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "合资结构、投资金额与具体产品信息"
+          "合资企业具体产品、技术参数与实施细节"
         ]
       },
       "sources": [],
@@ -130,10 +188,10 @@
       },
       "technical_depth_score": 44,
       "radar_score": 51,
-      "radar_rank": 2
+      "radar_rank": 3
     },
     {
-      "id": "261229-02",
+      "id": "261229-03",
       "title": "Renesas Acquires Aras to Connect Design and Manufacturing Data",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -141,8 +199,8 @@
       "link": "https://www.powerelectronicsnews.com/renesas-acquires-aras-to-connect-design-and-manufacturing-data/",
       "category": [],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称Renesas计划以22.5亿美元收购Aras。摘要称此举将扩展其PLM产品组合，并连接设计、工程与制造数据。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确Renesas计划收购Aras，交易金额为22.5亿美元。摘要称该收购将扩展Renesas的PLM产品组合。摘要称其目标是连接设计、工程与制造数据。摘要未涉及具体电力电子器件、拓扑、参数或产品性能。",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称，Renesas计划以22.5亿美元收购Aras，以扩展其PLM产品组合，并连接设计、工程和制造数据。",
+      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确涉及Renesas计划收购Aras，交易金额为22.5亿美元。该计划旨在扩展PLM产品组合，并连接设计、工程与制造数据。摘要未涉及电力电子器件、拓扑或性能参数。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -157,20 +215,18 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "计划收购",
-        "target": "连接设计、工程与制造数据"
+        "status": "Renesas计划收购Aras",
+        "target": "扩展PLM产品组合并连接设计、工程和制造数据"
       },
       "evidence": {
         "confirmed_facts": [
-          "本条仅依据订阅摘要，而非全文。",
-          "摘要称Renesas计划以22.5亿美元收购Aras。",
-          "摘要称该收购将扩展PLM产品组合并连接设计、工程与制造数据。"
+          "Renesas计划以22.5亿美元收购Aras",
+          "该计划旨在扩展PLM产品组合并连接设计、工程和制造数据"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "交易完成时间与审批状态",
-          "具体PLM产品细节"
+          "交易完成时间与后续整合细节"
         ]
       },
       "sources": [],
@@ -193,10 +249,10 @@
       },
       "technical_depth_score": 35,
       "radar_score": 50,
-      "radar_rank": 3
+      "radar_rank": 4
     },
     {
-      "id": "261229-04",
+      "id": "261229-05",
       "title": "Diodes Expands into Semiconductor Testing with ElevATE, ST on GaN and SiC for 800-V AI Data Centers, Semi-Superjunction SiC Devices for Higher Efficiency: Power Electronics Week Insights",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -208,10 +264,10 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要是一周文章汇总，提及Diodes通过ElevATE扩展半导体测试业务、ST面向800-V AI数据中心的GaN与SiC，以及用于提升效率的半超结SiC器件。摘要未给出这些主题的具体技术细节或结论。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要提及Diodes通过ElevATE扩展半导体测试业务。摘要提及ST面向800-V AI数据中心的GaN与SiC。摘要提及半超结SiC器件用于提升效率。摘要未给出拓扑、控制、开关频率、效率数值或实验数据。摘要未说明上述主题的产品化或产业化状态。",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要为每周文章汇总，提及Diodes通过ElevATE扩展半导体测试业务、ST面向800 V AI数据中心的GaN与SiC，以及用于提高效率的半超结SiC器件。",
+      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要提及Diodes通过ElevATE扩展半导体测试业务。摘要还提及ST面向800 V AI数据中心的GaN与SiC，以及用于提高效率的半超结SiC器件。摘要未给出具体拓扑、参数、实验或产业化细节。",
       "technical": {
-        "voltage": "800 V（AI数据中心相关主题）",
+        "voltage": "800 V（AI数据中心相关表述）",
         "power": "",
         "topology": "",
         "device": "GaN、SiC、半超结SiC器件",
@@ -229,16 +285,14 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "本条仅依据订阅摘要，而非全文。",
-          "摘要提及Diodes通过ElevATE扩展半导体测试业务。",
-          "摘要提及ST面向800-V AI数据中心的GaN与SiC。",
-          "摘要提及半超结SiC器件用于提升效率。"
+          "Diodes通过ElevATE扩展半导体测试业务",
+          "ST涉及面向800 V AI数据中心的GaN与SiC",
+          "半超结SiC器件用于提高效率"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "各主题的具体技术细节、参数与结论",
-          "产品化或产业化状态"
+          "具体拓扑、参数、实验与产业化细节"
         ]
       },
       "sources": [],
@@ -264,10 +318,10 @@
       },
       "technical_depth_score": 62,
       "radar_score": 58,
-      "radar_rank": 4
+      "radar_rank": 5
     },
     {
-      "id": "261229-05",
+      "id": "261229-06",
       "title": "Why DC-Link Capacitor Film Is Becoming a Limit in SiC and GaN Converters",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -278,8 +332,8 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称Peak Nano认为，高压SiC和GaN变换器会给BOPP直流母线薄膜电容带来压力，并倾向于采用纳米层状替代方案。摘要未给出具体参数或验证数据。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要称Peak Nano认为高压SiC和GaN变换器会给BOPP直流母线薄膜电容带来压力。摘要称其倾向于纳米层状替代方案。摘要未给出电压、功率、效率、实验数据或产业化状态。",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称，Peak Nano认为高压SiC和GaN变换器会给BOPP直流母线薄膜电容带来压力，并倾向于纳米层替代方案。",
+      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确涉及高压SiC和GaN变换器中的直流母线电容薄膜。Peak Nano的观点是，这类变换器会给BOPP直流母线薄膜带来压力，并倾向于纳米层替代方案。摘要未给出具体参数或实验数据。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -299,15 +353,15 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "本条仅依据订阅摘要，而非全文。",
-          "摘要称Peak Nano认为高压SiC和GaN变换器会给BOPP直流母线薄膜电容带来压力，并倾向于纳米层状替代方案。"
+          "Peak Nano认为高压SiC和GaN变换器会给BOPP直流母线薄膜带来压力",
+          "Peak Nano倾向于纳米层替代方案"
         ],
         "source_claims": [
-          "Peak Nano认为高压SiC和GaN变换器会给BOPP直流母线薄膜电容带来压力，并倾向于纳米层状替代方案。"
+          "Peak Nano认为纳米层替代方案更受青睐"
         ],
         "inferences": [],
         "unknowns": [
-          "具体参数、实验数据与产业化状态"
+          "具体参数与实验数据"
         ]
       },
       "sources": [],
@@ -332,10 +386,10 @@
       },
       "technical_depth_score": 44,
       "radar_score": 51,
-      "radar_rank": 5
+      "radar_rank": 6
     },
     {
-      "id": "261229-06",
+      "id": "261229-07",
       "title": "NOVOSENSE LED Drivers Achieve ASIL B Functional Safety Certification",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -343,8 +397,8 @@
       "link": "https://www.powerelectronicsnews.com/novosense-led-drivers-achieve-asil-b-functional-safety-certification/",
       "category": [],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称NOVOSENSE的LED驱动器获得ASIL B功能安全认证。摘要称这些驱动器结合多通道控制与故障安全功能，面向安全关键型汽车照明。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确NOVOSENSE的LED驱动器获得ASIL B功能安全认证。摘要称这些驱动器结合多通道控制与故障安全功能。摘要称其面向安全关键型汽车照明。摘要未给出电压、功率、拓扑、开关频率或效率参数。",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称，NOVOSENSE的LED驱动器获得ASIL B功能安全认证，结合多通道控制与故障安全功能，面向安全关键型汽车照明。",
+      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确涉及NOVOSENSE的LED驱动器获得ASIL B功能安全认证。该驱动器结合多通道控制与故障安全功能，面向安全关键型汽车照明。摘要未给出具体电气参数或拓扑。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -364,15 +418,14 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "本条仅依据订阅摘要，而非全文。",
-          "摘要称NOVOSENSE的LED驱动器获得ASIL B功能安全认证。",
-          "摘要称这些驱动器结合多通道控制与故障安全功能，面向安全关键型汽车照明。"
+          "NOVOSENSE的LED驱动器获得ASIL B功能安全认证",
+          "该驱动器结合多通道控制与故障安全功能",
+          "应用面向安全关键型汽车照明"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "电压、功率、拓扑、开关频率与效率参数",
-          "量产状态"
+          "具体电气参数与拓扑"
         ]
       },
       "sources": [],
@@ -395,10 +448,10 @@
       },
       "technical_depth_score": 62,
       "radar_score": 49,
-      "radar_rank": 6
+      "radar_rank": 7
     },
     {
-      "id": "261229-07",
+      "id": "261229-08",
       "title": "【Bestec Power Electronics FY2026 Q3 Earnings Call】NT$25.35 Million in Non-Operating Income Still Can't Offset NT$20.22 Million Tax Expense; Loss Per Share of NT$0.07 on Revenue of Just NT$1.39 Million - finance.biggo.com",
       "source_type": "国际资讯",
       "primary_source": "finance.biggo.com",
@@ -406,8 +459,8 @@
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kUHA1QVUxLW5HNk12OTI5QzdESV82V2ppbnJ0ZTRELUVhbDAyaVc3OEFWS2V4VDNrTzVkSnA4LUE1enZKQnZpWkt6VTl1SmdqbUVwTUFIWmlJNk8xUzdadUx3?oc=5&hl=en-US&gl=US&ceid=US:en",
       "category": [],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称Bestec Power Electronics在FY2026第三季度财报电话会中，非营业收益为2535万新台币，仍未能抵消2022万新台币的税费。摘要称营收为139万新台币，每股亏损0.07新台币。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要给出Bestec Power Electronics FY2026第三季度财报电话会的财务数据：非营业收益2535万新台币、税费2022万新台币、营收139万新台币、每股亏损0.07新台币。摘要未涉及器件、拓扑、控制、参数或实验信息。",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称，Bestec Power Electronics在FY2026第三季度业绩电话会相关报道中，非营业收入为2535万新台币，仍未能抵消2022万新台币的税费，每股亏损0.07新台币，营收仅为139万新台币。",
+      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要仅涉及Bestec Power Electronics的FY2026第三季度财务数据：非营业收入2535万新台币、税费2022万新台币、每股亏损0.07新台币、营收139万新台币。摘要未涉及电力电子技术、器件或产品信息。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -427,14 +480,15 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "本条仅依据订阅摘要，而非全文。",
-          "摘要称非营业收益为2535万新台币，税费为2022万新台币。",
-          "摘要称营收为139万新台币，每股亏损0.07新台币。"
+          "非营业收入为2535万新台币",
+          "税费为2022万新台币",
+          "每股亏损0.07新台币",
+          "营收为139万新台币"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "技术、产品与产业化信息"
+          "电力电子技术、器件或产品信息"
         ]
       },
       "sources": [],
@@ -457,10 +511,10 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 7
+      "radar_rank": 8
     },
     {
-      "id": "261229-09",
+      "id": "261229-10",
       "title": "STMicroelectronics Unveils 50W Flyback Reference Design",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -470,12 +524,12 @@
         "gan"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称STMicroelectronics推出50W反激参考设计。摘要称该设计结合700V GaN开关与平面变压器，用于高效LED电源转换。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确STMicroelectronics推出50W反激参考设计。摘要称该设计采用700V GaN开关与平面变压器。摘要称其用于高效LED电源转换。摘要未给出开关频率、效率数值、控制策略或实验数据。",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称，STMicroelectronics发布50 W反激式参考设计，结合700 V GaN开关与平面变压器，用于高效LED电源转换。",
+      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确涉及STMicroelectronics的50 W反激式参考设计。该设计结合700 V GaN开关与平面变压器，用于LED电源转换。摘要未给出开关频率、效率或实验数据。",
       "technical": {
         "voltage": "700 V（GaN开关）",
         "power": "50 W",
-        "topology": "反激",
+        "topology": "反激式",
         "device": "700 V GaN开关、平面变压器",
         "switching_frequency": "",
         "efficiency": "",
@@ -486,18 +540,19 @@
       },
       "industrialization": {
         "stage": "产品发布",
-        "status": "推出参考设计",
+        "status": "发布50 W反激式参考设计",
         "target": "LED电源转换"
       },
       "evidence": {
         "confirmed_facts": [
-          "本条仅依据订阅摘要，而非全文。",
-          "摘要称STMicroelectronics推出50W反激参考设计，结合700V GaN开关与平面变压器，用于高效LED电源转换。"
+          "STMicroelectronics发布50 W反激式参考设计",
+          "该设计结合700 V GaN开关与平面变压器",
+          "用于LED电源转换"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "开关频率、效率数值、控制策略与实验数据"
+          "开关频率、效率与实验数据"
         ]
       },
       "sources": [],
@@ -522,10 +577,10 @@
       },
       "technical_depth_score": 80,
       "radar_score": 57,
-      "radar_rank": 8
+      "radar_rank": 9
     },
     {
-      "id": "261229-08",
+      "id": "261229-09",
       "title": "Vishay Introduces High-Precision Thin-Film Resistor",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -533,13 +588,13 @@
       "link": "https://www.powerelectronicsnews.com/vishay-introduces-high-precision-thin-film-resistor/",
       "category": [],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称Vishay推出高精度薄膜电阻，在1206封装中可提供最高2W功率。摘要称该电阻具有严格公差和长期阻值稳定性。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确Vishay推出高精度薄膜电阻。摘要称该电阻在1206封装中可提供最高2W功率。摘要称其具有严格公差和长期阻值稳定性。摘要未给出具体阻值、公差数值或应用场景。",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称，Vishay推出高精度薄膜电阻，在1206封装中可提供最高2 W功率，并具有严格公差和长期电阻稳定性。",
+      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确涉及Vishay推出的高精度薄膜电阻。该电阻在1206封装中可提供最高2 W功率，并具有严格公差和长期电阻稳定性。摘要未给出具体阻值、温度系数或应用场景。",
       "technical": {
         "voltage": "",
-        "power": "最高2 W（1206封装）",
+        "power": "最高2 W",
         "topology": "",
-        "device": "薄膜电阻",
+        "device": "高精度薄膜电阻",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
@@ -549,19 +604,19 @@
       },
       "industrialization": {
         "stage": "产品发布",
-        "status": "推出",
+        "status": "推出高精度薄膜电阻",
         "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "本条仅依据订阅摘要，而非全文。",
-          "摘要称Vishay推出高精度薄膜电阻，在1206封装中可提供最高2W功率。",
-          "摘要称该电阻具有严格公差和长期阻值稳定性。"
+          "Vishay推出高精度薄膜电阻",
+          "该电阻在1206封装中可提供最高2 W功率",
+          "具有严格公差和长期电阻稳定性"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "具体阻值、公差数值与应用场景"
+          "具体阻值、温度系数与应用场景"
         ]
       },
       "sources": [],
@@ -584,10 +639,10 @@
       },
       "technical_depth_score": 53,
       "radar_score": 47,
-      "radar_rank": 9
+      "radar_rank": 10
     },
     {
-      "id": "261229-10",
+      "id": "261229-11",
       "title": "Diodes’ Acquisition of ElevATE Expands Its Portfolio into Semiconductor Testing",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -595,13 +650,13 @@
       "link": "https://www.powerelectronicsnews.com/diodes-acquisition-of-elevate-expands-its-portfolio-into-semiconductor-testing/",
       "category": [],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称Diodes收购ElevATE，将业务组合扩展至半导体测试领域。摘要称该收购增加了用于自动化半导体测试设备的引脚电子、PMU和DPS IC。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确Diodes收购ElevATE。摘要称该收购将Diodes的业务组合扩展至半导体测试领域。摘要称ElevATE带来用于自动化半导体测试设备的引脚电子、PMU和DPS IC。摘要未给出交易金额、产品参数或量产状态。",
+      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称，Diodes收购ElevATE后，其产品组合新增用于自动化半导体测试设备的引脚电子、PMU和DPS集成电路。摘要未披露交易金额、时间表或产品性能细节。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确，Diodes通过收购ElevATE增加引脚电子、PMU和DPS ICs三类产品。这些器件被描述为用于自动化半导体测试设备。摘要未给出具体器件型号、电气参数、拓扑或控制方案。",
       "technical": {
         "voltage": "",
         "power": "",
         "topology": "",
-        "device": "引脚电子、PMU、DPS IC",
+        "device": "引脚电子、PMU、DPS ICs",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
@@ -611,19 +666,22 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "收购",
-        "target": "半导体测试"
+        "status": "摘要称Diodes收购ElevATE并扩展半导体测试产品组合",
+        "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "本条仅依据订阅摘要，而非全文。",
-          "摘要称Diodes收购ElevATE，将业务组合扩展至半导体测试领域。",
-          "摘要称该收购增加用于自动化半导体测试设备的引脚电子、PMU和DPS IC。"
+          "本条仅依据订阅摘要而非全文",
+          "摘要称Diodes收购ElevATE",
+          "摘要称该收购增加引脚电子、PMU和DPS ICs",
+          "摘要称这些IC用于自动化半导体测试设备"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "交易金额、产品参数与量产状态"
+          "交易金额",
+          "交易完成时间",
+          "具体产品型号与参数"
         ]
       },
       "sources": [],
@@ -646,7 +704,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 46,
-      "radar_rank": 10
+      "radar_rank": 11
     },
     {
       "id": "261229-12",
@@ -715,10 +773,10 @@
       },
       "technical_depth_score": 71,
       "radar_score": 58,
-      "radar_rank": 11
+      "radar_rank": 12
     },
     {
-      "id": "261229-11",
+      "id": "261229-12",
       "title": "Micron and Wolfspeed Announce $600M Semiconductor Deal",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -729,8 +787,8 @@
         "sic"
       ],
       "importance": "重点",
-      "plain_summary": "Micron与Wolfspeed宣布一项金额为6亿美元的半导体协议。根据该协议，双方计划开展300毫米碳化硅开发、氮化镓合作以及先进封装扩展。本条信息仅来自订阅摘要，未获取全文。",
-      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确提到Micron与Wolfspeed计划通过6亿美元协议推进300毫米SiC开发。双方还计划开展GaN合作。协议内容同时包括先进封装扩展。摘要未给出具体器件、拓扑、控制方式或性能参数。",
+      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称，Micron与Wolfspeed达成6亿美元协议，计划开展300毫米SiC开发、GaN合作以及先进封装扩展。摘要未说明协议期限、产能或项目进度。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确，Micron与Wolfspeed的6亿美元协议涉及300 mm SiC开发、GaN合作和先进封装扩展。摘要未给出器件结构、工艺节点、电气参数或量产时间。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -745,18 +803,22 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "双方宣布6亿美元协议，计划开展300毫米SiC开发、GaN合作和先进封装扩展",
-        "target": "300毫米SiC开发、GaN合作、先进封装扩展"
+        "status": "摘要称双方计划开展300 mm SiC开发、GaN合作和先进封装扩展",
+        "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "Micron与Wolfspeed宣布一项6亿美元协议。",
-          "协议涉及300毫米SiC开发、GaN合作和先进封装扩展。"
+          "本条仅依据订阅摘要而非全文",
+          "摘要称Micron与Wolfspeed达成6亿美元协议",
+          "摘要称计划包括300 mm SiC开发、GaN合作和先进封装扩展"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "本条仅依据订阅摘要，未获取全文。"
+          "协议期限",
+          "产能规划",
+          "项目进度",
+          "具体器件与工艺参数"
         ]
       },
       "sources": [],
@@ -781,7 +843,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 48,
-      "radar_rank": 12
+      "radar_rank": 13
     },
     {
       "id": "261226-12",
@@ -847,7 +909,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 59,
-      "radar_rank": 13
+      "radar_rank": 14
     },
     {
       "id": "261228-10",
@@ -912,7 +974,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 53,
-      "radar_rank": 14
+      "radar_rank": 15
     },
     {
       "id": "261228-11",
@@ -976,7 +1038,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 15
+      "radar_rank": 16
     },
     {
       "id": "261225-10",
@@ -1041,7 +1103,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 16
+      "radar_rank": 17
     },
     {
       "id": "261222-01",
@@ -1112,7 +1174,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 17
+      "radar_rank": 18
     },
     {
       "id": "261222-06",
@@ -1175,7 +1237,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 18
+      "radar_rank": 19
     },
     {
       "id": "261222-06",
@@ -1249,7 +1311,7 @@
       },
       "technical_depth_score": 71,
       "radar_score": 61,
-      "radar_rank": 19
+      "radar_rank": 20
     },
     {
       "id": "261225-12",
@@ -1319,7 +1381,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 54,
-      "radar_rank": 20
+      "radar_rank": 21
     },
     {
       "id": "261222-09",
@@ -1384,7 +1446,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 21
+      "radar_rank": 22
     },
     {
       "id": "261221-06",
@@ -1452,7 +1514,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 44,
-      "radar_rank": 22
+      "radar_rank": 23
     },
     {
       "id": "261223-10",
@@ -1517,7 +1579,7 @@
       },
       "technical_depth_score": 71,
       "radar_score": 51,
-      "radar_rank": 23
+      "radar_rank": 24
     },
     {
       "id": "261223-09",
@@ -1583,7 +1645,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 24
+      "radar_rank": 25
     },
     {
       "id": "261219-07",
@@ -1648,7 +1710,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 25
+      "radar_rank": 26
     },
     {
       "id": "261219-01",
@@ -1717,7 +1779,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 26
+      "radar_rank": 27
     },
     {
       "id": "261218-03",
@@ -1785,7 +1847,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 47,
-      "radar_rank": 27
+      "radar_rank": 28
     },
     {
       "id": "261218-02",
@@ -1853,7 +1915,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 47,
-      "radar_rank": 28
+      "radar_rank": 29
     },
     {
       "id": "261224-11",
@@ -1922,7 +1984,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 45,
-      "radar_rank": 29
+      "radar_rank": 30
     },
     {
       "id": "261218-02",
@@ -1994,7 +2056,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 30
+      "radar_rank": 31
     },
     {
       "id": "261218-01",
@@ -2067,7 +2129,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 31
+      "radar_rank": 32
     },
     {
       "id": "261222-15",
@@ -2131,7 +2193,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 49,
-      "radar_rank": 32
+      "radar_rank": 33
     },
     {
       "id": "261222-11",
@@ -2199,7 +2261,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 48,
-      "radar_rank": 33
+      "radar_rank": 34
     },
     {
       "id": "261223-11",
@@ -2265,7 +2327,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 47,
-      "radar_rank": 34
+      "radar_rank": 35
     },
     {
       "id": "261221-16",
@@ -2329,7 +2391,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 46,
-      "radar_rank": 35
+      "radar_rank": 36
     },
     {
       "id": "261221-11",
@@ -2393,7 +2455,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 44,
-      "radar_rank": 36
+      "radar_rank": 37
     },
     {
       "id": "261216-02",
@@ -2461,7 +2523,7 @@
       },
       "technical_depth_score": 80,
       "radar_score": 57,
-      "radar_rank": 37
+      "radar_rank": 38
     },
     {
       "id": "261221-17",
@@ -2532,7 +2594,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 38
+      "radar_rank": 39
     },
     {
       "id": "261221-12",
@@ -2601,7 +2663,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 48,
-      "radar_rank": 39
+      "radar_rank": 40
     },
     {
       "id": "261216-01",
@@ -2672,7 +2734,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 47,
-      "radar_rank": 40
+      "radar_rank": 41
     },
     {
       "id": "261218-13",
@@ -2736,7 +2798,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 44,
-      "radar_rank": 41
+      "radar_rank": 42
     },
     {
       "id": "261218-13",
@@ -2804,7 +2866,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 57,
-      "radar_rank": 42
+      "radar_rank": 43
     },
     {
       "id": "261215-01",
@@ -2878,7 +2940,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 56,
-      "radar_rank": 43
+      "radar_rank": 44
     },
     {
       "id": "261215-02",
@@ -2951,7 +3013,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 44
+      "radar_rank": 45
     },
     {
       "id": "261218-14",
@@ -3013,7 +3075,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 46,
-      "radar_rank": 45
+      "radar_rank": 46
     },
     {
       "id": "261218-13",
@@ -3081,7 +3143,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 49,
-      "radar_rank": 46
+      "radar_rank": 47
     },
     {
       "id": "261215-04",
@@ -3148,7 +3210,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 48,
-      "radar_rank": 47
+      "radar_rank": 48
     },
     {
       "id": "261217-11",
@@ -3215,7 +3277,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 46,
-      "radar_rank": 48
+      "radar_rank": 49
     },
     {
       "id": "261217-10",
@@ -3276,7 +3338,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 46,
-      "radar_rank": 49
+      "radar_rank": 50
     },
     {
       "id": "261217-12",
@@ -3345,7 +3407,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 56,
-      "radar_rank": 50
+      "radar_rank": 51
     },
     {
       "id": "261229-13",
@@ -3358,33 +3420,38 @@
         "gfm"
       ],
       "importance": "重点",
-      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称Sineng Electric利用构网技术实现了330 MW燃煤机组的黑启动。摘要未提供更多技术细节。",
-      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确提到Sineng Electric以构网技术实现330 MW燃煤机组黑启动。摘要未给出构网控制、储能配置、拓扑或性能参数。",
+      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称，Sineng Electric利用构网型技术实现了330 MW燃煤发电机组的黑启动。摘要未说明储能配置、控制细节或现场验证条件。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确，Sineng Electric以构网型技术实现330 MW燃煤发电机组的黑启动。摘要未给出变流器拓扑、控制算法、电压等级或储能容量。",
       "technical": {
         "voltage": "",
-        "power": "330 MW",
+        "power": "330 MW燃煤发电机组",
         "topology": "",
         "device": "",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
         "isolation": "",
-        "control": "构网技术",
-        "application": "330 MW燃煤机组黑启动"
+        "control": "构网型技术",
+        "application": "燃煤发电机组黑启动"
       },
       "industrialization": {
         "stage": "未知",
-        "status": "摘要称已实现330 MW燃煤机组黑启动",
+        "status": "摘要称Sineng Electric实现330 MW燃煤发电机组黑启动",
         "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "摘要称Sineng Electric以构网技术实现330 MW燃煤机组黑启动。"
+          "本条仅依据订阅摘要而非全文",
+          "摘要称Sineng Electric利用构网型技术实现330 MW燃煤发电机组黑启动"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "本条仅依据订阅摘要，未获取全文。"
+          "储能配置",
+          "变流器拓扑",
+          "控制算法",
+          "电压等级",
+          "现场验证条件"
         ]
       },
       "sources": [],
@@ -3409,7 +3476,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 51
+      "radar_rank": 52
     },
     {
       "id": "261217-13",
@@ -3477,7 +3544,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 48,
-      "radar_rank": 52
+      "radar_rank": 53
     },
     {
       "id": "261217-14",
@@ -3544,7 +3611,7 @@
       },
       "technical_depth_score": 71,
       "radar_score": 54,
-      "radar_rank": 53
+      "radar_rank": 54
     },
     {
       "id": "261214-06",
@@ -3610,7 +3677,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 54
+      "radar_rank": 55
     },
     {
       "id": "261211-01",
@@ -3681,10 +3748,10 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 55
+      "radar_rank": 56
     },
     {
-      "id": "261228-13",
+      "id": "261229-14",
       "title": "India Moves Upstream: How the $141M CUMI-Infineon Silicon Carbide Wafer Manufacturing Deal Reshapes Global Power Electronics - Bisinfotech",
       "source_type": "国际资讯",
       "primary_source": "Bisinfotech",
@@ -3694,8 +3761,8 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称CUMI与英飞凌达成1.41亿美元碳化硅晶圆制造交易。摘要将其描述为印度向上游延伸的举措。",
-      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确出现碳化硅晶圆制造。摘要称交易金额为1.41亿美元，涉及CUMI与英飞凌。摘要未给出晶圆尺寸、工艺节点或产能信息。",
+      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称，CUMI与Infineon达成1.41亿美元碳化硅晶圆制造协议，并称印度正向上游延伸。摘要未说明晶圆尺寸、产能或建设时间。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确，CUMI与Infineon的1.41亿美元协议涉及碳化硅晶圆制造。摘要未给出晶圆尺寸、外延工艺、器件参数或产能规划。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -3710,17 +3777,22 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "摘要称达成碳化硅晶圆制造交易",
-        "target": "碳化硅晶圆制造"
+        "status": "摘要称CUMI与Infineon达成1.41亿美元碳化硅晶圆制造协议",
+        "target": ""
       },
       "evidence": {
-        "confirmed_facts": [],
-        "source_claims": [
-          "CUMI与英飞凌达成1.41亿美元碳化硅晶圆制造交易",
-          "印度向上游延伸"
+        "confirmed_facts": [
+          "本条仅依据订阅摘要而非全文",
+          "摘要称CUMI与Infineon达成1.41亿美元碳化硅晶圆制造协议"
         ],
+        "source_claims": [],
         "inferences": [],
-        "unknowns": []
+        "unknowns": [
+          "晶圆尺寸",
+          "产能规划",
+          "建设时间",
+          "外延工艺"
+        ]
       },
       "sources": [],
       "summary_raw": "India Moves Upstream: How the $141M CUMI-Infineon Silicon Carbide Wafer Manufacturing Deal Reshapes Global Power Electronics Bisinfotech",
@@ -3744,7 +3816,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 48,
-      "radar_rank": 56
+      "radar_rank": 57
     },
     {
       "id": "261216-13",
@@ -3814,7 +3886,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 47,
-      "radar_rank": 57
+      "radar_rank": 58
     },
     {
       "id": "261216-15",
@@ -3886,7 +3958,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 56,
-      "radar_rank": 58
+      "radar_rank": 59
     },
     {
       "id": "261216-14",
@@ -3953,7 +4025,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 46,
-      "radar_rank": 59
+      "radar_rank": 60
     },
     {
       "id": "261210-01",
@@ -4017,7 +4089,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 60
+      "radar_rank": 61
     },
     {
       "id": "261215-13",
@@ -4079,7 +4151,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 49,
-      "radar_rank": 61
+      "radar_rank": 62
     },
     {
       "id": "261209-02",
@@ -4138,7 +4210,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 62
+      "radar_rank": 63
     },
     {
       "id": "261215-14",
@@ -4205,7 +4277,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 63
+      "radar_rank": 64
     },
     {
       "id": "261208-01",
@@ -4268,7 +4340,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 64
+      "radar_rank": 65
     },
     {
       "id": "261214-12",
@@ -4335,7 +4407,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 48,
-      "radar_rank": 65
+      "radar_rank": 66
     },
     {
       "id": "261228-14",
@@ -4398,7 +4470,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 47,
-      "radar_rank": 66
+      "radar_rank": 67
     },
     {
       "id": "261214-13",
@@ -4460,7 +4532,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 44,
-      "radar_rank": 67
+      "radar_rank": 68
     },
     {
       "id": "261207-01",
@@ -4533,7 +4605,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 47,
-      "radar_rank": 68
+      "radar_rank": 69
     },
     {
       "id": "261207-02",
@@ -4597,7 +4669,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 46,
-      "radar_rank": 69
+      "radar_rank": 70
     },
     {
       "id": "261205-01",
@@ -4673,7 +4745,7 @@
       },
       "technical_depth_score": 89,
       "radar_score": 59,
-      "radar_rank": 70
+      "radar_rank": 71
     },
     {
       "id": "261211-15",
@@ -4741,7 +4813,7 @@
       },
       "technical_depth_score": 71,
       "radar_score": 54,
-      "radar_rank": 71
+      "radar_rank": 72
     },
     {
       "id": "261214-17",
@@ -4811,7 +4883,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 53,
-      "radar_rank": 72
+      "radar_rank": 73
     },
     {
       "id": "261205-02",
@@ -4883,7 +4955,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 73
+      "radar_rank": 74
     },
     {
       "id": "261227-15",
@@ -4946,7 +5018,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 74
+      "radar_rank": 75
     },
     {
       "id": "261214-16",
@@ -5012,7 +5084,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 75
+      "radar_rank": 76
     },
     {
       "id": "261229-14",
@@ -5076,7 +5148,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 47,
-      "radar_rank": 76
+      "radar_rank": 77
     },
     {
       "id": "261210-12",
@@ -5143,7 +5215,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 77
+      "radar_rank": 78
     },
     {
       "id": "261211-17",
@@ -5205,7 +5277,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 44,
-      "radar_rank": 78
+      "radar_rank": 79
     },
     {
       "id": "261210-14",
@@ -5273,7 +5345,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 79
+      "radar_rank": 80
     },
     {
       "id": "261210-13",
@@ -5337,7 +5409,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 49,
-      "radar_rank": 80
+      "radar_rank": 81
     },
     {
       "id": "261203-02",
@@ -5407,7 +5479,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 48,
-      "radar_rank": 81
+      "radar_rank": 82
     },
     {
       "id": "261209-14",
@@ -5474,7 +5546,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 49,
-      "radar_rank": 82
+      "radar_rank": 83
     },
     {
       "id": "261202-02",
@@ -5542,7 +5614,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 48,
-      "radar_rank": 83
+      "radar_rank": 84
     },
     {
       "id": "261208-14",
@@ -5605,7 +5677,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 84
+      "radar_rank": 85
     },
     {
       "id": "261207-14",
@@ -5670,7 +5742,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 85
+      "radar_rank": 86
     },
     {
       "id": "261203-08",
@@ -5737,7 +5809,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 47,
-      "radar_rank": 86
+      "radar_rank": 87
     },
     {
       "id": "261204-09",
@@ -5797,7 +5869,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 46,
-      "radar_rank": 87
+      "radar_rank": 88
     },
     {
       "id": "261204-10",
@@ -5859,7 +5931,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 49,
-      "radar_rank": 88
+      "radar_rank": 89
     },
     {
       "id": "261204-11",
@@ -5926,7 +5998,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 44,
-      "radar_rank": 89
+      "radar_rank": 90
     },
     {
       "id": "261203-12",
@@ -5988,7 +6060,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 50,
-      "radar_rank": 90
+      "radar_rank": 91
     },
     {
       "id": "261201-09",
@@ -6055,7 +6127,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 48,
-      "radar_rank": 91
+      "radar_rank": 92
     },
     {
       "id": "261203-11",
@@ -6120,7 +6192,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 46,
-      "radar_rank": 92
+      "radar_rank": 93
     },
     {
       "id": "261202-13",
@@ -6185,7 +6257,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 93
+      "radar_rank": 94
     },
     {
       "id": "261201-12",
@@ -6252,7 +6324,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 94
+      "radar_rank": 95
     },
     {
       "id": "261202-12",
@@ -6319,7 +6391,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 44,
-      "radar_rank": 95
+      "radar_rank": 96
     },
     {
       "id": "261201-14",
@@ -6380,7 +6452,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 44,
-      "radar_rank": 96
+      "radar_rank": 97
     },
     {
       "id": "261229-15",
@@ -6443,7 +6515,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 97
+      "radar_rank": 98
     },
     {
       "id": "261202-14",
@@ -6512,7 +6584,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 53,
-      "radar_rank": 98
+      "radar_rank": 99
     },
     {
       "id": "261210-15",
@@ -6584,7 +6656,7 @@
       },
       "technical_depth_score": 71,
       "radar_score": 58,
-      "radar_rank": 99
+      "radar_rank": 100
     },
     {
       "id": "261212-19",
@@ -6653,7 +6725,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 100
+      "radar_rank": 101
     },
     {
       "id": "261206-16",
@@ -6721,10 +6793,10 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 101
+      "radar_rank": 102
     },
     {
-      "id": "261229-17",
+      "id": "261229-16",
       "title": "China deploys 'world's first' 800-volt DC power system for massive AI data center — seeks to quench power needs with higher conversion and efficiency inside a smaller footprint - Tom's Hardware",
       "source_type": "国际资讯",
       "primary_source": "Tom's Hardware",
@@ -6735,10 +6807,10 @@
         "ai_dc"
       ],
       "importance": "重点",
-      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称中国部署了“全球首个”800伏直流供电系统，用于大型AI数据中心。摘要称该系统旨在以更高转换效率和更小占地满足电力需求。",
-      "technical_summary": "本条仅依据订阅摘要而非全文。摘要称中国部署了“全球首个”800伏直流供电系统，用于大型AI数据中心。摘要称该系统旨在以更高转换效率和更小占地满足电力需求。摘要未给出拓扑、器件、控制或具体性能参数。",
+      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称，中国部署了面向大型AI数据中心的800伏直流供电系统，并称其为“世界首个”。摘要还称该系统旨在以更高转换效率和更小占地满足供电需求。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确，该系统为800 V直流供电系统，面向大型AI数据中心。摘要称其目标是提高转换效率并缩小占地。摘要未给出拓扑、器件、功率等级或控制方案。",
       "technical": {
-        "voltage": "800 V直流",
+        "voltage": "800 V DC",
         "power": "",
         "topology": "",
         "device": "",
@@ -6751,20 +6823,26 @@
       },
       "industrialization": {
         "stage": "商业部署",
-        "status": "摘要称中国部署了“全球首个”800伏直流供电系统",
+        "status": "摘要称中国部署了面向大型AI数据中心的800 V直流供电系统",
         "target": "大型AI数据中心"
       },
       "evidence": {
         "confirmed_facts": [
-          "摘要称中国部署了“全球首个”800伏直流供电系统，用于大型AI数据中心。",
-          "摘要称该系统旨在以更高转换效率和更小占地满足电力需求。"
+          "本条仅依据订阅摘要而非全文",
+          "摘要称中国部署了800 V直流供电系统",
+          "摘要称该系统面向大型AI数据中心",
+          "摘要称其目标包括更高转换效率和更小占地"
         ],
         "source_claims": [
-          "“全球首个”800伏直流供电系统。"
+          "摘要称该系统为“世界首个”"
         ],
         "inferences": [],
         "unknowns": [
-          "本条仅依据订阅摘要，未获取全文。"
+          "拓扑",
+          "器件",
+          "功率等级",
+          "控制方案",
+          "部署规模"
         ]
       },
       "sources": [],
@@ -6789,10 +6867,10 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 102
+      "radar_rank": 103
     },
     {
-      "id": "261229-16",
+      "id": "261229-15",
       "title": "Comparison of Electromagnetic Fields in LV/MV and HV Power Substations",
       "source_type": "国际资讯",
       "primary_source": "Electrical Engineering Portal",
@@ -6803,19 +6881,19 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "文章比较高压变电站与低压/中压变电站产生的极低频电磁场。文章指出，电场由电压驱动且易于屏蔽，磁场由电流驱动且穿透性强。文章还讨论了职业与公众暴露、监管框架及工程缓解措施。",
-      "technical_summary": "文章比较高压与低压/中压变电站的极低频电磁场。电场由电压驱动且易于屏蔽，磁场由电流驱动且穿透性强。高压空气绝缘变电站的高电压产生强电场，而气体绝缘开关设备和金属外壳可消除外部电场并将磁场集中在局部。城市低压/中压配电变电站电压较低，但较大二次电流会产生强且未屏蔽的磁场。文章还讨论ICNIRP与IEEE监管框架、职业与公众暴露、相间紧凑化和铁磁屏蔽等缓解措施。",
+      "plain_summary": "该文比较高压与低压/中压变电站的极低频电磁场。文章指出，电场由电压驱动且易于屏蔽，磁场由电流驱动且穿透性强。文章还讨论AIS、GIS、城市LV/MV变电站的暴露差异，以及ICNIRP和IEEE监管框架、职业与公众暴露和工程缓解措施。",
+      "technical_summary": "文章讨论50 Hz或60 Hz电力频率下的极低频电磁场，并指出该频段内电场与磁场不耦合，需分别分析。电场以V/m计量，与带电导体电压成正比；磁场以A/m或µT表示，与导体电流成正比，并随负荷动态变化。文章比较HV AIS、GIS和城市LV/MV变电站：AIS高电压产生强电场，GIS和金属外壳可消除外部电场并将磁场集中于局部，LV/MV变电站则可能因大二次电流产生强磁场。文章还涉及ICNIRP与IEEE对职业人员和公众的监管框架、法拉第服等职业防护、流行病学关注、预防原则，以及相序紧凑化和铁磁屏蔽等缓解策略。",
       "technical": {
-        "voltage": "高压、低压/中压",
+        "voltage": "",
         "power": "",
         "topology": "",
         "device": "",
-        "switching_frequency": "",
+        "switching_frequency": "50 Hz或60 Hz电力频率",
         "efficiency": "",
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": "变电站电磁场暴露与缓解"
+        "application": "HV与LV/MV变电站电磁场评估"
       },
       "industrialization": {
         "stage": "未知",
@@ -6824,11 +6902,16 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "电场由电压驱动且易于屏蔽，磁场由电流驱动且穿透性强。",
-          "高压空气绝缘变电站的高电压产生强电场。",
-          "气体绝缘开关设备和金属外壳可消除外部电场并将磁场集中在局部。",
-          "城市低压/中压配电变电站的较大二次电流会产生强且未屏蔽的磁场。",
-          "文章讨论ICNIRP与IEEE监管框架、职业与公众暴露、相间紧凑化和铁磁屏蔽等缓解措施。"
+          "文章比较HV与LV/MV变电站的极低频电磁场",
+          "电力系统主要运行在50 Hz或60 Hz",
+          "该频段内电场与磁场不耦合",
+          "电场与电压成正比且易于屏蔽",
+          "磁场与电流成正比且穿透性强",
+          "AIS高电压产生强电场",
+          "GIS和金属外壳可消除外部电场并将磁场集中于局部",
+          "城市LV/MV变电站可能因大二次电流产生强磁场",
+          "文章讨论ICNIRP与IEEE监管框架",
+          "文章讨论法拉第服、相序紧凑化和铁磁屏蔽等缓解措施"
         ],
         "source_claims": [],
         "inferences": [],
@@ -6856,10 +6939,10 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 103
+      "radar_rank": 104
     },
     {
-      "id": "261229-18",
+      "id": "261229-17",
       "title": "‘Advancing grid-forming energy storage’: Sungrow wins Hazelwood BESS 2 PCS and BESS order in Australia - Energy-Storage.News",
       "source_type": "国际资讯",
       "primary_source": "Energy-Storage.News",
@@ -6869,35 +6952,40 @@
         "gfm",
         "pcs"
       ],
-      "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称Sungrow获得澳大利亚Hazelwood BESS 2的PCS与BESS订单。摘要标题提到“推进构网型储能”。",
-      "technical_summary": "本条仅依据订阅摘要而非全文。摘要称Sungrow获得澳大利亚Hazelwood BESS 2的PCS与BESS订单。摘要标题提到“推进构网型储能”。摘要未给出PCS拓扑、控制、参数或项目规模。",
+      "importance": "重点",
+      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称，Sungrow获得澳大利亚Hazelwood BESS 2的PCS和BESS订单，并将其与推进构网型储能联系起来。摘要未说明订单规模、交付时间或系统参数。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确，Sungrow获得Hazelwood BESS 2的PCS和BESS订单，并提及构网型储能。摘要未给出PCS拓扑、控制算法、功率等级或储能容量。",
       "technical": {
         "voltage": "",
         "power": "",
         "topology": "",
-        "device": "",
+        "device": "PCS、BESS",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
         "isolation": "",
-        "control": "构网型储能（标题）",
-        "application": "澳大利亚Hazelwood BESS 2"
+        "control": "构网型储能",
+        "application": "Hazelwood BESS 2"
       },
       "industrialization": {
         "stage": "未知",
-        "status": "摘要称Sungrow获得Hazelwood BESS 2的PCS与BESS订单",
-        "target": "澳大利亚Hazelwood BESS 2"
+        "status": "摘要称Sungrow获得Hazelwood BESS 2的PCS和BESS订单",
+        "target": "Hazelwood BESS 2"
       },
       "evidence": {
         "confirmed_facts": [
-          "摘要称Sungrow获得澳大利亚Hazelwood BESS 2的PCS与BESS订单。",
-          "摘要标题提到“推进构网型储能”。"
+          "本条仅依据订阅摘要而非全文",
+          "摘要称Sungrow获得Hazelwood BESS 2的PCS和BESS订单",
+          "摘要提及构网型储能"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "本条仅依据订阅摘要，未获取全文。"
+          "订单规模",
+          "交付时间",
+          "PCS拓扑",
+          "控制算法",
+          "储能容量"
         ]
       },
       "sources": [],
@@ -6905,10 +6993,10 @@
       "source_text": "‘Advancing grid-forming energy storage’: Sungrow wins Hazelwood BESS 2 PCS and BESS order in Australia Energy-Storage.News",
       "source_content_status": "rss_only",
       "published_date": "2026-11-02",
-      "relevance_score": 53,
+      "relevance_score": 55,
       "relevance_factors": {
         "focus_match": 48,
-        "technical_density": 43,
+        "technical_density": 51,
         "engineering_usability": 80,
         "matched_topics": [
           "GFM/PCS"
@@ -6920,12 +7008,12 @@
         "multi_source": 45,
         "source_authority": 58
       },
-      "technical_depth_score": 53,
-      "radar_score": 50,
-      "radar_rank": 104
+      "technical_depth_score": 62,
+      "radar_score": 52,
+      "radar_rank": 105
     },
     {
-      "id": "261229-19",
+      "id": "261229-18",
       "title": "800 VDC Data Center Power Architecture Market to Reach USD 59.76 Billion by 2034 as AI Racks Outgrow AC Power - Yahoo Finance",
       "source_type": "国际资讯",
       "primary_source": "Yahoo Finance",
@@ -6936,8 +7024,8 @@
         "ai_dc"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称800 VDC数据中心供电架构市场到2034年将达到597.6亿美元。摘要称AI机架需求增长超出交流供电能力。",
-      "technical_summary": "本条仅依据订阅摘要而非全文。摘要称800 VDC数据中心供电架构市场到2034年将达到597.6亿美元。摘要称AI机架需求增长超出交流供电能力。摘要未给出具体拓扑、器件、控制或性能参数。",
+      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称，800 VDC数据中心供电架构市场到2034年将达到597.6亿美元，并称AI机架需求正超出交流供电能力。摘要未说明预测方法或细分市场。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确，800 VDC数据中心供电架构市场被预测到2034年达到597.6亿美元。摘要将AI机架需求超出交流供电作为背景。摘要未给出拓扑、器件、效率或功率密度参数。",
       "technical": {
         "voltage": "800 VDC",
         "power": "",
@@ -6948,24 +7036,27 @@
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": "AI数据中心"
+        "application": "数据中心供电架构"
       },
       "industrialization": {
         "stage": "未知",
-        "status": "",
+        "status": "摘要称800 VDC数据中心供电架构市场到2034年将达到597.6亿美元",
         "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "摘要称800 VDC数据中心供电架构市场到2034年将达到597.6亿美元。",
-          "摘要称AI机架需求增长超出交流供电能力。"
+          "本条仅依据订阅摘要而非全文",
+          "摘要称800 VDC数据中心供电架构市场到2034年将达到597.6亿美元",
+          "摘要称AI机架需求正超出交流供电能力"
         ],
         "source_claims": [
-          "800 VDC数据中心供电架构市场到2034年将达到597.6亿美元。"
+          "市场到2034年达到597.6亿美元"
         ],
         "inferences": [],
         "unknowns": [
-          "本条仅依据订阅摘要，未获取全文。"
+          "预测方法",
+          "细分市场",
+          "拓扑与器件参数"
         ]
       },
       "sources": [],
@@ -6990,7 +7081,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 105
+      "radar_rank": 106
     },
     {
       "id": "261209-17",
@@ -7056,7 +7147,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 106
+      "radar_rank": 107
     },
     {
       "id": "261222-22",
@@ -7125,7 +7216,7 @@
       },
       "technical_depth_score": 80,
       "radar_score": 56,
-      "radar_rank": 107
+      "radar_rank": 108
     },
     {
       "id": "261201-15",
@@ -7191,7 +7282,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 47,
-      "radar_rank": 108
+      "radar_rank": 109
     },
     {
       "id": "261215-21",
@@ -7255,7 +7346,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 109
+      "radar_rank": 110
     },
     {
       "id": "260920-07",
@@ -7326,7 +7417,7 @@
       },
       "technical_depth_score": 71,
       "radar_score": 58,
-      "radar_rank": 110
+      "radar_rank": 111
     },
     {
       "id": "260919-04",
@@ -7398,7 +7489,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 111
+      "radar_rank": 112
     },
     {
       "id": "260919-03",
@@ -7485,7 +7576,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 47,
-      "radar_rank": 112
+      "radar_rank": 113
     },
     {
       "id": "260920-08",
@@ -7556,7 +7647,7 @@
       },
       "technical_depth_score": 71,
       "radar_score": 54,
-      "radar_rank": 113
+      "radar_rank": 114
     },
     {
       "id": "260918-08",
@@ -7615,7 +7706,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 114
+      "radar_rank": 115
     },
     {
       "id": "260920-14",
@@ -7685,7 +7776,7 @@
       },
       "technical_depth_score": 80,
       "radar_score": 57,
-      "radar_rank": 115
+      "radar_rank": 116
     },
     {
       "id": "260920-15",
@@ -7753,7 +7844,7 @@
       },
       "technical_depth_score": 71,
       "radar_score": 54,
-      "radar_rank": 116
+      "radar_rank": 117
     },
     {
       "id": "260920-11",
@@ -7818,7 +7909,7 @@
       },
       "technical_depth_score": 71,
       "radar_score": 54,
-      "radar_rank": 117
+      "radar_rank": 118
     },
     {
       "id": "260920-04",
@@ -7887,7 +7978,7 @@
       },
       "technical_depth_score": 71,
       "radar_score": 54,
-      "radar_rank": 118
+      "radar_rank": 119
     },
     {
       "id": "260920-13",
@@ -7958,7 +8049,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 53,
-      "radar_rank": 119
+      "radar_rank": 120
     },
     {
       "id": "260919-08",
@@ -8028,7 +8119,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 53,
-      "radar_rank": 120
+      "radar_rank": 121
     },
     {
       "id": "260917-07",
@@ -8081,7 +8172,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 53,
-      "radar_rank": 121,
+      "radar_rank": 122,
       "sources": [
         {
           "source": "Pragativadi",
@@ -8157,7 +8248,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 122
+      "radar_rank": 123
     },
     {
       "id": "260918-09",
@@ -8224,7 +8315,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 123
+      "radar_rank": 124
     },
     {
       "id": "260917-01",
@@ -8293,7 +8384,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 51,
-      "radar_rank": 124
+      "radar_rank": 125
     },
     {
       "id": "260920-12",
@@ -8361,7 +8452,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 125
+      "radar_rank": 126
     },
     {
       "id": "260920-10",
@@ -8430,7 +8521,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 126
+      "radar_rank": 127
     },
     {
       "id": "260920-09",
@@ -8494,7 +8585,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 127
+      "radar_rank": 128
     },
     {
       "id": "260917-20",
@@ -8561,7 +8652,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 128
+      "radar_rank": 129
     },
     {
       "id": "260917-18",
@@ -8644,7 +8735,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 49,
-      "radar_rank": 129
+      "radar_rank": 130
     },
     {
       "id": "260917-25",
@@ -8712,7 +8803,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 48,
-      "radar_rank": 130
+      "radar_rank": 131
     },
     {
       "id": "260917-23",
@@ -8780,7 +8871,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 48,
-      "radar_rank": 131
+      "radar_rank": 132
     },
     {
       "id": "260917-09",
@@ -8829,7 +8920,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 48,
-      "radar_rank": 132,
+      "radar_rank": 133,
       "sources": [
         {
           "source": "tathya.in",
@@ -8903,7 +8994,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 47,
-      "radar_rank": 133
+      "radar_rank": 134
     },
     {
       "id": "260917-10",
@@ -8971,7 +9062,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 47,
-      "radar_rank": 134
+      "radar_rank": 135
     },
     {
       "id": "260917-15",
@@ -9011,7 +9102,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 46,
-      "radar_rank": 135,
+      "radar_rank": 136,
       "sources": [
         {
           "source": "scanx.trade",
@@ -9081,7 +9172,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 44,
-      "radar_rank": 136
+      "radar_rank": 137
     },
     {
       "id": "260918-16",
@@ -9141,7 +9232,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 137
+      "radar_rank": 138
     },
     {
       "id": "260918-09",
@@ -9201,7 +9292,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 138
+      "radar_rank": 139
     },
     {
       "id": "260920-16",
@@ -9276,7 +9367,7 @@
       },
       "technical_depth_score": 98,
       "radar_score": 65,
-      "radar_rank": 139
+      "radar_rank": 140
     },
     {
       "id": "260920-18",
@@ -9352,7 +9443,7 @@
       },
       "technical_depth_score": 80,
       "radar_score": 64,
-      "radar_rank": 140
+      "radar_rank": 141
     },
     {
       "id": "260917-27",
@@ -9418,7 +9509,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 53,
-      "radar_rank": 141
+      "radar_rank": 142
     },
     {
       "id": "260917-26",
@@ -9486,7 +9577,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 53,
-      "radar_rank": 142
+      "radar_rank": 143
     },
     {
       "id": "260920-17",
@@ -9552,7 +9643,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 143
+      "radar_rank": 144
     },
     {
       "id": "261227-20",
@@ -9616,7 +9707,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 144
+      "radar_rank": 145
     },
     {
       "id": "260917-33",
@@ -9681,7 +9772,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 145
+      "radar_rank": 146
     },
     {
       "id": "260917-18",
@@ -9747,7 +9838,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 146
+      "radar_rank": 147
     },
     {
       "id": "260920-19",
@@ -9815,7 +9906,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 44,
-      "radar_rank": 147
+      "radar_rank": 148
     },
     {
       "id": "260920-20",
@@ -9895,7 +9986,7 @@
       },
       "technical_depth_score": 100,
       "radar_score": 70,
-      "radar_rank": 148
+      "radar_rank": 149
     },
     {
       "id": "260920-06",
@@ -9981,7 +10072,7 @@
       },
       "technical_depth_score": 89,
       "radar_score": 70,
-      "radar_rank": 149
+      "radar_rank": 150
     },
     {
       "id": "260917-35",
@@ -10049,7 +10140,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 150
+      "radar_rank": 151
     },
     {
       "id": "260917-27",
@@ -10099,7 +10190,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 48,
-      "radar_rank": 151,
+      "radar_rank": 152,
       "sources": [
         {
           "source": "eetasia.com",
@@ -10181,7 +10272,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 47,
-      "radar_rank": 152
+      "radar_rank": 153
     },
     {
       "id": "260918-23",
@@ -10241,7 +10332,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 153
+      "radar_rank": 154
     },
     {
       "id": "260917-35",
@@ -10296,7 +10387,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 56,
-      "radar_rank": 154,
+      "radar_rank": 155,
       "sources": [
         {
           "source": "semivision",
@@ -10382,7 +10473,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 55,
-      "radar_rank": 155
+      "radar_rank": 156
     },
     {
       "id": "260917-32",
@@ -10434,7 +10525,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 156,
+      "radar_rank": 157,
       "sources": [
         {
           "source": "finance.biggo.com",
@@ -10482,7 +10573,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 157,
+      "radar_rank": 158,
       "sources": [
         {
           "source": "tradingview.com",
@@ -10546,7 +10637,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 55,
-      "radar_rank": 158,
+      "radar_rank": 159,
       "sources": [
         {
           "source": "The Economic Times",
@@ -10604,7 +10695,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 159,
+      "radar_rank": 160,
       "sources": [
         {
           "source": "电子工程专辑",
@@ -10663,7 +10754,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 160,
+      "radar_rank": 161,
       "sources": [
         {
           "source": "Inspenet",
@@ -10728,7 +10819,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 40,
-      "radar_rank": 161
+      "radar_rank": 162
     },
     {
       "id": "260920-24",
@@ -10799,7 +10890,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 162
+      "radar_rank": 163
     },
     {
       "id": "260917-40",
@@ -10846,7 +10937,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 44,
-      "radar_rank": 163,
+      "radar_rank": 164,
       "sources": [
         {
           "source": "IndexBox",
@@ -10929,7 +11020,7 @@
       },
       "technical_depth_score": 89,
       "radar_score": 63,
-      "radar_rank": 164
+      "radar_rank": 165
     },
     {
       "id": "260919-21",
@@ -10999,7 +11090,7 @@
       },
       "technical_depth_score": 89,
       "radar_score": 61,
-      "radar_rank": 165
+      "radar_rank": 166
     },
     {
       "id": "261204-21",
@@ -11066,7 +11157,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 51,
-      "radar_rank": 166
+      "radar_rank": 167
     },
     {
       "id": "260919-22",
@@ -11136,7 +11227,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 167
+      "radar_rank": 168
     },
     {
       "id": "260920-26",
@@ -11207,7 +11298,7 @@
       },
       "technical_depth_score": 98,
       "radar_score": 63,
-      "radar_rank": 168
+      "radar_rank": 169
     },
     {
       "id": "260920-27",
@@ -11283,7 +11374,7 @@
       },
       "technical_depth_score": 98,
       "radar_score": 64,
-      "radar_rank": 169
+      "radar_rank": 170
     },
     {
       "id": "260920-28",
@@ -11357,7 +11448,7 @@
       },
       "technical_depth_score": 80,
       "radar_score": 57,
-      "radar_rank": 170
+      "radar_rank": 171
     },
     {
       "id": "260920-29",
@@ -11427,7 +11518,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 171
+      "radar_rank": 172
     },
     {
       "id": "260918-33",
@@ -11489,7 +11580,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 172
+      "radar_rank": 173
     },
     {
       "id": "260920-31",
@@ -11558,7 +11649,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 53,
-      "radar_rank": 173
+      "radar_rank": 174
     },
     {
       "id": "260920-30",
@@ -11626,7 +11717,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 174
+      "radar_rank": 175
     },
     {
       "id": "260920-32",
@@ -11702,7 +11793,7 @@
       },
       "technical_depth_score": 89,
       "radar_score": 63,
-      "radar_rank": 175
+      "radar_rank": 176
     },
     {
       "id": "260918-36",
@@ -11761,7 +11852,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 176
+      "radar_rank": 177
     },
     {
       "id": "260918-37",
@@ -11830,7 +11921,7 @@
       },
       "technical_depth_score": 71,
       "radar_score": 54,
-      "radar_rank": 177
+      "radar_rank": 178
     },
     {
       "id": "260920-33",
@@ -11901,7 +11992,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 56,
-      "radar_rank": 178
+      "radar_rank": 179
     },
     {
       "id": "260918-38",
@@ -11961,7 +12052,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 43,
-      "radar_rank": 179
+      "radar_rank": 180
     },
     {
       "id": "261209-20",
@@ -12027,7 +12118,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 180
+      "radar_rank": 181
     },
     {
       "id": "261216-20",
@@ -12094,7 +12185,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 46,
-      "radar_rank": 181
+      "radar_rank": 182
     },
     {
       "id": "260920-05",
@@ -12177,7 +12268,7 @@
       },
       "technical_depth_score": 98,
       "radar_score": 68,
-      "radar_rank": 182
+      "radar_rank": 183
     },
     {
       "id": "260920-35",
@@ -12251,7 +12342,7 @@
       },
       "technical_depth_score": 71,
       "radar_score": 54,
-      "radar_rank": 183
+      "radar_rank": 184
     },
     {
       "id": "260919-32",
@@ -12329,7 +12420,7 @@
       },
       "technical_depth_score": 62,
       "radar_score": 52,
-      "radar_rank": 184
+      "radar_rank": 185
     },
     {
       "id": "260920-01",
@@ -12406,7 +12497,7 @@
       },
       "technical_depth_score": 100,
       "radar_score": 65,
-      "radar_rank": 185
+      "radar_rank": 186
     },
     {
       "id": "260920-36",
@@ -12488,7 +12579,7 @@
       },
       "technical_depth_score": 80,
       "radar_score": 64,
-      "radar_rank": 186
+      "radar_rank": 187
     },
     {
       "id": "260920-37",
@@ -12570,7 +12661,7 @@
       },
       "technical_depth_score": 100,
       "radar_score": 69,
-      "radar_rank": 187
+      "radar_rank": 188
     },
     {
       "id": "261228-18",
@@ -12635,7 +12726,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 188
+      "radar_rank": 189
     },
     {
       "id": "261209-22",
@@ -12702,7 +12793,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 46,
-      "radar_rank": 189
+      "radar_rank": 190
     },
     {
       "id": "261220-21",
@@ -12767,7 +12858,7 @@
       },
       "technical_depth_score": 35,
       "radar_score": 46,
-      "radar_rank": 190
+      "radar_rank": 191
     },
     {
       "id": "260920-38",
@@ -12845,7 +12936,7 @@
       },
       "technical_depth_score": 89,
       "radar_score": 59,
-      "radar_rank": 191
+      "radar_rank": 192
     },
     {
       "id": "260919-37",
@@ -12924,7 +13015,7 @@
       },
       "technical_depth_score": 80,
       "radar_score": 59,
-      "radar_rank": 192
+      "radar_rank": 193
     },
     {
       "id": "260919-36",
@@ -13005,7 +13096,7 @@
       },
       "technical_depth_score": 80,
       "radar_score": 56,
-      "radar_rank": 193
+      "radar_rank": 194
     },
     {
       "id": "261204-03",
@@ -13072,7 +13163,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 51,
-      "radar_rank": 194
+      "radar_rank": 195
     },
     {
       "id": "260917-04",
@@ -13142,7 +13233,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 195
+      "radar_rank": 196
     },
     {
       "id": "261215-24",
@@ -13212,7 +13303,7 @@
       },
       "technical_depth_score": 44,
       "radar_score": 48,
-      "radar_rank": 196
+      "radar_rank": 197
     },
     {
       "id": "260917-05",
@@ -13282,7 +13373,7 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 197
+      "radar_rank": 198
     },
     {
       "id": "261204-25",
@@ -13348,51 +13439,50 @@
       },
       "technical_depth_score": 44,
       "radar_score": 48,
-      "radar_rank": 198
+      "radar_rank": 199
     }
   ],
   "directions": {
-    "GaN与SiC器件及变换器": [
-      "261229-01",
-      "261229-04",
-      "261229-05",
-      "261229-09"
+    "800V直流与AI数据中心": [
+      "261229-16",
+      "261229-18"
     ],
-    "半导体测试与PLM数据连接": [
-      "261229-02",
-      "261229-04",
-      "261229-10"
+    "构网型储能与黑启动": [
+      "261229-13",
+      "261229-17"
     ],
-    "汽车照明功能安全": [
-      "261229-06"
+    "碳化硅与氮化镓供应链": [
+      "261229-12",
+      "261229-14"
     ],
-    "电动汽车与电力电子业务合作": [
-      "261229-03"
+    "半导体测试": [
+      "261229-11"
     ],
-    "无源与电阻器件": [
-      "261229-05",
-      "261229-08"
-    ],
-    "企业财务": [
-      "261229-07"
-    ],
-    "宽禁带半导体与先进封装": "Micron与Wolfspeed的6亿美元协议涉及300毫米SiC开发、GaN合作和先进封装扩展。",
-    "AI数据中心供电": "STMicroelectronics摘要讨论800 V AI数据中心中的GaN与SiC选择；另有摘要称中国部署“全球首个”800伏直流供电系统，以及800 VDC数据中心供电架构市场预测。",
-    "构网型储能与黑启动": "Sineng Electric摘要称以构网技术实现330 MW燃煤机组黑启动；Sungrow摘要称获得澳大利亚Hazelwood BESS 2的PCS与BESS订单，标题提到推进构网型储能。",
-    "固态变压器": "BNEF小组讨论摘要称AI数据中心热潮推动对新兴固态变压器技术的兴趣。",
-    "变电站电磁场": "文章比较高压与低压/中压变电站的极低频电磁场，并讨论暴露监管与缓解措施。"
+    "变电站电磁场": [
+      "261229-15"
+    ]
   },
   "observations": [
-    "多条事件仅依据RSS订阅摘要，未抓取全文，技术细节与结论有限。",
-    "GaN与SiC相关条目集中在变换器功率密度、直流母线电容、800-V AI数据中心与反激参考设计等主题。",
-    "企业并购与合资条目涉及PLM数据连接、半导体测试与电动汽车电力电子业务。",
-    "多条事件仅依据订阅摘要而非全文，技术细节有限。",
-    "“全球首个”等表述仅作为来源声称保留。",
-    "市场预测数据仅作为来源声称保留。"
+    "多条事件仅依据RSS订阅摘要，未提供全文细节。",
+    "800 VDC数据中心供电架构在部署与市场预测两条摘要中均有出现。",
+    "构网型技术分别出现在燃煤机组黑启动和BESS订单摘要中。",
+    "SiC与GaN相关摘要涉及开发合作和晶圆制造协议。"
   ],
-  "quality_notes": "多条事件为RSS摘要，未获取全文；技术参数、拓扑、控制与产业化细节以SOURCE_TEXT明确内容为限。",
-  "daily_summary": "2026-12-29 今日技术简报：共 0 条已验证事件。该时间范围暂无已验证事件。",
-  "daily_highlights": [],
+  "quality_notes": "除261229-15为全文外，其余事件均为RSS摘要，事实边界限于摘要明确内容；企业或媒体声称已按来源声称标注。",
+  "daily_summary": "2026-12-29 今日技术简报：共 1 条已验证事件。来源构成：国际资讯1条。重点条目：High-Current Motor Drives in Compact Humanoid Joints。技术观察：Power Electronics News：缩小逆变器不会降低相电流",
+  "daily_highlights": [
+    {
+      "rank": 1,
+      "title": "High-Current Motor Drives in Compact Humanoid Joints",
+      "source_type": "国际资讯",
+      "source": "Power Electronics News",
+      "published_date": "2026-12-29",
+      "radar_score": 53,
+      "relevance_score": 44,
+      "heat_score": 74,
+      "link": "https://www.powerelectronicsnews.com/high-current-motor-drives-in-compact-humanoid-joints/"
+    }
+  ],
   "daily_focus": [
     {
       "topic": "SiC/GaN",
@@ -13420,16 +13510,19 @@
     }
   ],
   "daily_stats": {
-    "event_count": 198,
-    "today_count": 0,
-    "today_source_types": {},
+    "event_count": 199,
+    "today_count": 1,
+    "today_source_types": {
+      "国际资讯": 1
+    },
     "yesterday_count": 3,
-    "seven_day_count": 10,
+    "seven_day_count": 11,
     "source_types": {
-      "国际资讯": 195,
+      "国际资讯": 196,
       "国内资讯": 3
     },
     "dates": {
+      "2026-12-29": 1,
       "2026-12-28": 3,
       "2026-12-25": 2,
       "2026-12-24": 2,
@@ -13504,7 +13597,7 @@
       "2026-01-29": 1,
       "2026-01-27": 1
     },
-    "scored_events": 198
+    "scored_events": 199
   },
   "scoring_note": "热度为可解释的站内信号分数（发布时间新鲜度、多源出现、来源权威度）；相关度为与预设电力电子技术重点方向及技术信息密度的匹配分数，不代表外部平台热搜排名。",
   "history_count": 198,
