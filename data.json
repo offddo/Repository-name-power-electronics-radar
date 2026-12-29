@@ -1,7 +1,7 @@
 {
   "schema_version": "3.4",
-  "updated": "2026-12-29T22:16:30.841067+08:00",
-  "report_date": "2026-12-29",
+  "updated": "2026-12-30T06:57:17.210073+08:00",
+  "report_date": "2026-12-30",
   "event_count": 199,
   "events": [
     {
@@ -13,8 +13,8 @@
       "link": "https://www.powerelectronicsnews.com/high-current-motor-drives-in-compact-humanoid-joints/",
       "category": [],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要指出，缩小逆变器并不会降低相电流，因此人形机器人关节驱动器需要处理集中产生的损耗和热量。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确涉及人形机器人关节中的高电流电机驱动器。其核心表述是：缩小逆变器尺寸不会降低相电流。因此，关节驱动器必须管理集中损耗与热量。摘要未给出具体器件、拓扑、参数或实验数据。",
+      "plain_summary": "文章指出，人形机器人关节中的逆变器即使做得更小，相电流也不会随之降低。因此，紧凑关节驱动需要处理集中产生的损耗和热量。该条仅依据订阅摘要，未包含全文细节。",
+      "technical_summary": "SOURCE_TEXT明确讨论人形机器人关节中的高电流电机驱动。其核心论点是：缩小逆变器尺寸并不会降低相电流。由此，紧凑型关节驱动必须管理集中损耗与热量。摘要未给出具体器件、拓扑、参数或实验数据。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -34,13 +34,13 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "缩小逆变器不会降低相电流",
-          "人形机器人关节驱动器必须管理集中损耗和热量"
+          "缩小逆变器尺寸不会降低相电流。",
+          "人形机器人关节驱动必须管理集中损耗和热量。"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "具体器件、拓扑、参数、实验与产业化信息"
+          "具体器件、拓扑、参数与实验数据未在摘要中出现。"
         ]
       },
       "sources": [],
@@ -76,8 +76,8 @@
         "gan"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称，飞跨电容多电平变换器通过低压GaN开关、主动均衡和夹层布局提升功率密度。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确讨论飞跨电容多电平变换器。其提升功率密度的要素包括低压GaN开关、主动均衡以及夹层布局。摘要未给出电压、功率、开关频率、效率或实验数据。",
+      "plain_summary": "文章讨论飞跨电容多电平变换器如何提升功率密度。摘要提到低压GaN开关、主动均衡和夹层布局。该条仅依据订阅摘要，未包含全文细节。",
+      "technical_summary": "SOURCE_TEXT明确涉及飞跨电容多电平变换器。摘要称其通过低压GaN开关、主动均衡和夹层布局获得功率密度提升。摘要未给出电压等级、功率、开关频率、效率或实验数据。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -97,12 +97,12 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "飞跨电容多电平变换器通过低压GaN开关、主动均衡和夹层布局提升功率密度"
+          "飞跨电容多电平变换器通过低压GaN开关、主动均衡和夹层布局获得功率密度提升。"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "具体电压、功率、开关频率、效率与实验数据"
+          "电压等级、功率、开关频率、效率与实验数据未在摘要中出现。"
         ]
       },
       "sources": [],
@@ -199,8 +199,8 @@
       "link": "https://www.powerelectronicsnews.com/renesas-acquires-aras-to-connect-design-and-manufacturing-data/",
       "category": [],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称，Renesas计划以22.5亿美元收购Aras，以扩展其PLM产品组合，并连接设计、工程和制造数据。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确涉及Renesas计划收购Aras，交易金额为22.5亿美元。该计划旨在扩展PLM产品组合，并连接设计、工程与制造数据。摘要未涉及电力电子器件、拓扑或性能参数。",
+      "plain_summary": "Renesas计划以22.5亿美元收购Aras。摘要称此举将扩展其PLM产品组合，并连接设计、工程与制造数据。该条仅依据订阅摘要，未包含全文细节。",
+      "technical_summary": "SOURCE_TEXT明确为Renesas计划收购Aras，金额为22.5亿美元。摘要称该交易将扩展Renesas的PLM产品组合，并连接设计、工程与制造数据。摘要未涉及电力电子器件、拓扑或性能参数。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -215,18 +215,18 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "Renesas计划收购Aras",
-        "target": "扩展PLM产品组合并连接设计、工程和制造数据"
+        "status": "Renesas计划以22.5亿美元收购Aras，扩展PLM产品组合并连接设计、工程与制造数据。",
+        "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "Renesas计划以22.5亿美元收购Aras",
-          "该计划旨在扩展PLM产品组合并连接设计、工程和制造数据"
+          "Renesas计划以22.5亿美元收购Aras。",
+          "该交易将扩展Renesas的PLM产品组合，并连接设计、工程与制造数据。"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "交易完成时间与后续整合细节"
+          "交易完成时间与监管审批情况未在摘要中出现。"
         ]
       },
       "sources": [],
@@ -252,7 +252,7 @@
       "radar_rank": 4
     },
     {
-      "id": "261229-05",
+      "id": "261229-04",
       "title": "Diodes Expands into Semiconductor Testing with ElevATE, ST on GaN and SiC for 800-V AI Data Centers, Semi-Superjunction SiC Devices for Higher Efficiency: Power Electronics Week Insights",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -264,10 +264,10 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要为每周文章汇总，提及Diodes通过ElevATE扩展半导体测试业务、ST面向800 V AI数据中心的GaN与SiC，以及用于提高效率的半超结SiC器件。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要提及Diodes通过ElevATE扩展半导体测试业务。摘要还提及ST面向800 V AI数据中心的GaN与SiC，以及用于提高效率的半超结SiC器件。摘要未给出具体拓扑、参数、实验或产业化细节。",
+      "plain_summary": "这是一条每周资讯汇总，摘要提到Diodes通过ElevATE扩展半导体测试业务、ST面向800-V AI数据中心的GaN与SiC，以及半超结SiC器件。该条仅依据订阅摘要而非全文，未包含各条目的具体细节。",
+      "technical_summary": "SOURCE_TEXT为RSS摘要，明确列出本周资讯主题：Diodes通过ElevATE扩展半导体测试业务；ST涉及面向800-V AI数据中心的GaN与SiC；半超结SiC器件用于提升效率。摘要未给出器件参数、拓扑、实验或产业化细节。",
       "technical": {
-        "voltage": "800 V（AI数据中心相关表述）",
+        "voltage": "800 V（ST面向AI数据中心的GaN与SiC主题）",
         "power": "",
         "topology": "",
         "device": "GaN、SiC、半超结SiC器件",
@@ -285,14 +285,14 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "Diodes通过ElevATE扩展半导体测试业务",
-          "ST涉及面向800 V AI数据中心的GaN与SiC",
-          "半超结SiC器件用于提高效率"
+          "摘要列出Diodes通过ElevATE扩展半导体测试业务。",
+          "摘要列出ST涉及面向800-V AI数据中心的GaN与SiC。",
+          "摘要列出半超结SiC器件用于提升效率。"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "具体拓扑、参数、实验与产业化细节"
+          "各条目的器件参数、拓扑、实验与产业化细节未在摘要中出现。"
         ]
       },
       "sources": [],
@@ -321,7 +321,7 @@
       "radar_rank": 5
     },
     {
-      "id": "261229-06",
+      "id": "261229-05",
       "title": "Why DC-Link Capacitor Film Is Becoming a Limit in SiC and GaN Converters",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -332,13 +332,13 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称，Peak Nano认为高压SiC和GaN变换器会给BOPP直流母线薄膜电容带来压力，并倾向于纳米层替代方案。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确涉及高压SiC和GaN变换器中的直流母线电容薄膜。Peak Nano的观点是，这类变换器会给BOPP直流母线薄膜带来压力，并倾向于纳米层替代方案。摘要未给出具体参数或实验数据。",
+      "plain_summary": "Peak Nano认为，高压SiC和GaN变换器会给BOPP直流母线薄膜电容带来压力。摘要称其更看好纳米层状替代方案。该条仅依据订阅摘要，未包含全文细节。",
+      "technical_summary": "SOURCE_TEXT明确为Peak Nano的观点：高压SiC和GaN变换器使BOPP直流母线薄膜电容承受压力，因而更倾向于纳米层状替代方案。摘要未给出电压、功率、频率或实验数据。",
       "technical": {
         "voltage": "",
         "power": "",
         "topology": "",
-        "device": "SiC、GaN变换器；BOPP直流母线薄膜电容",
+        "device": "BOPP直流母线薄膜电容、纳米层状替代方案",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
@@ -353,15 +353,15 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "Peak Nano认为高压SiC和GaN变换器会给BOPP直流母线薄膜带来压力",
-          "Peak Nano倾向于纳米层替代方案"
+          "Peak Nano认为高压SiC和GaN变换器使BOPP直流母线薄膜电容承受压力。",
+          "Peak Nano更倾向于纳米层状替代方案。"
         ],
         "source_claims": [
-          "Peak Nano认为纳米层替代方案更受青睐"
+          "Peak Nano主张高压SiC和GaN变换器对BOPP直流母线薄膜电容构成压力，并看好纳米层状替代方案。"
         ],
         "inferences": [],
         "unknowns": [
-          "具体参数与实验数据"
+          "电压、功率、频率与实验数据未在摘要中出现。"
         ]
       },
       "sources": [],
@@ -389,7 +389,7 @@
       "radar_rank": 6
     },
     {
-      "id": "261229-07",
+      "id": "261229-06",
       "title": "NOVOSENSE LED Drivers Achieve ASIL B Functional Safety Certification",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -397,8 +397,8 @@
       "link": "https://www.powerelectronicsnews.com/novosense-led-drivers-achieve-asil-b-functional-safety-certification/",
       "category": [],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称，NOVOSENSE的LED驱动器获得ASIL B功能安全认证，结合多通道控制与故障安全功能，面向安全关键型汽车照明。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确涉及NOVOSENSE的LED驱动器获得ASIL B功能安全认证。该驱动器结合多通道控制与故障安全功能，面向安全关键型汽车照明。摘要未给出具体电气参数或拓扑。",
+      "plain_summary": "NOVOSENSE的LED驱动器获得ASIL B功能安全认证。摘要称这些驱动器结合多通道控制与故障安全特性，面向安全关键型汽车照明。该条仅依据订阅摘要，未包含全文细节。",
+      "technical_summary": "SOURCE_TEXT明确为NOVOSENSE的LED驱动器获得ASIL B功能安全认证。摘要称其结合多通道控制与故障安全特性，用于安全关键型汽车照明。摘要未给出电压、功率、拓扑或实验数据。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -408,24 +408,23 @@
         "efficiency": "",
         "power_density": "",
         "isolation": "",
-        "control": "多通道控制、故障安全功能",
+        "control": "多通道控制、故障安全特性",
         "application": "安全关键型汽车照明"
       },
       "industrialization": {
-        "stage": "未知",
-        "status": "获得ASIL B功能安全认证",
+        "stage": "产品发布",
+        "status": "NOVOSENSE的LED驱动器获得ASIL B功能安全认证。",
         "target": "安全关键型汽车照明"
       },
       "evidence": {
         "confirmed_facts": [
-          "NOVOSENSE的LED驱动器获得ASIL B功能安全认证",
-          "该驱动器结合多通道控制与故障安全功能",
-          "应用面向安全关键型汽车照明"
+          "NOVOSENSE的LED驱动器获得ASIL B功能安全认证。",
+          "这些驱动器结合多通道控制与故障安全特性，用于安全关键型汽车照明。"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "具体电气参数与拓扑"
+          "电压、功率、拓扑与实验数据未在摘要中出现。"
         ]
       },
       "sources": [],
@@ -451,7 +450,7 @@
       "radar_rank": 7
     },
     {
-      "id": "261229-08",
+      "id": "261229-07",
       "title": "【Bestec Power Electronics FY2026 Q3 Earnings Call】NT$25.35 Million in Non-Operating Income Still Can't Offset NT$20.22 Million Tax Expense; Loss Per Share of NT$0.07 on Revenue of Just NT$1.39 Million - finance.biggo.com",
       "source_type": "国际资讯",
       "primary_source": "finance.biggo.com",
@@ -459,8 +458,8 @@
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kUHA1QVUxLW5HNk12OTI5QzdESV82V2ppbnJ0ZTRELUVhbDAyaVc3OEFWS2V4VDNrTzVkSnA4LUE1enZKQnZpWkt6VTl1SmdqbUVwTUFIWmlJNk8xUzdadUx3?oc=5&hl=en-US&gl=US&ceid=US:en",
       "category": [],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称，Bestec Power Electronics在FY2026第三季度业绩电话会相关报道中，非营业收入为2535万新台币，仍未能抵消2022万新台币的税费，每股亏损0.07新台币，营收仅为139万新台币。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要仅涉及Bestec Power Electronics的FY2026第三季度财务数据：非营业收入2535万新台币、税费2022万新台币、每股亏损0.07新台币、营收139万新台币。摘要未涉及电力电子技术、器件或产品信息。",
+      "plain_summary": "Bestec Power Electronics的FY2026第三季度业绩电话会摘要显示，非营业收入为2535万新台币，仍未能抵消2022万新台币的税费。摘要称营收仅为139万新台币，每股亏损0.07新台币。该条仅依据订阅摘要，未包含全文细节。",
+      "technical_summary": "SOURCE_TEXT为Bestec Power Electronics FY2026第三季度业绩电话会摘要。摘要列出非营业收入2535万新台币、税费2022万新台币、营收139万新台币、每股亏损0.07新台币。摘要未涉及电力电子器件、拓扑或性能参数。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -480,15 +479,15 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "非营业收入为2535万新台币",
-          "税费为2022万新台币",
-          "每股亏损0.07新台币",
-          "营收为139万新台币"
+          "非营业收入为2535万新台币。",
+          "税费为2022万新台币。",
+          "营收为139万新台币。",
+          "每股亏损0.07新台币。"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "电力电子技术、器件或产品信息"
+          "电力电子器件、拓扑与性能参数未在摘要中出现。"
         ]
       },
       "sources": [],
@@ -514,7 +513,7 @@
       "radar_rank": 8
     },
     {
-      "id": "261229-10",
+      "id": "261229-09",
       "title": "STMicroelectronics Unveils 50W Flyback Reference Design",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -524,12 +523,12 @@
         "gan"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称，STMicroelectronics发布50 W反激式参考设计，结合700 V GaN开关与平面变压器，用于高效LED电源转换。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确涉及STMicroelectronics的50 W反激式参考设计。该设计结合700 V GaN开关与平面变压器，用于LED电源转换。摘要未给出开关频率、效率或实验数据。",
+      "plain_summary": "STMicroelectronics发布50W反激参考设计。摘要称该设计结合700V GaN开关与平面变压器，用于高效LED电源转换。该条仅依据订阅摘要，未包含全文细节。",
+      "technical_summary": "SOURCE_TEXT明确为STMicroelectronics的50W反激参考设计。该设计结合700V GaN开关与平面变压器，用于LED电源转换。摘要未给出开关频率、效率数值或实验数据。",
       "technical": {
         "voltage": "700 V（GaN开关）",
         "power": "50 W",
-        "topology": "反激式",
+        "topology": "反激",
         "device": "700 V GaN开关、平面变压器",
         "switching_frequency": "",
         "efficiency": "",
@@ -540,19 +539,19 @@
       },
       "industrialization": {
         "stage": "产品发布",
-        "status": "发布50 W反激式参考设计",
+        "status": "STMicroelectronics发布50W反激参考设计。",
         "target": "LED电源转换"
       },
       "evidence": {
         "confirmed_facts": [
-          "STMicroelectronics发布50 W反激式参考设计",
-          "该设计结合700 V GaN开关与平面变压器",
-          "用于LED电源转换"
+          "STMicroelectronics发布50W反激参考设计。",
+          "该设计结合700V GaN开关与平面变压器。",
+          "该设计用于LED电源转换。"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "开关频率、效率与实验数据"
+          "开关频率、效率数值与实验数据未在摘要中出现。"
         ]
       },
       "sources": [],
@@ -580,7 +579,7 @@
       "radar_rank": 9
     },
     {
-      "id": "261229-09",
+      "id": "261229-08",
       "title": "Vishay Introduces High-Precision Thin-Film Resistor",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -588,13 +587,13 @@
       "link": "https://www.powerelectronicsnews.com/vishay-introduces-high-precision-thin-film-resistor/",
       "category": [],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称，Vishay推出高精度薄膜电阻，在1206封装中可提供最高2 W功率，并具有严格公差和长期电阻稳定性。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确涉及Vishay推出的高精度薄膜电阻。该电阻在1206封装中可提供最高2 W功率，并具有严格公差和长期电阻稳定性。摘要未给出具体阻值、温度系数或应用场景。",
+      "plain_summary": "Vishay推出高精度薄膜电阻。摘要称该电阻在1206封装中可提供最高2W功率，并具有严格公差与长期阻值稳定性。该条仅依据订阅摘要，未包含全文细节。",
+      "technical_summary": "SOURCE_TEXT明确为Vishay推出高精度薄膜电阻。摘要称其在1206封装中可提供最高2W功率，并具有严格公差与长期阻值稳定性。摘要未给出具体阻值、温度系数或应用场景。",
       "technical": {
         "voltage": "",
         "power": "最高2 W",
         "topology": "",
-        "device": "高精度薄膜电阻",
+        "device": "薄膜电阻",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
@@ -604,19 +603,19 @@
       },
       "industrialization": {
         "stage": "产品发布",
-        "status": "推出高精度薄膜电阻",
+        "status": "Vishay推出高精度薄膜电阻。",
         "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "Vishay推出高精度薄膜电阻",
-          "该电阻在1206封装中可提供最高2 W功率",
-          "具有严格公差和长期电阻稳定性"
+          "Vishay推出高精度薄膜电阻。",
+          "该电阻在1206封装中可提供最高2W功率。",
+          "该电阻具有严格公差与长期阻值稳定性。"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "具体阻值、温度系数与应用场景"
+          "具体阻值、温度系数与应用场景未在摘要中出现。"
         ]
       },
       "sources": [],
@@ -642,7 +641,7 @@
       "radar_rank": 10
     },
     {
-      "id": "261229-11",
+      "id": "261229-10",
       "title": "Diodes’ Acquisition of ElevATE Expands Its Portfolio into Semiconductor Testing",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -650,13 +649,13 @@
       "link": "https://www.powerelectronicsnews.com/diodes-acquisition-of-elevate-expands-its-portfolio-into-semiconductor-testing/",
       "category": [],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称，Diodes收购ElevATE后，其产品组合新增用于自动化半导体测试设备的引脚电子、PMU和DPS集成电路。摘要未披露交易金额、时间表或产品性能细节。",
-      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确，Diodes通过收购ElevATE增加引脚电子、PMU和DPS ICs三类产品。这些器件被描述为用于自动化半导体测试设备。摘要未给出具体器件型号、电气参数、拓扑或控制方案。",
+      "plain_summary": "Diodes收购ElevATE，将产品组合扩展至半导体测试领域。摘要称此次收购增加了用于自动化半导体测试设备的引脚电子、PMU和DPS IC。该条仅依据订阅摘要，未包含全文细节。",
+      "technical_summary": "SOURCE_TEXT明确为Diodes收购ElevATE，将产品组合扩展至半导体测试。摘要称此次收购增加了引脚电子、PMU和DPS IC，这些器件用于自动化半导体测试设备。摘要未给出交易金额、时间或具体产品参数。",
       "technical": {
         "voltage": "",
         "power": "",
         "topology": "",
-        "device": "引脚电子、PMU、DPS ICs",
+        "device": "引脚电子、PMU、DPS IC",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
@@ -666,22 +665,18 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "摘要称Diodes收购ElevATE并扩展半导体测试产品组合",
-        "target": ""
+        "status": "Diodes收购ElevATE，将产品组合扩展至半导体测试领域。",
+        "target": "自动化半导体测试设备"
       },
       "evidence": {
         "confirmed_facts": [
-          "本条仅依据订阅摘要而非全文",
-          "摘要称Diodes收购ElevATE",
-          "摘要称该收购增加引脚电子、PMU和DPS ICs",
-          "摘要称这些IC用于自动化半导体测试设备"
+          "Diodes收购ElevATE，将产品组合扩展至半导体测试领域。",
+          "此次收购增加了用于自动化半导体测试设备的引脚电子、PMU和DPS IC。"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "交易金额",
-          "交易完成时间",
-          "具体产品型号与参数"
+          "交易金额、时间与具体产品参数未在摘要中出现。"
         ]
       },
       "sources": [],
@@ -776,7 +771,7 @@
       "radar_rank": 12
     },
     {
-      "id": "261229-12",
+      "id": "261229-11",
       "title": "Micron and Wolfspeed Announce $600M Semiconductor Deal",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -786,14 +781,14 @@
         "gan",
         "sic"
       ],
-      "importance": "重点",
-      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称，Micron与Wolfspeed达成6亿美元协议，计划开展300毫米SiC开发、GaN合作以及先进封装扩展。摘要未说明协议期限、产能或项目进度。",
-      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确，Micron与Wolfspeed的6亿美元协议涉及300 mm SiC开发、GaN合作和先进封装扩展。摘要未给出器件结构、工艺节点、电气参数或量产时间。",
+      "importance": "一般",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称，美光与Wolfspeed计划通过一项6亿美元协议，推进300毫米碳化硅开发、氮化镓合作以及先进封装扩展。摘要未披露协议的具体执行安排或时间表。",
+      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确提到Micron与Wolfspeed计划开展300 mm SiC开发。双方还计划进行GaN合作，并扩展先进封装。上述内容通过一项6亿美元协议推进。摘要未给出器件参数、拓扑、控制方式或性能指标。",
       "technical": {
         "voltage": "",
         "power": "",
         "topology": "",
-        "device": "SiC、GaN",
+        "device": "300 mm SiC；GaN",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
@@ -803,22 +798,19 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "摘要称双方计划开展300 mm SiC开发、GaN合作和先进封装扩展",
-        "target": ""
+        "status": "摘要称双方计划通过6亿美元协议推进300 mm SiC开发、GaN合作和先进封装扩展",
+        "target": "300 mm SiC开发；GaN合作；先进封装扩展"
       },
       "evidence": {
-        "confirmed_facts": [
-          "本条仅依据订阅摘要而非全文",
-          "摘要称Micron与Wolfspeed达成6亿美元协议",
-          "摘要称计划包括300 mm SiC开发、GaN合作和先进封装扩展"
+        "confirmed_facts": [],
+        "source_claims": [
+          "Micron与Wolfspeed计划通过6亿美元协议推进300 mm SiC开发、GaN合作和先进封装扩展"
         ],
-        "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "协议期限",
-          "产能规划",
-          "项目进度",
-          "具体器件与工艺参数"
+          "协议执行安排",
+          "时间表",
+          "具体技术参数"
         ]
       },
       "sources": [],
@@ -3410,7 +3402,7 @@
       "radar_rank": 51
     },
     {
-      "id": "261229-13",
+      "id": "261229-12",
       "title": "Sineng Electric enables Black Start of 330 MW coal-fired generating unit with grid-forming technology - Energy-Storage.News",
       "source_type": "国际资讯",
       "primary_source": "Energy-Storage.News",
@@ -3419,9 +3411,9 @@
       "category": [
         "gfm"
       ],
-      "importance": "重点",
-      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称，Sineng Electric利用构网型技术实现了330 MW燃煤发电机组的黑启动。摘要未说明储能配置、控制细节或现场验证条件。",
-      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确，Sineng Electric以构网型技术实现330 MW燃煤发电机组的黑启动。摘要未给出变流器拓扑、控制算法、电压等级或储能容量。",
+      "importance": "一般",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称，Sineng Electric利用构网型技术实现了330 MW燃煤发电机组的黑启动。摘要未提供项目地点、设备配置或运行细节。",
+      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确提到Sineng Electric与构网型技术，并称其实现了330 MW燃煤发电机组的黑启动。摘要未给出变流器拓扑、控制策略、电压等级或效率等参数。",
       "technical": {
         "voltage": "",
         "power": "330 MW燃煤发电机组",
@@ -3432,26 +3424,24 @@
         "power_density": "",
         "isolation": "",
         "control": "构网型技术",
-        "application": "燃煤发电机组黑启动"
+        "application": "330 MW燃煤发电机组黑启动"
       },
       "industrialization": {
         "stage": "未知",
-        "status": "摘要称Sineng Electric实现330 MW燃煤发电机组黑启动",
-        "target": ""
+        "status": "摘要称Sineng Electric利用构网型技术实现330 MW燃煤发电机组黑启动",
+        "target": "330 MW燃煤发电机组黑启动"
       },
       "evidence": {
-        "confirmed_facts": [
-          "本条仅依据订阅摘要而非全文",
-          "摘要称Sineng Electric利用构网型技术实现330 MW燃煤发电机组黑启动"
+        "confirmed_facts": [],
+        "source_claims": [
+          "Sineng Electric利用构网型技术实现330 MW燃煤发电机组黑启动"
         ],
-        "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "储能配置",
-          "变流器拓扑",
-          "控制算法",
-          "电压等级",
-          "现场验证条件"
+          "项目地点",
+          "设备配置",
+          "运行细节",
+          "技术参数"
         ]
       },
       "sources": [],
@@ -3751,18 +3741,18 @@
       "radar_rank": 56
     },
     {
-      "id": "261229-14",
+      "id": "261229-13",
       "title": "India Moves Upstream: How the $141M CUMI-Infineon Silicon Carbide Wafer Manufacturing Deal Reshapes Global Power Electronics - Bisinfotech",
       "source_type": "国际资讯",
       "primary_source": "Bisinfotech",
       "published_at": "2026-12-11T08:00:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQV3VhbFFYX1lyand4VXlvaEFwV1Q3X3BKUGVKQ3Vscm1xWmQ3V2ltaGZXbk81ajNNSng4cFZ0dHYwM2NCUVZNbTV0cmJUTjdOMXpEODRvRTBLeUxQOFMyUXEwM0hvODVRNXlBaGpwMVV6M1p4SGFRODRLaXhhZjQyNDh2UTdDU0NWOFdXSTFpZFRFU3ktWW9BWk4xcENJaG9mb0VRcFEtRUFOanpfRTBZRGFFLTNzcWU2TTY4M2tpMUdhUElZYUhsbFcxY3JmZi1LZzNYNGdybmZTSE0yUnRXN25tSmEydw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQV3VhbFFYX1lyand4VXlvaEFwV1Q3X3BKUGVKQ3Vscm1xWmQ3V2ltaGZXbk81ajNNSng4cFZ0dHYwM2NCUVZNbTV0cmJUTjdOMXpEODRvRTBLeUxQOFMyUXEwM0hvODVRNXlBaGpwMVV6M1p4SGFRODRLaXhhZjQyNDh2UTdDU0NWOFdXSTFpZFRFU3ktWW9BWk4xcENJaG9mb0VRcFEtRUFOanpfRTBZRGFFLTNzcWU2TTY4M2tpMUdhUElZYUhsbFcxY3JmZi1LZzNYNGdybmZTSE0yUnRXN25tSmEydw?oc=5",
       "category": [
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称，CUMI与Infineon达成1.41亿美元碳化硅晶圆制造协议，并称印度正向上游延伸。摘要未说明晶圆尺寸、产能或建设时间。",
-      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确，CUMI与Infineon的1.41亿美元协议涉及碳化硅晶圆制造。摘要未给出晶圆尺寸、外延工艺、器件参数或产能规划。",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要标题提到CUMI与Infineon一项1.41亿美元的碳化硅晶圆制造交易，并将其描述为印度向上游延伸。摘要未说明交易的具体内容、产能或实施进度。",
+      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确出现CUMI、Infineon、1.41亿美元以及碳化硅晶圆制造交易。摘要未给出晶圆尺寸、器件类型、工艺参数或产能信息。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -3777,21 +3767,20 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "摘要称CUMI与Infineon达成1.41亿美元碳化硅晶圆制造协议",
-        "target": ""
+        "status": "摘要标题提到CUMI与Infineon的1.41亿美元碳化硅晶圆制造交易",
+        "target": "碳化硅晶圆制造"
       },
       "evidence": {
-        "confirmed_facts": [
-          "本条仅依据订阅摘要而非全文",
-          "摘要称CUMI与Infineon达成1.41亿美元碳化硅晶圆制造协议"
+        "confirmed_facts": [],
+        "source_claims": [
+          "CUMI与Infineon存在一项1.41亿美元的碳化硅晶圆制造交易"
         ],
-        "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "晶圆尺寸",
-          "产能规划",
-          "建设时间",
-          "外延工艺"
+          "交易具体内容",
+          "产能",
+          "实施进度",
+          "晶圆尺寸与工艺参数"
         ]
       },
       "sources": [],
@@ -6796,7 +6785,7 @@
       "radar_rank": 102
     },
     {
-      "id": "261229-16",
+      "id": "261229-15",
       "title": "China deploys 'world's first' 800-volt DC power system for massive AI data center — seeks to quench power needs with higher conversion and efficiency inside a smaller footprint - Tom's Hardware",
       "source_type": "国际资讯",
       "primary_source": "Tom's Hardware",
@@ -6806,17 +6795,17 @@
         "800v",
         "ai_dc"
       ],
-      "importance": "重点",
-      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称，中国部署了面向大型AI数据中心的800伏直流供电系统，并称其为“世界首个”。摘要还称该系统旨在以更高转换效率和更小占地满足供电需求。",
-      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确，该系统为800 V直流供电系统，面向大型AI数据中心。摘要称其目标是提高转换效率并缩小占地。摘要未给出拓扑、器件、功率等级或控制方案。",
+      "importance": "一般",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称中国部署了面向大型AI数据中心的800伏直流供电系统，并将其称为“世界首个”。摘要还提到更高转换效率与更小占地，但未提供具体项目、设备或性能数据。",
+      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确出现800 V直流供电系统、AI数据中心、更高转换效率与更小占地等表述。摘要未给出变流器拓扑、器件、控制方式或具体效率数值。",
       "technical": {
         "voltage": "800 V DC",
         "power": "",
         "topology": "",
         "device": "",
         "switching_frequency": "",
-        "efficiency": "",
-        "power_density": "",
+        "efficiency": "摘要称追求更高转换效率",
+        "power_density": "摘要称追求更小占地",
         "isolation": "",
         "control": "",
         "application": "大型AI数据中心"
@@ -6827,22 +6816,18 @@
         "target": "大型AI数据中心"
       },
       "evidence": {
-        "confirmed_facts": [
-          "本条仅依据订阅摘要而非全文",
-          "摘要称中国部署了800 V直流供电系统",
-          "摘要称该系统面向大型AI数据中心",
-          "摘要称其目标包括更高转换效率和更小占地"
-        ],
+        "confirmed_facts": [],
         "source_claims": [
-          "摘要称该系统为“世界首个”"
+          "中国部署了面向大型AI数据中心的800 V直流供电系统",
+          "该摘要将其称为“世界首个”",
+          "摘要称该系统追求更高转换效率与更小占地"
         ],
         "inferences": [],
         "unknowns": [
-          "拓扑",
-          "器件",
-          "功率等级",
-          "控制方案",
-          "部署规模"
+          "具体项目",
+          "设备配置",
+          "性能数据",
+          "变流器拓扑与器件"
         ]
       },
       "sources": [],
@@ -6850,10 +6835,10 @@
       "source_text": "China deploys 'world's first' 800-volt DC power system for massive AI data center — seeks to quench power needs with higher conversion and efficiency inside a smaller footprint Tom's Hardware",
       "source_content_status": "rss_only",
       "published_date": "2026-11-03",
-      "relevance_score": 53,
+      "relevance_score": 57,
       "relevance_factors": {
         "focus_match": 48,
-        "technical_density": 43,
+        "technical_density": 59,
         "engineering_usability": 80,
         "matched_topics": [
           "800V/AI DC"
@@ -6865,12 +6850,12 @@
         "multi_source": 45,
         "source_authority": 58
       },
-      "technical_depth_score": 53,
-      "radar_score": 50,
+      "technical_depth_score": 71,
+      "radar_score": 54,
       "radar_rank": 103
     },
     {
-      "id": "261229-15",
+      "id": "261229-14",
       "title": "Comparison of Electromagnetic Fields in LV/MV and HV Power Substations",
       "source_type": "国际资讯",
       "primary_source": "Electrical Engineering Portal",
@@ -6881,19 +6866,19 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "该文比较高压与低压/中压变电站的极低频电磁场。文章指出，电场由电压驱动且易于屏蔽，磁场由电流驱动且穿透性强。文章还讨论AIS、GIS、城市LV/MV变电站的暴露差异，以及ICNIRP和IEEE监管框架、职业与公众暴露和工程缓解措施。",
-      "technical_summary": "文章讨论50 Hz或60 Hz电力频率下的极低频电磁场，并指出该频段内电场与磁场不耦合，需分别分析。电场以V/m计量，与带电导体电压成正比；磁场以A/m或µT表示，与导体电流成正比，并随负荷动态变化。文章比较HV AIS、GIS和城市LV/MV变电站：AIS高电压产生强电场，GIS和金属外壳可消除外部电场并将磁场集中于局部，LV/MV变电站则可能因大二次电流产生强磁场。文章还涉及ICNIRP与IEEE对职业人员和公众的监管框架、法拉第服等职业防护、流行病学关注、预防原则，以及相序紧凑化和铁磁屏蔽等缓解策略。",
+      "plain_summary": "该文比较高压变电站与低压/中压变电站产生的极低频电磁场。文章指出，电场由电压驱动且较易屏蔽，磁场由电流驱动且穿透性强。文章还讨论空气绝缘变电站、气体绝缘开关设备、城市低压/中压变电站、职业与公众暴露法规，以及相序紧凑化和铁磁屏蔽等缓解措施。",
+      "technical_summary": "文章讨论50 Hz或60 Hz电力设施产生的极低频电磁场，并指出在该频段电场与磁场不耦合，需分别分析。电场强度与带电导体电压相关，磁场与导体电流相关；磁场随负荷变化，而电场在设备带电时相对稳定。文章比较高压空气绝缘变电站、气体绝缘开关设备及城市低压/中压变电站的暴露特征，并提到ICNIRP与IEEE针对职业人员和公众的监管框架。缓解措施包括相序紧凑化和专用铁磁屏蔽。",
       "technical": {
-        "voltage": "",
+        "voltage": "高压；低压/中压",
         "power": "",
         "topology": "",
-        "device": "",
-        "switching_frequency": "50 Hz或60 Hz电力频率",
+        "device": "空气绝缘变电站（AIS）；气体绝缘开关设备（GIS）",
+        "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": "HV与LV/MV变电站电磁场评估"
+        "application": "变电站电磁场暴露与缓解"
       },
       "industrialization": {
         "stage": "未知",
@@ -6902,16 +6887,11 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "文章比较HV与LV/MV变电站的极低频电磁场",
-          "电力系统主要运行在50 Hz或60 Hz",
-          "该频段内电场与磁场不耦合",
-          "电场与电压成正比且易于屏蔽",
-          "磁场与电流成正比且穿透性强",
-          "AIS高电压产生强电场",
-          "GIS和金属外壳可消除外部电场并将磁场集中于局部",
-          "城市LV/MV变电站可能因大二次电流产生强磁场",
-          "文章讨论ICNIRP与IEEE监管框架",
-          "文章讨论法拉第服、相序紧凑化和铁磁屏蔽等缓解措施"
+          "文章比较高压与低压/中压变电站的极低频电磁场",
+          "电场由电压驱动且较易屏蔽，磁场由电流驱动且穿透性强",
+          "文章讨论AIS、GIS及城市LV/MV变电站的暴露特征",
+          "文章提到ICNIRP与IEEE的职业和公众暴露监管框架",
+          "文章提到相序紧凑化和铁磁屏蔽等缓解措施"
         ],
         "source_claims": [],
         "inferences": [],
@@ -6922,10 +6902,10 @@
       "source_text": "Comparison of Electromagnetic Fields in LV/MV and HV Power Substations | EEP Premium Membership ♕ Join EEP PREMIUM today to unlock professional articles, specialized guides, and 50% discount on academy courses (lifetime access included) More Information » High Voltage / Low Voltage / Medium Voltage / Power Substation / Protection Comparison of Electromagnetic Fields in LV/MV and HV Power Substations By Edvard Csanyi | Published on November 3rd, 2026 | No comments | rators & Neighbours This article provides a comprehensive comparative analysis of Extremely Low Frequency (ELF) electromagnetic fields generated by High Voltage (HV) and Low/Medium Voltage (LV/MV) electrical substations. We explore the fundamental physics of these environments, establishing that electric fields are driven by voltage and easily shielded, whereas magnetic fields are driven by current and are highly penetrating. Comparison of Electromagnetic Fields in LV/MV and HV Power Substations The discussion breaks down HV Air Insulated Substations (AIS), where immense voltages produce formidable electric fields that pose acute micro-shock hazards to occupational personnel. In contrast, we examine how Gas Insulated Switchgear (GIS) and metallic enclosures completely eradicate external electric fields while concentrating magnetic forces locally. We then shift focus to urban LV/MV distribution substations, which operate at lower voltages but generate large secondary currents that create severe, unshielded magnetic fields. The article evaluates the differing regulatory frameworks established by ICNIRP and IEEE for both trained occupational workers and the more vulnerable general public. We analyze how substation operators safely navigate high-voltage zones using specialized safety protocols and equipment, such as full-body conductive Faraday suits . For neighboring residents, we address the epidemiological concerns regarding chronic magnetic field exposure and the global application of the precautionary principle. A central irony explored is that large HV transmission yards rarely expose neighbors to significant fields, whereas compact LV/MV substations embedded in residential basements directly radiate into adjacent apartments. Finally, we detail practical engineering mitigation strategies, highlighting how phase compaction and specialized ferromagnetic shielding are utilized to harmonize dense electrical distribution with human health guidelines. Table of Contents: Introduction to Extremely Low Frequency (ELF) Environments The Physics of Substation Electromagnetic Fields: Electric Field Generation and Attenuation Magnetic Field Generation and Permeation HV Substations: Field Topologies and Exposures: Air Insulated Substations (AIS) Gas Insulated Substations (GIS) Low and Medium Voltage (LV/MV) Substations: Urban Integration: Field Profiles in LV/MV Environments Influence on Substation Operators (Occupational Exposure): Occupational Regulatory Frameworks Practical Occupational Effects in HV Substations Practical Occupational Effects in LV/MV Substations Influence on Neighbours (Public Exposure): Public Regulatory Frameworks Epidemiological Concerns and the “Precautionary Principle” Exposure from HV Substations for Neighbours Exposure from LV/MV Substations for Neighbours Engineering Mitigation Strategies: Electric Field Mitigation Magnetic Field Mitigation Measurement and Dosimetry Conclusion Attachment (PDF) 🔗 Download ‘Design handbook For Electric Machines, Transformers, and Power Systems (11.4 MB)’ 1. Introduction to Extremely Low Frequency (ELF) Environments The global infrastructure for electricity generation, transmission, and distribution operates predominantly at power frequencies of 50 Hz or 60 Hz. These frequencies fall into the Extremely Low Frequency (ELF) spectrum (defined as 3 Hz to 3 kHz). Within this spectrum, electric and magnetic fields are uncoupled , meaning they exist independently of one another and must be analyzed as separate physical phenomena. The environment in and around electrical substations presents a complex spatial distribution of these fields, varying significantly depending on the voltage level, current magnitude, phase arrangement, and physical geometry of the busbars and switchgear. Understanding the distinction between High Voltage (HV) transmission substations and Low/Medium Voltage (LV/MV) distribution substations is critical for evaluating exposure profiles. Electric fields (measured in Volts per meter, V/m) are directly proportional to the voltage of the energized conductors. Magnetic fields (measured in Amperes per meter, A/m, or expressed in terms of magnetic flux density in microTeslas, µT) are directly proportional to the current flowing through the conductors. Because power systems operate under varying load conditions, magnetic fields are highly dynamic, fluctuating with daily and seasonal demand cycles, whereas electric fields remain relatively constant as long as the equipment is energized. Figure",
       "source_content_status": "full_article",
       "published_date": "2026-11-03",
-      "relevance_score": 53,
+      "relevance_score": 55,
       "relevance_factors": {
         "focus_match": 48,
-        "technical_density": 43,
+        "technical_density": 51,
         "engineering_usability": 80,
         "matched_topics": [
           "SiC/GaN"
@@ -6937,55 +6917,53 @@
         "multi_source": 45,
         "source_authority": 58
       },
-      "technical_depth_score": 53,
-      "radar_score": 50,
+      "technical_depth_score": 62,
+      "radar_score": 52,
       "radar_rank": 104
     },
     {
-      "id": "261229-17",
+      "id": "261229-16",
       "title": "‘Advancing grid-forming energy storage’: Sungrow wins Hazelwood BESS 2 PCS and BESS order in Australia - Energy-Storage.News",
       "source_type": "国际资讯",
       "primary_source": "Energy-Storage.News",
       "published_at": "2026-11-02T08:00:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcHNoYVNfRFlBdVFyWHd3cmdkbWxIdEk2UU4tQjJ0NWllUFB4amlhR3JqVWtyWlplRUlLbHdMc012NTRuQktIbXVERmhxUFgyMldwWUdCNkFhNFdJaVlxRFBwYWU2MU1ETEVaZmhhaE9WWGMySjkyaWpacGNXQzZDcmxpVFluYXdwdV90aEEwSy1QTlhYeUxDMVMwd1hNNWhNRmN5bThFd241Y3VPaXU5MHc1bE4tbHppeUpnTEV1Z2szbEE0Z2xUTkt1YWU?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcHNoYVNfRFlBdVFyWHd3cmdkbWxIdEk2UU4tQjJ0NWllUFB4amlhR3JqVWtyWlplRUlLbHdMc012NTRuQktIbXVERmhxUFgyMldwWUdCNkFhNFdJaVlxRFBwYWU2MU1ETEVaZmhhaE9WWGMySjkyaWpacGNXQzZDcmxpVFluYXdwdV90aEEwSy1QTlhYeUxDMVMwd1hNNWhNRmN5bThFd241Y3VPaXU5MHc1bE4tbHppeUpnTEV1Z2szbEE0Z2xUTkt1YWU?oc=5",
       "category": [
         "gfm",
         "pcs"
       ],
-      "importance": "重点",
-      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称，Sungrow获得澳大利亚Hazelwood BESS 2的PCS和BESS订单，并将其与推进构网型储能联系起来。摘要未说明订单规模、交付时间或系统参数。",
-      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确，Sungrow获得Hazelwood BESS 2的PCS和BESS订单，并提及构网型储能。摘要未给出PCS拓扑、控制算法、功率等级或储能容量。",
+      "importance": "一般",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称Sungrow获得澳大利亚Hazelwood BESS 2的PCS与BESS订单，并将其与构网型储能联系起来。摘要未提供订单规模、设备参数或项目进度。",
+      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确出现Sungrow、澳大利亚Hazelwood BESS 2、PCS与BESS订单，以及构网型储能相关表述。摘要未给出变流器拓扑、控制策略、功率等级或性能参数。",
       "technical": {
         "voltage": "",
         "power": "",
         "topology": "",
-        "device": "PCS、BESS",
+        "device": "PCS；BESS",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
         "isolation": "",
-        "control": "构网型储能",
-        "application": "Hazelwood BESS 2"
+        "control": "构网型储能相关表述",
+        "application": "澳大利亚Hazelwood BESS 2"
       },
       "industrialization": {
         "stage": "未知",
-        "status": "摘要称Sungrow获得Hazelwood BESS 2的PCS和BESS订单",
-        "target": "Hazelwood BESS 2"
+        "status": "摘要称Sungrow获得澳大利亚Hazelwood BESS 2的PCS与BESS订单",
+        "target": "澳大利亚Hazelwood BESS 2"
       },
       "evidence": {
-        "confirmed_facts": [
-          "本条仅依据订阅摘要而非全文",
-          "摘要称Sungrow获得Hazelwood BESS 2的PCS和BESS订单",
-          "摘要提及构网型储能"
+        "confirmed_facts": [],
+        "source_claims": [
+          "Sungrow获得澳大利亚Hazelwood BESS 2的PCS与BESS订单",
+          "摘要将该订单与构网型储能联系起来"
         ],
-        "source_claims": [],
         "inferences": [],
         "unknowns": [
           "订单规模",
-          "交付时间",
-          "PCS拓扑",
-          "控制算法",
-          "储能容量"
+          "设备参数",
+          "项目进度",
+          "控制策略"
         ]
       },
       "sources": [],
@@ -7013,19 +6991,19 @@
       "radar_rank": 105
     },
     {
-      "id": "261229-18",
+      "id": "261229-17",
       "title": "800 VDC Data Center Power Architecture Market to Reach USD 59.76 Billion by 2034 as AI Racks Outgrow AC Power - Yahoo Finance",
       "source_type": "国际资讯",
       "primary_source": "Yahoo Finance",
       "published_at": "2026-10-27T07:00:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYUh1REszUnB2MDByNUdGeTl4Q0NQMWo4RlVQN2Jfd3h0RzJyQjhoOE5zNHVyaFlkaTEybzI1UWctV3N1YWVaYUdQUG52dUE3Qjk3UGtpQUcxNVNGeXdkYWdUZWl3MjVEN0dxT2g2dU9jNzVvY1ZNd1Vrc2FkWmFKOEw0Unp5T01fM3hodXg4Tlg4TkE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYUh1REszUnB2MDByNUdGeTl4Q0NQMWo4RlVQN2Jfd3h0RzJyQjhoOE5zNHVyaFlkaTEybzI1UWctV3N1YWVaYUdQUG52dUE3Qjk3UGtpQUcxNVNGeXdkYWdUZWl3MjVEN0dxT2g2dU9jNzVvY1ZNd1Vrc2FkWmFKOEw0Unp5T01fM3hodXg4Tlg4TkE?oc=5",
       "category": [
         "800v",
         "ai_dc"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称，800 VDC数据中心供电架构市场到2034年将达到597.6亿美元，并称AI机架需求正超出交流供电能力。摘要未说明预测方法或细分市场。",
-      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确，800 VDC数据中心供电架构市场被预测到2034年达到597.6亿美元。摘要将AI机架需求超出交流供电作为背景。摘要未给出拓扑、器件、效率或功率密度参数。",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称800 VDC数据中心供电架构市场到2034年将达到597.6亿美元，并将这一增长与AI机架超出交流供电能力联系起来。摘要未提供市场测算方法或细分数据。",
+      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确出现800 VDC数据中心供电架构、2034年597.6亿美元市场规模，以及AI机架超出交流供电能力的表述。摘要未给出具体拓扑、器件、控制方式或性能参数。",
       "technical": {
         "voltage": "800 VDC",
         "power": "",
@@ -7041,22 +7019,19 @@
       "industrialization": {
         "stage": "未知",
         "status": "摘要称800 VDC数据中心供电架构市场到2034年将达到597.6亿美元",
-        "target": ""
+        "target": "800 VDC数据中心供电架构市场"
       },
       "evidence": {
-        "confirmed_facts": [
-          "本条仅依据订阅摘要而非全文",
-          "摘要称800 VDC数据中心供电架构市场到2034年将达到597.6亿美元",
-          "摘要称AI机架需求正超出交流供电能力"
-        ],
+        "confirmed_facts": [],
         "source_claims": [
-          "市场到2034年达到597.6亿美元"
+          "800 VDC数据中心供电架构市场到2034年将达到597.6亿美元",
+          "摘要将市场增长与AI机架超出交流供电能力联系起来"
         ],
         "inferences": [],
         "unknowns": [
-          "预测方法",
-          "细分市场",
-          "拓扑与器件参数"
+          "市场测算方法",
+          "细分数据",
+          "技术参数"
         ]
       },
       "sources": [],
@@ -13443,46 +13418,78 @@
     }
   ],
   "directions": {
-    "800V直流与AI数据中心": [
-      "261229-16",
-      "261229-18"
-    ],
-    "构网型储能与黑启动": [
-      "261229-13",
-      "261229-17"
-    ],
-    "碳化硅与氮化镓供应链": [
-      "261229-12",
-      "261229-14"
-    ],
-    "半导体测试": [
-      "261229-11"
-    ],
-    "变电站电磁场": [
-      "261229-15"
-    ]
+    "宽禁带器件与变换器": {
+      "summary": "摘要涉及低压GaN开关用于飞跨电容多电平变换器、700V GaN开关用于50W反激参考设计，以及ST面向800-V AI数据中心的GaN与SiC主题。",
+      "events": [
+        "261229-02",
+        "261229-04",
+        "261229-09"
+      ]
+    },
+    "无源器件与材料": {
+      "summary": "摘要涉及BOPP直流母线薄膜电容在高压SiC和GaN变换器中的压力，以及Vishay高精度薄膜电阻。",
+      "events": [
+        "261229-05",
+        "261229-08"
+      ]
+    },
+    "汽车照明与功能安全": {
+      "summary": "NOVOSENSE的LED驱动器获得ASIL B功能安全认证，结合多通道控制与故障安全特性。",
+      "events": [
+        "261229-06"
+      ]
+    },
+    "产业与并购": {
+      "summary": "Renesas计划以22.5亿美元收购Aras；Diodes收购ElevATE扩展半导体测试产品组合。",
+      "events": [
+        "261229-03",
+        "261229-10"
+      ]
+    },
+    "人形机器人关节驱动": {
+      "summary": "摘要指出缩小逆变器尺寸不会降低相电流，紧凑关节驱动需管理集中损耗与热量。",
+      "events": [
+        "261229-01"
+      ]
+    },
+    "碳化硅与氮化镓": {
+      "summary": "摘要层面出现Micron与Wolfspeed的300 mm SiC开发、GaN合作和先进封装扩展计划，以及CUMI与Infineon的碳化硅晶圆制造交易。",
+      "events": [
+        "261229-11",
+        "261229-13"
+      ]
+    },
+    "构网型储能与黑启动": {
+      "summary": "摘要层面出现Sineng Electric利用构网型技术实现330 MW燃煤发电机组黑启动，以及Sungrow获得澳大利亚Hazelwood BESS 2的PCS与BESS订单。",
+      "events": [
+        "261229-12",
+        "261229-16"
+      ]
+    },
+    "800 V直流与AI数据中心": {
+      "summary": "摘要层面出现面向大型AI数据中心的800 V直流供电系统部署，以及800 VDC数据中心供电架构市场规模预测。",
+      "events": [
+        "261229-15",
+        "261229-17"
+      ]
+    },
+    "变电站电磁场": {
+      "summary": "全文文章比较高压与低压/中压变电站的极低频电磁场，并讨论暴露监管与缓解措施。",
+      "events": [
+        "261229-14"
+      ]
+    }
   },
   "observations": [
-    "多条事件仅依据RSS订阅摘要，未提供全文细节。",
-    "800 VDC数据中心供电架构在部署与市场预测两条摘要中均有出现。",
-    "构网型技术分别出现在燃煤机组黑启动和BESS订单摘要中。",
-    "SiC与GaN相关摘要涉及开发合作和晶圆制造协议。"
+    "多条事件仅依据RSS订阅摘要，未包含全文细节，技术参数与实验数据普遍缺失。",
+    "宽禁带器件相关摘要集中在GaN开关、SiC器件与直流母线薄膜电容压力等主题。",
+    "产业动态包括Renesas计划收购Aras与Diodes收购ElevATE。",
+    "多条事件为RSS摘要，技术细节与产业化状态有限，相关结论仅按摘要表述记录。",
+    "261229-14为全文文章，内容集中于变电站极低频电磁场比较、暴露监管与缓解措施。"
   ],
-  "quality_notes": "除261229-15为全文外，其余事件均为RSS摘要，事实边界限于摘要明确内容；企业或媒体声称已按来源声称标注。",
-  "daily_summary": "2026-12-29 今日技术简报：共 1 条已验证事件。来源构成：国际资讯1条。重点条目：High-Current Motor Drives in Compact Humanoid Joints。技术观察：Power Electronics News：缩小逆变器不会降低相电流",
-  "daily_highlights": [
-    {
-      "rank": 1,
-      "title": "High-Current Motor Drives in Compact Humanoid Joints",
-      "source_type": "国际资讯",
-      "source": "Power Electronics News",
-      "published_date": "2026-12-29",
-      "radar_score": 53,
-      "relevance_score": 44,
-      "heat_score": 74,
-      "link": "https://www.powerelectronicsnews.com/high-current-motor-drives-in-compact-humanoid-joints/"
-    }
-  ],
+  "quality_notes": "除261229-14外，其余事件均为RSS摘要，未提供全文；相关摘要中的“世界首个”等表述仅作为来源声称记录。",
+  "daily_summary": "2026-12-30 今日技术简报：共 0 条已验证事件。该时间范围暂无已验证事件。",
+  "daily_highlights": [],
   "daily_focus": [
     {
       "topic": "SiC/GaN",
@@ -13511,12 +13518,10 @@
   ],
   "daily_stats": {
     "event_count": 199,
-    "today_count": 1,
-    "today_source_types": {
-      "国际资讯": 1
-    },
-    "yesterday_count": 3,
-    "seven_day_count": 11,
+    "today_count": 0,
+    "today_source_types": {},
+    "yesterday_count": 1,
+    "seven_day_count": 8,
     "source_types": {
       "国际资讯": 196,
       "国内资讯": 3
@@ -13600,6 +13605,6 @@
     "scored_events": 199
   },
   "scoring_note": "热度为可解释的站内信号分数（发布时间新鲜度、多源出现、来源权威度）；相关度为与预设电力电子技术重点方向及技术信息密度的匹配分数，不代表外部平台热搜排名。",
-  "history_count": 198,
+  "history_count": 199,
   "history_merged": true
 }
