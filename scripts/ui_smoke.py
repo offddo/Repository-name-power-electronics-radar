@@ -50,7 +50,7 @@ duplicates = sorted({i for i in parser.ids if parser.ids.count(i) > 1})
 if duplicates:
     fail("duplicate HTML id(s): " + ", ".join(duplicates))
 required = {
-    "q", "clearSearch", "pwaInstall", "themeToggle", "powerRadarView",
+    "q", "clearSearch", "pwaInstall", "settingsToggle", "settingsPanel", "findInList", "clearProjectSearch", "powerRadarView",
     "projectRadarView", "projectSearch", "projectSort", "projectGrid",
     "projectAI", "projectAIResult", "projectCloseAI", "projectLanguageFilter",
     "projectActivityFilter", "projectStarsFilter", "projectStatusFilter",
@@ -59,8 +59,8 @@ required = {
 missing = sorted(required - set(parser.ids))
 if missing:
     fail("required UI elements missing: " + ", ".join(missing))
-if len(parser.theme_colors) != 1 or not parser.theme_colors[0]:
-    fail("theme-color meta missing or duplicated; PWA chrome may mismatch the page")
+if parser.theme_colors != ["#ffffff", "#161b22"] or "themeToggle" in parser.ids:
+    fail("both system theme colors are required without a per-site override")
 if any("academic-radar" in asset for asset in parser.assets):
     fail("obsolete academic-paper UI assets still referenced")
 for asset in parser.assets:
@@ -81,4 +81,5 @@ for n, code in enumerate(parser.inline_scripts, 1):
     Path(path).unlink(missing_ok=True)
     if result.returncode:
         fail(f"inline script {n} syntax error: {result.stderr.strip()}")
+subprocess.run(["node", "tests/suite.cjs"], cwd=ROOT, check=True)
 print(f"UI smoke checks passed: {len(parser.ids)} ids, {len(parser.inline_scripts)} inline scripts, local assets verified.")

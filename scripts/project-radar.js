@@ -117,6 +117,9 @@ function updateProgress(){
   const count = stage.steps.filter((_,i)=>progress[stage.id+i]===true).length;
   $('studyCount').textContent = count+' / '+stage.steps.length+' 项';
   $('studyProgress').value = count;
+  const pending=stage.steps.findIndex((_,i)=>progress[stage.id+i]!==true);
+  $('taskHeading').textContent=pending<0?'本阶段已完成':'验收清单';
+  $('studySteps').querySelectorAll('label').forEach((row,i)=>row.classList.toggle('next-step',i===pending));
   const next=Study.stages.find(s=>s.steps.some((_,i)=>progress[s.id+i]!==true));
   $('nextStudy').hidden=!next || stage===next;
   if(next)$('nextStudy').textContent='继续学习 · '+next.name+' →';
@@ -179,8 +182,16 @@ showGuide();
 
 function current(){if(!state.data)return [];var list=(state.data.repositories||[]).filter(function(r){return state.category==="all"||r.category_id===state.category||(r.also_in_categories||[]).indexOf(state.category)>=0;});if(state.view==="favorites")list=list.filter(function(r){return state.favorites.indexOf(r.id)>=0;});if(state.view==="learning")list=list.filter(function(r){return ["learning","done"].indexOf(state.statuses[r.id])>=0;});if(state.query){var q=state.query.toLowerCase();list=list.filter(function(r){return [r.full_name,r.description,r.language,r.category_name].concat(r.topics||[]).filter(Boolean).join(" ").toLowerCase().indexOf(q)>=0;});}if(state.languageFilter!=="all")list=list.filter(function(r){return (r.language||"Unknown")===state.languageFilter;});if(state.statusFilter!=="all")list=list.filter(function(r){return (state.statuses[r.id]||"later")===state.statusFilter;});if(state.starsMin>0)list=list.filter(function(r){return Number(r.stars||0)>=state.starsMin;});if(state.activityFilter==="archived")list=list.filter(function(r){return !!r.archived;});else if(state.activityFilter!=="all")list=list.filter(function(r){if(r.archived)return false;var d=daysSince(r.pushed_at);if(d===null)return false;if(state.activityFilter==="recent")return d<=30;if(state.activityFilter==="active")return d<=180;if(state.activityFilter==="stale")return d>180;return true;});var sorters={study:studyOrder,discovery:function(a,b){return Number(b.category_priority||0)-Number(a.category_priority||0)||Number(b.discovery_score||0)-Number(a.discovery_score||0)||b.stars-a.stars;},growth:function(a,b){return (b.stars_gained_since_last_scan==null?-1:b.stars_gained_since_last_scan)-(a.stars_gained_since_last_scan==null?-1:a.stars_gained_since_last_scan)||b.stars-a.stars;},stars:function(a,b){return b.stars-a.stars;},updated:function(a,b){return String(b.pushed_at||"").localeCompare(String(a.pushed_at||""));},name:function(a,b){return a.full_name.localeCompare(b.full_name);}};return list.sort(sorters[state.sort]||sorters.growth);}
 function renderCategories(){if(!state.data)return;var cats=state.data.categories||[];var html=[{id:"all",name:"全部领域"}].concat(cats).map(function(c){return '<button type="button" class="'+(state.category===c.id?"active":"")+'" data-category="'+esc(c.id)+'" aria-pressed="'+(state.category===c.id?"true":"false")+'">'+esc(c.name)+'</button>';}).join("");$("projectCategories").innerHTML=html;$("projectCategories").querySelectorAll("[data-category]").forEach(function(b){b.onclick=function(){state.category=b.dataset.category;state.pageSize=24;renderCategories();renderProjects();};});var langs=Array.from(new Set((state.data.repositories||[]).map(function(r){return r.language||"Unknown";}))).sort();$("projectLanguageFilter").innerHTML='<option value="all">所有语言</option>'+langs.map(function(x){return '<option value="'+esc(x)+'">'+esc(x)+'</option>';}).join("");$("projectLanguageFilter").value=state.languageFilter;}
-function card(r){var fav=state.favorites.indexOf(r.id)>=0,status=state.statuses[r.id]||"later",score=Number(r.discovery_score||0),curated=r.curated_seed?'<span class="project-pill" title="人工精选候选，仍需自行验证">精选候选</span>':"",growth=r.stars_gained_since_last_scan==null?"首次采集":"+"+fmt(r.stars_gained_since_last_scan)+" Star",days=daysSince(r.pushed_at);return '<article class="project-card"><div class="project-meta"><span class="project-pill">'+esc(r.category_name||"未分类")+'</span><span>'+esc(r.language||"语言未标注")+'</span><span>'+esc(activity(r))+'</span><span class="project-pill" title="仅元数据启发式发现分，不代表质量认证">发现分 '+score+'</span>'+curated+'</div><h3><a href="'+esc(Study.link(r.html_url))+'" target="_blank" rel="noopener">'+esc(r.full_name)+'</a></h3>'+studyReason(r)+'<p>'+esc(r.description||"暂无项目简介")+'</p><div class="project-metrics"><span>★ <b>'+fmt(r.stars)+'</b></span><span>⑂ <b>'+fmt(r.forks)+'</b></span><span><b>'+growth+'</b></span><span>最近推送 <b>'+(days==null?"—":days+" 天前")+'</b></span></div><div class="project-labels">'+(r.topics||[]).slice(0,6).map(function(t){return '<span class="project-pill">'+esc(t)+'</span>';}).join("")+'<span class="project-pill">'+esc(r.license||"未标注 License")+'</span></div><div class="project-actions"><button type="button" aria-pressed="'+(fav?"true":"false")+'" data-fav="'+esc(r.id)+'">'+(fav?"★ 已收藏":"☆ 收藏")+'</button><button type="button" class="primary" data-ai="'+esc(r.id)+'" aria-label="AI 分析 '+esc(r.full_name)+'">中文总结</button><select aria-label="学习状态" data-status="'+esc(r.id)+'"><option value="later" '+(status==="later"?"selected":"")+'>待学习</option><option value="learning" '+(status==="learning"?"selected":"")+'>学习中</option><option value="done" '+(status==="done"?"selected":"")+'>已复现</option><option value="ignore" '+(status==="ignore"?"selected":"")+'>暂不关注</option></select></div><div class="project-ai-slot"></div></article>';}
+function card(r){var fav=state.favorites.indexOf(r.id)>=0,status=state.statuses[r.id]||"later",score=Number(r.discovery_score||0),curated=r.curated_seed?'<span class="project-pill" title="人工精选候选，仍需自行验证">精选候选</span>':"",growth=r.stars_gained_since_last_scan==null?"首次采集":"+"+fmt(r.stars_gained_since_last_scan)+" Star",days=daysSince(r.pushed_at);return '<article class="project-card"><div class="repo-head"><div class="project-meta"><span class="project-pill">'+esc(r.category_name||"未分类")+'</span><span>'+esc(r.language||"语言未标注")+'</span><span>'+esc(activity(r))+'</span><span class="project-pill" title="仅元数据启发式发现分，不代表质量认证">发现分 '+score+'</span>'+curated+'</div><button type="button" class="save" title="'+(fav?'取消收藏':'添加到收藏')+'" aria-label="'+(fav?'取消收藏 ':'添加到收藏 ')+esc(r.full_name)+'" aria-pressed="'+fav+'" data-fav="'+esc(r.id)+'"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4Q6 3 7 3H17Q18 3 18 4V21L12 17 6 21Z"/></svg></button></div><h3><a href="'+esc(Study.link(r.html_url))+'" target="_blank" rel="noopener">'+esc(r.full_name)+'</a></h3>'+studyReason(r)+'<p>'+esc(r.description||"暂无项目简介")+'</p><div class="project-metrics"><span>★ <b>'+fmt(r.stars)+'</b></span><span>⑂ <b>'+fmt(r.forks)+'</b></span><span><b>'+growth+'</b></span><span>最近推送 <b>'+(days==null?"—":days+" 天前")+'</b></span></div><div class="project-labels">'+(r.topics||[]).slice(0,6).map(function(t){return '<span class="project-pill">'+esc(t)+'</span>';}).join("")+'<span class="project-pill">'+esc(r.license||"未标注 License")+'</span></div><div class="project-actions"><button type="button" class="primary" data-ai="'+esc(r.id)+'" aria-expanded="false" aria-label="AI 中文总结 '+esc(r.full_name)+'"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4Q10 12 17 13Q10 14 9 22Q8 14 1 13Q8 12 9 4ZM18 2v7M14.5 5.5h7M19 16v5M16.5 18.5h5"/></svg>AI 中文总结</button><select aria-label="学习状态" data-status="'+esc(r.id)+'"><option value="later" '+(status==="later"?"selected":"")+'>待学习</option><option value="learning" '+(status==="learning"?"selected":"")+'>学习中</option><option value="done" '+(status==="done"?"selected":"")+'>已复现</option><option value="ignore" '+(status==="ignore"?"selected":"")+'>暂不关注</option></select></div><div class="project-ai-slot"></div></article>';}
+function resetSummaryButton(){
+  const button=state.aiCard?.querySelector('[data-ai]');
+  if(!button)return;
+  button.setAttribute('aria-expanded','false');
+  button.lastChild.textContent='AI 中文总结';
+  button.setAttribute('aria-label','AI 中文总结 '+state.aiTarget.full_name);
+}
 function parkAI(){
+  resetSummaryButton();
   const panel=$("projectAI");
   if(state.aiHome && panel.parentNode!==state.aiHome){
     panel.hidden=true;
@@ -201,7 +212,7 @@ function renderProjects(){
     : "发现分依据仓库元数据估算。复现前请核对依赖、版本和许可证。";
   if(studying && !matched)$("studyFocus").textContent="全部筛选结果";
   $("projectGrid").innerHTML=visible.length?visible.map(card).join(""):'<div class="project-empty">当前没有匹配项目。可以更换领域、搜索词或收藏筛选。</div>';$("projectCount").textContent=fmt(list.length)+" 个项目"+(visible.length<list.length?" · 当前显示 "+visible.length:"");$("projectLoadMore").hidden=visible.length>=list.length;$("projectLoadMore").textContent="继续加载 · 剩余 "+fmt(list.length-visible.length);$("projectStats").innerHTML='<span class="project-stat"><b>'+fmt(state.data.repository_count||0)+'</b>候选仓库</span><span class="project-stat"><b>'+fmt(state.data.category_count||6)+'</b>技术领域</span><span class="project-stat"><b>'+esc(state.data.report_date||"等待采集")+'</b>最近采集日期</span><span class="project-stat"><b>'+fmt(state.favorites.length)+'</b>本地收藏</span>';$("projectGrid").querySelectorAll("[data-fav]").forEach(function(b){b.onclick=function(){var id=b.dataset.fav;state.favorites=state.favorites.indexOf(id)>=0?state.favorites.filter(function(x){return x!==id;}):state.favorites.concat([id]);store.set("project-radar-favorites",state.favorites);renderProjects();};});$("projectGrid").querySelectorAll("[data-status]").forEach(function(s){s.onchange=function(){state.statuses[s.dataset.status]=s.value;store.set("project-radar-statuses",state.statuses);if(state.view==="learning" || state.statusFilter!=="all")renderProjects();};});$("projectGrid").querySelectorAll("[data-ai]").forEach(function(b){b.onclick=function(){openAI(b.dataset.ai,b.closest(".project-card"));};});}
-function syncViewButtons(){$("projectFavorites").classList.toggle("active",state.view==="favorites");$("projectFavorites").setAttribute("aria-pressed",state.view==="favorites"?"true":"false");$("projectLearning").classList.toggle("active",state.view==="learning");$("projectLearning").setAttribute("aria-pressed",state.view==="learning"?"true":"false");}function setView(v){if(v!=="power"&&v!=="projects")v="power";try{localStorage.setItem("power-radar-active-view",v);}catch(e){}var power=$("powerRadarView"),projects=$("projectRadarView"),header=document.querySelector(".top"),newsSearch=$("newsSearch"),aiConfig=document.querySelector(".ai-config-shell");power.hidden=v!=="power";projects.hidden=v!=="projects";power.style.display=v==="power"?"block":"none";projects.style.display=v==="projects"?"block":"none";if(header)header.dataset.radarMode=v;if(newsSearch)newsSearch.hidden=v!=="power";if(aiConfig)aiConfig.hidden=v!=="projects";document.querySelectorAll("[data-radar-view]").forEach(function(b){var active=b.dataset.radarView===v;b.classList.toggle("active",active);b.setAttribute("aria-selected",active?"true":"false");});if(v==="projects"&&!state.data)loadProjects();}async function loadProjects(){parkAI();$("projectGrid").innerHTML='<div class="project-empty">正在读取项目数据…</div>';try{var r=await fetch("./data/projects/latest.json?ts="+Date.now(),{cache:"no-store"});if(!r.ok)throw new Error("HTTP "+r.status);state.data=await r.json();renderCategories();renderProjects();$("projectScanTime").textContent=state.data.scanned_at?new Date(state.data.scanned_at).toLocaleString("zh-CN"):"等待首次自动采集";}catch(e){$("projectGrid").innerHTML='<div class="project-empty">项目数据读取失败：'+esc(e.message)+'</div>';}}
+function syncViewButtons(){$("projectFavorites").classList.toggle("active",state.view==="favorites");$("projectFavorites").setAttribute("aria-pressed",state.view==="favorites"?"true":"false");$("projectLearning").classList.toggle("active",state.view==="learning");$("projectLearning").setAttribute("aria-pressed",state.view==="learning"?"true":"false");}function setView(v){if(v!=="power"&&v!=="projects")v="power";try{localStorage.setItem("power-radar-active-view",v);}catch(e){}var power=$("powerRadarView"),projects=$("projectRadarView");power.hidden=v!=="power";projects.hidden=v!=="projects";power.style.display=v==="power"?"block":"none";projects.style.display=v==="projects"?"block":"none";document.querySelectorAll("[data-radar-view]").forEach(function(b){var active=b.dataset.radarView===v;b.classList.toggle("active",active);b.setAttribute("aria-pressed",active?"true":"false");});if(v==="projects"&&!state.data)loadProjects();}async function loadProjects(){parkAI();$("projectGrid").innerHTML='<div class="project-empty">正在读取项目数据…</div>';try{var r=await fetch("./data/projects/latest.json?ts="+Date.now(),{cache:"no-store"});if(!r.ok)throw new Error("HTTP "+r.status);state.data=await r.json();renderCategories();renderProjects();$("projectScanTime").textContent=state.data.scanned_at?new Date(state.data.scanned_at).toLocaleString("zh-CN"):"等待首次自动采集";}catch(e){$("projectGrid").innerHTML='<div class="project-empty">项目数据读取失败：'+esc(e.message)+'</div>';}}
 async function getReadme(r){
 var parts=String(r.full_name||"").split("/");
 if(parts.length!==2)throw new Error("仓库地址格式无效");
@@ -235,6 +246,12 @@ async function openAI(id,card){
   const r=state.data?.repositories?.find(x=>x.id===id);
   if(!r)return;
   if(state.busy){$('summaryBusy').textContent='正在生成上一份总结，请稍后再试。';return;}
+  if(state.aiCard===card && !$('projectAI').hidden){$('projectCloseAI').click();return;}
+  resetSummaryButton();
+  const trigger=card.querySelector('[data-ai]');
+  trigger.setAttribute('aria-expanded','true');
+  trigger.lastChild.textContent='收起总结';
+  trigger.setAttribute('aria-label','收起总结 '+r.full_name);
   state.aiTarget=r;
   state.aiCard=card;
   state.aiHome=state.aiHome||$('projectAI').parentNode;
@@ -285,7 +302,8 @@ async function analyze(){
   output.textContent='';
   show('正在读取仓库 README…');
   try{
-    const endpoint=OffddoAI.normalize($('projectWorkerUrl').value.trim()||OffddoAI.defaultProxy);
+    let endpoint=OffddoAI.defaultProxy;
+    try { endpoint=OffddoAI.normalize(localStorage.getItem('project-radar-worker-url')||endpoint); } catch { /* same default as settings */ }
     const readme=await getReadme(r);
     if(state.aiTarget!==r)return;
     const meta={name:r.full_name,description:String(r.description||'').slice(0,400),
@@ -313,43 +331,21 @@ async function analyze(){
   }
 }
 document.querySelectorAll("[data-radar-view]").forEach(function(b){b.onclick=function(){setView(b.dataset.radarView);
+window.scrollTo?.(0,0);
 const link=new URL(location.href);
 if(link.searchParams.has('view')){
   link.searchParams.set('view',b.dataset.radarView);
   history.replaceState(null,"",link);
-}};});var searchToggle=$("toggleProjectSearch"),searchControls=$("projectSearchControls");if(searchToggle&&searchControls){searchToggle.onclick=function(){var hidden=searchControls.hidden;searchControls.hidden=!hidden;searchToggle.setAttribute("aria-expanded",hidden?"true":"false");searchToggle.textContent=hidden?"收起筛选":"搜索与筛选";};}
-$("projectSearch").oninput=function(e){state.query=e.target.value.trim();state.pageSize=24;renderProjects();};
+}};});var searchToggle=$("toggleProjectSearch"),searchControls=$("projectSearchControls");if(searchToggle&&searchControls){searchToggle.onclick=function(){var hidden=searchControls.hidden;searchControls.hidden=!hidden;searchToggle.setAttribute("aria-expanded",hidden?"true":"false");searchToggle.textContent=hidden?"收起筛选":"更多筛选";};}
+$("clearProjectSearch").onclick=()=>{const field=$("projectSearch");field.value="";field.oninput({target:field});field.focus();};
+$("projectSearch").oninput=function(e){$("clearProjectSearch").hidden=!e.target.value;state.query=e.target.value.trim();state.pageSize=24;renderProjects();};
 $("projectSort").onchange=function(e){state.sort=e.target.value;renderProjects();};
 $("projectFavorites").onclick=function(){state.view=state.view==="favorites"?"all":"favorites";syncViewButtons();renderProjects();};
 $("projectLearning").onclick=function(){state.view=state.view==="learning"?"all":"learning";syncViewButtons();renderProjects();};
 $("projectReload").onclick=loadProjects;
-const workerInput=$('projectWorkerUrl');
-const workerStatus=$('projectWorkerStatus');
-workerInput.value=OffddoAI.defaultProxy;
-try{
-  const saved=localStorage.getItem('project-radar-worker-url');
-  if(saved)workerInput.value=OffddoAI.normalize(saved);
-}catch{workerStatus.textContent='已使用默认代理，请核对原有设置。';}
-$('projectSaveWorker').onclick=()=>{
-  try{
-    workerInput.value=OffddoAI.normalize(workerInput.value.trim()||OffddoAI.defaultProxy);
-    localStorage.setItem('project-radar-worker-url',workerInput.value);
-    workerStatus.textContent='地址已保存，点击项目下方的中文总结即可开始。';
-  }catch(e){workerStatus.textContent='保存失败，'+e.message;}
-};
-$('projectTestWorker').onclick=async()=>{
-  const button=$('projectTestWorker');
-  button.disabled=true;
-  const show=message=>{workerStatus.textContent=message;};
-  try{
-    show('正在测试…');
-    show(await OffddoAI.test(workerInput.value.trim()||OffddoAI.defaultProxy,show));
-  }catch(e){show('测试失败，'+e.message);}
-  finally{button.disabled=false;}
-};
-$('projectCloseAI').onclick=()=>{$('projectAI').hidden=true;parkAI();state.aiTarget=null;state.aiCard=null;};
+$('projectCloseAI').onclick=()=>{state.aiCard?.querySelector('[data-ai]')?.focus({preventScroll:true});$('projectAI').hidden=true;parkAI();state.aiTarget=null;state.aiCard=null;};
 $('projectGenerateSummary').onclick=analyze;
-$("projectLanguageFilter").onchange=function(e){state.languageFilter=e.target.value;state.pageSize=24;renderProjects();};$("projectActivityFilter").onchange=function(e){state.activityFilter=e.target.value;state.pageSize=24;renderProjects();};$("projectStarsFilter").onchange=function(e){state.starsMin=Number(e.target.value)||0;state.pageSize=24;renderProjects();};$("projectStatusFilter").onchange=function(e){state.statusFilter=e.target.value;state.pageSize=24;renderProjects();};$("projectClearFilters").onclick=function(){state.category="all";state.query="";state.languageFilter="all";state.activityFilter="all";state.starsMin=0;state.statusFilter="all";state.view="all";state.sort="study";state.pageSize=24;$("projectSearch").value="";$("projectLanguageFilter").value="all";$("projectActivityFilter").value="all";$("projectStarsFilter").value="0";$("projectStatusFilter").value="all";$("projectSort").value="study";syncViewButtons();renderCategories();renderProjects();};$("projectLoadMore").onclick=function(){state.pageSize+=24;renderProjects();};$("studyJump").onclick=function(){$("projectClearFilters").click();};
-var topButton=$("backToTop");function updateTopButton(){topButton.classList.toggle("visible",window.scrollY>420);}window.addEventListener("scroll",updateTopButton,{passive:true});topButton.onclick=function(){window.scrollTo({top:0,behavior:"smooth"});};updateTopButton();var savedRadar="projects";try{var storedRadar=localStorage.getItem("power-radar-active-view");if(storedRadar==="projects"||storedRadar==="power")savedRadar=storedRadar;}catch(e){}const requested=params.get('view');
+$("projectLanguageFilter").onchange=function(e){state.languageFilter=e.target.value;state.pageSize=24;renderProjects();};$("projectActivityFilter").onchange=function(e){state.activityFilter=e.target.value;state.pageSize=24;renderProjects();};$("projectStarsFilter").onchange=function(e){state.starsMin=Number(e.target.value)||0;state.pageSize=24;renderProjects();};$("projectStatusFilter").onchange=function(e){state.statusFilter=e.target.value;state.pageSize=24;renderProjects();};$("projectClearFilters").onclick=function(){state.category="all";state.query="";state.languageFilter="all";state.activityFilter="all";state.starsMin=0;state.statusFilter="all";state.view="all";state.sort="study";state.pageSize=24;$("clearProjectSearch").hidden=true;$("projectSearch").value="";$("projectLanguageFilter").value="all";$("projectActivityFilter").value="all";$("projectStarsFilter").value="0";$("projectStatusFilter").value="all";$("projectSort").value="study";syncViewButtons();renderCategories();renderProjects();};$("projectLoadMore").onclick=function(){state.pageSize+=24;renderProjects();};$("studyJump").onclick=function(){$("projectClearFilters").click();};
+var savedRadar="projects";try{var storedRadar=localStorage.getItem("power-radar-active-view");if(storedRadar==="projects"||storedRadar==="power")savedRadar=storedRadar;}catch(e){}const requested=params.get('view');
 setView(["power","projects"].includes(requested)?requested:savedRadar);
 })();
