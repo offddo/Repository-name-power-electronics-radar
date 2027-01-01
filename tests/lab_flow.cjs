@@ -51,7 +51,15 @@ setImmediate(()=>{
   assert.equal(ids.stageNotes.value,'control data');
   assert.equal(JSON.parse(storage.get('power-radar-notebook-v1')).values.dc,'0.43');
   assert.equal(JSON.parse(storage.get('power-radar-study-v1')).grid0,true);
+  ids.projectSearch.value='buck';
+  ids.projectSearch.oninput({target:ids.projectSearch});
+  assert.equal(ids.clearProjectSearch.hidden,false);
+  ids.clearProjectSearch.onclick();
+  assert.equal(ids.projectSearch.value,'');
+  assert.equal(ids.clearProjectSearch.hidden,true);
+  assert.equal(ids.taskHeading.textContent,'验收清单');
   tabs[0].onclick();
+  assert.equal(tabs[0].attributes['aria-pressed'],'true');
   assert.equal(ids.projectRadarView.hidden,true);
   assert.equal(ids.powerRadarView.hidden,false);
   console.log('Verified all six labs, notes, numeric checks and module switching.');
