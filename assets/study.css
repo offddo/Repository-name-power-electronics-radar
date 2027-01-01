@@ -4,7 +4,7 @@
 #projectRadarView .project-hero h1{font-size:clamp(22px,3vw,32px);margin:4px 0 0;letter-spacing:0}
 #projectRadarView .hero-meta{margin:0;text-align:right}
 #studyGuide{border:1px solid var(--line);background:var(--surface);border-radius:16px;overflow:hidden}
-#studyTabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--surface-2)}
+#studyTabs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));background:var(--surface-2)}
 #studyTabs button{min-height:48px;padding:10px 4px;border:0;border-bottom:2px solid transparent;background:none;color:var(--muted);font-weight:650;font-size:14px}
 #studyTabs button span{font-size:12px;font-variant-numeric:tabular-nums;margin-right:8px;color:var(--blue)}
 #studyTabs button[aria-pressed=true]{color:var(--blue);border-color:var(--blue);background:var(--blue-soft)}
@@ -15,7 +15,7 @@
 .study-body p{font-size:14px;line-height:1.85;color:var(--muted);margin:10px 0}
 .study-links{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center}
 .study-links a:not([hidden]){display:inline-flex;align-items:center;min-height:44px;font-weight:650;font-size:13px;color:var(--blue)}
-#studyDownload{padding:0 14px;background:#1d56bd;color:#fff;border-radius:9px}
+#startLab{padding:0 14px;background:#1d56bd;color:#fff;border-radius:9px}
 .study-check{display:flex;align-items:center;gap:10px;font-size:14px}
 .study-check progress{width:90px;max-width:32%;height:9px;margin-left:auto;accent-color:var(--blue)}
 #studyCount,#studySave,.study-note{color:var(--muted);font-size:12px}
@@ -38,9 +38,9 @@
 #projectRadarView .project-tools>button{flex:0 1 auto}
 .top .topright:empty{display:none}
 .top .brand{margin-right:auto}
-@media(max-width:850px){
+@media(max-width:960px){
   .study-body{grid-template-columns:1fr;padding:16px;gap:14px}
-  #studyTabs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #studyTabs{grid-template-columns:repeat(3,minmax(0,1fr))}
   .study-body>div+div{border-top:1px solid var(--line);padding-top:12px}
   #studySteps label{font-size:13px}
   #studyTabs button{font-size:13px}
@@ -57,7 +57,7 @@
   #projectRadarView .project-tools>button{flex:1 1 auto;font-size:12px;padding:6px}
   #projectRadarView .project-tools select{height:44px}
   .study-links{gap:2px 12px}
-  #studyDownload{padding:0 9px}
+  #startLab{padding:0 9px}
   .study-body{padding:14px}
   #studyFocus{scroll-margin-top:0}
 }
@@ -65,4 +65,68 @@
   #projectRadarView .project-hero{display:block}
   #projectRadarView .hero-meta{text-align:left;margin-top:4px}
   #projectRadarView .hero-meta br{display:none}
+}
+
+/* Coursework and the independent design brief */
+#studyGuide [hidden]{display:none!important}
+.study-body>div,.lab-grid>div,.lab-panel,.lab-row>*{min-width:0}
+#studyGuide a,#studyGuide code,#studyGuide h3{overflow-wrap:anywhere}
+#studyGuide button{font-family:inherit;cursor:pointer}
+#studyGuide button:focus-visible,#studyGuide a:focus-visible{outline:3px solid var(--blue);outline-offset:-3px}
+#studyGuide #startLab,.lab-panel button{border:none;min-height:44px;font-weight:650;font-size:13px}
+.primary-reading,.study-progress-line,.lab-row{display:flex;flex-wrap:wrap;align-items:center;gap:5px 12px}
+.primary-reading{margin:4px 0 10px}
+.primary-reading small,#studyGuide small,.lab-panel .lab-caption{color:var(--muted);font-size:12px}
+.primary-reading a,.lab-panel a{color:var(--blue);font-size:14px;font-weight:650;text-underline-offset:4px}
+.primary-reading a:hover,.lab-panel a:hover{text-decoration:underline}
+#nextStudy{padding:0;background:none;border:0;min-height:44px;color:var(--blue);font-size:13px}
+.study-progress-line{min-height:32px;margin-top:4px}
+.lab-bar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);background:var(--surface);scroll-margin-top:145px}
+.lab-bar button{color:var(--ink);background:transparent;min-height:48px;font-size:14px;font-weight:650;border:0;border-bottom:3px solid transparent;padding:6px}
+.lab-bar button+button{border-left:1px solid var(--line)}
+.lab-bar button[aria-expanded=true],.lab-bar button:hover{border-bottom-color:var(--blue);background:var(--blue-soft);color:var(--blue)}
+.lab-panel{border-top:1px solid var(--line);padding:18px 26px 22px;overflow-wrap:anywhere}
+.lab-row{justify-content:space-between;font-size:14px}
+.lab-panel h3,.lab-panel h4{margin:0;line-height:1.6}
+.lab-panel h3{font-size:18px}
+.lab-panel h4,.lab-panel label{font-size:14px;font-weight:650}
+.lab-panel p,.lab-panel li{font-size:14px;line-height:1.75;margin:6px 0}
+.lab-panel button,.lab-row a{background:var(--blue-soft);color:var(--blue);border-radius:9px;padding:10px 14px}
+.lab-row a{display:inline-flex;align-items:center;min-height:44px}
+.lab-grid,#labSources{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 26px;margin:12px 0}
+.lab-grid>div{padding:14px 16px;background:var(--soft);border-radius:10px}
+.lab-grid ol{padding-left:22px}
+.lab-panel code{font-size:14px;display:block;color:var(--blue);padding-top:9px;white-space:pre-wrap}
+#labSources{list-style:none;counter-reset:reading;padding:0;gap:0 28px;margin-bottom:0}
+#labSources li{counter-increment:reading;position:relative;padding:12px 0 5px 36px;border-top:1px solid var(--line);margin:0}
+#labSources li::before{content:counter(reading,decimal-leading-zero);position:absolute;left:0;color:var(--blue);font-weight:700;font-variant-numeric:tabular-nums}
+#labSources a,#labSources small,.spec-row small{display:block}
+#labSources a{padding:4px 0}
+#labSources p{margin-top:0}
+.lab-panel textarea,.spec-row input{font:inherit;font-size:14px;min-width:0;width:100%;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px;min-height:44px}
+.lab-panel textarea{margin:7px 0;resize:vertical;line-height:1.7}
+.spec-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(70px,24%) 60px;gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line)}
+.spec-row output{font-size:13px;color:var(--muted);text-align:center}
+.spec-row output[data-result="达标"]{color:var(--blue);font-weight:700}
+.spec-row output:is([data-result="超限"],[data-result="检查输入"]){font-weight:750;text-decoration:underline;color:var(--ink)}
+@media(max-width:800px){
+ .lab-grid,#labSources{grid-template-columns:minmax(0,1fr)}
+ .lab-panel{padding:14px}
+ .lab-grid>div{padding:12px}
+ .lab-row{gap:8px}
+ .lab-panel textarea,.spec-row input{font-size:16px}
+ .lab-bar button{font-size:13px;padding:6px 2px}
+}
+@media(max-width:600px){
+ #studyTabs,.lab-bar{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .lab-bar{scroll-margin-top:12px}
+ .lab-bar button:nth-child(n+3){border-top:1px solid var(--line)}
+ .lab-bar button:nth-child(3){border-left:none}
+ .spec-row{grid-template-columns:minmax(0,1fr) 68px 52px;gap:5px}
+ .spec-row label{font-size:13px}
+ .spec-row input{padding:6px}
+ #projectRadarView .project-hero{display:block}
+ #projectRadarView .hero-meta{text-align:left;margin-top:5px}
+ #projectRadarView .hero-meta br{display:none}
+ .primary-reading a,#labSources a{padding:10px 0}
 }

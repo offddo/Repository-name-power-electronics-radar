@@ -7,8 +7,8 @@
 :root{--max:1500px}*{box-sizing:border-box}body{margin:0}a{text-decoration:none}button{cursor:pointer}
 </style>
 
-<link rel="stylesheet" href="./assets/radar-polish.css?v=20270101-study1">
-<link rel="stylesheet" href="./assets/study.css?v=20270101-study1">
+<link rel="stylesheet" href="./assets/radar-polish.css?v=20270101-lab2">
+<link rel="stylesheet" href="./assets/study.css?v=20270101-lab2">
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
 </head>
 <body>
@@ -30,7 +30,7 @@
 </main></div>
 </section>
 <section id="projectRadarView" aria-label="GitHub 开源项目雷达" hidden>
-  <div class="project-hero"><div><div class="crumb">POWER ELECTRONICS / LAB</div><h1>变换器与控制</h1></div><div class="hero-meta">GitHub 项目更新<br><span id="projectScanTime">正在读取</span></div></div>
+  <div class="project-hero"><div><div class="crumb">POWER ELECTRONICS / LAB</div><h1>变换器与控制实验室</h1></div><div class="hero-meta">GitHub 项目更新<br><span id="projectScanTime">正在读取</span></div></div>
   <section class="project-ai" id="projectAI" hidden><div style="display:flex;justify-content:space-between;gap:12px;align-items:center"><h2 id="projectAIHeading">AI 中文总结</h2><button id="projectCloseAI">收起</button></div>
     <p>中文总结基于仓库 README 内容；它是初步概览，不等同于源码审查。涉及运行、依赖、测试和安全性请以实际仓库文件为准。</p>
     <div id="projectTurnstile" style="margin:12px 0"></div><div id="projectAIStatus" class="small-note">首次生成需验证；生成成功后会在本机缓存，重复打开不再验证。</div>
@@ -43,18 +43,71 @@
     <div>
       <h2 id="studyTitle"></h2>
       <p id="studyIntro"></p>
+      <div class="primary-reading"><small>建议先读</small><a id="firstRead" target="_blank" rel="noopener noreferrer"></a></div>
       <div class="study-links">
-        <a id="studyDownload" href="./examples/buck_ccm.m" download>下载 MATLAB 脚本 ↓</a>
-        <a id="studyDocs" href="https://www.mathworks.com/help/simscape-electrical/ug/linearize-models-with-converters-using-averaged-switch.html" target="_blank" rel="noopener">线性化示例 ↗</a>
+        <button type="button" data-open="sim" id="startLab">开始实验 →</button>
         <a href="#studyFocus" id="studyJump">查看推荐项目 ↓</a>
       </div>
     </div>
     <div>
       <div class="study-check"><b>验收清单</b><progress id="studyProgress" max="3" value="0" aria-label="本阶段进度"></progress><span id="studyCount" aria-live="polite"></span></div>
       <div id="studySteps"></div>
-      <small id="studySave" role="status">进度保存在本机</small>
+      <div class="study-progress-line"><small id="courseCount"></small><small id="studySave" role="status">进度保存在本机</small>
+      <button type="button" id="nextStudy" hidden></button></div>
     </div>
   </div>
+  <div class="lab-bar" role="group" aria-label="学习工具">
+    <button type="button" data-lab="reading" aria-controls="labReading" aria-expanded="false">课程资料</button>
+    <button type="button" data-lab="sim" aria-controls="labSim" aria-expanded="false">仿真实验</button>
+    <button type="button" data-lab="mit" aria-controls="labMit" aria-expanded="false">MIT 任务书</button>
+    <button type="button" data-lab="notes" aria-controls="labNotes" aria-expanded="false">我的记录</button>
+  </div>
+  <section class="lab-panel" id="labReading" hidden>
+    <div class="lab-row"><h3 id="readingTitle">课程资料</h3><button type="button" id="exportRis">导出至 Zotero (.ris)</button></div>
+    <p class="lab-caption">按建议顺序阅读。打开原始资料后，可将 RIS 文件导入 Zotero 保存本阶段的来源链接。</p>
+    <ol id="labSources"></ol>
+  </section>
+  <section class="lab-panel" id="labSim" hidden>
+    <div class="lab-row"><h3 id="labName">实验步骤</h3><a id="labFile" href="./examples/buck_ccm.m" download>下载实验文件 ↓</a></div>
+    <div class="lab-grid">
+      <div><h4>运行方法</h4><code id="labCommand"></code><p id="labMethod"></p></div>
+      <div><h4>对照结果</h4><p id="labReference"></p><small id="labVersion"></small></div>
+    </div>
+    <div class="lab-row"><span id="labDeliverable"></span><button type="button" data-open="notes">记录结果 →</button></div>
+  </section>
+  <section class="lab-panel" id="labMit" hidden>
+    <div class="lab-row"><h3>MIT 6.622 · 14 V Buck 综合设计</h3>
+      <a href="https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/mit6_622_s23_designproj.pdf" target="_blank" rel="noopener noreferrer">原始任务书 PDF ↗</a>
+    </div>
+    <p>这是独立的进阶任务。输入 24–36 V，输出 14 V，电阻负载 50–125 W。另需评估 44 V、最长 1 ms 的输入瞬态耐受，以及 −20 至 50 °C 的环境条件。请勿填入 12 V 入门实验结果。</p>
+    <div class="lab-grid">
+      <div>
+        <h4>设计与验证顺序</h4>
+        <ol>
+          <li>确定开关频率和功率级，计算输入、输出滤波器参数。</li>
+          <li>核对器件应力、电感饱和、电容纹波电流、损耗和散热。</li>
+          <li>先测输入与负载上下限的四种组合，再扫中间工况。比较加载与卸载响应，核对环路稳定性。</li>
+          <li>把指标对照表放在报告首页，正文说明选型、工况与偏差来源。</li>
+        </ol>
+        <a href="https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/pages/design-project/" rel="noopener noreferrer" target="_blank">MIT 项目说明与器件手册 ↗</a>
+      </div>
+      <div><h4>填写各工况的最差结果</h4>
+        <div id="mitSpecs"></div>
+        <p class="lab-caption">电压偏差取 |Vout − 14 V| 的最大值。各项仅对输入值判定，未核验工况覆盖和模型有效性。</p>
+      </div>
+    </div>
+    <label for="mitNotes">综合设计记录</label>
+    <textarea id="mitNotes" maxlength="12000" rows="3" placeholder="记录输入与负载范围、控制律、选型依据、仿真结果、尚未验证的限制…"></textarea>
+    <div class="lab-row"><small class="save-hint" role="status"></small><button type="button" data-report>导出完整报告 (.md)</button></div>
+  </section>
+  <section class="lab-panel" id="labNotes" hidden>
+    <div class="lab-row"><h3 id="notesTitle">实验记录</h3><button type="button" data-report>导出完整报告 (.md)</button></div>
+    <p id="notesHint"></p>
+    <label id="notesLabel" for="stageNotes">本阶段记录</label>
+    <textarea id="stageNotes" maxlength="12000" rows="5" placeholder="写下假设与推导、参数和软件版本、理论值与仿真值、偏差原因、下一步。可粘贴 GitHub 项目或 Zotero 条目链接。"></textarea>
+    <small class="save-hint" role="status"></small>
+    <p class="lab-caption">笔记和进度保存在当前浏览器，清除站点数据后会丢失。导出包含六个阶段与 MIT 任务的 Markdown 文件，可放进自己的 GitHub 仓库。</p>
+  </section>
 </section>
 <div id="summaryBusy" role="status"></div>
 <div class="project-tools"><button type="button" id="toggleProjectSearch" aria-expanded="false">搜索与筛选</button><button id="projectFavorites">我的收藏</button><button id="projectLearning">学习清单</button><div id="projectSearchControls" class="project-search-controls" hidden><input id="projectSearch" type="search" aria-label="搜索开源项目" placeholder="搜索仓库、技术栈、语言或关键词…" autocomplete="off"><select id="projectLanguageFilter" aria-label="按语言筛选"><option value="all">所有语言</option></select><select id="projectActivityFilter" aria-label="按活跃度筛选"><option value="all">全部活跃度</option><option value="recent">30天内更新</option><option value="active">180天内更新</option><option value="stale">半年未更新</option><option value="archived">已归档</option></select><select id="projectStarsFilter" aria-label="最低 Star 数"><option value="0">全部 Star 数</option><option value="100">≥100 Stars</option><option value="500">≥500 Stars</option><option value="1000">≥1k Stars</option><option value="5000">≥5k Stars</option></select><select id="projectStatusFilter" aria-label="学习状态筛选"><option value="all">全部学习状态</option><option value="later">待学习</option><option value="learning">学习中</option><option value="done">已复现</option><option value="ignore">暂不关注</option></select><select id="projectSort" aria-label="项目排序"><option value="study">按学习阶段推荐</option><option value="discovery">按领域优先级 + 发现分</option><option value="growth">按 Star 增长</option><option value="stars">按 Star 总数</option><option value="updated">按最近推送</option><option value="name">按名称</option></select><button id="projectClearFilters">清除筛选</button><button id="projectReload">刷新数据</button></div></div>
@@ -63,8 +116,9 @@
   
 </section>
 <button id="backToTop" type="button" aria-label="返回顶部" title="返回顶部">↑</button>
-<script src="./scripts/study.js?v=20270101-study1"></script>
-<script src="./scripts/project-radar.js?v=20270101-study1"></script>
+<script src="./scripts/study.js?v=20270101-lab2"></script>
+<script src="./scripts/lab.js?v=20270101-lab2"></script>
+<script src="./scripts/project-radar.js?v=20270101-lab2"></script>
 <script>
 let DATA=null,current='全部',query='',timeMode='yesterday',qualityFilter='all',monthMode='all';
 const navs=['全部','国内资讯','国际资讯'];

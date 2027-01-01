@@ -49,6 +49,33 @@ const Study = (() => {
       }
     },
     {
+      id:'loss', name:'磁件与损耗', title:'把频率翻倍，电感能缩小多少？',
+      intro:'保持 Buck 工作点不变，比较 50、100 和 200 kHz。先固定电感观察纹波，再固定纹波反推电感。分开记录铜损、磁芯损耗和开关损耗。',
+      steps:[
+        '在三种频率下计算电流峰值和有效值，用数据手册核对饱和电流。',
+        '加入绕组直流电阻和电容 ESR，列出损耗分项及尚缺的参数。',
+        '用器件数据手册估算开关损耗和温升，说明频率选择依据。'
+      ],
+      pattern:/magnetics|inductor|switching.loss|core.loss|thermal|磁件|损耗/i, topic:'磁件或损耗',
+      picks:{
+        'MouaadO/synchronous-buck-converter':'从电路和器件清单提取电感及开关参数，再核对自己的损耗预算。',
+        [lab]:'对照热模型和开关损耗示例，区分器件损耗与整机效率。'
+      }
+    },
+    {
+      id:'llc', name:'隔离与谐振', title:'从全桥的换流过程读懂 LLC 增益曲线',
+      intro:'先标出隔离变换器的能量路径，再用基波近似研究 LLC。取 Lr = 40 μH、Cr = 63 nF、Lm = 200 μH，比较不同等效负载下的增益。',
+      steps:[
+        '画出全桥换流路径，对比移相全桥和 LLC 的调压方式。',
+        '计算串联谐振频率，在三种等效负载下复现增益曲线。',
+        '用开关模型检查换流时的电流方向和器件电压，说明基波近似的局限。'
+      ],
+      pattern:/\b(?:llc|cllc|dab|psfb)\b|dual.active.bridge|resonant.converter|谐振变换/i, topic:'隔离与谐振',
+      picks:{
+        'KSKelvin-Github/Qspice':'仿真工具参考。用交流扫频复核谐振网络，需自行搭建 LLC 电路。'
+      }
+    },
+    {
       id:'grid', name:'并网与构网', title:'从三相坐标变换到并网电流环',
       intro:'先在仿真中验证同步与电流跟踪，再比较跟网和构网控制。将控制框图与代码逐项对应。',
       steps:[
@@ -76,7 +103,7 @@ const Study = (() => {
       url:name===lab && stage.example ? 'https://github.com/'+lab+'/tree/main/examples/'+stage.example : null
     };
     const hay = [name,repo.description,...(repo.topics||[])].join(' ').replace(/_/g,' ');
-    const power = /\bdc.?dc\b|\bbuck\b|power.electronics|inverter|grid.forming|microgrid|power.converter|逆变|变换器|电力电子/i.test(hay);
+    const power = /\b(?:llc|cllc|dab|psfb)\b|resonant.converter|\bdc.?dc\b|\bbuck\b|power.electronics|inverter|grid.forming|microgrid|power.converter|逆变|变换器|电力电子/i.test(hay);
     if (!power || !stage.pattern.test(hay)) return {rank:0};
     const matlab = repo.language==='MATLAB' || /matlab|simulink/i.test(hay);
     return {rank:matlab?20:10,reason:'元数据匹配 '+stage.topic+(matlab?' 和 MATLAB / Simulink':'')+'，需核对示例和依赖。'};

@@ -1,0 +1,18 @@
+* Ideal synchronous Buck, 24 V to 12 V in CCM. No device loss model.
+* Open in LTspice, run, then read the SPICE Error Log for .meas.
+Vbus in 0 24
+Vgate g 0 PULSE(0 1 0 1n 1n 4.999u 10u)
+Supper in sw g 0 gate_sw
+Bbar gb 0 V=1-V(g)
+Slower sw 0 gb 0 gate_sw
+.model gate_sw SW(Ron=1m Roff=100Meg Vt=0.5 Vh=0)
+L1 sw out 330u IC=0.50909
+C1 out 0 100u IC=12
+Rload out 0 20
+.options plotwinsize=0
+.tran 0 10m 0 50n uic
+.meas tran mean_v AVG V(out) FROM 9.8m TO 10m
+.meas tran mean_i AVG I(L1) FROM 9.8m TO 10m
+.meas tran ripple_i PP I(L1) FROM 9.8m TO 10m
+.meas tran ripple_v PP V(out) FROM 9.8m TO 10m
+.end

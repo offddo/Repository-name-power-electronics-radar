@@ -14,9 +14,19 @@
 打开[学习路线](https://offddo.github.io/Repository-name-power-electronics-radar/?view=projects)或[行业资讯](https://offddo.github.io/Repository-name-power-electronics-radar/?view=power)。首次打开默认进入学习路线，之后记住上次模块。阶段与验收清单保存在当前浏览器，清除站点数据会重置进度。
 
 1. **平均模型**。下载 [buck_ccm.m](examples/buck_ccm.m)，在 MATLAB 中运行。使用理想连续导通模型，输入 24 V、负载 20 Ω。核对 12 V、0.60 A 和占空比阶跃响应。
-2. **小信号与闭环**。有 Control System Toolbox 时脚本还会绘制功率级 Bode 图。补偿器设计和负载阶跃是独立练习。
+2. **小信号与闭环**。有 Control System Toolbox 时脚本还会绘制功率级 Bode 图。运行 [buck_feedback.m](examples/buck_feedback.m) 在当前可写目录生成独立的 Simulink 模型并比较开环与闭环负载阶跃。
 3. **开关与纹波**。脚本用精确离散化的状态方程比较平均输入与逐周期开关输入。100 kHz、330 μH、100 μF 下，初始电感电流纹波约 0.182 A 峰峰值。脚本在 R2024b 验证，未验证第三方示例的版本兼容性。
-4. **并网与构网**。从三相坐标变换开始，再检查电流跟踪和相角来源。
+   [buck_pwm.cir](examples/buck_pwm.cir) 可用 LTspice 打开，通过 SPICE Error Log 读取测量结果。
+4. **磁件与损耗**。运行 `power_studies('loss')` 比较三种频率下的铜损和电容损耗。
+5. **隔离与谐振**。运行 `power_studies('llc')`，复核基波近似下的谐振腔增益。
+6. **并网与构网**。运行 `power_studies('grid')` 核对等幅 Park 变换。从三相坐标变换开始，再检查电流跟踪和相角来源。
+
+后三个练习共用 [power_studies.m](examples/power_studies.m)。示例在 MATLAB / Simulink R2024b 和 LTspice 26.0.1 分别测试。示例结果只覆盖列明的仿真条件。
+
+- 在[课程资料](https://offddo.github.io/Repository-name-power-electronics-radar/?view=projects&panel=reading)按阶段访问南航、MIT、CU Boulder、APEC 课程及厂商资料。RIS 可导入 Zotero，保存来源链接。
+- 在[仿真实验](https://offddo.github.io/Repository-name-power-electronics-radar/?view=projects&panel=sim)查看运行方式、输出和提交材料。切换学习阶段会切换配套实验。
+- [MIT 6.622 任务书](https://offddo.github.io/Repository-name-power-electronics-radar/?view=projects&panel=mit)是独立的 14 V 进阶设计。对照[原版任务书](https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/mit6_622_s23_designproj.pdf)记录最差工况，数值核对不等同于完整设计验证。
+- 在“我的记录”保存每阶段的推导、仿真、仓库和文献链接，导出 Markdown。笔记不参与 AI 请求，不自动同步 GitHub 或 Zotero。
 
 推荐优先考虑本阶段正在学习的匹配项目，其次为人工指定的示例、电力电子与阶段关键词共同命中的 MATLAB/Simulink 项目、其他匹配项。发现分用于同档排序，已复现和忽略项目排在末尾。切换阶段会恢复学习排序，点击“查看推荐项目”会清除其他项目筛选。推荐不保证项目可运行。
 
@@ -100,6 +110,7 @@ python scripts/postprocess.py
 python -m py_compile scripts/radar_impl.py scripts/source_fetcher.py scripts/source_enrichment.py scripts/radar_runner.py scripts/postprocess.py scripts/collect_projects.py scripts/ui_smoke.py
 node --check scripts/project-radar.js
 node --check scripts/study.js
+node --check scripts/lab.js
 node --check pwa.js
 node --check sw.js
 python scripts/ui_smoke.py
