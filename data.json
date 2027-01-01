@@ -1,11 +1,81 @@
 {
   "schema_version": "3.4",
-  "updated": "2027-01-01T22:13:33.913431+08:00",
-  "report_date": "2027-01-01",
+  "updated": "2027-01-02T07:01:47.980320+08:00",
+  "report_date": "2027-01-02",
   "event_count": 202,
   "events": [
     {
       "id": "270101-01",
+      "title": "Kehua Tech Ranks No. 1 in Global PCS (>750 kW) Shipments Among Chinese Brands, Reinforcing Its Strength in Utility-Scale Energy Storage - CleanTechnica",
+      "source_type": "国际资讯",
+      "primary_source": "CleanTechnica",
+      "published_at": "2027-01-01T21:30:18+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNeFpkbkNNc3FhZC1CYXE1bF9qZmVCQWhoazcxc25zTFhXTEtIVXpRc0FHZVl4YVRZUWhPMlZyRDFZMzFKRW9PLWtTUWdXaUFOYnd2cWRfQ2hoaV9HSGRQbUZTRVpJejFBZUpoalg5TFV0TTFLWFNrUjZQMXl0czB4bWJ3TlBMVjF6VVc0VHZJR0ZEYjB5ak5qNlNaRWlfOVVGdm9ydUlZbkd1Q0xoNlpXSTBIR2NJZnNRTWZ2c1lhOU5ET2dCZ2V4cGdUdHZPSFIyMlUxcGlwOHBja3RqeV9XYUEwNDVuMUItZUFHMkktSUJkdkFDbkJRZjgwV00?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": [
+        "pcs"
+      ],
+      "importance": "一般",
+      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称，科华技术在中国品牌中位列全球大于750 kW的PCS出货量第一。摘要将该排名与其在公用事业级储能领域的实力联系起来。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确出现PCS这一产品类别，并给出大于750 kW的功率分档。摘要称科华技术在该分档的全球PCS出货量中位列中国品牌第一。摘要将该排名与公用事业级储能应用场景关联。",
+      "technical": {
+        "voltage": "",
+        "power": ">750 kW（PCS出货量分档）",
+        "topology": "",
+        "device": "",
+        "switching_frequency": "",
+        "efficiency": "",
+        "power_density": "",
+        "isolation": "",
+        "control": "",
+        "application": "公用事业级储能"
+      },
+      "industrialization": {
+        "stage": "未知",
+        "status": "摘要称其在中国品牌中位列全球大于750 kW的PCS出货量第一",
+        "target": ""
+      },
+      "evidence": {
+        "confirmed_facts": [
+          "本条仅依据订阅摘要而非全文",
+          "摘要出现PCS及大于750 kW的出货量分档",
+          "摘要称科华技术在中国品牌中位列该分档全球出货量第一"
+        ],
+        "source_claims": [
+          "科华技术在中国品牌中位列全球大于750 kW的PCS出货量第一",
+          "该排名体现其在公用事业级储能领域的实力"
+        ],
+        "inferences": [],
+        "unknowns": [
+          "排名所依据的统计机构、统计周期与数据来源",
+          "PCS的具体拓扑、器件与控制方案"
+        ]
+      },
+      "sources": [],
+      "summary_raw": "Kehua Tech Ranks No. 1 in Global PCS (>750 kW) Shipments Among Chinese Brands, Reinforcing Its Strength in Utility-Scale Energy Storage CleanTechnica",
+      "source_text": "Kehua Tech Ranks No. 1 in Global PCS (>750 kW) Shipments Among Chinese Brands, Reinforcing Its Strength in Utility-Scale Energy Storage CleanTechnica",
+      "source_content_status": "rss_only",
+      "published_date": "2027-01-02",
+      "relevance_score": 53,
+      "relevance_factors": {
+        "focus_match": 48,
+        "technical_density": 43,
+        "engineering_usability": 80,
+        "matched_topics": [
+          "GFM/PCS"
+        ]
+      },
+      "heat_score": 74,
+      "heat_factors": {
+        "freshness": 100,
+        "multi_source": 45,
+        "source_authority": 58
+      },
+      "technical_depth_score": 53,
+      "radar_score": 59,
+      "radar_rank": 1
+    },
+    {
+      "id": "270101-02",
       "title": "How Photonics is Used in Wide Bandgap Semiconductor Processing",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -15,19 +85,19 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要指出，激光脉冲整形、载台精度和光学检测会影响碳化硅晶圆的切片与缺陷检测。摘要未给出具体工艺参数或结果。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确涉及碳化硅晶圆切片与缺陷检测两个环节。摘要将激光脉冲整形、载台精度和光学检测列为影响上述环节的因素。摘要未给出器件、拓扑、控制、参数、实验或产业化信息。",
+      "plain_summary": "本条仅依据订阅摘要而非全文。摘要指出，激光脉冲整形、载台精度和光学检测会影响SiC晶圆的切片与缺陷检测。摘要未给出具体工艺参数或结果数据。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确将激光脉冲整形、载台精度与光学检测列为影响SiC晶圆切片和缺陷检测的因素。摘要涉及宽禁带半导体加工中的光子学应用。摘要未给出激光参数、载台精度数值或缺陷检测指标。",
       "technical": {
         "voltage": "",
         "power": "",
         "topology": "",
-        "device": "",
+        "device": "SiC晶圆",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": ""
+        "application": "SiC晶圆切片与缺陷检测"
       },
       "industrialization": {
         "stage": "未知",
@@ -36,13 +106,14 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "本条仅依据订阅摘要，而非全文。",
-          "摘要指出激光脉冲整形、载台精度和光学检测影响碳化硅晶圆切片与缺陷检测。"
+          "本条仅依据订阅摘要而非全文",
+          "摘要称激光脉冲整形、载台精度和光学检测影响SiC晶圆切片与缺陷检测"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "具体工艺参数与结果未在摘要中给出。"
+          "激光脉冲整形与载台精度的具体参数",
+          "缺陷检测的具体方法与指标"
         ]
       },
       "sources": [],
@@ -50,10 +121,10 @@
       "source_text": "How laser pulse shaping, stage accuracy, and optical inspection affect SiC wafer slicing and defect detection. The post How Photonics is Used in Wide Bandgap Semiconductor Processing appeared first on Power Electronics News .",
       "source_content_status": "rss_only",
       "published_date": "2027-01-01",
-      "relevance_score": 51,
+      "relevance_score": 53,
       "relevance_factors": {
         "focus_match": 48,
-        "technical_density": 35,
+        "technical_density": 43,
         "engineering_usability": 80,
         "matched_topics": [
           "SiC/GaN"
@@ -65,12 +136,12 @@
         "multi_source": 45,
         "source_authority": 58
       },
-      "technical_depth_score": 35,
-      "radar_score": 55,
-      "radar_rank": 1
+      "technical_depth_score": 53,
+      "radar_score": 59,
+      "radar_rank": 2
     },
     {
-      "id": "270101-02",
+      "id": "270101-03",
       "title": "Photonics in WBG Semiconductor Processing, High-Current Motor Drives for Compact Humanoid Joints, Power Density and Robustness in Flying Capacitor Multilevel Converters: Power Electronics Week Insights",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -78,19 +149,19 @@
       "link": "https://www.powerelectronicsnews.com/photonics-in-wbg-semiconductor-processing-high-current-motor-drives-for-compact-humanoid-joints-power-density-and-robustness-in-flying-capacitor-multilevel-converters-power-electronics-week-insight/",
       "category": [],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要说明这是一期每周精选汇总，涉及宽禁带半导体加工中的光子学、紧凑型人形关节的高电流电机驱动，以及飞跨电容多电平变换器的功率密度与鲁棒性。摘要未展开各项内容的具体结论。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要列出的主题包括宽禁带半导体加工中的光子学、紧凑型人形关节的高电流电机驱动，以及飞跨电容多电平变换器的功率密度与鲁棒性。摘要未给出器件、拓扑细节、控制、参数、实验或产业化信息。",
+      "plain_summary": "本条仅依据订阅摘要而非全文。摘要是一期文章汇总，列出宽禁带半导体加工中的光子学、紧凑型人形关节的高电流电机驱动，以及飞跨电容多电平变换器的功率密度与鲁棒性三个主题。摘要未展开各主题的具体内容。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。摘要列出的主题包括宽禁带半导体加工中的光子学、紧凑型人形关节的高电流电机驱动，以及飞跨电容多电平变换器的功率密度与鲁棒性。摘要明确出现飞跨电容多电平变换器这一拓扑名称。摘要未给出器件、参数、控制或实验结果。",
       "technical": {
         "voltage": "",
         "power": "",
-        "topology": "",
+        "topology": "飞跨电容多电平变换器",
         "device": "",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": ""
+        "application": "紧凑型人形关节电机驱动"
       },
       "industrialization": {
         "stage": "未知",
@@ -99,13 +170,13 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "本条仅依据订阅摘要，而非全文。",
-          "摘要列出宽禁带半导体加工中的光子学、紧凑型人形关节的高电流电机驱动、飞跨电容多电平变换器的功率密度与鲁棒性三个主题。"
+          "本条仅依据订阅摘要而非全文",
+          "摘要列出宽禁带半导体加工中的光子学、紧凑型人形关节高电流电机驱动、飞跨电容多电平变换器功率密度与鲁棒性三个主题"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "各主题的具体结论未在摘要中给出。"
+          "各主题的具体器件、参数与实验结果"
         ]
       },
       "sources": [],
@@ -113,10 +184,10 @@
       "source_text": "【RSS摘要；未能抓取全文，以下仅基于订阅摘要】Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on Photonics in WBG Semiconductor Processing, High-Current Motor Drives for Compact Humanoid Joints, Power Density and Robustness in Flying Capacitor Multilevel Converters! The post Photonics in WBG Semiconductor Processing, High-Current Motor Drives for Compact Humanoid Joints, Power Density and Robustness in Flying Capacitor Multilevel Converters: Power Electronics Week Insights appeared first on Power Electronics News .",
       "source_content_status": "full_article",
       "published_date": "2027-01-01",
-      "relevance_score": 44,
+      "relevance_score": 46,
       "relevance_factors": {
         "focus_match": 35,
-        "technical_density": 35,
+        "technical_density": 43,
         "engineering_usability": 80,
         "matched_topics": []
       },
@@ -126,80 +197,12 @@
         "multi_source": 45,
         "source_authority": 58
       },
-      "technical_depth_score": 35,
-      "radar_score": 52,
-      "radar_rank": 2
-    },
-    {
-      "id": "270101-04",
-      "title": "Kehua Tech Ranks No. 1 in Global PCS (>750 kW) Shipments Among Chinese Brands, Reinforcing Its Strength in Utility-Scale Energy Storage - Press Release Hub",
-      "source_type": "国际资讯",
-      "primary_source": "Press Release Hub",
-      "published_at": "2026-12-31T08:21:42+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPWnRPeXNkYWpfNUprbTZBRzhhVVFRNmQ1aUlkOTFXVXUtbFpqZ1dUV1lmNk5Tc3NrdjFrY2FOOXg0b2VmUEpwSEx1STdsYUpPN0hrMVZHU3NrdWVUZXJlcWhFSFdZM3l2ZTBnS1NNVThHNUFCdm95elhyMDRRTEg5d244U2xMX0xfVmNmaEZPenFwakFUZzFIM3ZsWXk2a0p5UEJkQlc3OXpPUnRpS3NRNjVSeUlFZldXYkZ5VmJhQ2doSFNhbWFrTTZNNXNkZWRwVEREdkRoQUtRWUhWMWdXRzNuWGJ5RUtRRXdPbkp4WE1oTVJJX1JNSkpwcjhWdkYwX1NrcHpVcUl5R05Ocjkw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "category": [
-        "pcs"
-      ],
-      "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称科华数能在全球大于750 kW的PCS出货量中位列中国品牌第一，并强调其在公用事业级储能方面的实力。该排名属于来源声称，摘要未给出统计口径或数据来源。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要涉及功率大于750 kW的PCS出货量排名，并称科华数能在该口径下位列中国品牌第一。摘要将该排名与公用事业级储能相联系。摘要未给出拓扑、器件、控制、参数或实验信息。",
-      "technical": {
-        "voltage": "",
-        "power": "",
-        "topology": "",
-        "device": "",
-        "switching_frequency": "",
-        "efficiency": "",
-        "power_density": "",
-        "isolation": "",
-        "control": "",
-        "application": ""
-      },
-      "industrialization": {
-        "stage": "未知",
-        "status": "",
-        "target": ""
-      },
-      "evidence": {
-        "confirmed_facts": [
-          "本条仅依据订阅摘要，而非全文。",
-          "摘要涉及功率大于750 kW的PCS出货量排名。"
-        ],
-        "source_claims": [
-          "摘要称科华数能在全球大于750 kW的PCS出货量中位列中国品牌第一。",
-          "摘要称该排名体现其在公用事业级储能方面的实力。"
-        ],
-        "inferences": [],
-        "unknowns": [
-          "统计口径与数据来源未在摘要中给出。"
-        ]
-      },
-      "sources": [],
-      "summary_raw": "Kehua Tech Ranks No. 1 in Global PCS (>750 kW) Shipments Among Chinese Brands, Reinforcing Its Strength in Utility-Scale Energy Storage Press Release Hub",
-      "source_text": "Kehua Tech Ranks No. 1 in Global PCS (>750 kW) Shipments Among Chinese Brands, Reinforcing Its Strength in Utility-Scale Energy Storage Press Release Hub",
-      "source_content_status": "rss_only",
-      "published_date": "2026-12-31",
-      "relevance_score": 51,
-      "relevance_factors": {
-        "focus_match": 48,
-        "technical_density": 35,
-        "engineering_usability": 80,
-        "matched_topics": [
-          "GFM/PCS"
-        ]
-      },
-      "heat_score": 67,
-      "heat_factors": {
-        "freshness": 85,
-        "multi_source": 45,
-        "source_authority": 58
-      },
-      "technical_depth_score": 35,
-      "radar_score": 53,
+      "technical_depth_score": 53,
+      "radar_score": 55,
       "radar_rank": 3
     },
     {
-      "id": "270101-03",
+      "id": "270101-04",
       "title": "Wide Bandgap Monthly Insights – December 2026",
       "source_type": "国际资讯",
       "primary_source": "Power Electronics News",
@@ -210,13 +213,13 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要说明这是一期2026年12月的宽禁带月度精选汇总，涉及碳化硅、氮化镓和宽禁带材料。摘要未列出具体新闻条目或结论。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确该汇总涉及碳化硅、氮化镓和宽禁带材料。摘要未给出器件、拓扑、控制、参数、实验或产业化信息。",
+      "plain_summary": "本条仅依据订阅摘要而非全文。摘要说明这是一期关于SiC、GaN及宽禁带材料的月度资讯汇总。摘要未列出具体新闻条目或技术细节。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确该汇总涉及碳化硅（SiC）、氮化镓（GaN）与宽禁带材料。摘要未给出具体器件、拓扑、参数或产业化信息。",
       "technical": {
         "voltage": "",
         "power": "",
         "topology": "",
-        "device": "",
+        "device": "SiC、GaN",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
@@ -231,13 +234,13 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "本条仅依据订阅摘要，而非全文。",
-          "摘要说明该月度汇总涉及碳化硅、氮化镓和宽禁带材料。"
+          "本条仅依据订阅摘要而非全文",
+          "摘要称该汇总涉及SiC、GaN与宽禁带材料"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "具体新闻条目与结论未在摘要中给出。"
+          "汇总中的具体新闻条目与技术细节"
         ]
       },
       "sources": [],
@@ -245,10 +248,10 @@
       "source_text": "Here’s a RoundUp of this month’s must-read news about silicon carbide (SiC), gallium nitride (GaN), and Wide Bandgap Materials! The post Wide Bandgap Monthly Insights – December 2026 appeared first on Power Electronics News .",
       "source_content_status": "rss_only",
       "published_date": "2026-12-31",
-      "relevance_score": 51,
+      "relevance_score": 53,
       "relevance_factors": {
         "focus_match": 48,
-        "technical_density": 35,
+        "technical_density": 43,
         "engineering_usability": 80,
         "matched_topics": [
           "SiC/GaN"
@@ -260,8 +263,8 @@
         "multi_source": 45,
         "source_authority": 58
       },
-      "technical_depth_score": 35,
-      "radar_score": 53,
+      "technical_depth_score": 44,
+      "radar_score": 56,
       "radar_rank": 4
     },
     {
@@ -273,19 +276,19 @@
       "link": "https://www.powerelectronicsnews.com/power-electronics-course-with-qspice-episode-23-triacs/",
       "category": [],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要说明QSPICE仿真展示了TRIAC在任一栅极极性下均可触发，以及DIAC-RC调光电路可设定负载功率。摘要未给出具体参数或仿真结果数值。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确QSPICE仿真展示TRIAC可在任一栅极极性下触发。摘要还指出DIAC-RC调光电路用于设定负载功率。摘要未给出器件型号、参数、控制细节或实验数据。",
+      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称，QSPICE仿真展示了TRIAC在任一栅极极性下均可触发，以及DIAC-RC调光电路用于设定负载功率。摘要未给出仿真参数或波形数据。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确使用QSPICE进行仿真，对象为TRIAC。摘要称仿真显示TRIAC在任一栅极极性下均可触发。摘要还称DIAC-RC调光电路用于设定负载功率。摘要未给出电压、电流、触发角或器件型号。",
       "technical": {
         "voltage": "",
         "power": "",
-        "topology": "",
-        "device": "",
+        "topology": "DIAC-RC调光电路",
+        "device": "TRIAC、DIAC",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
         "isolation": "",
-        "control": "",
-        "application": ""
+        "control": "栅极触发；DIAC-RC调光设定负载功率",
+        "application": "调光"
       },
       "industrialization": {
         "stage": "未知",
@@ -294,14 +297,14 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "本条仅依据订阅摘要，而非全文。",
-          "摘要指出QSPICE仿真展示TRIAC可在任一栅极极性下触发。",
-          "摘要指出DIAC-RC调光电路用于设定负载功率。"
+          "本条仅依据订阅摘要而非全文",
+          "摘要称QSPICE仿真显示TRIAC在任一栅极极性下均可触发",
+          "摘要称DIAC-RC调光电路用于设定负载功率"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "器件型号、参数与仿真数据未在摘要中给出。"
+          "仿真参数、器件型号与波形数据"
         ]
       },
       "sources": [],
@@ -309,10 +312,10 @@
       "source_text": "QSPICE simulations show TRIACs triggering with either gate polarity and a DIAC-RC dimmer setting load power. The post Power Electronics Course with QSPICE (Episode 23): TRIACs appeared first on Power Electronics News .",
       "source_content_status": "rss_only",
       "published_date": "2026-12-30",
-      "relevance_score": 44,
+      "relevance_score": 50,
       "relevance_factors": {
         "focus_match": 35,
-        "technical_density": 35,
+        "technical_density": 59,
         "engineering_usability": 80,
         "matched_topics": []
       },
@@ -322,8 +325,8 @@
         "multi_source": 45,
         "source_authority": 58
       },
-      "technical_depth_score": 35,
-      "radar_score": 48,
+      "technical_depth_score": 71,
+      "radar_score": 56,
       "radar_rank": 5
     },
     {
@@ -335,19 +338,19 @@
       "link": "https://www.powerelectronicsnews.com/high-current-motor-drives-in-compact-humanoid-joints/",
       "category": [],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要指出，缩小逆变器并不会降低相电流，因此人形关节驱动需要管理集中的损耗与热量。摘要未给出具体方案或参数。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确逆变器尺寸缩小不降低相电流。摘要据此指出人形关节驱动需管理集中的损耗与热量。摘要未给出器件、拓扑、控制、参数或实验信息。",
+      "plain_summary": "本条仅依据订阅摘要而非全文。摘要指出，缩小逆变器并不会降低相电流，因此人形关节驱动需要处理集中的损耗与热量。摘要未给出具体电流数值或散热方案。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确逆变器尺寸缩小不降低相电流。摘要据此指出人形关节驱动需管理集中的损耗与热量。摘要未给出逆变器拓扑、器件、电流数值或热管理方案。",
       "technical": {
         "voltage": "",
         "power": "",
-        "topology": "",
+        "topology": "逆变器",
         "device": "",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": ""
+        "application": "人形关节电机驱动"
       },
       "industrialization": {
         "stage": "未知",
@@ -356,14 +359,14 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "本条仅依据订阅摘要，而非全文。",
-          "摘要指出缩小逆变器不降低相电流。",
-          "摘要指出人形关节驱动需管理集中的损耗与热量。"
+          "本条仅依据订阅摘要而非全文",
+          "摘要称缩小逆变器不降低相电流",
+          "摘要称人形关节驱动需管理集中的损耗与热量"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "具体方案与参数未在摘要中给出。"
+          "相电流数值、逆变器拓扑与热管理方案"
         ]
       },
       "sources": [],
@@ -371,10 +374,10 @@
       "source_text": "Shrinking inverters doesn’t reduce phase current, so humanoid joint drives must manage concentrated losses and heat. The post High-Current Motor Drives in Compact Humanoid Joints appeared first on Power Electronics News .",
       "source_content_status": "rss_only",
       "published_date": "2026-12-29",
-      "relevance_score": 44,
+      "relevance_score": 46,
       "relevance_factors": {
         "focus_match": 35,
-        "technical_density": 35,
+        "technical_density": 43,
         "engineering_usability": 80,
         "matched_topics": []
       },
@@ -384,8 +387,8 @@
         "multi_source": 45,
         "source_authority": 58
       },
-      "technical_depth_score": 35,
-      "radar_score": 46,
+      "technical_depth_score": 53,
+      "radar_score": 50,
       "radar_rank": 6
     },
     {
@@ -399,18 +402,18 @@
         "gan"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要指出，飞跨电容多电平变换器通过低压氮化镓开关、主动均衡和夹层布局提升功率密度。摘要未给出具体参数或实验数据。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确飞跨电容多电平变换器采用低压氮化镓开关。摘要将主动均衡与夹层布局列为提升功率密度的因素。摘要未给出电压、功率、开关频率、效率或控制细节。",
+      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称，飞跨电容多电平变换器通过低压GaN开关、主动均衡和三明治式布局提升功率密度。摘要未给出具体功率密度数值或实验条件。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确拓扑为飞跨电容多电平变换器。摘要称其通过低压GaN开关、主动均衡与三明治式布局提升功率密度。摘要未给出开关频率、电容参数、控制细节或实测结果。",
       "technical": {
         "voltage": "",
         "power": "",
-        "topology": "",
-        "device": "",
+        "topology": "飞跨电容多电平变换器",
+        "device": "低压GaN开关",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
         "isolation": "",
-        "control": "",
+        "control": "主动均衡",
         "application": ""
       },
       "industrialization": {
@@ -420,14 +423,13 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "本条仅依据订阅摘要，而非全文。",
-          "摘要指出飞跨电容多电平变换器采用低压氮化镓开关。",
-          "摘要将主动均衡与夹层布局列为提升功率密度的因素。"
+          "本条仅依据订阅摘要而非全文",
+          "摘要称飞跨电容多电平变换器通过低压GaN开关、主动均衡和三明治式布局提升功率密度"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "具体参数与实验数据未在摘要中给出。"
+          "功率密度数值、开关频率与实测结果"
         ]
       },
       "sources": [],
@@ -435,10 +437,10 @@
       "source_text": "Flying capacitor multilevel converters gain power density through low-voltage GaN switches, active balancing, and sandwich layouts. The post Optimizing Power Density and Robustness in a Flying Capacitor Multi-level Converter appeared first on Power Electronics News .",
       "source_content_status": "rss_only",
       "published_date": "2026-12-28",
-      "relevance_score": 51,
+      "relevance_score": 57,
       "relevance_factors": {
         "focus_match": 48,
-        "technical_density": 35,
+        "technical_density": 59,
         "engineering_usability": 80,
         "matched_topics": [
           "SiC/GaN"
@@ -450,8 +452,8 @@
         "multi_source": 45,
         "source_authority": 58
       },
-      "technical_depth_score": 35,
-      "radar_score": 48,
+      "technical_depth_score": 62,
+      "radar_score": 55,
       "radar_rank": 7
     },
     {
@@ -524,8 +526,8 @@
       "link": "https://www.powerelectronicsnews.com/renesas-acquires-aras-to-connect-design-and-manufacturing-data/",
       "category": [],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称瑞萨计划以22.5亿美元收购Aras，以扩展其PLM产品组合并连接设计、工程与制造数据。摘要未说明交易完成时间或后续安排。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要涉及瑞萨计划收购Aras，金额为22.5亿美元。摘要称该交易旨在扩展PLM产品组合并连接设计、工程与制造数据。摘要未给出电力电子器件、拓扑、控制或参数信息。",
+      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称，瑞萨计划以22.5亿美元收购Aras，以扩展其PLM产品组合并连接设计、工程与制造数据。摘要未说明交易完成时间或审批状态。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确瑞萨计划以22.5亿美元收购Aras。摘要称该交易旨在扩展PLM产品组合，并连接设计、工程与制造数据。摘要未涉及具体电力电子器件或变换器技术。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -540,19 +542,19 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "",
-        "target": ""
+        "status": "摘要称瑞萨计划以22.5亿美元收购Aras",
+        "target": "扩展PLM产品组合，连接设计、工程与制造数据"
       },
       "evidence": {
         "confirmed_facts": [
-          "本条仅依据订阅摘要，而非全文。",
-          "摘要称瑞萨计划以22.5亿美元收购Aras。",
-          "摘要称该交易旨在扩展PLM产品组合并连接设计、工程与制造数据。"
+          "本条仅依据订阅摘要而非全文",
+          "摘要称瑞萨计划以22.5亿美元收购Aras",
+          "摘要称该交易旨在扩展PLM产品组合并连接设计、工程与制造数据"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "交易完成时间与后续安排未在摘要中给出。"
+          "交易完成时间与审批状态"
         ]
       },
       "sources": [],
@@ -590,19 +592,19 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要说明这是一期每周精选汇总，涉及Diodes通过ElevATE扩展半导体测试业务、ST面向800 V AI数据中心的氮化镓与碳化硅，以及用于提升效率的半超结碳化硅器件。摘要未展开各项内容的具体结论。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要列出的主题包括Diodes通过ElevATE扩展半导体测试业务、ST面向800 V AI数据中心的氮化镓与碳化硅，以及用于提升效率的半超结碳化硅器件。摘要未给出器件参数、拓扑、控制、实验或产业化信息。",
+      "plain_summary": "本条仅依据订阅摘要而非全文。摘要是一期文章汇总，列出Diodes通过ElevATE扩展半导体测试、ST面向800 V AI数据中心的GaN与SiC，以及用于提升效率的半超结SiC器件三个主题。摘要未展开各主题的具体内容。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。摘要列出的主题包括Diodes通过ElevATE扩展半导体测试、ST面向800 V AI数据中心的GaN与SiC，以及用于提升效率的半超结SiC器件。摘要明确出现800 V这一电压等级与半超结SiC器件这一器件类别。摘要未给出效率数值、拓扑或实验结果。",
       "technical": {
-        "voltage": "",
+        "voltage": "800 V（AI数据中心应用）",
         "power": "",
         "topology": "",
-        "device": "",
+        "device": "GaN、SiC、半超结SiC器件",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": ""
+        "application": "AI数据中心"
       },
       "industrialization": {
         "stage": "未知",
@@ -611,13 +613,13 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "本条仅依据订阅摘要，而非全文。",
-          "摘要列出Diodes通过ElevATE扩展半导体测试业务、ST面向800 V AI数据中心的氮化镓与碳化硅、用于提升效率的半超结碳化硅器件三个主题。"
+          "本条仅依据订阅摘要而非全文",
+          "摘要列出Diodes通过ElevATE扩展半导体测试、ST面向800 V AI数据中心的GaN与SiC、半超结SiC器件提升效率三个主题"
         ],
         "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "各主题的具体结论未在摘要中给出。"
+          "效率数值、拓扑与实验结果"
         ]
       },
       "sources": [],
@@ -625,10 +627,10 @@
       "source_text": "【RSS摘要；未能抓取全文，以下仅基于订阅摘要】Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on Diodes Expands into Semiconductor Testing with ElevATE, ST on GaN and SiC for 800-V AI Data Centers, Semi-Superjunction SiC Devices for Higher Efficiency! The post Diodes Expands into Semiconductor Testing with ElevATE, ST on GaN and SiC for 800-V AI Data Centers, Semi-Superjunction SiC Devices for Higher Efficiency: Power Electronics Week Insights appeared first on Power Electronics News .",
       "source_content_status": "full_article",
       "published_date": "2026-12-25",
-      "relevance_score": 58,
+      "relevance_score": 62,
       "relevance_factors": {
         "focus_match": 61,
-        "technical_density": 35,
+        "technical_density": 51,
         "engineering_usability": 80,
         "matched_topics": [
           "800V/AI DC",
@@ -641,8 +643,8 @@
         "multi_source": 45,
         "source_authority": 58
       },
-      "technical_depth_score": 35,
-      "radar_score": 50,
+      "technical_depth_score": 62,
+      "radar_score": 56,
       "radar_rank": 10
     },
     {
@@ -657,13 +659,13 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称Peak Nano认为，高压碳化硅和氮化镓变换器会给BOPP直流母线薄膜电容带来压力，因而更看好纳米层状替代方案。该观点属于来源声称，摘要未给出具体数据。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要称Peak Nano认为高压碳化硅和氮化镓变换器会给BOPP直流母线薄膜电容带来压力。摘要称其因此更看好纳米层状替代方案。摘要未给出电压、功率、拓扑、控制或实验数据。",
+      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称，Peak Nano认为高压SiC与GaN变换器会给BOPP直流母线薄膜电容带来压力，并倾向于采用纳米层状替代方案。摘要未给出具体性能数据。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。摘要称Peak Nano认为高压SiC与GaN变换器对BOPP直流母线薄膜电容构成压力。摘要据此提出纳米层状替代方案。摘要未给出电容参数、电压等级或对比测试数据。",
       "technical": {
         "voltage": "",
         "power": "",
         "topology": "",
-        "device": "",
+        "device": "SiC、GaN变换器；BOPP直流母线薄膜电容",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
@@ -678,16 +680,17 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "本条仅依据订阅摘要，而非全文。",
-          "摘要涉及高压碳化硅和氮化镓变换器中的BOPP直流母线薄膜电容。"
+          "本条仅依据订阅摘要而非全文",
+          "摘要称Peak Nano认为高压SiC与GaN变换器对BOPP直流母线薄膜电容构成压力",
+          "摘要称其倾向于纳米层状替代方案"
         ],
         "source_claims": [
-          "Peak Nano认为高压碳化硅和氮化镓变换器会给BOPP直流母线薄膜电容带来压力。",
-          "Peak Nano更看好纳米层状替代方案。"
+          "高压SiC与GaN变换器使BOPP直流母线薄膜电容成为限制",
+          "纳米层状方案是更优替代"
         ],
         "inferences": [],
         "unknowns": [
-          "具体数据未在摘要中给出。"
+          "电容参数、电压等级与对比测试数据"
         ]
       },
       "sources": [],
@@ -695,10 +698,10 @@
       "source_text": "Peak Nano argues that high-voltage SiC and GaN converters strain BOPP DC-link films, favoring nanolayered alternatives. The post Why DC-Link Capacitor Film Is Becoming a Limit in SiC and GaN Converters appeared first on Power Electronics News .",
       "source_content_status": "rss_only",
       "published_date": "2026-12-25",
-      "relevance_score": 51,
+      "relevance_score": 53,
       "relevance_factors": {
         "focus_match": 48,
-        "technical_density": 35,
+        "technical_density": 43,
         "engineering_usability": 80,
         "matched_topics": [
           "SiC/GaN"
@@ -710,8 +713,8 @@
         "multi_source": 45,
         "source_authority": 58
       },
-      "technical_depth_score": 35,
-      "radar_score": 46,
+      "technical_depth_score": 44,
+      "radar_score": 48,
       "radar_rank": 11
     },
     {
@@ -723,8 +726,8 @@
       "link": "https://www.powerelectronicsnews.com/novosense-led-drivers-achieve-asil-b-functional-safety-certification/",
       "category": [],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称NOVOSENSE的LED驱动器获得ASIL B功能安全认证。摘要还称这些驱动器面向安全关键型汽车照明，并具备多通道控制与故障安全特性。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确提到NOVOSENSE的LED驱动器获得ASIL B功能安全认证。摘要称该器件面向安全关键型汽车照明应用。摘要还称其结合多通道控制与故障安全特性。摘要未给出具体拓扑、电压、功率、开关频率或效率参数。",
+      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称NOVOSENSE的LED驱动器获得ASIL B功能安全认证。摘要还称这些驱动器面向安全关键型汽车照明，并具备多通道控制与故障安全特性。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确提到NOVOSENSE的LED驱动器获得ASIL B功能安全认证。摘要称该驱动器结合多通道控制与故障安全特性。摘要将其应用指向安全关键型汽车照明。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -743,17 +746,15 @@
         "target": "安全关键型汽车照明"
       },
       "evidence": {
-        "confirmed_facts": [
-          "本条仅依据订阅摘要，而非全文。",
-          "摘要称NOVOSENSE的LED驱动器获得ASIL B功能安全认证。"
-        ],
+        "confirmed_facts": [],
         "source_claims": [
-          "摘要称这些LED驱动器结合多通道控制与故障安全特性。",
-          "摘要称其面向安全关键型汽车照明。"
+          "NOVOSENSE的LED驱动器获得ASIL B功能安全认证",
+          "该驱动器结合多通道控制与故障安全特性",
+          "面向安全关键型汽车照明"
         ],
         "inferences": [],
         "unknowns": [
-          "具体器件型号、拓扑、电压、功率、开关频率、效率等参数未在摘要中出现。"
+          "本条仅依据订阅摘要而非全文"
         ]
       },
       "sources": [],
@@ -1172,24 +1173,24 @@
       "radar_rank": 18
     },
     {
-      "id": "261226-12",
-      "title": "EPC Announces Mass Production of EPC2375 100 V GaN FET for AI Data Center, Industrial, and Motor Drive Power Systems - Cincinnati Enquirer",
+      "id": "270101-12",
+      "title": "EPC Announces Mass Production of EPC2375 100 V GaN FET for AI Data Center, Industrial, and Motor Drive Power Systems - Newport Daily News",
       "source_type": "国际资讯",
-      "primary_source": "Cincinnati Enquirer",
-      "published_at": "2026-12-21T09:03:05+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZUlkT3JXOVZNRGZhelJ6Q1dQOGlFOGlkYWh5a0RMSGRvNFBqMThRM0xPZFRROE0xUnlRQXl5cnU2MEdEQWpYNmU4S0xhRlNDMHctMnNNUjJCT3k2YmczOXZGNVZseF9HRkIzaGRIa29uQkRjOUlMa09qTEJTYWNPQk5STmVQemktOUxSYk1FaHBxUDZrWkdNdzlmYlE2ZTNac3lyckFwTFhsVjJuTXU2d3JDa1Y0b3VLOWFMOGJ3LUNkNXJsN1F3MWpQaURvb29GS1JZVW9DeEliNm5WeFQta2c0VEF0dzVJOWhGd1JqNWhYZ3BuTEo3MlFlZVNxQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "primary_source": "Newport Daily News",
+      "published_at": "2026-12-21T08:00:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZGZ6NWpjaF82MmpLMXhRVU8xbDBhYVBHQjJoRnNVRzU2aEo1dF9NMnd0TE9zTWlKY2V4VmlUVmlZd1IwZHNUbW5fZURrUmtKSzdTVFRDZ05LTlRKa0lfbHJBQ05xbVVPb1VBS0NNVlgtZW13Q19SdjZlNzQxQ2MwT2lfSWF0eDl5b1hnWldqY1VWNFBwQ0JzeGQ1aTZNaWpCd3BBZ0xsOGVNZXZINjdGMk1OTDNtN1BWZjlETWF1VDBneFUtQ1Z3NFlDLWl5aTFZQXhWSk1BSVBqTTZtTmlzM1dzUXE4djlYb0NTVnNuN3M4cWV6LU50ajdJRTI?oc=5&hl=en-US&gl=US&ceid=US:en",
       "category": [
         "ai_dc",
         "gan"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称EPC宣布EPC2375 100 V GaN FET进入量产。摘要列出的目标系统包括AI数据中心、工业和电机驱动电源系统。",
-      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确出现EPC2375 100 V GaN FET。摘要称该器件已宣布量产。摘要列出的应用为AI数据中心、工业和电机驱动电源系统。",
+      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称EPC宣布EPC2375 100 V GaN FET进入量产。摘要列出的应用方向包括AI数据中心、工业和电机驱动电源系统。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确提到EPC2375为100 V GaN FET。摘要称EPC宣布该器件进入量产。摘要列出的应用包括AI数据中心、工业及电机驱动电源系统。",
       "technical": {
         "voltage": "100 V",
         "power": "",
         "topology": "",
-        "device": "EPC2375 GaN FET",
+        "device": "GaN FET（EPC2375）",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
@@ -1199,22 +1200,23 @@
       },
       "industrialization": {
         "stage": "量产",
-        "status": "摘要称EPC宣布量产",
-        "target": "AI数据中心、工业、电机驱动电源系统"
+        "status": "摘要称EPC宣布EPC2375进入量产",
+        "target": "AI数据中心、工业及电机驱动电源系统"
       },
       "evidence": {
         "confirmed_facts": [],
         "source_claims": [
-          "EPC2375为100 V GaN FET",
-          "EPC宣布EPC2375量产",
-          "面向AI数据中心、工业和电机驱动电源系统"
+          "EPC宣布EPC2375 100 V GaN FET进入量产",
+          "应用方向包括AI数据中心、工业和电机驱动电源系统"
         ],
         "inferences": [],
-        "unknowns": []
+        "unknowns": [
+          "本条仅依据订阅摘要而非全文"
+        ]
       },
       "sources": [],
-      "summary_raw": "EPC Announces Mass Production of EPC2375 100 V GaN FET for AI Data Center, Industrial, and Motor Drive Power Systems Cincinnati Enquirer",
-      "source_text": "EPC Announces Mass Production of EPC2375 100 V GaN FET for AI Data Center, Industrial, and Motor Drive Power Systems Cincinnati Enquirer",
+      "summary_raw": "EPC Announces Mass Production of EPC2375 100 V GaN FET for AI Data Center, Industrial, and Motor Drive Power Systems Newport Daily News",
+      "source_text": "EPC Announces Mass Production of EPC2375 100 V GaN FET for AI Data Center, Industrial, and Motor Drive Power Systems Newport Daily News",
       "source_content_status": "rss_only",
       "published_date": "2026-12-21",
       "relevance_score": 62,
@@ -1227,14 +1229,14 @@
           "SiC/GaN"
         ]
       },
-      "heat_score": 43,
+      "heat_score": 38,
       "heat_factors": {
         "freshness": 20,
         "multi_source": 45,
-        "source_authority": 75
+        "source_authority": 58
       },
       "technical_depth_score": 62,
-      "radar_score": 59,
+      "radar_score": 56,
       "radar_rank": 19
     },
     {
@@ -3736,7 +3738,7 @@
       "radar_rank": 56
     },
     {
-      "id": "270101-12",
+      "id": "270101-13",
       "title": "Sineng Electric enables Black Start of 330 MW coal-fired generating unit with grid-forming technology - Energy-Storage.News",
       "source_type": "国际资讯",
       "primary_source": "Energy-Storage.News",
@@ -3746,8 +3748,8 @@
         "gfm"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称Sineng Electric利用构网型技术实现了330 MW燃煤发电机组的黑启动。摘要未提供具体设备、控制方式或项目细节。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确提到Sineng Electric以构网型技术实现330 MW燃煤发电机组的黑启动。摘要给出的功率规模为330 MW，对象为燃煤发电机组。摘要未说明所用变流器拓扑、控制策略、电压等级或储能配置。",
+      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称Sineng Electric利用构网技术实现了330 MW燃煤发电机组的黑启动。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确提到Sineng Electric、构网技术以及330 MW燃煤发电机组的黑启动。",
       "technical": {
         "voltage": "",
         "power": "330 MW",
@@ -3757,23 +3759,22 @@
         "efficiency": "",
         "power_density": "",
         "isolation": "",
-        "control": "构网型技术",
-        "application": "燃煤发电机组黑启动"
+        "control": "构网技术",
+        "application": "330 MW燃煤发电机组黑启动"
       },
       "industrialization": {
         "stage": "未知",
-        "status": "摘要称已实现330 MW燃煤发电机组黑启动",
-        "target": "燃煤发电机组黑启动"
+        "status": "摘要称实现330 MW燃煤发电机组黑启动",
+        "target": "330 MW燃煤发电机组"
       },
       "evidence": {
-        "confirmed_facts": [
-          "本条仅依据订阅摘要，而非全文。",
-          "摘要称Sineng Electric利用构网型技术实现330 MW燃煤发电机组黑启动。"
+        "confirmed_facts": [],
+        "source_claims": [
+          "Sineng Electric利用构网技术实现330 MW燃煤发电机组黑启动"
         ],
-        "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "具体变流器拓扑、控制策略、电压等级、储能配置及项目地点未在摘要中出现。"
+          "本条仅依据订阅摘要而非全文"
         ]
       },
       "sources": [],
@@ -6991,19 +6992,19 @@
       "radar_rank": 105
     },
     {
-      "id": "270101-14",
+      "id": "270101-15",
       "title": "China deploys 'world's first' 800-volt DC power system for massive AI data center — seeks to quench power needs with higher conversion and efficiency inside a smaller footprint - Tom's Hardware",
       "source_type": "国际资讯",
       "primary_source": "Tom's Hardware",
       "published_at": "2026-11-03T08:00:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOd0lCSjFUR1MzYnhFNDFFUDhnSFZzcHp6Ml9maW1zLTcyZUdkU1JoNnZoY1hHWjYzYl85M3hsY3RxeGhRTm02V19qY25LTHdNZWczYXJIX0ZtMC0zbnRGOWEyNWVOZ0xFbDdsenZPREE2WEpSZWNsa05BSXVITFVWZWhjOWZwa0NtcDFJTW41dVhuWHBIRllMNjZ4VEZMb2xxdU1jekRsY3JlRkJrMG5XX2w4QzFwRjZWTjdkTHg3QXdkcURjVm1VdDlwRl9jbnc4RHVkVTRuYS05bUx4Y2p4MTZvMzlfVXpUNnVfNGdDRU9zc25ZdmN6aGdwX2pFU2dqWlVyNXo0cVVxTWdRNTFwLXV3QURZR2E0UURpZUN0OHVkQW9vT2R1aFkyQTNNam1BYnhFN1VjX0I1Q1JXX3c3cW1HWU9xRWpjNThV?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOd0lCSjFUR1MzYnhFNDFFUDhnSFZzcHp6Ml9maW1zLTcyZUdkU1JoNnZoY1hHWjYzYl85M3hsY3RxeGhRTm02V19qY25LTHdNZWczYXJIX0ZtMC0zbnRGOWEyNWVOZ0xFbDdsenZPREE2WEpSZWNsa05BSXVITFVWZWhjOWZwa0NtcDFJTW41dVhuWHBIRllMNjZ4VEZMb2xxdU1jekRsY3JlRkJrMG5XX2w4QzFwRjZWTjdkTHg3QXdkcURjVm1VdDlwRl9jbnc4RHVkVTRuYS05bUx4Y2p4MTZvMzlfVXpUNnVfNGdDRU9zc25ZdmN6aGdwX2pFU2dqWlVyNXo0cVVxTWdRNTFwLXV3QURZR2E0UURpZUN0OHVkQW9vT2R1aFkyQTNNam1BYnhFN1VjX0I1Q1JXX3c3cW1HWU9xRWpjNThV?oc=5&hl=en-US&gl=US&ceid=US:en",
       "category": [
         "800v",
         "ai_dc"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称中国部署了“全球首个”800伏直流供电系统，用于大型AI数据中心。摘要称其目标是提升转换效率并在更小占地内满足供电需求。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确提到800伏直流供电系统，应用于大型AI数据中心。摘要称其目标是提高转换效率并缩小占地。摘要中的“全球首个”属于来源声称。摘要未给出具体拓扑、器件、功率等级或效率数值。",
+      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称中国部署了面向大型AI数据中心的800伏直流供电系统，并称其为“世界首个”。摘要还提到该系统旨在以更高转换效率和更小占地满足供电需求。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确提到800伏直流供电系统，面向大型AI数据中心。摘要称其目标包括更高转换效率与更小占地。摘要中的“世界首个”属于来源表述。",
       "technical": {
         "voltage": "800 V DC",
         "power": "",
@@ -7017,22 +7018,20 @@
         "application": "大型AI数据中心"
       },
       "industrialization": {
-        "stage": "未知",
-        "status": "摘要称已部署",
+        "stage": "商业部署",
+        "status": "摘要称中国部署了该800伏直流供电系统",
         "target": "大型AI数据中心"
       },
       "evidence": {
-        "confirmed_facts": [
-          "本条仅依据订阅摘要，而非全文。",
-          "摘要称中国部署了800伏直流供电系统，用于大型AI数据中心。"
-        ],
+        "confirmed_facts": [],
         "source_claims": [
-          "摘要称该系统为“全球首个”。",
-          "摘要称其目标是提高转换效率并缩小占地。"
+          "中国部署了面向大型AI数据中心的800伏直流供电系统",
+          "该系统旨在以更高转换效率和更小占地满足供电需求",
+          "摘要称其为“世界首个”"
         ],
         "inferences": [],
         "unknowns": [
-          "具体拓扑、器件、功率等级、效率数值及部署地点未在摘要中出现。"
+          "本条仅依据订阅摘要而非全文"
         ]
       },
       "sources": [],
@@ -7060,7 +7059,7 @@
       "radar_rank": 106
     },
     {
-      "id": "270101-13",
+      "id": "270101-14",
       "title": "Comparison of Electromagnetic Fields in LV/MV and HV Power Substations",
       "source_type": "国际资讯",
       "primary_source": "Electrical Engineering Portal",
@@ -7071,8 +7070,8 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "本文比较高压变电站与低压/中压变电站产生的极低频电磁场。文章指出电场由电压驱动且较易屏蔽，磁场由电流驱动且穿透性强。文章还讨论了职业与公众暴露、监管框架及工程缓解措施。",
-      "technical_summary": "文章指出电力系统主要运行在50 Hz或60 Hz，属于3 Hz至3 kHz的极低频范围，该频段内电场与磁场不耦合，需分别分析。电场以V/m计量，与带电导体电压成正比；磁场以A/m或µT计量，与导体电流成正比，并随负荷动态变化。高压空气绝缘变电站（AIS）的高电压产生强电场，对作业人员构成微电击风险；气体绝缘开关设备（GIS）与金属外壳可消除外部电场并将磁场集中于局部。城市低压/中压变电站电压较低，但大二次电流会产生强且未屏蔽的磁场。文章还讨论ICNIRP与IEEE针对职业人员和公众的监管框架、法拉第服等防护装备，以及相序紧凑化和铁磁屏蔽等缓解策略。",
+      "plain_summary": "该文比较高压与低压/中压变电站产生的极低频电磁场。文章指出电场由电压驱动且易于屏蔽，磁场由电流驱动且穿透性强。文章还讨论空气绝缘变电站、气体绝缘开关设备、城市低压/中压配电变电站的暴露差异，以及ICNIRP和IEEE的监管框架。",
+      "technical_summary": "文章比较高压与低压/中压变电站的极低频电磁场，频率范围为3 Hz至3 kHz，电力系统主要运行在50 Hz或60 Hz。文中指出电场与电压成正比、磁场与电流成正比，二者在该频段解耦并需分别分析。空气绝缘变电站的高电压产生较强电场，气体绝缘开关设备与金属外壳可消除外部电场并将磁场集中于局部。城市低压/中压配电变电站电压较低但二次电流较大，形成较强的未屏蔽磁场。文章还讨论ICNIRP与IEEE针对职业人员和公众的监管框架，以及相间紧凑化和铁磁屏蔽等缓解措施。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -7092,14 +7091,11 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "电力系统主要运行在50 Hz或60 Hz，属于3 Hz至3 kHz的极低频范围。",
-          "该频段内电场与磁场不耦合，需分别分析。",
-          "电场以V/m计量，与带电导体电压成正比；磁场以A/m或µT计量，与导体电流成正比。",
-          "高压AIS的高电压产生强电场，对作业人员构成微电击风险。",
-          "GIS与金属外壳可消除外部电场并将磁场集中于局部。",
-          "城市低压/中压变电站电压较低，但大二次电流会产生强且未屏蔽的磁场。",
-          "文章讨论ICNIRP与IEEE针对职业人员和公众的监管框架。",
-          "文章提到法拉第服等防护装备，以及相序紧凑化和铁磁屏蔽等缓解策略。"
+          "极低频范围为3 Hz至3 kHz，电力系统主要运行在50 Hz或60 Hz",
+          "电场与电压成正比且易于屏蔽，磁场与电流成正比且穿透性强",
+          "气体绝缘开关设备与金属外壳可消除外部电场并将磁场集中于局部",
+          "城市低压/中压配电变电站因二次电流较大形成较强未屏蔽磁场",
+          "文章讨论ICNIRP与IEEE的监管框架及相间紧凑化、铁磁屏蔽等缓解措施"
         ],
         "source_claims": [],
         "inferences": [],
@@ -7130,7 +7126,7 @@
       "radar_rank": 107
     },
     {
-      "id": "270101-15",
+      "id": "270101-16",
       "title": "‘Advancing grid-forming energy storage’: Sungrow wins Hazelwood BESS 2 PCS and BESS order in Australia - Energy-Storage.News",
       "source_type": "国际资讯",
       "primary_source": "Energy-Storage.News",
@@ -7141,8 +7137,8 @@
         "pcs"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称Sungrow获得澳大利亚Hazelwood BESS 2项目的PCS与BESS订单。摘要将其与构网型储能相关联。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确提到Sungrow获得澳大利亚Hazelwood BESS 2项目的PCS与BESS订单。摘要标题将其与构网型储能相关联。摘要未给出PCS拓扑、功率等级、控制策略或项目规模。",
+      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称Sungrow获得澳大利亚Hazelwood BESS 2的PCS与BESS订单。摘要将其与构网型储能联系起来。",
+      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确提到Sungrow获得澳大利亚Hazelwood BESS 2的PCS与BESS订单。摘要标题将其与构网型储能相关联。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -7152,25 +7148,23 @@
         "efficiency": "",
         "power_density": "",
         "isolation": "",
-        "control": "",
-        "application": "构网型储能"
+        "control": "构网型储能",
+        "application": "澳大利亚Hazelwood BESS 2"
       },
       "industrialization": {
         "stage": "未知",
-        "status": "摘要称获得PCS与BESS订单",
-        "target": "澳大利亚Hazelwood BESS 2项目"
+        "status": "摘要称Sungrow获得Hazelwood BESS 2的PCS与BESS订单",
+        "target": "澳大利亚Hazelwood BESS 2"
       },
       "evidence": {
-        "confirmed_facts": [
-          "本条仅依据订阅摘要，而非全文。",
-          "摘要称Sungrow获得澳大利亚Hazelwood BESS 2项目的PCS与BESS订单。"
-        ],
+        "confirmed_facts": [],
         "source_claims": [
-          "摘要标题将该项目与构网型储能相关联。"
+          "Sungrow获得澳大利亚Hazelwood BESS 2的PCS与BESS订单",
+          "摘要标题将其与构网型储能相关联"
         ],
         "inferences": [],
         "unknowns": [
-          "PCS拓扑、功率等级、控制策略及项目规模未在摘要中出现。"
+          "本条仅依据订阅摘要而非全文"
         ]
       },
       "sources": [],
@@ -7178,10 +7172,10 @@
       "source_text": "‘Advancing grid-forming energy storage’: Sungrow wins Hazelwood BESS 2 PCS and BESS order in Australia Energy-Storage.News",
       "source_content_status": "rss_only",
       "published_date": "2026-11-02",
-      "relevance_score": 53,
+      "relevance_score": 55,
       "relevance_factors": {
         "focus_match": 48,
-        "technical_density": 43,
+        "technical_density": 51,
         "engineering_usability": 80,
         "matched_topics": [
           "GFM/PCS"
@@ -7193,8 +7187,8 @@
         "multi_source": 45,
         "source_authority": 58
       },
-      "technical_depth_score": 53,
-      "radar_score": 50,
+      "technical_depth_score": 62,
+      "radar_score": 52,
       "radar_rank": 108
     },
     {
@@ -13634,74 +13628,68 @@
     }
   ],
   "directions": {
-    "宽禁带半导体加工与材料": {
-      "summary": "订阅摘要涉及碳化硅晶圆切片与缺陷检测中的光子学因素，以及碳化硅、氮化镓和宽禁带材料的月度汇总。",
-      "event_ids": [
-        "270101-01",
-        "270101-03"
-      ]
-    },
-    "变换器与驱动": {
-      "summary": "订阅摘要涉及飞跨电容多电平变换器采用低压氮化镓开关、主动均衡与夹层布局，以及紧凑型人形关节驱动需管理集中损耗与热量。",
-      "event_ids": [
-        "270101-06",
-        "270101-07"
-      ]
-    },
-    "器件与电容": {
-      "summary": "订阅摘要涉及面向800 V AI数据中心的氮化镓与碳化硅、半超结碳化硅器件，以及高压碳化硅和氮化镓变换器中的直流母线薄膜电容。",
-      "event_ids": [
-        "270101-09",
-        "270101-10"
-      ]
-    },
-    "储能与PCS": {
-      "summary": "订阅摘要涉及科华数能在大于750 kW的PCS出货量排名中的来源声称。",
-      "event_ids": [
-        "270101-04"
-      ]
-    },
-    "仿真与教学": {
-      "summary": "订阅摘要涉及QSPICE对TRIAC触发与DIAC-RC调光电路的仿真展示。",
-      "event_ids": [
-        "270101-05"
-      ]
-    },
-    "产业与数据": {
-      "summary": "订阅摘要涉及瑞萨计划收购Aras以扩展PLM产品组合并连接设计、工程与制造数据。",
-      "event_ids": [
-        "270101-08"
-      ]
-    }
+    "宽禁带半导体加工与材料": [
+      "270101-02",
+      "270101-04",
+      "270101-09"
+    ],
+    "变换器拓扑与功率密度": [
+      "270101-03",
+      "270101-07"
+    ],
+    "电机驱动与热管理": [
+      "270101-03",
+      "270101-06"
+    ],
+    "储能PCS出货": [
+      "270101-01"
+    ],
+    "无源器件与直流母线电容": [
+      "270101-10"
+    ],
+    "仿真与教学": [
+      "270101-05"
+    ],
+    "产业并购与PLM": [
+      "270101-08"
+    ],
+    "构网型储能与黑启动": [
+      "270101-13",
+      "270101-16"
+    ],
+    "AI数据中心供电与宽禁带器件": [
+      "270101-12",
+      "270101-15"
+    ],
+    "汽车照明功能安全": [
+      "270101-11"
+    ],
+    "变电站电磁场评估": [
+      "270101-14"
+    ]
   },
   "observations": [
-    "全部事件均仅依据订阅摘要，未获取全文，具体参数与结论以摘要为限。",
-    "多条事件为每周或每月精选汇总，摘要仅列出主题，未展开具体结论。"
+    "本期多条事件为RSS订阅摘要，未抓取全文，技术细节与数据有限。",
+    "飞跨电容多电平变换器与低压GaN开关、主动均衡、三明治式布局的组合出现在270101-07摘要中。",
+    "高压SiC与GaN变换器对BOPP直流母线薄膜电容的压力由Peak Nano在270101-10摘要中提出，属来源观点。",
+    "270101-01的出货量排名为来源声称，统计口径未在摘要中说明。",
+    "多条事件仅依据订阅摘要，细节未经全文验证。",
+    "构网型技术同时出现在燃煤机组黑启动与储能订单两条摘要中。",
+    "800伏直流与GaN FET两条摘要均指向AI数据中心供电方向。"
   ],
-  "quality_notes": "事件270101-11、270101-12、270101-14、270101-15的SOURCE_TEXT为RSS订阅摘要，非全文，相关结论仅依据摘要；事件270101-13为全文。",
-  "daily_summary": "2027-01-01 今日技术简报：共 2 条已验证事件。来源构成：国际资讯2条。技术方向：SiC/GaN（1）。重点条目：How Photonics is Used in Wide Bandgap Semiconductor Processing；Photonics in WBG Semiconductor Processing, High-Current Motor Drives for Compact Humanoid Joints, Power Density and Robustness in Flying Capacitor Multilevel Converters: Power Electronics Week Insights。技术观察：Power Electronics News：本条仅依据订阅摘要，而非全文。 Power Electronics News：本条仅依据订阅摘要，而非全文。",
+  "quality_notes": "270101-11、270101-12、270101-13、270101-15、270101-16均为rss_only，仅依据订阅摘要；270101-14为full_article。企业宣传性表述（如“世界首个”）仅作为来源声称保留。",
+  "daily_summary": "2027-01-02 今日技术简报：共 1 条已验证事件。来源构成：国际资讯1条。技术方向：GFM/PCS（1）。重点条目：Kehua Tech Ranks No. 1 in Global PCS (>750 kW) Shipments Among Chinese Brands, Reinforcing Its Strength in Utility-Scale Energy Storage - CleanTechnica。技术观察：CleanTechnica：本条仅依据订阅摘要而非全文",
   "daily_highlights": [
     {
       "rank": 1,
-      "title": "How Photonics is Used in Wide Bandgap Semiconductor Processing",
+      "title": "Kehua Tech Ranks No. 1 in Global PCS (>750 kW) Shipments Among Chinese Brands, Reinforcing Its Strength in Utility-Scale Energy Storage - CleanTechnica",
       "source_type": "国际资讯",
-      "source": "Power Electronics News",
-      "published_date": "2027-01-01",
-      "radar_score": 55,
-      "relevance_score": 51,
+      "source": "CleanTechnica",
+      "published_date": "2027-01-02",
+      "radar_score": 59,
+      "relevance_score": 53,
       "heat_score": 74,
-      "link": "https://www.powerelectronicsnews.com/how-photonics-is-used-in-wide-bandgap-semiconductor-processing/"
-    },
-    {
-      "rank": 2,
-      "title": "Photonics in WBG Semiconductor Processing, High-Current Motor Drives for Compact Humanoid Joints, Power Density and Robustness in Flying Capacitor Multilevel Converters: Power Electronics Week Insights",
-      "source_type": "国际资讯",
-      "source": "Power Electronics News",
-      "published_date": "2027-01-01",
-      "radar_score": 52,
-      "relevance_score": 44,
-      "heat_score": 74,
-      "link": "https://www.powerelectronicsnews.com/photonics-in-wbg-semiconductor-processing-high-current-motor-drives-for-compact-humanoid-joints-power-density-and-robustness-in-flying-capacitor-multilevel-converters-power-electronics-week-insight/"
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNeFpkbkNNc3FhZC1CYXE1bF9qZmVCQWhoazcxc25zTFhXTEtIVXpRc0FHZVl4YVRZUWhPMlZyRDFZMzFKRW9PLWtTUWdXaUFOYnd2cWRfQ2hoaV9HSGRQbUZTRVpJejFBZUpoalg5TFV0TTFLWFNrUjZQMXl0czB4bWJ3TlBMVjF6VVc0VHZJR0ZEYjB5ak5qNlNaRWlfOVVGdm9ydUlZbkd1Q0xoNlpXSTBIR2NJZnNRTWZ2c1lhOU5ET2dCZ2V4cGdUdHZPSFIyMlUxcGlwOHBja3RqeV9XYUEwNDVuMUItZUFHMkktSUJkdkFDbkJRZjgwV00?oc=5&hl=en-US&gl=US&ceid=US:en"
     }
   ],
   "daily_focus": [
@@ -13732,9 +13720,9 @@
   ],
   "daily_stats": {
     "event_count": 202,
-    "today_count": 2,
+    "today_count": 1,
     "today_source_types": {
-      "国际资讯": 2
+      "国际资讯": 1
     },
     "yesterday_count": 2,
     "seven_day_count": 9,
@@ -13743,8 +13731,9 @@
       "国内资讯": 3
     },
     "dates": {
+      "2027-01-02": 1,
       "2027-01-01": 2,
-      "2026-12-31": 2,
+      "2026-12-31": 1,
       "2026-12-30": 1,
       "2026-12-29": 1,
       "2026-12-28": 3,
@@ -13824,6 +13813,6 @@
     "scored_events": 202
   },
   "scoring_note": "热度为可解释的站内信号分数（发布时间新鲜度、多源出现、来源权威度）；相关度为与预设电力电子技术重点方向及技术信息密度的匹配分数，不代表外部平台热搜排名。",
-  "history_count": 200,
+  "history_count": 202,
   "history_merged": true
 }
