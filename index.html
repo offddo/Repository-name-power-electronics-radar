@@ -7,83 +7,107 @@
 :root{--max:1500px}*{box-sizing:border-box}body{margin:0}a{text-decoration:none}button{cursor:pointer}
 </style>
 
-<link rel="stylesheet" href="./assets/radar-polish.css?v=20261201-v2reform">
+<link rel="stylesheet" href="./assets/radar-polish.css?v=20270101-study1">
+<link rel="stylesheet" href="./assets/study.css?v=20270101-study1">
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
 </head>
 <body>
-<header class="top"><div class="brand"><i>POWER</i> ELECTRONICS RADAR</div><button id="themeToggle" class="theme-toggle" type="button" aria-label="切换页面主题">主题：系统</button><div class="search" id="newsSearch">⌕&nbsp;<input id="q" type="search" aria-label="搜索国内外电力电子资讯和技术方向" autocomplete="off" placeholder="搜索国内外资讯、技术方向或关键词…"><button id="clearSearch" type="button" aria-label="清除搜索">×</button></div><div class="topright">AUTO · 6H</div><button id="pwaInstall" class="pwa-install" hidden>安装应用</button></header>
+<header class="top"><div class="brand"><i>POWER</i> ELECTRONICS RADAR</div><button id="themeToggle" class="theme-toggle" type="button" aria-label="切换页面主题">主题：系统</button><div class="search" id="newsSearch">⌕&nbsp;<input id="q" type="search" aria-label="搜索国内外电力电子资讯和技术方向" autocomplete="off" placeholder="搜索国内外资讯、技术方向或关键词…"><button id="clearSearch" type="button" aria-label="清除搜索">×</button></div><div class="topright" hidden></div><button id="pwaInstall" class="pwa-install" hidden>安装应用</button></header>
 <section class="ai-config-shell" aria-label="AI 配置" hidden><details class="top-ai-config"><summary aria-label="展开或收起 AI 配置">AI 配置 <span class="ai-config-chevron" aria-hidden="true">▾</span></summary><div class="top-ai-panel"><div class="ai-config"><label class="ai-config-label" for="projectWorkerUrl">Worker 地址</label><div class="ai-config-field"><input id="projectWorkerUrl" type="url" aria-label="本项目 Cloudflare Worker 地址" autocomplete="url" spellcheck="false" placeholder="https://your-worker.workers.dev"><button id="projectSaveWorker" type="button">保存地址</button></div></div><p class="small-note">仅保存本项目 Worker 地址；API Key 保存在 Worker 服务端。Worker 需兼容 DeepSeek Chat Completions + Turnstile。</p></div></details></section>
-<nav class="radar-tabs" aria-label="雷达模块" role="tablist"><button type="button" role="tab" aria-selected="true" class="active" data-radar-view="power">电力电子资讯雷达</button><button type="button" role="tab" aria-selected="false" data-radar-view="projects">GitHub 开源项目雷达</button></nav>
+<nav class="radar-tabs" aria-label="雷达模块" role="tablist"><button type="button" role="tab" aria-selected="true" class="active" data-radar-view="power">行业资讯</button><button type="button" role="tab" aria-selected="false" data-radar-view="projects">开源项目与学习</button></nav>
 <section id="powerRadarView">
 <nav class="mobile-nav" id="mobileNav" aria-label="资讯分类与时间筛选"></nav>
 <div class="layout">
 <aside class="side"><h4>CONTENTS</h4><nav class="nav" id="nav"></nav><h4 style="margin-top:30px">TIME</h4><div class="dates" id="dates"></div><h4 style="margin-top:30px">TECHNOLOGY FOCUS</h4><div class="focus"><div><b>SST</b> · 固态变压器</div><div><b>SiC / GaN</b> · 宽禁带器件</div><div><b>GFM / PCS</b> · 构网与储能</div><div><b>DAB / CLLC / LLC</b> · 隔离 DC/DC</div><div><b>800V / AI DC</b> · 数据中心电源</div><div><b>MAGNETICS</b> · 高频磁件</div></div><div class="note">每天按发布时间建立时间索引。AI 分析严格区分“通俗版”和“技术版”；原文没有提供的参数不补写。</div></aside>
 <main class="main">
-<div class="hero"><div><div class="crumb">TECHNICAL INTELLIGENCE / POWER CONVERSION</div><h1>电力电子技术雷达</h1><p class="lead">国内外行业资讯与企业技术动态 → 原始来源解析 → 事件聚类 → AI 技术分析。默认优先显示最新发布内容，可切换今天、昨天、近7天和全部历史。</p></div><div class="hero-meta" id="meta"></div></div>
-<div class="toolbar"><label>月份：</label><select id="monthFilter" aria-label="按月份筛选"><option value="all">全部月份</option></select><label>时间：</label><div id="timeButtons"></div><label>质量等级：</label><div id="qualityButtons"></div></div>
-<section class="brief"><div class="brief-head"><h2>每日技术简报</h2><span id="briefDate"></span></div><p id="daily"></p><div class="stats" id="stats"></div></section>
-<div class="section-title"><h2>重点事件</h2><span id="resultHint">当前时间范围内按 Radar Score</span></div><div id="highlights" class="grid"></div>
-
-<div class="section-title"><h2>国内资讯</h2><span>企业 / 行业</span></div><div id="domestic" class="grid"></div>
-<div class="section-title"><h2>国际资讯</h2><span>企业 / 行业 / 专业媒体</span></div><div id="international" class="grid"></div>
-<div class="section-title"><h2>全部技术事件</h2><span id="allCount"></span></div><div id="all" class="grid"></div>
+<div class="hero"><div><div class="crumb">TECHNICAL INTELLIGENCE / POWER CONVERSION</div><h1>电力电子技术雷达</h1><p class="lead">按北京时间查看国内外动态。先读技术要点，再回到原始来源核对参数和工况。</p></div><div class="hero-meta" id="meta"></div></div>
+<div class="toolbar"><label>月份：</label><select id="monthFilter" aria-label="按月份筛选"><option value="all">全部月份</option></select><label>时间：</label><div id="timeButtons"></div><label>参考等级：</label><div id="qualityButtons"></div></div>
+<section class="brief"><div class="brief-head"><h2>技术简报</h2><span id="briefDate"></span></div><p id="daily"></p><div class="stats" id="stats"></div></section>
+<div class="section-title"><h2>技术事件</h2><span id="allCount"></span></div>
+<div id="all"></div>
+<button type="button" class="project-load-more" id="moreNews" hidden>加载更多资讯</button>
 <div class="footer">数据链路：国内外行业资讯 RSS / 新闻源 → 原始来源解析 → 事件聚类 → DeepSeek 结构化分析 → 可解释评分 → GitHub Pages。日期以来源发布时间为准；无法解析发布时间的事件回退到报告日期。</div>
 </main></div>
 </section>
 <section id="projectRadarView" aria-label="GitHub 开源项目雷达" hidden>
-  <div class="project-hero"><div><div class="crumb">OPEN SOURCE DISCOVERY / PERSONAL LEARNING</div><h1>GitHub 开源项目雷达</h1><p>按电力电子、控制理论、嵌入式、FPGA、仿真、科学计算及机器人等方向发现工程项目。发现分仅用于排序参考，综合项目文档、源码和实际运行结果再决定是否学习。</p></div><div class="hero-meta">DAILY · GITHUB API<br><span id="projectScanTime">等待首次采集</span></div></div>
+  <div class="project-hero"><div><div class="crumb">POWER ELECTRONICS / LAB</div><h1>变换器与控制</h1></div><div class="hero-meta">GitHub 项目更新<br><span id="projectScanTime">正在读取</span></div></div>
   <section class="project-ai" id="projectAI" hidden><div style="display:flex;justify-content:space-between;gap:12px;align-items:center"><h2 id="projectAIHeading">AI 中文总结</h2><button id="projectCloseAI">收起</button></div>
     <p>中文总结基于仓库 README 内容；它是初步概览，不等同于源码审查。涉及运行、依赖、测试和安全性请以实际仓库文件为准。</p>
     <div id="projectTurnstile" style="margin:12px 0"></div><div id="projectAIStatus" class="small-note">首次生成需验证；生成成功后会在本机缓存，重复打开不再验证。</div>
     <button id="projectGenerateSummary" type="button" class="primary" disabled>生成中文总结</button>
     <div class="project-ai-result" id="projectAIResult">选择项目卡片上的「中文总结」开始。</div>
   </section>
-<div class="project-tools"><button type="button" id="toggleProjectSearch" aria-expanded="true">隐藏搜索筛选</button><div id="projectSearchControls" class="project-search-controls"><input id="projectSearch" type="search" aria-label="搜索开源项目" placeholder="搜索仓库、技术栈、语言或关键词…" autocomplete="off"><select id="projectLanguageFilter" aria-label="按语言筛选"><option value="all">所有语言</option></select><select id="projectActivityFilter" aria-label="按活跃度筛选"><option value="all">全部活跃度</option><option value="recent">30天内更新</option><option value="active">180天内更新</option><option value="stale">半年未更新</option><option value="archived">已归档</option></select><select id="projectStarsFilter" aria-label="最低 Star 数"><option value="0">全部 Star 数</option><option value="100">≥100 Stars</option><option value="500">≥500 Stars</option><option value="1000">≥1k Stars</option><option value="5000">≥5k Stars</option></select><select id="projectStatusFilter" aria-label="学习状态筛选"><option value="all">全部学习状态</option><option value="later">待学习</option><option value="learning">学习中</option><option value="done">已复现</option><option value="ignore">暂不关注</option></select><select id="projectSort" aria-label="项目排序"><option value="discovery">按领域优先级 + 发现分</option><option value="growth">按 Star 增长</option><option value="stars">按 Star 总数</option><option value="updated">按最近推送</option><option value="name">按名称</option></select><button id="projectFavorites">我的收藏</button><button id="projectLearning">学习清单</button><button id="projectClearFilters">清除筛选</button><button id="projectReload">刷新数据</button></div></div>
+<section id="studyGuide" aria-label="变换器与控制学习路线">
+  <div id="studyTabs" role="group" aria-label="选择学习阶段"></div>
+  <div class="study-body">
+    <div>
+      <h2 id="studyTitle"></h2>
+      <p id="studyIntro"></p>
+      <div class="study-links">
+        <a id="studyDownload" href="./examples/buck_ccm.m" download>下载 MATLAB 脚本 ↓</a>
+        <a id="studyDocs" href="https://www.mathworks.com/help/simscape-electrical/ug/linearize-models-with-converters-using-averaged-switch.html" target="_blank" rel="noopener">线性化示例 ↗</a>
+        <a href="#studyFocus" id="studyJump">查看推荐项目 ↓</a>
+      </div>
+    </div>
+    <div>
+      <div class="study-check"><b>验收清单</b><progress id="studyProgress" max="3" value="0" aria-label="本阶段进度"></progress><span id="studyCount" aria-live="polite"></span></div>
+      <div id="studySteps"></div>
+      <small id="studySave" role="status">进度保存在本机</small>
+    </div>
+  </div>
+</section>
+<div id="summaryBusy" role="status"></div>
+<div class="project-tools"><button type="button" id="toggleProjectSearch" aria-expanded="false">搜索与筛选</button><button id="projectFavorites">我的收藏</button><button id="projectLearning">学习清单</button><div id="projectSearchControls" class="project-search-controls" hidden><input id="projectSearch" type="search" aria-label="搜索开源项目" placeholder="搜索仓库、技术栈、语言或关键词…" autocomplete="off"><select id="projectLanguageFilter" aria-label="按语言筛选"><option value="all">所有语言</option></select><select id="projectActivityFilter" aria-label="按活跃度筛选"><option value="all">全部活跃度</option><option value="recent">30天内更新</option><option value="active">180天内更新</option><option value="stale">半年未更新</option><option value="archived">已归档</option></select><select id="projectStarsFilter" aria-label="最低 Star 数"><option value="0">全部 Star 数</option><option value="100">≥100 Stars</option><option value="500">≥500 Stars</option><option value="1000">≥1k Stars</option><option value="5000">≥5k Stars</option></select><select id="projectStatusFilter" aria-label="学习状态筛选"><option value="all">全部学习状态</option><option value="later">待学习</option><option value="learning">学习中</option><option value="done">已复现</option><option value="ignore">暂不关注</option></select><select id="projectSort" aria-label="项目排序"><option value="study">按学习阶段推荐</option><option value="discovery">按领域优先级 + 发现分</option><option value="growth">按 Star 增长</option><option value="stars">按 Star 总数</option><option value="updated">按最近推送</option><option value="name">按名称</option></select><button id="projectClearFilters">清除筛选</button><button id="projectReload">刷新数据</button></div></div>
   <div class="project-categories" id="projectCategories"></div><div class="project-stats" id="projectStats"></div>
-  <div class="section-title"><h2>发现的开源项目</h2><span id="projectCount">等待数据</span></div><div class="project-grid" id="projectGrid"><div class="project-empty">首次采集完成后，这里会显示项目列表。</div></div><button id="projectLoadMore" class="project-load-more" type="button" hidden>加载更多项目</button>
+  <div class="section-title"><h2 tabindex="-1" id="studyFocus">推荐项目</h2><span id="projectCount" aria-live="polite">等待数据</span></div><p class="study-note" id="studyNote"></p><div class="project-grid" id="projectGrid"><div class="project-empty">首次采集完成后，这里会显示项目列表。</div></div><button id="projectLoadMore" class="project-load-more" type="button" hidden>加载更多项目</button>
   
 </section>
-<script src="./scripts/project-radar.js?v=20261224-auto-summary-v1"></script>
+<button id="backToTop" type="button" aria-label="返回顶部" title="返回顶部">↑</button>
+<script src="./scripts/study.js?v=20270101-study1"></script>
+<script src="./scripts/project-radar.js?v=20270101-study1"></script>
 <script>
 let DATA=null,current='全部',query='',timeMode='yesterday',qualityFilter='all',monthMode='all';
 const navs=['全部','国内资讯','国际资讯'];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function typeOf(e){return e.source_type||'国际资讯'}
 function dateOf(e){return String(e.published_date||e.published_at||e.report_date||DATA.report_date||'').slice(0,10)}
-function daysAgo(d){let a=new Date(DATA.report_date+'T00:00:00+08:00'),b=new Date(d+'T00:00:00+08:00');return Math.floor((a-b)/86400000)}
+function daysAgo(d){let a=new Date(Study.day()+'T00:00:00+08:00'),b=new Date(d+'T00:00:00+08:00');return Math.floor((a-b)/86400000)}
 function timeMatch(e){let d=dateOf(e),n=daysAgo(d);if(monthMode!=='all'&&d.slice(0,7)!==monthMode)return false;if(timeMode==='today')return n===0;if(timeMode==='yesterday')return n===1;if(timeMode==='7d')return n>=0&&n<7;return true}
 function matches(e){if(current!=='全部'&&typeOf(e)!==current)return false;if(!timeMatch(e))return false;if(qualityFilter!=='all'&&quality(e).level!==qualityFilter)return false;if(!query)return true;const hay=[e.title,e.primary_source,e.source_type,e.summary_raw,e.plain_summary,e.technical_summary,...(e.category||[]),...(e.evidence?.confirmed_facts||[]),...(e.evidence?.source_claims||[])].filter(Boolean).join(' ').toLowerCase();return hay.includes(query.toLowerCase())}
 function cls(t){return t==='国内资讯'?'bnews':'bintl'}
 function quality(e){const depth=Number(e.technical_depth_score)||0,rel=Number(e.relevance_score)||0,content=e.source_content_status==="full_or_article_text"?100:(e.source_content_status==="rss_only"||e.source_content_status==="rss_excerpt"?60:35);const score=Math.round(depth*.50+rel*.35+content*.15);return {score,level:score>=85?"S":score>=70?"A":score>=55?"B":"C"};}
-function qualityLabel(e){const q=quality(e);return `<span class="quality-badge q-${q.level.toLowerCase()}" title="综合质量分 ${q.score}/100（技术深度50%、相关度35%、正文可得性15%）">质量 ${q.level} · ${q.score}</span>`}
-function card(e){let t=typeOf(e),tags=(e.category||[]).slice(0,6),facts=(e.evidence?.confirmed_facts||[]).slice(0,2);return `<article class="card"><div class="meta"><span class="badge ${cls(t)}">${esc(t)}</span>${qualityLabel(e)}${(e.source_content_status==="rss_only"||e.source_content_status==="rss_excerpt")?`<span class="badge bexcerpt">RSS摘要 · 未抓取全文</span>`:e.source_content_status==="full_or_article_text"?`<span class="badge bfull">已抓取原文内容</span>`:`<span class="badge bexcerpt">正文状态未知</span>`}<span>${esc(e.primary_source||'原始来源')}</span><span>${esc(dateOf(e))}</span><span class="score">Radar ${esc(e.radar_score??'—')}</span></div><h3><a href="${esc(e.link||'#')}" target="_blank" rel="noopener">${esc(e.title||'')}</a></h3>${e.plain_summary||e.summary?`<div class="plain"><b>通俗版</b> · ${esc(e.plain_summary||e.summary)}</div>`:''}${e.technical_summary?`<div class="tech"><b>技术版</b> · ${esc(e.technical_summary)}</div>`:''}${facts.length?`<div class="evidence"><b>原文事实</b> · ${esc(facts.join('；'))}</div>`:''}<div class="labels">${tags.map(x=>`<span class="label">${esc(x)}</span>`).join('')}</div><div class="scores"><span>相关度 <b>${esc(e.relevance_score??'—')}</b></span><span>热度 <b>${esc(e.heat_score??'—')}</b></span><span>技术深度 <b>${esc(e.technical_depth_score??'—')}</b></span></div><div class="source-links">${(e.sources||[]).filter(x=>x&&x.link).slice(0,5).map(x=>`<a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.source||'来源')}</a>`).join('')}</div></article>`}
+function qualityLabel(e){const q=quality(e);return `<span class="quality-badge q-${q.level.toLowerCase()}" title="启发式分数 ${q.score}/100（技术深度50%、相关度35%、正文可得性15%）">参考 ${q.level} · ${q.score}</span>`}
+function card(e){let t=typeOf(e),tags=(e.category||[]).slice(0,6),facts=(e.evidence?.confirmed_facts||[]).slice(0,2);return `<article class="card"><div class="meta"><span class="badge ${cls(t)}">${esc(t)}</span>${qualityLabel(e)}${(e.source_content_status==="rss_only"||e.source_content_status==="rss_excerpt")?`<span class="badge bexcerpt">RSS摘要 · 未抓取全文</span>`:e.source_content_status==="full_or_article_text"?`<span class="badge bfull">已抓取原文内容</span>`:`<span class="badge bexcerpt">正文状态未知</span>`}<span>${esc(e.primary_source||'原始来源')}</span><span>${esc(dateOf(e))}</span><span class="score">Radar ${esc(e.radar_score??'—')}</span></div><h3><a href="${esc(Study.link(e.link))}" target="_blank" rel="noopener">${esc(e.title||'')}</a></h3>${e.plain_summary||e.summary?`<div class="plain"><b>通俗版</b> · ${esc(e.plain_summary||e.summary)}</div>`:''}${e.technical_summary?`<div class="tech"><b>技术版</b> · ${esc(e.technical_summary)}</div>`:''}${facts.length?`<div class="evidence"><b>原文事实</b> · ${esc(facts.join('；'))}</div>`:''}<div class="labels">${tags.map(x=>`<span class="label">${esc(x)}</span>`).join('')}</div><div class="scores"><span>相关度 <b>${esc(e.relevance_score??'—')}</b></span><span>热度 <b>${esc(e.heat_score??'—')}</b></span><span>技术深度 <b>${esc(e.technical_depth_score??'—')}</b></span></div><div class="source-links">${(e.sources||[]).filter(x=>x&&x.link).slice(0,5).map(x=>`<a href="${esc(Study.link(x.link))}" target="_blank" rel="noopener">${esc(x.source||'来源')}</a>`).join('')}</div></article>`}
 function renderNav(){let html=navs.map(x=>`<button class="${x===current?'active':''}" type="button" aria-pressed="${x===current?'true':'false'}" data-v="${x}">${x}</button>`).join('');document.getElementById('nav').innerHTML=html;document.getElementById('mobileNav').innerHTML=html;document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{current=b.dataset.v;renderNav();render()})}
-function renderTime(){let names=[['today','今天'],['yesterday','昨天'],['7d','近7天'],['all','全部']];let html=names.map(([k,v])=>`<button class="${k===timeMode?'active':''}" type="button" aria-pressed="${k===timeMode?'true':'false'}" data-time="${k}">${v}</button>`).join('');document.getElementById('timeButtons').innerHTML=html;document.getElementById('dates').innerHTML=html;document.querySelectorAll('[data-time]').forEach(b=>b.onclick=()=>{timeMode=b.dataset.time;renderTime();render()});let qs=[['all','全部等级'],['S','S级'],['A','A级'],['B','B级'],['C','C级']];document.getElementById('qualityButtons').innerHTML=qs.map(([k,v])=>`<button class="${k===qualityFilter?'active':''}" type="button" aria-pressed="${k===qualityFilter?'true':'false'}" data-quality="${k}">${v}</button>`).join('');document.querySelectorAll('[data-quality]').forEach(b=>b.onclick=()=>{qualityFilter=b.dataset.quality;renderTime();render()})}
-function fill(id,arr){document.getElementById(id).innerHTML=arr.length?arr.map(card).join(''):'<div class="empty">当前时间范围暂无匹配内容。</div>'}
-function renderMonthOptions(){const months=Array.from(new Set((DATA.events||[]).map(dateOf).filter(Boolean).map(d=>d.slice(0,7)))).sort().reverse();const select=document.getElementById('monthFilter');select.innerHTML='<option value="all">全部月份</option>'+months.map(m=>`<option value="${m}">${m}</option>`).join('');select.value=months.includes(monthMode)?monthMode:'all';if(!months.includes(monthMode))monthMode='all';}
-function fillMonthly(arr){const groups={};arr.forEach(e=>{const m=dateOf(e).slice(0,7)||'日期未知';(groups[m]||(groups[m]=[])).push(e)});const months=Object.keys(groups).sort().reverse();document.getElementById('all').innerHTML=months.length?months.map(m=>`<section class="monthly-group"><div class="monthly-heading"><h3>${m}</h3><span>${groups[m].length} 条 · 按质量分 / Radar Score</span></div><div class="grid">${groups[m].sort((a,b)=>quality(b).score-quality(a).score||(b.radar_score||0)-(a.radar_score||0)).map(card).join('')}</div></section>`).join(''):'<div class="empty">当前月份没有匹配内容。</div>';}
-function render(){
-  const ev=(DATA.events||[]).filter(e=>!/论文/.test(typeOf(e))&&matches(e));
-  const sorted=[...ev].sort((a,b)=>(b.published_date||'').localeCompare(a.published_date||'')||(b.radar_score||0)-(a.radar_score||0));
-  const rangeEvents=ev;
-  const counts={}; rangeEvents.forEach(e=>counts[typeOf(e)]=(counts[typeOf(e)]||0)+1);
-  const label={today:'今天',yesterday:'昨天','7d':'近7天',all:'全部'}[timeMode];
-  document.getElementById('meta').innerHTML=`${esc(DATA.report_date||'')}<br>${ev.length} EVENTS`;
-  document.getElementById('briefDate').textContent=label+' · '+(timeMode==='today'?DATA.report_date:(timeMode==='yesterday'?(()=>{let d=new Date(DATA.report_date+'T00:00:00+08:00');d.setDate(d.getDate()-1);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')})():''));
-  const briefTop=[...rangeEvents].sort((a,b)=>(b.radar_score||0)-(a.radar_score||0)).slice(0,3);
-  const topics={}; rangeEvents.forEach(e=>(e.relevance_factors?.matched_topics||[]).forEach(t=>topics[t]=(topics[t]||0)+1));
-  const sourceParts=['国内资讯','国际资讯'].filter(t=>counts[t]).map(t=>t+' '+counts[t]+'条');
-  let brief=label+'技术简报：共 '+rangeEvents.length+' 条收录事件。';
-  if(sourceParts.length) brief+=' 来源构成：'+sourceParts.join('、')+'。';
-  const topicParts=Object.entries(topics).sort((a,b)=>b[1]-a[1]).slice(0,5).map(x=>x[0]+'（'+x[1]+'）');
-  if(topicParts.length) brief+=' 技术方向：'+topicParts.join('、')+'。';
-  if(briefTop.length) brief+=' 重点：'+briefTop.map(e=>e.title).join('；')+'。';
-  document.getElementById('daily').textContent=brief;
-  document.getElementById('stats').innerHTML='<span class="stat"><b>'+ev.length+'</b>搜索结果</span><span class="stat"><b>'+rangeEvents.length+'</b>'+label+'事件</span><span class="stat"><b>'+(counts['国内资讯']||0)+'</b>国内资讯</span><span class="stat"><b>'+(counts['国际资讯']||0)+'</b>国际资讯</span>';
-  document.getElementById('resultHint').textContent=query?'搜索“'+query+'” · '+ev.length+' 条':'当前时间范围内按 Radar Score';
-  fill('highlights',rangeEvents.sort((a,b)=>(b.radar_score||0)-(a.radar_score||0)).slice(0,8));fill('domestic',ev.filter(e=>typeOf(e)==='国内资讯'));fill('international',ev.filter(e=>typeOf(e)==='国际资讯'));fillMonthly(ev);document.getElementById('allCount').textContent=ev.length+' 条 · 月度分组，质量等级优先';
+function renderTime(){let names=[['today','今天'],['yesterday','昨天'],['7d','近7天'],['all','全部']];let html=names.map(([k,v])=>`<button class="${k===timeMode?'active':''}" type="button" aria-pressed="${k===timeMode?'true':'false'}" data-time="${k}">${v}</button>`).join('');document.getElementById('timeButtons').innerHTML=html;document.getElementById('dates').innerHTML=html;document.querySelectorAll('[data-time]').forEach(b=>b.onclick=()=>{timeMode=b.dataset.time;monthMode='all';document.getElementById('monthFilter').value='all';renderTime();render()});let qs=[['all','全部等级'],['S','S级'],['A','A级'],['B','B级'],['C','C级']];document.getElementById('qualityButtons').innerHTML=qs.map(([k,v])=>`<button class="${k===qualityFilter?'active':''}" type="button" aria-pressed="${k===qualityFilter?'true':'false'}" data-quality="${k}">${v}</button>`).join('');document.querySelectorAll('[data-quality]').forEach(b=>b.onclick=()=>{qualityFilter=b.dataset.quality;renderTime();render()})}
+function renderMonthOptions(){const months=Array.from(new Set((DATA.events||[]).map(dateOf).filter(d=>/^\d{4}-\d\d-\d\d$/.test(d)).map(d=>d.slice(0,7)))).sort().reverse();const select=document.getElementById('monthFilter');select.innerHTML='<option value="all">全部月份</option>'+months.map(m=>`<option value="${m}">${m}</option>`).join('');select.value=months.includes(monthMode)?monthMode:'all';if(!months.includes(monthMode))monthMode='all';}
+let newsLimit=12;
+function render(append=false){
+  if(!append)newsLimit=12;
+  const el=id=>document.getElementById(id);
+  const ev=DATA.events.filter(e=>navs.slice(1).includes(typeOf(e))&&matches(e));
+  const label=monthMode!=='all'?monthMode:({today:'今天 · '+Study.day(),yesterday:'昨天 · '+Study.day(-1),'7d':'近 7 天',all:'全部月份'})[timeMode];
+  el('meta').textContent='快照 '+DATA.report_date+' · 每 6 小时采集';
+  el('briefDate').textContent=label;
+  const topics=new Map();
+  ev.forEach(e=>(e.relevance_factors?.matched_topics||e.category||[]).forEach(t=>topics.set(t,(topics.get(t)||0)+1)));
+  const top=[...topics].sort((a,b)=>b[1]-a[1]).slice(0,4).map(([t,n])=>t+' ('+n+')');
+  el('daily').textContent=ev.length ? (top.length?'主要方向 · '+top.join('、'):'按月份分组，组内优先展示技术深度和相关度较高的事件。') : '当前筛选暂无资讯，可查看近 7 天或全部月份。';
+  el('stats').innerHTML=navs.slice(1).map(t=>'<span class="stat"><b>'+ev.filter(e=>typeOf(e)===t).length+'</b>'+t+'</span>').join('');
+  const month=e=>dateOf(e).slice(0,7);
+  ev.sort((a,b)=>month(b).localeCompare(month(a))||quality(b).score-quality(a).score||(b.radar_score||0)-(a.radar_score||0));
+  const groups=new Map();
+  ev.slice(0,newsLimit).forEach(e=>{
+    const m=month(e);
+    if(!groups.has(m))groups.set(m,[]);
+    groups.get(m).push(e);
+  });
+  el('allCount').textContent=ev.length+' 条 · 已显示 '+Math.min(newsLimit,ev.length);
+  el('all').innerHTML=[...groups].map(([m,items])=>`<section class="monthly-group"><div class="monthly-heading"><h3>${esc(m)}</h3><span>按参考分排序</span></div><div class="grid">${items.map(card).join('')}</div></section>`).join('');
+  el('moreNews').hidden=ev.length<=newsLimit;
+  el('moreNews').onclick=()=>{newsLimit+=12;render(true)};
 }
-fetch('./data.json?ts='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('data.json HTTP '+r.status);return r.json()}).then(d=>{DATA=d;const q=document.getElementById('q');q.oninput=e=>{query=e.target.value.trim();render()};document.getElementById('clearSearch').onclick=()=>{q.value='';query='';q.focus();render()};renderNav();renderTime();renderMonthOptions();document.getElementById('monthFilter').onchange=e=>{monthMode=e.target.value;render()};render()}).catch(err=>{console.error(err);document.getElementById('daily').textContent='数据加载失败：'+(err?.message||'无法读取 data.json')+'。请刷新页面。';document.getElementById('highlights').innerHTML='<div class="empty">数据文件未成功加载。</div>'})
+fetch('./data.json?ts='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('data.json HTTP '+r.status);return r.json()}).then(d=>{DATA=d;const q=document.getElementById('q');q.oninput=e=>{query=e.target.value.trim();render()};document.getElementById('clearSearch').onclick=()=>{q.value='';query='';q.focus();render()};renderNav();renderTime();renderMonthOptions();document.getElementById('monthFilter').onchange=e=>{monthMode=e.target.value;timeMode='all';renderTime();render()};render()}).catch(err=>{console.error(err);document.getElementById('daily').textContent='数据加载失败：'+(err?.message||'无法读取 data.json')+'。请刷新页面。';})
 </script>
-<button id="backToTop" type="button" aria-label="返回顶部" title="返回顶部">↑</button><script src="./pwa.js?v=20261201-layoutfix4"></script>
+<script src="./pwa.js?v=20261201-layoutfix4"></script>
 </body></html>

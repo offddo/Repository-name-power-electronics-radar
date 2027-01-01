@@ -1,0 +1,68 @@
+/* Learning route, scoped to the project module. */
+#projectRadarView{max-width:1360px;padding-top:16px}
+#projectRadarView .project-hero{align-items:center;padding:0 0 12px;border:none;display:flex;gap:10px}
+#projectRadarView .project-hero h1{font-size:clamp(22px,3vw,32px);margin:4px 0 0;letter-spacing:0}
+#projectRadarView .hero-meta{margin:0;text-align:right}
+#studyGuide{border:1px solid var(--line);background:var(--surface);border-radius:16px;overflow:hidden}
+#studyTabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--surface-2)}
+#studyTabs button{min-height:48px;padding:10px 4px;border:0;border-bottom:2px solid transparent;background:none;color:var(--muted);font-weight:650;font-size:14px}
+#studyTabs button span{font-size:12px;font-variant-numeric:tabular-nums;margin-right:8px;color:var(--blue)}
+#studyTabs button[aria-pressed=true]{color:var(--blue);border-color:var(--blue);background:var(--blue-soft)}
+#studyTabs button:focus-visible{outline-offset:-4px}
+#studyTabs button:hover{color:var(--blue)}
+.study-body{display:grid;grid-template-columns:1fr 1.15fr;gap:32px;padding:22px 26px}
+.study-body h2{margin:0;font-size:clamp(18px,2vw,23px);line-height:1.45}
+.study-body p{font-size:14px;line-height:1.85;color:var(--muted);margin:10px 0}
+.study-links{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center}
+.study-links a:not([hidden]){display:inline-flex;align-items:center;min-height:44px;font-weight:650;font-size:13px;color:var(--blue)}
+#studyDownload{padding:0 14px;background:#1d56bd;color:#fff;border-radius:9px}
+.study-check{display:flex;align-items:center;gap:10px;font-size:14px}
+.study-check progress{width:90px;max-width:32%;height:9px;margin-left:auto;accent-color:var(--blue)}
+#studyCount,#studySave,.study-note{color:var(--muted);font-size:12px}
+#studySteps label{display:flex;align-items:center;gap:10px;cursor:pointer;min-height:44px;padding:5px 0;font-size:14px;line-height:1.55}
+#studySteps input{margin:0;width:18px;height:18px;flex-shrink:0;accent-color:var(--blue)}
+#studySteps input:checked+span{color:var(--muted);text-decoration:line-through}
+#studyFocus{scroll-margin-top:24px}
+#projectRadarView .section-title{margin:12px 0 6px;flex-wrap:wrap}
+#projectRadarView .project-stats{margin:0}
+.study-note{margin:6px 0 14px}
+.study-reason{background:var(--blue-soft);padding:10px 12px;border-radius:9px;font-size:13px;line-height:1.7;margin:8px 0}
+.study-reason strong,.study-reason a{color:var(--blue)}
+.study-reason a{text-decoration:underline;text-underline-offset:3px}
+.project-card .project-ai-result p{display:block;overflow:visible}
+.project-card h3,.project-card p,.project-ai h2{overflow-wrap:anywhere}
+.project-card .project-actions>*{min-height:44px}
+.project-categories button{min-height:44px;font-size:13px}
+#projectRadarView .project-tools button{min-height:44px;font-size:13px}
+#projectRadarView .project-tools button.active,.project-actions button.primary,#backToTop,.toolbar button.active,.radar-tabs button.active{background:#1d56bd;color:#fff}
+#projectRadarView .project-tools>button{flex:0 1 auto}
+.top .topright:empty{display:none}
+.top .brand{margin-right:auto}
+@media(max-width:850px){
+  .study-body{grid-template-columns:1fr;padding:16px;gap:14px}
+  #studyTabs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .study-body>div+div{border-top:1px solid var(--line);padding-top:12px}
+  #studySteps label{font-size:13px}
+  #studyTabs button{font-size:13px}
+  #studyTabs button span{margin-right:5px}
+}
+@media(max-width:600px){
+  body .top{grid-template-columns:minmax(0,1fr) auto!important;grid-template-rows:auto auto!important}
+  .top .theme-toggle{grid-row:1;grid-column:2;font-size:11px}
+  .top .brand{font-size:12px}
+  .top #pwaInstall:not([hidden]){display:block!important;grid-column:1/-1}
+  .radar-tabs button{flex:1!important;padding:8px 5px;min-height:44px}
+  #projectRadarView .project-hero .crumb{display:none}
+  #projectRadarView .hero-meta{font-size:10px}
+  #projectRadarView .project-tools>button{flex:1 1 auto;font-size:12px;padding:6px}
+  #projectRadarView .project-tools select{height:44px}
+  .study-links{gap:2px 12px}
+  #studyDownload{padding:0 9px}
+  .study-body{padding:14px}
+  #studyFocus{scroll-margin-top:0}
+}
+@media(max-width:360px){
+  #projectRadarView .project-hero{display:block}
+  #projectRadarView .hero-meta{text-align:left;margin-top:4px}
+  #projectRadarView .hero-meta br{display:none}
+}
