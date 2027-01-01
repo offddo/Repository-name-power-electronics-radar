@@ -1,5 +1,5 @@
-const CACHE_NAME="power-radar-shell-v21";
-const SHELL=["./","./index.html","./assets/radar-polish.css?v=20270101-study1","./assets/study.css?v=20270101-study1","./scripts/study.js?v=20270101-study1","./scripts/project-radar.js?v=20270101-study1","./examples/buck_ccm.m","./pwa.js?v=20261201-layoutfix4","./manifest.webmanifest","./icons/icon.svg"];
+const CACHE_NAME="power-radar-shell-v22";
+const SHELL=["./","./index.html","./assets/radar-polish.css?v=20270101-lab2","./assets/study.css?v=20270101-lab2","./scripts/study.js?v=20270101-lab2","./scripts/project-radar.js?v=20270101-lab2","./scripts/lab.js?v=20270101-lab2","./examples/buck_ccm.m","./examples/buck_feedback.m","./examples/buck_pwm.cir","./examples/power_studies.m","./pwa.js?v=20261201-layoutfix4","./manifest.webmanifest","./icons/icon.svg"];
 self.addEventListener("install",event=>{event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(SHELL)).then(()=>self.skipWaiting()));});
 self.addEventListener("activate",event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith("power-radar-shell-")&&k!==CACHE_NAME).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
 self.addEventListener("fetch",event=>{

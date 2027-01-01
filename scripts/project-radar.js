@@ -12,6 +12,100 @@ const guideKey = 'power-radar-study-v1';
 const stored = store.get(guideKey, {});
 const progress = stored && typeof stored==="object" && !Array.isArray(stored) ? stored : {};
 let stage = Study.stages.find(s=>s.id===progress.stage) || Study.stages[0];
+// Keep the existing progress keys separate from notes and numerical results.
+const labKey='power-radar-notebook-v1';
+const notebook=store.get(labKey,{});
+const asRecord=v=>v && typeof v==='object' && !Array.isArray(v) ? v : {};
+const notes=asRecord(notebook?.notes), values=asRecord(notebook?.values);
+const params=new URLSearchParams(location.search);
+const panels={reading:'labReading',sim:'labSim',mit:'labMit',notes:'labNotes'};
+const guide=$('studyGuide');
+const panelButtons=guide.querySelectorAll('[data-lab]');
+function saveNotebook(){
+  const serialized=JSON.stringify({notes,values});
+  let message='已保存在当前浏览器';
+  try {
+    localStorage.setItem(labKey,serialized);
+    if(localStorage.getItem(labKey)!==serialized) throw new Error();
+  } catch { message='未能保存到本机，请在离开前导出报告。'; }
+  guide.querySelectorAll('.save-hint').forEach(el=>el.textContent=message);
+}
+function download(name,content,type){
+  const url=URL.createObjectURL(new Blob([content],{type:type+';charset=utf-8'}));
+  const link=document.createElement('a');
+  link.href=url;
+  link.download=name;
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),30000);
+}
+function showPanel(key,move=false){
+  for(const button of panelButtons){
+    const active=button.dataset.lab===key;
+    button.setAttribute('aria-expanded',String(active));
+    $(panels[button.dataset.lab]).hidden=!active;
+    if(active && move) button.focus();
+  }
+  if(move)guide.querySelector('.lab-bar').scrollIntoView({block:'start'});
+}
+panelButtons.forEach(button=>button.onclick=()=>{
+  showPanel(button.getAttribute('aria-expanded')==='true'?'':button.dataset.lab);
+});
+guide.querySelectorAll('[data-open]').forEach(button=>button.onclick=()=>showPanel(button.dataset.open,true));
+guide.querySelectorAll('[data-report]').forEach(button=>button.onclick=()=>{
+  download('power-lab-'+Study.day()+'.md',Lab.report(Study.stages,progress,notes,values),'text/markdown');
+});
+$('exportRis').onclick=()=>download('power-'+stage.id+'.ris',Lab.ris(stage.id),'application/x-research-info-systems');
+$('stageNotes').oninput=e=>{notes[stage.id]=e.target.value;saveNotebook();};
+$('mitNotes').value=notes.mit||'';
+$('mitNotes').oninput=e=>{notes.mit=e.target.value;saveNotebook();};
+for(const spec of Lab.specs){
+  const [key,title,unit,limit,op]=spec;
+  const row=document.createElement('div');
+  row.className='spec-row';
+  row.innerHTML=`<label for="num-${key}">${title}<small>${op} ${limit} ${unit}</small></label>
+    <input type="text" inputmode="decimal" maxlength="14" id="num-${key}" placeholder="${unit}" autocomplete="off">
+    <output for="num-${key}" aria-live="polite"></output>`;
+  const input=row.querySelector('input'), result=row.querySelector('output');
+  function refresh(){
+    const status=Lab.judge(spec,input.value);
+    result.textContent=status;
+    result.dataset.result=status;
+    input.setAttribute('aria-invalid',String(status==='检查输入'));
+  }
+  input.value=values[key]??'';
+  input.oninput=()=>{values[key]=input.value;refresh();saveNotebook();};
+  refresh();
+  $('mitSpecs').appendChild(row);
+}
+function showLab(){
+  const [keys,file,cmd,method,reference,deliverable]=Lab.work[stage.id];
+  const first=Lab.library[keys[0]];
+  $('firstRead').textContent=first[0].split(' · ')[0]+' · '+first[1]+' ↗';
+  $('firstRead').href=first[3];
+  $('readingTitle').textContent=stage.name+' · 阅读顺序';
+  $('labSources').innerHTML=keys.map(key=>{
+    const [author,title,kind,url,task]=Lab.library[key];
+    return `<li><small>${esc(author)} · ${esc(kind)}</small>
+      <a href="${esc(Study.link(url))}" target="_blank" rel="noopener noreferrer">${esc(title)} ↗</a>
+      <p>${esc(task)}</p></li>`;
+  }).join('');
+  $('labName').textContent=stage.name+' · '+file;
+  $('labFile').href='./examples/'+file;
+  $('labCommand').textContent=cmd;
+  $('labMethod').textContent=method;
+  $('labReference').textContent=reference;
+  $('labVersion').textContent=file.endsWith('.cir')?'参考环境 · LTspice 26.0.1':'参考环境 · MATLAB R2024b'+(stage.id==='control'?' + Simulink':'');
+  $('labDeliverable').textContent='提交材料 · '+deliverable;
+  $('notesTitle').textContent=stage.name+' · 实验记录';
+  $('notesHint').textContent=deliverable;
+  $('stageNotes').value=notes[stage.id]||'';
+
+}
+guide.querySelectorAll('.save-hint').forEach(el=>el.textContent='仅本机保存，可随时导出');
+showPanel(params.get('panel'));
+
 function saveGuide(){
   progress.stage = stage.id;
   store.set(guideKey,progress);
@@ -23,6 +117,12 @@ function updateProgress(){
   const count = stage.steps.filter((_,i)=>progress[stage.id+i]===true).length;
   $('studyCount').textContent = count+' / '+stage.steps.length+' 项';
   $('studyProgress').value = count;
+  const next=Study.stages.find(s=>s.steps.some((_,i)=>progress[s.id+i]!==true));
+  $('nextStudy').hidden=!next || stage===next;
+  if(next)$('nextStudy').textContent='继续学习 · '+next.name+' →';
+  const total=Study.stages.flatMap(s=>s.steps.map((_,i)=>progress[s.id+i]===true));
+  $('courseCount').textContent='总进度 '+total.filter(Boolean).length+' / '+total.length;
+  $('nextStudy').onclick=()=>{if(next)chooseStage(next);};
 }
 function showGuide(){
   $('studyTabs').innerHTML = Study.stages.map((s,i)=>
@@ -33,8 +133,7 @@ function showGuide(){
   $('studySteps').innerHTML=stage.steps.map((text,i)=>
     `<label><input type="checkbox" data-step="${i}" ${progress[stage.id+i]===true?'checked':''}><span>${text}</span></label>`
   ).join('');
-  $('studyDownload').hidden=stage.id==='grid';
-  $('studyDocs').hidden=stage.id!=='control';
+  showLab();
   $('studyFocus').textContent=stage.name+' · 推荐项目';
   updateProgress();
 }
@@ -46,7 +145,11 @@ $('studySteps').onchange=function(e){
 $('studyTabs').onclick=function(e){
   const button=e.target.closest('[data-stage]');
   if(!button) return;
-  stage=Study.stages.find(s=>s.id===button.dataset.stage);
+  chooseStage(Study.stages.find(s=>s.id===button.dataset.stage));
+};
+function chooseStage(target){
+  if(!target)return;
+  stage=target;
   saveGuide();
   showGuide();
   $('studyTabs').querySelector('[aria-pressed=true]').focus({preventScroll:true});
@@ -54,7 +157,7 @@ $('studyTabs').onclick=function(e){
   $('projectSort').value='study';
   state.pageSize=24;
   renderProjects();
-};
+}
 function match(r){return Study.fit(r,stage,state.statuses[r.id]);}
 function studyOrder(a,b){
   const priority = r => {
@@ -171,6 +274,6 @@ $("projectGenerateSummary").onclick=function(){analyze();};
 try{$("projectWorkerUrl").value=localStorage.getItem("project-radar-worker-url")||"";}catch(e){$("projectAIStatus").textContent="本地存储不可用，请手动输入本项目的 Worker 地址。";}
 var turnstileScript=document.querySelector('script[src*="turnstile"]');if(turnstileScript)turnstileScript.addEventListener("load",function(){if(!$("projectAI").hidden && state.aiTarget && !state.summaryCache[state.aiTarget.full_name]?.content)mountTurnstile();});
 $("projectLanguageFilter").onchange=function(e){state.languageFilter=e.target.value;state.pageSize=24;renderProjects();};$("projectActivityFilter").onchange=function(e){state.activityFilter=e.target.value;state.pageSize=24;renderProjects();};$("projectStarsFilter").onchange=function(e){state.starsMin=Number(e.target.value)||0;state.pageSize=24;renderProjects();};$("projectStatusFilter").onchange=function(e){state.statusFilter=e.target.value;state.pageSize=24;renderProjects();};$("projectClearFilters").onclick=function(){state.category="all";state.query="";state.languageFilter="all";state.activityFilter="all";state.starsMin=0;state.statusFilter="all";state.view="all";state.sort="study";state.pageSize=24;$("projectSearch").value="";$("projectLanguageFilter").value="all";$("projectActivityFilter").value="all";$("projectStarsFilter").value="0";$("projectStatusFilter").value="all";$("projectSort").value="study";syncViewButtons();renderCategories();renderProjects();};$("projectLoadMore").onclick=function(){state.pageSize+=24;renderProjects();};$("studyJump").onclick=function(){$("projectClearFilters").click();};
-var topButton=$("backToTop");function updateTopButton(){topButton.classList.toggle("visible",window.scrollY>420);}window.addEventListener("scroll",updateTopButton,{passive:true});topButton.onclick=function(){window.scrollTo({top:0,behavior:"smooth"});};updateTopButton();var savedRadar="projects";try{var storedRadar=localStorage.getItem("power-radar-active-view");if(storedRadar==="projects"||storedRadar==="power")savedRadar=storedRadar;}catch(e){}const requested=new URLSearchParams(location.search).get("view");
+var topButton=$("backToTop");function updateTopButton(){topButton.classList.toggle("visible",window.scrollY>420);}window.addEventListener("scroll",updateTopButton,{passive:true});topButton.onclick=function(){window.scrollTo({top:0,behavior:"smooth"});};updateTopButton();var savedRadar="projects";try{var storedRadar=localStorage.getItem("power-radar-active-view");if(storedRadar==="projects"||storedRadar==="power")savedRadar=storedRadar;}catch(e){}const requested=params.get('view');
 setView(["power","projects"].includes(requested)?requested:savedRadar);
 })();
