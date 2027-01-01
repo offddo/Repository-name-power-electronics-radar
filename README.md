@@ -77,6 +77,12 @@ Star 增量是两次成功采集之间的差值，不是实时速度；首次发
 
 ## AI 与密钥
 
+默认代理为 `https://github-trending.offddo.workers.dev`。由 `offddo/github-trending` 的 `master` 分支部署 Worker，两个页面在同一浏览器、同一来源和相同代理地址下共享最长 8 小时的验证会话。切换地址时不转发已有会话。旧版单次验证请求仍可使用。
+
+- `GET /health` 仅显示部署版本、模型名与配置是否齐备，不调用模型，不代表密钥、余额或 Turnstile 验证已通过。
+- `POST /session` 校验 Turnstile，随后用会话调用摘要接口。服务端使用 `deepseek-flash` 非思考模式。页面“测试连接”会实际调用一次 AI。
+- 运行 `node tests/ai-session.mjs` 离线测试新旧请求兼容和会话复用，无需密钥。修改共享客户端和 Worker 时，请同步两仓库的对应文件。
+
 - API 密钥仅保存在 GitHub Actions Secrets 或 Cloudflare Worker 服务端。
 - 浏览器不得保存 API Key。
 - AI 输出用于辅助阅读，不代替技术审查、工程计算、器件选型、标准查阅或安全验证。

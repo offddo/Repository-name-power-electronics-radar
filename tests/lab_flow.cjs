@@ -23,6 +23,7 @@ const ctx=vm.createContext({
   localStorage:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)},
   fetch:async url=>({ok:true,json:async()=>JSON.parse(read(url.split('?')[0]))})
 });
+vm.runInContext(read('ai-client.js'),ctx);
 for (const file of ['study','lab','project-radar'])vm.runInContext(read('scripts/'+file+'.js'),ctx);
 vm.runInContext(html.split('<script>')[1].split('</script>')[0],ctx);
 setImmediate(()=>{
