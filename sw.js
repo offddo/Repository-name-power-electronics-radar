@@ -1,4 +1,4 @@
-const CACHE_NAME="power-radar-shell-v25";
+const CACHE_NAME="power-radar-shell-v26";
 const SHELL=[
   "./",
   "./index.html",
@@ -13,7 +13,7 @@ const SHELL=[
   "./scripts/study.js?v=20270101-lab2",
   "./scripts/lab.js?v=20270101-lab2",
   "./ai-client.js?v=20270102a",
-  "./scripts/project-radar.js?v=20270102-m1",
+  "./scripts/project-radar.js?v=20270102-m2",
   "./pwa.js?v=20270102-ui1",
   "./icons/app-512.png?v=20270102-ui1",
   "./examples/buck_ccm.m",

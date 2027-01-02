@@ -67,6 +67,9 @@ setImmediate(()=>{
   assert.equal(ids.stageMenu.attributes['aria-expanded'],'false');
   assert.match(ids.studySteps.innerHTML,/equations/);
   assert.match(ids.stageName.textContent,/Buck/);
+  assert.ok(ids.studyIntro.textContent.includes('330\u00a0μH'));
+  assert.ok(ids.studyIntro.textContent.includes('100\u00a0μF'));
+  assert.equal(ids.projectHeading.textContent,'开源项目');
   mobileTabs[1].onclick();
   assert.equal(ctx.document.body.dataset.screen,'repos');
   mobileTabs[2].onclick();
@@ -86,6 +89,7 @@ setImmediate(()=>{
   assert.equal(ids.projectRadarView.hidden,false);
   viewport.matches=false;
   viewport.change();
+  assert.equal(ids.projectHeading.textContent,'变换器与控制实验室');
   assert.equal(ctx.document.body.dataset.screen,undefined);
   tabs[0].onclick();
   assert.equal(tabs[0].attributes['aria-pressed'],'true');

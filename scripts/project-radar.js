@@ -137,15 +137,19 @@ function updateProgress(){
   $('courseCount').textContent='总进度 '+total.filter(Boolean).length+' / '+total.length;
   $('nextStudy').onclick=()=>{if(next)chooseStage(next);};
 }
+// Keep SI quantities together in the course title, introduction and checklist.
+function quantityText(value){
+  return String(value).replace(/(\d) (μH|μF|nF|mH|mA|mV|V|A|Ω|kHz|Hz|W|ms|μs|°C)(?![a-zA-Z])/g,'$1\u00a0$2');
+}
 function showGuide(){
   $('studyTabs').innerHTML = Study.stages.map((s,i)=>
     `<button type="button" data-stage="${s.id}" aria-pressed="${s===stage}"><span>0${i+1}</span>${s.name}</button>`
   ).join('');
-  $('studyTitle').textContent=stage.title;
-  $('studyIntro').textContent=stage.intro;
+  $('studyTitle').textContent=quantityText(stage.title);
+  $('studyIntro').textContent=quantityText(stage.intro);
   const taskText=(text,i)=>{
     if(i===0 && stage.id==='buck')return '推导两条状态方程<span class="equations"><span>L · di<sub>L</sub>/dt = D · V<sub>in</sub> − v<sub>o</sub></span><span>C · dv<sub>o</sub>/dt = i<sub>L</sub> − v<sub>o</sub>/R</span></span>';
-    return esc(text).replace(/(\d) (μH|μF|V|A|Ω|kHz|W)(?=[^a-zA-Z]|$)/g,'$1&nbsp;$2');
+    return esc(quantityText(text));
   };
   $('studySteps').innerHTML=stage.steps.map((text,i)=>
     `<label><input type="checkbox" data-step="${i}" ${progress[stage.id+i]===true?'checked':''}><span>${taskText(text,i)}</span></label>`
@@ -227,7 +231,7 @@ function renderProjects(){
   const matched=list.filter(r=>match(r).rank>0 && state.statuses[r.id]!=="done").length;
   const studying=state.sort==="study" && state.view==="all";
   $("studyNote").textContent=studying
-    ? (matched ? "前 "+matched+" 个项目与本阶段相关，学习中的优先，其次是精选示例和关键词匹配。其余项目按发现分排列，已复现和暂不关注的靠后。" : "当前结果没有新的阶段匹配。可清除筛选，或浏览其他项目。")
+    ? (matched ? matched+" 个项目匹配本阶段，优先显示学习中和精选项目。" : "当前结果没有新的阶段匹配。可清除筛选，或浏览其他项目。")
     : "发现分依据仓库元数据估算。复现前请核对依赖、版本和许可证。";
   if(studying && !matched)$("studyFocus").textContent="全部筛选结果";
   $("projectGrid").innerHTML=visible.length?visible.map(card).join(""):'<div class="project-empty">当前没有匹配项目。可以更换领域、搜索词或收藏筛选。</div>';$("projectCount").textContent=fmt(list.length)+" 个项目"+(visible.length<list.length?" · 当前显示 "+visible.length:"");$("projectLoadMore").hidden=visible.length>=list.length;$("projectLoadMore").textContent="继续加载 · 剩余 "+fmt(list.length-visible.length);$("projectStats").innerHTML='<span class="project-stat"><b>'+fmt(state.data.repository_count||0)+'</b>候选仓库</span><span class="project-stat"><b>'+fmt(state.data.category_count||6)+'</b>技术领域</span><span class="project-stat"><b>'+esc(state.data.report_date||"等待采集")+'</b>最近采集日期</span><span class="project-stat"><b>'+fmt(state.favorites.length)+'</b>本地收藏</span>';$("projectGrid").querySelectorAll("[data-fav]").forEach(function(b){b.onclick=function(){var id=b.dataset.fav;state.favorites=state.favorites.indexOf(id)>=0?state.favorites.filter(function(x){return x!==id;}):state.favorites.concat([id]);store.set("project-radar-favorites",state.favorites);renderProjects();};});$("projectGrid").querySelectorAll("[data-status]").forEach(function(s){s.onchange=function(){state.statuses[s.dataset.status]=s.value;store.set("project-radar-statuses",state.statuses);if(state.view==="learning" || state.statusFilter!=="all")renderProjects();};});$("projectGrid").querySelectorAll("[data-ai]").forEach(function(b){b.onclick=function(){openAI(b.dataset.ai,b.closest(".project-card"));};});}
@@ -399,6 +403,7 @@ function switchScreen(name,remember=true,reset=false){
   active=name;
 }
 function syncScreen(){
+  $('projectHeading').textContent=phone.matches?'开源项目':'变换器与控制实验室';
   if(!phone.matches){
     active=null;
     delete document.body.dataset.screen;
