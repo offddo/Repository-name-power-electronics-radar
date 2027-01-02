@@ -64,3 +64,30 @@ fake.window.scrollY=800;
 events.scroll();
 assert.equal(ui[radar?'backToTop':'backTop'].hidden,false);
 console.log('Suite controls, cache and theme checks passed.');
+
+// An installed radar must revalidate HTML, including the URL used by Trending.
+// Varying the URL must not turn off offline fallback or intercept the sibling app.
+async function navigationChecks(){
+  const listeners={}, scope='https://offddo.github.io/Repository-name-power-electronics-radar/';
+  const self={registration:{scope},addEventListener:(k,f)=>listeners[k]=f};
+  let offline=false;
+  const fetch=async(req,options)=>{
+    if(offline)throw Error('offline');
+    return {ok:false, policy:options?.cache??req.cache};
+  };
+  const caches={match:async key=>key==='./index.html'?'offline-shell':undefined};
+  vm.runInNewContext(read('sw.js'),{self,caches,fetch,location:new URL(scope),URL});
+  const navigate=(url,cache='default')=>{
+    let response;
+    listeners.fetch({request:{url,method:'GET',mode:'navigate',cache},respondWith(p){response=p}});
+    return response;
+  };
+  for(const path of ['', '?view=projects','?view=projects&tab=learn']){
+    assert.equal((await navigate(scope+path)).policy,'no-cache','check the current site switcher on navigation');
+  }
+  assert.equal((await navigate(scope,'reload')).policy,'reload');
+  assert.equal(navigate('https://offddo.github.io/github-trending/'),undefined);
+  offline=true;
+  assert.equal(await navigate(scope+'?view=projects'),'offline-shell');
+}
+navigationChecks().catch(e=>{console.error(e);process.exitCode=1});
