@@ -1,6 +1,6 @@
 {
   "schema_version": "3.4",
-  "updated": "2027-01-02T12:10:11.492317+08:00",
+  "updated": "2027-01-02T20:50:02.104782+08:00",
   "report_date": "2027-01-02",
   "event_count": 202,
   "events": [
@@ -15,11 +15,11 @@
         "pcs"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称，科华技术在中国品牌中位列全球大于750 kW的PCS出货量第一。摘要将该排名与其在公用事业级储能领域的实力联系起来。",
-      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确出现PCS这一产品类别，并给出大于750 kW的功率分档。摘要称科华技术在该分档的全球PCS出货量中位列中国品牌第一。摘要将该排名与公用事业级储能应用场景关联。摘要未给出具体拓扑、器件、控制方式或效率参数。",
+      "plain_summary": "CleanTechnica的报道标题称，科华技术在中国品牌中位列全球750 kW以上PCS出货量第一。该报道将这一排名与其在公用事业级储能领域的实力联系起来。本条仅依据订阅摘要，未获取全文，排名口径与统计细节未在来源中展开。",
+      "technical_summary": "本条来源仅给出标题级信息：科华技术在中国品牌中位列全球PCS（>750 kW）出货量第一。来源将该排名与公用事业级储能领域相联系。来源未提供PCS的拓扑、器件、控制方式、效率或功率密度等参数。该排名属于来源声称，具体统计机构、时间区间与出货量数据未在来源中出现。",
       "technical": {
         "voltage": "",
-        "power": ">750 kW（PCS出货量分档）",
+        "power": ">750 kW（PCS出货量统计口径）",
         "topology": "",
         "device": "",
         "switching_frequency": "",
@@ -31,22 +31,22 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "摘要称在中国品牌中位列全球大于750 kW的PCS出货量第一",
+        "status": "来源声称在中国品牌中位列全球PCS（>750 kW）出货量第一",
         "target": "公用事业级储能"
       },
       "evidence": {
         "confirmed_facts": [
-          "本条仅依据订阅摘要而非全文",
-          "摘要出现PCS类别及大于750 kW的功率分档"
+          "来源标题称科华技术在中国品牌中位列全球PCS（>750 kW）出货量第一",
+          "来源将该排名与公用事业级储能领域相联系"
         ],
         "source_claims": [
-          "科华技术在中国品牌中位列全球大于750 kW的PCS出货量第一",
-          "该排名体现其在公用事业级储能领域的实力"
+          "科华技术在中国品牌中位列全球PCS（>750 kW）出货量第一"
         ],
         "inferences": [],
         "unknowns": [
-          "排名所依据的统计机构、统计周期与数据来源",
-          "具体产品型号与技术参数"
+          "统计机构与统计时间区间",
+          "具体出货量数据",
+          "PCS技术参数"
         ]
       },
       "sources": [],
@@ -84,8 +84,8 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要而非全文。摘要指出，激光脉冲整形、载台精度和光学检测会影响SiC晶圆切片与缺陷检测。摘要未展开具体工艺细节。",
-      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确涉及宽禁带半导体加工中的光子学应用。摘要列出三项影响因素：激光脉冲整形、载台精度和光学检测。摘要称这些因素影响SiC晶圆切片与缺陷检测。摘要未给出激光参数、检测灵敏度或工艺指标。",
+      "plain_summary": "Power Electronics News的订阅摘要指出，激光脉冲整形、载台精度和光学检测会影响SiC晶圆切片与缺陷检测。本条仅依据订阅摘要，未获取全文，具体工艺方法与效果未在来源中展开。",
+      "technical_summary": "本条来源仅指出光子学在宽禁带半导体加工中的应用涉及SiC晶圆切片与缺陷检测。来源明确提到的相关因素包括激光脉冲整形、载台精度和光学检测。来源未给出具体激光参数、切片工艺指标或缺陷检测性能数据。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -105,16 +105,14 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "本条仅依据订阅摘要而非全文",
-          "摘要涉及宽禁带半导体加工中的光子学应用"
-        ],
-        "source_claims": [
           "激光脉冲整形、载台精度和光学检测影响SiC晶圆切片与缺陷检测"
         ],
+        "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "具体激光参数与检测指标",
-          "工艺所处研发或量产阶段"
+          "具体激光参数",
+          "切片工艺指标",
+          "缺陷检测性能数据"
         ]
       },
       "sources": [],
@@ -150,19 +148,19 @@
       "link": "https://www.powerelectronicsnews.com/photonics-in-wbg-semiconductor-processing-high-current-motor-drives-for-compact-humanoid-joints-power-density-and-robustness-in-flying-capacitor-multilevel-converters-power-electronics-week-insight/",
       "category": [],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要而非全文。摘要是一份每周文章汇总，列出三个主题：宽禁带半导体加工中的光子学、紧凑型人形关节的高电流电机驱动，以及飞跨电容多电平变换器的功率密度与鲁棒性。摘要未给出各主题的具体结论。",
-      "technical_summary": "本条仅依据订阅摘要而非全文。摘要为每周文章汇总，列出宽禁带半导体加工中的光子学、紧凑型人形关节的高电流电机驱动、飞跨电容多电平变换器的功率密度与鲁棒性三个主题。摘要未给出器件、拓扑参数、控制方式或实验数据。摘要未说明各主题的具体结论。",
+      "plain_summary": "本条为Power Electronics News的每周资讯汇总订阅摘要，列出三个主题：宽禁带半导体加工中的光子学、紧凑型人形关节的高电流电机驱动，以及飞跨电容多电平变换器的功率密度与鲁棒性。本条仅依据订阅摘要，未获取全文，各主题的具体内容未在来源中展开。",
+      "technical_summary": "本条来源为每周资讯汇总，明确列出的主题包括宽禁带半导体加工中的光子学、紧凑型人形关节的高电流电机驱动，以及飞跨电容多电平变换器的功率密度与鲁棒性。来源未给出上述主题的器件、拓扑细节、控制方式或实验参数。",
       "technical": {
         "voltage": "",
         "power": "",
-        "topology": "飞跨电容多电平变换器（仅主题名称）",
+        "topology": "飞跨电容多电平变换器（仅主题提及）",
         "device": "",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": "紧凑型人形关节电机驱动（仅主题名称）"
+        "application": "紧凑型人形关节电机驱动（仅主题提及）"
       },
       "industrialization": {
         "stage": "未知",
@@ -171,17 +169,14 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "本条仅依据订阅摘要而非全文",
-          "摘要为每周文章汇总"
+          "来源为每周资讯汇总，列出宽禁带半导体加工中的光子学主题",
+          "来源列出紧凑型人形关节的高电流电机驱动主题",
+          "来源列出飞跨电容多电平变换器的功率密度与鲁棒性主题"
         ],
-        "source_claims": [
-          "汇总涉及宽禁带半导体加工中的光子学",
-          "汇总涉及紧凑型人形关节的高电流电机驱动",
-          "汇总涉及飞跨电容多电平变换器的功率密度与鲁棒性"
-        ],
+        "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "各主题的具体结论与技术参数"
+          "各主题的具体技术内容与参数"
         ]
       },
       "sources": [],
@@ -218,8 +213,8 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要而非全文。摘要说明这是一份2026年12月的月度汇总，内容涉及碳化硅、氮化镓和宽禁带材料。摘要未列出具体新闻条目。",
-      "technical_summary": "本条仅依据订阅摘要而非全文。摘要为2026年12月的宽禁带月度汇总。摘要明确涉及碳化硅、氮化镓和宽禁带材料。摘要未给出具体器件、拓扑、参数或产业化信息。",
+      "plain_summary": "Power Electronics News发布2026年12月宽禁带月度资讯汇总，内容涉及碳化硅、氮化镓及宽禁带材料。本条仅依据订阅摘要，未获取全文，具体新闻条目未在来源中展开。",
+      "technical_summary": "本条来源为2026年12月宽禁带月度资讯汇总，明确涉及碳化硅（SiC）、氮化镓（GaN）及宽禁带材料。来源未给出具体器件、拓扑、参数或产业化信息。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -239,12 +234,9 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "本条仅依据订阅摘要而非全文",
-          "摘要为2026年12月宽禁带月度汇总"
+          "来源为2026年12月宽禁带月度资讯汇总，涉及SiC、GaN及宽禁带材料"
         ],
-        "source_claims": [
-          "汇总涉及碳化硅、氮化镓和宽禁带材料"
-        ],
+        "source_claims": [],
         "inferences": [],
         "unknowns": [
           "具体新闻条目与技术细节"
@@ -283,13 +275,13 @@
       "link": "https://www.powerelectronicsnews.com/power-electronics-course-with-qspice-episode-23-triacs/",
       "category": [],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称，QSPICE仿真显示TRIAC可在任一栅极极性下触发，DIAC-RC调光电路用于设定负载功率。摘要未给出仿真参数。",
-      "technical_summary": "本条仅依据订阅摘要而非全文。摘要涉及QSPICE仿真中的TRIAC触发行为。摘要称TRIAC可在任一栅极极性下触发。摘要称DIAC-RC调光电路用于设定负载功率。摘要未给出电压、电流、频率或效率数据。",
+      "plain_summary": "Power Electronics News的QSPICE电力电子课程第23期聚焦TRIAC。订阅摘要指出，QSPICE仿真显示TRIAC可在任一栅极极性下触发，DIAC-RC调光电路用于设定负载功率。本条仅依据订阅摘要，未获取全文。",
+      "technical_summary": "本条来源指出，QSPICE仿真显示TRIAC可在任一栅极极性下触发。来源同时指出，DIAC-RC调光电路用于设定负载功率。来源未给出具体器件型号、电压电流参数或仿真条件。",
       "technical": {
         "voltage": "",
         "power": "",
         "topology": "DIAC-RC调光电路",
-        "device": "TRIAC、DIAC",
+        "device": "TRIAC",
         "switching_frequency": "",
         "efficiency": "",
         "power_density": "",
@@ -304,16 +296,15 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "本条仅依据订阅摘要而非全文",
-          "摘要涉及QSPICE仿真"
-        ],
-        "source_claims": [
-          "TRIAC可在任一栅极极性下触发",
+          "QSPICE仿真显示TRIAC可在任一栅极极性下触发",
           "DIAC-RC调光电路用于设定负载功率"
         ],
+        "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "仿真参数与具体电路数值"
+          "器件型号",
+          "电压电流参数",
+          "仿真条件"
         ]
       },
       "sources": [],
@@ -347,8 +338,8 @@
       "link": "https://www.powerelectronicsnews.com/high-current-motor-drives-in-compact-humanoid-joints/",
       "category": [],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要而非全文。摘要指出，缩小逆变器尺寸并不会降低相电流，因此人形关节驱动需要处理集中的损耗与热量。摘要未给出具体方案或数据。",
-      "technical_summary": "本条仅依据订阅摘要而非全文。摘要讨论紧凑型人形关节中的高电流电机驱动。摘要指出缩小逆变器尺寸不会降低相电流。摘要据此指出人形关节驱动需管理集中的损耗与热量。摘要未给出器件、拓扑、控制方式或热管理参数。",
+      "plain_summary": "Power Electronics News的订阅摘要指出，缩小逆变器尺寸并不会降低相电流，因此人形机器人关节驱动需要管理集中的损耗与热量。本条仅依据订阅摘要，未获取全文，具体方案与参数未在来源中展开。",
+      "technical_summary": "本条来源指出，缩小逆变器尺寸不会降低相电流。来源据此指出，人形机器人关节驱动需要管理集中的损耗与热量。来源未给出具体逆变器拓扑、器件、电流数值或散热方案。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -359,7 +350,7 @@
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": "人形关节电机驱动"
+        "application": "人形机器人关节电机驱动"
       },
       "industrialization": {
         "stage": "未知",
@@ -368,17 +359,15 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "本条仅依据订阅摘要而非全文",
-          "摘要讨论紧凑型人形关节中的高电流电机驱动"
-        ],
-        "source_claims": [
           "缩小逆变器尺寸不会降低相电流",
-          "人形关节驱动需管理集中的损耗与热量"
+          "人形机器人关节驱动需要管理集中的损耗与热量"
         ],
+        "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "具体器件、拓扑与热管理方案",
-          "量化参数"
+          "逆变器拓扑与器件",
+          "电流数值",
+          "散热方案"
         ]
       },
       "sources": [],
@@ -414,8 +403,8 @@
         "gan"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称，飞跨电容多电平变换器通过低压GaN开关、主动均衡和夹层布局提升功率密度。摘要未给出具体数值。",
-      "technical_summary": "本条仅依据订阅摘要而非全文。摘要讨论飞跨电容多电平变换器的功率密度与鲁棒性。摘要称其通过低压GaN开关、主动均衡和夹层布局提升功率密度。摘要未给出电平数、电压、频率或效率数据。",
+      "plain_summary": "Power Electronics News的订阅摘要指出，飞跨电容多电平变换器通过低压GaN开关、主动均衡和夹层布局提升功率密度。本条仅依据订阅摘要，未获取全文，具体参数与实验条件未在来源中展开。",
+      "technical_summary": "本条来源指出，飞跨电容多电平变换器通过低压GaN开关、主动均衡和夹层布局提升功率密度。来源未给出具体电压等级、开关频率、效率或功率密度数值。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -435,15 +424,14 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "本条仅依据订阅摘要而非全文",
-          "摘要讨论飞跨电容多电平变换器"
+          "飞跨电容多电平变换器通过低压GaN开关、主动均衡和夹层布局提升功率密度"
         ],
-        "source_claims": [
-          "低压GaN开关、主动均衡和夹层布局可提升功率密度"
-        ],
+        "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "电平数、电压等级与量化性能数据"
+          "电压等级",
+          "开关频率",
+          "效率与功率密度数值"
         ]
       },
       "sources": [],
@@ -540,8 +528,8 @@
       "link": "https://www.powerelectronicsnews.com/renesas-acquires-aras-to-connect-design-and-manufacturing-data/",
       "category": [],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称，瑞萨计划以22.5亿美元收购Aras，以扩展其PLM产品组合并连接设计、工程与制造数据。摘要未说明交易完成时间。",
-      "technical_summary": "本条仅依据订阅摘要而非全文。摘要称瑞萨计划收购Aras，交易金额为22.5亿美元。摘要称此举旨在扩展PLM产品组合。摘要称其目标是连接设计、工程与制造数据。摘要未涉及具体电力电子器件或变换器技术。",
+      "plain_summary": "Power Electronics News的订阅摘要指出，瑞萨计划以22.5亿美元收购Aras，以扩展其PLM产品组合并连接设计、工程与制造数据。本条仅依据订阅摘要，未获取全文，交易细节未在来源中展开。",
+      "technical_summary": "本条来源指出，瑞萨计划以22.5亿美元收购Aras。来源称此举旨在扩展其PLM产品组合，并连接设计、工程与制造数据。来源未给出交易时间表或具体产品信息。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -556,20 +544,19 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "摘要称瑞萨计划收购Aras，金额22.5亿美元",
-        "target": "扩展PLM产品组合，连接设计、工程与制造数据"
+        "status": "瑞萨计划以22.5亿美元收购Aras",
+        "target": "扩展PLM产品组合并连接设计、工程与制造数据"
       },
       "evidence": {
         "confirmed_facts": [
-          "本条仅依据订阅摘要而非全文"
-        ],
-        "source_claims": [
           "瑞萨计划以22.5亿美元收购Aras",
-          "收购旨在扩展PLM产品组合并连接设计、工程与制造数据"
+          "该计划旨在扩展PLM产品组合并连接设计、工程与制造数据"
         ],
+        "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "交易完成时间与审批状态"
+          "交易时间表",
+          "具体产品信息"
         ]
       },
       "sources": [],
@@ -607,10 +594,10 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要而非全文。摘要是一份每周文章汇总，列出三个主题：Diodes通过ElevATE扩展半导体测试业务、ST面向800 V AI数据中心的GaN与SiC，以及用于提升效率的半超结SiC器件。摘要未给出各主题的具体结论。",
-      "technical_summary": "本条仅依据订阅摘要而非全文。摘要为每周文章汇总，列出Diodes通过ElevATE扩展半导体测试、ST面向800 V AI数据中心的GaN与SiC，以及半超结SiC器件用于提升效率三个主题。摘要明确出现800 V这一电压等级。摘要未给出器件参数、拓扑或实验数据。",
+      "plain_summary": "本条为Power Electronics News的每周资讯汇总订阅摘要，列出三个主题：Diodes通过ElevATE扩展半导体测试业务、ST面向800 V AI数据中心的GaN与SiC，以及用于提升效率的半超结SiC器件。本条仅依据订阅摘要，未获取全文，各主题的具体内容未在来源中展开。",
+      "technical_summary": "本条来源为每周资讯汇总，明确列出的主题包括Diodes通过ElevATE扩展半导体测试业务、ST面向800 V AI数据中心的GaN与SiC，以及用于提升效率的半超结SiC器件。来源未给出上述主题的器件参数、拓扑或实验数据。",
       "technical": {
-        "voltage": "800 V（AI数据中心主题）",
+        "voltage": "800 V（AI数据中心主题提及）",
         "power": "",
         "topology": "",
         "device": "GaN、SiC、半超结SiC器件",
@@ -628,17 +615,14 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "本条仅依据订阅摘要而非全文",
-          "摘要为每周文章汇总"
+          "来源列出Diodes通过ElevATE扩展半导体测试业务主题",
+          "来源列出ST面向800 V AI数据中心的GaN与SiC主题",
+          "来源列出用于提升效率的半超结SiC器件主题"
         ],
-        "source_claims": [
-          "Diodes通过ElevATE扩展半导体测试业务",
-          "ST涉及面向800 V AI数据中心的GaN与SiC",
-          "半超结SiC器件用于提升效率"
-        ],
+        "source_claims": [],
         "inferences": [],
         "unknowns": [
-          "各主题的具体结论与技术参数"
+          "各主题的具体技术内容与参数"
         ]
       },
       "sources": [],
@@ -678,8 +662,8 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称，Peak Nano认为高压SiC和GaN变换器会给BOPP直流母线薄膜电容带来压力，并倾向于采用纳米层替代方案。摘要未给出具体数据。",
-      "technical_summary": "本条仅依据订阅摘要而非全文。摘要涉及SiC和GaN变换器中的直流母线电容薄膜。摘要称Peak Nano认为高压SiC和GaN变换器会给BOPP直流母线薄膜带来压力。摘要称其倾向于纳米层替代方案。摘要未给出电压、容量或寿命数据。",
+      "plain_summary": "Power Electronics News的订阅摘要指出，Peak Nano认为高压SiC和GaN变换器对BOPP直流母线薄膜电容构成压力，并倾向于纳米层替代方案。本条仅依据订阅摘要，未获取全文，具体材料与性能数据未在来源中展开。",
+      "technical_summary": "本条来源指出，Peak Nano认为高压SiC和GaN变换器对BOPP直流母线薄膜电容构成压力。来源称其倾向于纳米层替代方案。来源未给出具体电容参数、材料结构或性能数据。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -699,17 +683,17 @@
       },
       "evidence": {
         "confirmed_facts": [
-          "本条仅依据订阅摘要而非全文",
-          "摘要涉及SiC和GaN变换器中的直流母线电容薄膜"
+          "Peak Nano认为高压SiC和GaN变换器对BOPP直流母线薄膜电容构成压力",
+          "Peak Nano倾向于纳米层替代方案"
         ],
         "source_claims": [
-          "Peak Nano认为高压SiC和GaN变换器会给BOPP直流母线薄膜带来压力",
-          "Peak Nano倾向于纳米层替代方案"
+          "Peak Nano认为高压SiC和GaN变换器对BOPP直流母线薄膜电容构成压力，并倾向于纳米层替代方案"
         ],
         "inferences": [],
         "unknowns": [
-          "具体电压、容量与寿命数据",
-          "纳米层方案的产业化状态"
+          "具体电容参数",
+          "材料结构",
+          "性能数据"
         ]
       },
       "sources": [],
@@ -745,8 +729,8 @@
       "link": "https://www.powerelectronicsnews.com/novosense-led-drivers-achieve-asil-b-functional-safety-certification/",
       "category": [],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称NOVOSENSE的LED驱动器获得ASIL B功能安全认证。摘要还称这些驱动器面向安全关键型汽车照明，并具备多通道控制与故障安全特性。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确提到NOVOSENSE的LED驱动器获得ASIL B功能安全认证。摘要称该器件面向安全关键型汽车照明应用。摘要还称其结合多通道控制与故障安全特性。摘要未给出具体拓扑、电压、功率、开关频率或效率参数。",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称NOVOSENSE的LED驱动器获得ASIL B功能安全认证。摘要还称这些驱动器面向安全关键型汽车照明，并具备多通道控制和故障安全特性。",
+      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确提到NOVOSENSE的LED驱动器获得ASIL B功能安全认证。摘要称这些器件结合多通道控制与故障安全特性。其应用指向安全关键型汽车照明。摘要未给出具体拓扑、电压、功率、开关频率或效率参数。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -768,14 +752,14 @@
         "confirmed_facts": [
           "本条仅依据订阅摘要，而非全文。",
           "摘要称NOVOSENSE的LED驱动器获得ASIL B功能安全认证。",
-          "摘要称该器件面向安全关键型汽车照明。"
+          "摘要称这些驱动器结合多通道控制与故障安全特性，面向安全关键型汽车照明。"
         ],
         "source_claims": [
-          "摘要称该LED驱动器结合多通道控制与故障安全特性。"
+          "ASIL B功能安全认证"
         ],
         "inferences": [],
         "unknowns": [
-          "具体拓扑、电压、功率、开关频率、效率等参数未在摘要中出现。"
+          "具体器件型号、拓扑、电气参数与量产状态未在摘要中给出。"
         ]
       },
       "sources": [],
@@ -3769,8 +3753,8 @@
         "gfm"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称Sineng Electric利用构网型技术实现了330 MW燃煤发电机组的黑启动。摘要未提供具体设备、控制方式或项目细节。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确提到Sineng Electric以构网型技术实现330 MW燃煤发电机组的黑启动。摘要未给出变流器拓扑、器件类型、控制策略、电压等级或效率等参数。摘要也未说明该黑启动的具体实施阶段或项目地点。",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称Sineng Electric利用构网型技术实现了330 MW燃煤发电机组的黑启动。摘要未提供该项目的具体设备配置或实施细节。",
+      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确提到Sineng Electric以构网型技术实现330 MW燃煤发电机组的黑启动。摘要给出的关键信息是构网型技术与330 MW燃煤机组黑启动场景。摘要未说明变流器拓扑、控制策略、储能配置或并网参数。",
       "technical": {
         "voltage": "",
         "power": "330 MW燃煤发电机组",
@@ -3785,18 +3769,20 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "摘要称实现330 MW燃煤发电机组黑启动",
-        "target": "燃煤发电机组黑启动"
+        "status": "摘要称已实现330 MW燃煤发电机组黑启动",
+        "target": "330 MW燃煤发电机组黑启动"
       },
       "evidence": {
         "confirmed_facts": [
           "本条仅依据订阅摘要，而非全文。",
           "摘要称Sineng Electric利用构网型技术实现330 MW燃煤发电机组的黑启动。"
         ],
-        "source_claims": [],
+        "source_claims": [
+          "构网型技术实现黑启动"
+        ],
         "inferences": [],
         "unknowns": [
-          "具体变流器拓扑、器件、控制策略、电压等级、效率及实施阶段未在摘要中出现。"
+          "具体设备型号、拓扑、控制策略与项目阶段未在摘要中给出。"
         ]
       },
       "sources": [],
@@ -4096,7 +4082,7 @@
       "radar_rank": 61
     },
     {
-      "id": "261231-12",
+      "id": "270102-13",
       "title": "India Moves Upstream: How the $141M CUMI-Infineon Silicon Carbide Wafer Manufacturing Deal Reshapes Global Power Electronics - Bisinfotech",
       "source_type": "国际资讯",
       "primary_source": "Bisinfotech",
@@ -4106,8 +4092,8 @@
         "sic"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称，CUMI与Infineon达成一项金额为1.41亿美元的碳化硅晶圆制造交易，并将其描述为印度向上游延伸的举措。摘要未说明交易的具体结构、产能、时间表或建设状态。",
-      "technical_summary": "本条仅依据订阅摘要而非全文。摘要明确涉及碳化硅晶圆制造，以及CUMI与Infineon之间金额为1.41亿美元的交易。摘要未给出晶圆尺寸、器件类型、工艺节点、产能或产品参数。",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称CUMI与Infineon达成一项价值1.41亿美元的碳化硅晶圆制造协议。摘要将这一协议与印度向上游制造环节延伸联系起来。",
+      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确提到CUMI与Infineon的碳化硅晶圆制造协议，金额为1.41亿美元。摘要将该协议置于印度向上游制造环节延伸的背景下。摘要未给出晶圆尺寸、器件类型、产能或工艺参数。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -4122,21 +4108,21 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "",
-        "target": ""
+        "status": "摘要称CUMI与Infineon达成1.41亿美元碳化硅晶圆制造协议",
+        "target": "碳化硅晶圆制造"
       },
       "evidence": {
-        "confirmed_facts": [],
+        "confirmed_facts": [
+          "本条仅依据订阅摘要，而非全文。",
+          "摘要称CUMI与Infineon达成价值1.41亿美元的碳化硅晶圆制造协议。",
+          "摘要将该协议与印度向上游制造环节延伸联系起来。"
+        ],
         "source_claims": [
-          "CUMI与Infineon达成1.41亿美元碳化硅晶圆制造交易",
-          "该交易被描述为印度向上游延伸的举措"
+          "1.41亿美元碳化硅晶圆制造协议"
         ],
         "inferences": [],
         "unknowns": [
-          "交易结构",
-          "产能",
-          "时间表",
-          "建设状态"
+          "晶圆尺寸、产能、工艺与项目阶段未在摘要中给出。"
         ]
       },
       "sources": [],
@@ -6673,7 +6659,7 @@
       "radar_rank": 100
     },
     {
-      "id": "261229-15",
+      "id": "270102-14",
       "title": "Power Electronics Market to Reach USD 67.42 Billion by 2030, Growing at 5.4% CAGR, Says MarketsandMarkets™ - Yahoo Finance",
       "source_type": "国际资讯",
       "primary_source": "Yahoo Finance",
@@ -6681,8 +6667,8 @@
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMndoLVpRdmFacjhFbmZMWjduaVlYbmRuNk1BUnUwcnZUWklKRWdvZDc0YjcwY0xHdmZSTUhtdHA0MFlCYkNWaTc5TE1JN1U3eE5Wbk1XY1B3WGNoenNidERxUjVZcmVnTXFTay1rMjNBT05SamN5VVgwZGplM0txdmJOUjY5U2RQb2lPeWNOYjBTZDlWZHRsbzJPdw?oc=5&hl=en-US&gl=US&ceid=US:en",
       "category": [],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要而非全文。摘要称MarketsandMarkets预计电力电子市场到2030年达到674.2亿美元，复合年增长率为5.4%。",
-      "technical_summary": "本条仅依据订阅摘要而非全文。摘要给出电力电子市场到2030年674.2亿美元、复合年增长率5.4%的预测。摘要未涉及具体器件、拓扑、控制或应用技术。",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称MarketsandMarkets预计电力电子市场到2030年达到674.2亿美元。摘要给出的年复合增长率为5.4%。",
+      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要给出电力电子市场规模预测：到2030年达到674.2亿美元，年复合增长率5.4%。该信息属于市场预测，不涉及具体器件、拓扑或控制技术。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -6697,20 +6683,20 @@
       },
       "industrialization": {
         "stage": "未知",
-        "status": "",
+        "status": "摘要称电力电子市场到2030年达674.2亿美元，年复合增长率5.4%",
         "target": ""
       },
       "evidence": {
         "confirmed_facts": [
-          "摘要称电力电子市场到2030年将达到674.2亿美元。",
-          "摘要称复合年增长率为5.4%。"
+          "本条仅依据订阅摘要，而非全文。",
+          "摘要称电力电子市场到2030年达到674.2亿美元，年复合增长率5.4%。"
         ],
         "source_claims": [
-          "MarketsandMarkets预测电力电子市场到2030年达到674.2亿美元，复合年增长率5.4%。"
+          "MarketsandMarkets的市场规模预测"
         ],
         "inferences": [],
         "unknowns": [
-          "本条仅依据订阅摘要，未获取全文。"
+          "预测口径与细分市场构成未在摘要中给出。"
         ]
       },
       "sources": [],
@@ -7014,7 +7000,77 @@
       "radar_rank": 105
     },
     {
-      "id": "270102-14",
+      "id": "270102-15",
+      "title": "Comparison of Electromagnetic Fields in LV/MV and HV Power Substations",
+      "source_type": "国际资讯",
+      "primary_source": "Electrical Engineering Portal",
+      "published_at": "2026-11-03T11:10:26+00:00",
+      "link": "https://electrical-engineering-portal.com/comparison-electromagnetic-fields-lv-mv-and-hv-power-substations",
+      "category": [
+        "dab",
+        "sic"
+      ],
+      "importance": "一般",
+      "plain_summary": "该文比较高压变电站与低压/中压变电站产生的极低频电磁场。文章指出电场由电压驱动且易于屏蔽，磁场由电流驱动且穿透性强。文章还讨论了职业人员与公众暴露、监管框架及工程缓解措施。",
+      "technical_summary": "文章比较高压与低压/中压变电站的极低频电磁场，工作频率为50 Hz或60 Hz，属于3 Hz至3 kHz的极低频范围。文中指出电场与电压成正比、磁场与电流成正比，二者在该频段不耦合，需分别分析。高压空气绝缘变电站（AIS）产生较强电场，存在职业人员微电击风险；气体绝缘开关设备（GIS）与金属外壳可消除外部电场，但磁场集中在局部。城市低压/中压变电站电压较低，但二次侧大电流产生较强且未屏蔽的磁场。文章还讨论ICNIRP与IEEE对职业人员和公众的监管框架，以及相序紧凑化和铁磁屏蔽等缓解措施。",
+      "technical": {
+        "voltage": "高压、低压/中压",
+        "power": "",
+        "topology": "",
+        "device": "",
+        "switching_frequency": "50 Hz或60 Hz",
+        "efficiency": "",
+        "power_density": "",
+        "isolation": "",
+        "control": "",
+        "application": "变电站电磁场暴露评估"
+      },
+      "industrialization": {
+        "stage": "未知",
+        "status": "",
+        "target": ""
+      },
+      "evidence": {
+        "confirmed_facts": [
+          "文章比较高压与低压/中压变电站的极低频电磁场。",
+          "电力系统主要工作在50 Hz或60 Hz，属于3 Hz至3 kHz的极低频范围。",
+          "电场由电压驱动且易于屏蔽，磁场由电流驱动且穿透性强。",
+          "高压空气绝缘变电站产生较强电场，存在职业人员微电击风险。",
+          "气体绝缘开关设备与金属外壳可消除外部电场，但磁场集中在局部。",
+          "城市低压/中压变电站因二次侧大电流产生较强且未屏蔽的磁场。",
+          "文章讨论ICNIRP与IEEE对职业人员和公众的监管框架。",
+          "文章提到相序紧凑化和铁磁屏蔽等缓解措施。"
+        ],
+        "source_claims": [],
+        "inferences": [],
+        "unknowns": []
+      },
+      "sources": [],
+      "summary_raw": "This article provides a comprehensive comparative analysis of Extremely Low Frequency (ELF) electromagnetic fields generated by High Voltage (HV) and Low/Medium Voltage (LV/MV) electrical substations. We explore the fundamental physics of these environments, establishing that electric fields are driven by... Read more The post Comparison of Electromagnetic Fields in LV/MV and HV Power Substations appeared first on EEP - Electrical Engineering Portal .",
+      "source_text": "Comparison of Electromagnetic Fields in LV/MV and HV Power Substations | EEP Premium Membership ♕ Join EEP PREMIUM today to unlock professional articles, specialized guides, and 50% discount on academy courses (lifetime access included) More Information » High Voltage / Low Voltage / Medium Voltage / Power Substation / Protection Comparison of Electromagnetic Fields in LV/MV and HV Power Substations By Edvard Csanyi | Published on November 3rd, 2026 | No comments | rators & Neighbours This article provides a comprehensive comparative analysis of Extremely Low Frequency (ELF) electromagnetic fields generated by High Voltage (HV) and Low/Medium Voltage (LV/MV) electrical substations. We explore the fundamental physics of these environments, establishing that electric fields are driven by voltage and easily shielded, whereas magnetic fields are driven by current and are highly penetrating. Comparison of Electromagnetic Fields in LV/MV and HV Power Substations The discussion breaks down HV Air Insulated Substations (AIS), where immense voltages produce formidable electric fields that pose acute micro-shock hazards to occupational personnel. In contrast, we examine how Gas Insulated Switchgear (GIS) and metallic enclosures completely eradicate external electric fields while concentrating magnetic forces locally. We then shift focus to urban LV/MV distribution substations, which operate at lower voltages but generate large secondary currents that create severe, unshielded magnetic fields. The article evaluates the differing regulatory frameworks established by ICNIRP and IEEE for both trained occupational workers and the more vulnerable general public. We analyze how substation operators safely navigate high-voltage zones using specialized safety protocols and equipment, such as full-body conductive Faraday suits . For neighboring residents, we address the epidemiological concerns regarding chronic magnetic field exposure and the global application of the precautionary principle. A central irony explored is that large HV transmission yards rarely expose neighbors to significant fields, whereas compact LV/MV substations embedded in residential basements directly radiate into adjacent apartments. Finally, we detail practical engineering mitigation strategies, highlighting how phase compaction and specialized ferromagnetic shielding are utilized to harmonize dense electrical distribution with human health guidelines. Table of Contents: Introduction to Extremely Low Frequency (ELF) Environments The Physics of Substation Electromagnetic Fields: Electric Field Generation and Attenuation Magnetic Field Generation and Permeation HV Substations: Field Topologies and Exposures: Air Insulated Substations (AIS) Gas Insulated Substations (GIS) Low and Medium Voltage (LV/MV) Substations: Urban Integration: Field Profiles in LV/MV Environments Influence on Substation Operators (Occupational Exposure): Occupational Regulatory Frameworks Practical Occupational Effects in HV Substations Practical Occupational Effects in LV/MV Substations Influence on Neighbours (Public Exposure): Public Regulatory Frameworks Epidemiological Concerns and the “Precautionary Principle” Exposure from HV Substations for Neighbours Exposure from LV/MV Substations for Neighbours Engineering Mitigation Strategies: Electric Field Mitigation Magnetic Field Mitigation Measurement and Dosimetry Conclusion Attachment (PDF) 🔗 Download ‘Design handbook For Electric Machines, Transformers, and Power Systems (11.4 MB)’ 1. Introduction to Extremely Low Frequency (ELF) Environments The global infrastructure for electricity generation, transmission, and distribution operates predominantly at power frequencies of 50 Hz or 60 Hz. These frequencies fall into the Extremely Low Frequency (ELF) spectrum (defined as 3 Hz to 3 kHz). Within this spectrum, electric and magnetic fields are uncoupled , meaning they exist independently of one another and must be analyzed as separate physical phenomena. The environment in and around electrical substations presents a complex spatial distribution of these fields, varying significantly depending on the voltage level, current magnitude, phase arrangement, and physical geometry of the busbars and switchgear. Understanding the distinction between High Voltage (HV) transmission substations and Low/Medium Voltage (LV/MV) distribution substations is critical for evaluating exposure profiles. Electric fields (measured in Volts per meter, V/m) are directly proportional to the voltage of the energized conductors. Magnetic fields (measured in Amperes per meter, A/m, or expressed in terms of magnetic flux density in microTeslas, µT) are directly proportional to the current flowing through the conductors. Because power systems operate under varying load conditions, magnetic fields are highly dynamic, fluctuating with daily and seasonal demand cycles, whereas electric fields remain relatively constant as long as the equipment is energized. Figure",
+      "source_content_status": "full_article",
+      "published_date": "2026-11-03",
+      "relevance_score": 55,
+      "relevance_factors": {
+        "focus_match": 48,
+        "technical_density": 51,
+        "engineering_usability": 80,
+        "matched_topics": [
+          "SiC/GaN"
+        ]
+      },
+      "heat_score": 38,
+      "heat_factors": {
+        "freshness": 20,
+        "multi_source": 45,
+        "source_authority": 58
+      },
+      "technical_depth_score": 62,
+      "radar_score": 52,
+      "radar_rank": 106
+    },
+    {
+      "id": "270102-16",
       "title": "China deploys 'world's first' 800-volt DC power system for massive AI data center — seeks to quench power needs with higher conversion and efficiency inside a smaller footprint - Tom's Hardware",
       "source_type": "国际资讯",
       "primary_source": "Tom's Hardware",
@@ -7025,10 +7081,10 @@
         "ai_dc"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称中国部署了面向大型AI数据中心的800伏直流供电系统，并将其称为“世界首个”。摘要还称该系统旨在以更高转换效率和更小占地满足电力需求。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确提到面向大型AI数据中心的800伏直流供电系统。摘要称该系统旨在提高转换效率并缩小占地。摘要中的“世界首个”属于来源表述，未提供具体拓扑、器件、控制方式或效率数值。",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称中国部署了面向大型AI数据中心的800伏直流供电系统，并将其称为“世界首个”。摘要称该系统旨在以更高转换效率和更小占地满足供电需求。",
+      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确提到中国部署800伏直流供电系统，面向大型AI数据中心。摘要称其目标是提高转换效率并缩小占地。摘要中的“世界首个”属于来源表述。摘要未给出拓扑、器件、功率等级或效率数值。",
       "technical": {
-        "voltage": "800 V DC",
+        "voltage": "800 V直流",
         "power": "",
         "topology": "",
         "device": "",
@@ -7037,25 +7093,25 @@
         "power_density": "",
         "isolation": "",
         "control": "",
-        "application": "大型AI数据中心"
+        "application": "大型AI数据中心供电"
       },
       "industrialization": {
         "stage": "商业部署",
-        "status": "摘要称中国部署了该800伏直流供电系统",
+        "status": "摘要称中国部署了800伏直流供电系统",
         "target": "大型AI数据中心"
       },
       "evidence": {
         "confirmed_facts": [
           "本条仅依据订阅摘要，而非全文。",
-          "摘要称中国部署了面向大型AI数据中心的800伏直流供电系统。"
+          "摘要称中国部署了面向大型AI数据中心的800伏直流供电系统。",
+          "摘要称该系统旨在提高转换效率并缩小占地。"
         ],
         "source_claims": [
-          "摘要将该系统称为“世界首个”。",
-          "摘要称该系统旨在以更高转换效率和更小占地满足电力需求。"
+          "“世界首个”800伏直流供电系统"
         ],
         "inferences": [],
         "unknowns": [
-          "具体拓扑、器件、控制方式、效率数值及部署规模未在摘要中出现。"
+          "拓扑、器件、功率等级、效率数值与部署规模未在摘要中给出。"
         ]
       },
       "sources": [],
@@ -7080,79 +7136,10 @@
       },
       "technical_depth_score": 53,
       "radar_score": 50,
-      "radar_rank": 106
-    },
-    {
-      "id": "270102-13",
-      "title": "Comparison of Electromagnetic Fields in LV/MV and HV Power Substations",
-      "source_type": "国际资讯",
-      "primary_source": "Electrical Engineering Portal",
-      "published_at": "2026-11-03T11:10:26+00:00",
-      "link": "https://electrical-engineering-portal.com/comparison-electromagnetic-fields-lv-mv-and-hv-power-substations",
-      "category": [
-        "dab",
-        "sic"
-      ],
-      "importance": "一般",
-      "plain_summary": "该文比较高压变电站与低压/中压变电站产生的极低频电磁场。文章指出电场由电压驱动且较易屏蔽，磁场由电流驱动且穿透性较强。文章还讨论了空气绝缘变电站、气体绝缘开关设备、城市低压/中压变电站以及职业和公众暴露问题。",
-      "technical_summary": "文章讨论50 Hz或60 Hz电力频率下的极低频电磁场，并指出该频段内电场与磁场不耦合，需分别分析。电场以V/m计量，与带电导体电压成正比；磁场以A/m或µT表示，与导体电流成正比，并随负荷变化。文章称高压空气绝缘变电站的强电场可能对作业人员构成微电击风险，而气体绝缘开关设备和金属外壳可消除外部电场并将磁场集中于局部。文章还指出城市低压/中压变电站虽电压较低，但二次电流较大，可产生较强的未屏蔽磁场。文章提及ICNIRP与IEEE的暴露限值框架、全身导电法拉第服、相间紧凑化及铁磁屏蔽等缓解措施。",
-      "technical": {
-        "voltage": "",
-        "power": "",
-        "topology": "",
-        "device": "",
-        "switching_frequency": "",
-        "efficiency": "",
-        "power_density": "",
-        "isolation": "",
-        "control": "",
-        "application": "高压及低压/中压变电站电磁场评估"
-      },
-      "industrialization": {
-        "stage": "未知",
-        "status": "",
-        "target": ""
-      },
-      "evidence": {
-        "confirmed_facts": [
-          "文章比较高压变电站与低压/中压变电站产生的极低频电磁场。",
-          "文章指出电力系统主要运行在50 Hz或60 Hz，属于3 Hz至3 kHz的极低频范围。",
-          "文章称该频段内电场与磁场不耦合，需分别分析。",
-          "文章称电场与电压成正比且较易屏蔽，磁场与电流成正比且穿透性较强。",
-          "文章称气体绝缘开关设备和金属外壳可消除外部电场并将磁场集中于局部。",
-          "文章称城市低压/中压变电站可因较大二次电流产生较强的未屏蔽磁场。",
-          "文章提及ICNIRP与IEEE的暴露限值框架、全身导电法拉第服、相间紧凑化及铁磁屏蔽。"
-        ],
-        "source_claims": [],
-        "inferences": [],
-        "unknowns": []
-      },
-      "sources": [],
-      "summary_raw": "This article provides a comprehensive comparative analysis of Extremely Low Frequency (ELF) electromagnetic fields generated by High Voltage (HV) and Low/Medium Voltage (LV/MV) electrical substations. We explore the fundamental physics of these environments, establishing that electric fields are driven by... Read more The post Comparison of Electromagnetic Fields in LV/MV and HV Power Substations appeared first on EEP - Electrical Engineering Portal .",
-      "source_text": "Comparison of Electromagnetic Fields in LV/MV and HV Power Substations | EEP Premium Membership ♕ Join EEP PREMIUM today to unlock professional articles, specialized guides, and 50% discount on academy courses (lifetime access included) More Information » High Voltage / Low Voltage / Medium Voltage / Power Substation / Protection Comparison of Electromagnetic Fields in LV/MV and HV Power Substations By Edvard Csanyi | Published on November 3rd, 2026 | No comments | rators & Neighbours This article provides a comprehensive comparative analysis of Extremely Low Frequency (ELF) electromagnetic fields generated by High Voltage (HV) and Low/Medium Voltage (LV/MV) electrical substations. We explore the fundamental physics of these environments, establishing that electric fields are driven by voltage and easily shielded, whereas magnetic fields are driven by current and are highly penetrating. Comparison of Electromagnetic Fields in LV/MV and HV Power Substations The discussion breaks down HV Air Insulated Substations (AIS), where immense voltages produce formidable electric fields that pose acute micro-shock hazards to occupational personnel. In contrast, we examine how Gas Insulated Switchgear (GIS) and metallic enclosures completely eradicate external electric fields while concentrating magnetic forces locally. We then shift focus to urban LV/MV distribution substations, which operate at lower voltages but generate large secondary currents that create severe, unshielded magnetic fields. The article evaluates the differing regulatory frameworks established by ICNIRP and IEEE for both trained occupational workers and the more vulnerable general public. We analyze how substation operators safely navigate high-voltage zones using specialized safety protocols and equipment, such as full-body conductive Faraday suits . For neighboring residents, we address the epidemiological concerns regarding chronic magnetic field exposure and the global application of the precautionary principle. A central irony explored is that large HV transmission yards rarely expose neighbors to significant fields, whereas compact LV/MV substations embedded in residential basements directly radiate into adjacent apartments. Finally, we detail practical engineering mitigation strategies, highlighting how phase compaction and specialized ferromagnetic shielding are utilized to harmonize dense electrical distribution with human health guidelines. Table of Contents: Introduction to Extremely Low Frequency (ELF) Environments The Physics of Substation Electromagnetic Fields: Electric Field Generation and Attenuation Magnetic Field Generation and Permeation HV Substations: Field Topologies and Exposures: Air Insulated Substations (AIS) Gas Insulated Substations (GIS) Low and Medium Voltage (LV/MV) Substations: Urban Integration: Field Profiles in LV/MV Environments Influence on Substation Operators (Occupational Exposure): Occupational Regulatory Frameworks Practical Occupational Effects in HV Substations Practical Occupational Effects in LV/MV Substations Influence on Neighbours (Public Exposure): Public Regulatory Frameworks Epidemiological Concerns and the “Precautionary Principle” Exposure from HV Substations for Neighbours Exposure from LV/MV Substations for Neighbours Engineering Mitigation Strategies: Electric Field Mitigation Magnetic Field Mitigation Measurement and Dosimetry Conclusion Attachment (PDF) 🔗 Download ‘Design handbook For Electric Machines, Transformers, and Power Systems (11.4 MB)’ 1. Introduction to Extremely Low Frequency (ELF) Environments The global infrastructure for electricity generation, transmission, and distribution operates predominantly at power frequencies of 50 Hz or 60 Hz. These frequencies fall into the Extremely Low Frequency (ELF) spectrum (defined as 3 Hz to 3 kHz). Within this spectrum, electric and magnetic fields are uncoupled , meaning they exist independently of one another and must be analyzed as separate physical phenomena. The environment in and around electrical substations presents a complex spatial distribution of these fields, varying significantly depending on the voltage level, current magnitude, phase arrangement, and physical geometry of the busbars and switchgear. Understanding the distinction between High Voltage (HV) transmission substations and Low/Medium Voltage (LV/MV) distribution substations is critical for evaluating exposure profiles. Electric fields (measured in Volts per meter, V/m) are directly proportional to the voltage of the energized conductors. Magnetic fields (measured in Amperes per meter, A/m, or expressed in terms of magnetic flux density in microTeslas, µT) are directly proportional to the current flowing through the conductors. Because power systems operate under varying load conditions, magnetic fields are highly dynamic, fluctuating with daily and seasonal demand cycles, whereas electric fields remain relatively constant as long as the equipment is energized. Figure",
-      "source_content_status": "full_article",
-      "published_date": "2026-11-03",
-      "relevance_score": 51,
-      "relevance_factors": {
-        "focus_match": 48,
-        "technical_density": 35,
-        "engineering_usability": 80,
-        "matched_topics": [
-          "SiC/GaN"
-        ]
-      },
-      "heat_score": 38,
-      "heat_factors": {
-        "freshness": 20,
-        "multi_source": 45,
-        "source_authority": 58
-      },
-      "technical_depth_score": 44,
-      "radar_score": 47,
       "radar_rank": 107
     },
     {
-      "id": "270102-15",
+      "id": "270102-17",
       "title": "‘Advancing grid-forming energy storage’: Sungrow wins Hazelwood BESS 2 PCS and BESS order in Australia - Energy-Storage.News",
       "source_type": "国际资讯",
       "primary_source": "Energy-Storage.News",
@@ -7163,8 +7150,8 @@
         "pcs"
       ],
       "importance": "一般",
-      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称Sungrow在澳大利亚获得Hazelwood BESS 2的PCS与BESS订单。摘要以“推进构网型储能”描述该订单。",
-      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确提到Sungrow获得澳大利亚Hazelwood BESS 2的PCS与BESS订单。摘要以“推进构网型储能”描述该订单。摘要未给出PCS拓扑、器件、控制策略、功率等级或效率参数。",
+      "plain_summary": "本条仅依据订阅摘要，而非全文。摘要称Sungrow获得澳大利亚Hazelwood BESS 2项目的PCS与BESS订单。摘要将该订单与构网型储能联系起来。",
+      "technical_summary": "本条仅依据订阅摘要，而非全文。摘要明确提到Sungrow获得澳大利亚Hazelwood BESS 2项目的PCS与BESS订单。摘要将该订单置于构网型储能背景下。摘要未给出PCS拓扑、功率等级、控制策略或项目容量。",
       "technical": {
         "voltage": "",
         "power": "",
@@ -7174,25 +7161,26 @@
         "efficiency": "",
         "power_density": "",
         "isolation": "",
-        "control": "构网型储能",
+        "control": "构网型",
         "application": "储能"
       },
       "industrialization": {
         "stage": "未知",
-        "status": "摘要称获得Hazelwood BESS 2的PCS与BESS订单",
-        "target": "澳大利亚Hazelwood BESS 2"
+        "status": "摘要称Sungrow获得Hazelwood BESS 2的PCS与BESS订单",
+        "target": "澳大利亚Hazelwood BESS 2项目"
       },
       "evidence": {
         "confirmed_facts": [
           "本条仅依据订阅摘要，而非全文。",
-          "摘要称Sungrow在澳大利亚获得Hazelwood BESS 2的PCS与BESS订单。"
+          "摘要称Sungrow获得澳大利亚Hazelwood BESS 2项目的PCS与BESS订单。",
+          "摘要将该订单与构网型储能联系起来。"
         ],
         "source_claims": [
-          "摘要以“推进构网型储能”描述该订单。"
+          "构网型储能"
         ],
         "inferences": [],
         "unknowns": [
-          "PCS拓扑、器件、控制策略、功率等级、效率及项目阶段未在摘要中出现。"
+          "PCS拓扑、功率等级、控制策略与项目容量未在摘要中给出。"
         ]
       },
       "sources": [],
@@ -13656,47 +13644,61 @@
     }
   ],
   "directions": {
+    "pcs与储能": [
+      "270102-01"
+    ],
     "宽禁带半导体加工与材料": [
       "270102-02",
       "270102-04",
       "270102-09",
       "270102-10"
     ],
-    "变换器与驱动技术": [
-      "270102-03",
-      "270102-05",
-      "270102-06",
+    "电机驱动与人形机器人": [
+      "270102-06"
+    ],
+    "多电平变换器": [
       "270102-07"
     ],
-    "储能与PCS": [
-      "270102-01"
+    "电力电子教学与仿真": [
+      "270102-05"
     ],
     "产业与并购": [
       "270102-08"
     ],
-    "构网型技术": [
-      "270102-12",
-      "270102-15"
+    "每周资讯汇总": [
+      "270102-03",
+      "270102-09"
     ],
-    "数据中心直流供电": [
-      "270102-14"
+    "构网型储能与黑启动": [
+      "270102-12",
+      "270102-17"
+    ],
+    "碳化硅晶圆制造": [
+      "270102-13"
+    ],
+    "数据中心800伏直流供电": [
+      "270102-16"
     ],
     "汽车照明功能安全": [
       "270102-11"
     ],
-    "变电站电磁场": [
-      "270102-13"
+    "变电站电磁场暴露": [
+      "270102-15"
+    ],
+    "电力电子市场规模预测": [
+      "270102-14"
     ]
   },
   "observations": [
-    "多条事件仅依据订阅摘要，未获取全文，技术细节有限。",
-    "270102-03与270102-09为每周文章汇总，仅列出主题，未给出具体结论。",
-    "270102-01的排名为来源声称，未提供统计机构与统计周期。",
-    "270102-11、270102-12、270102-14、270102-15均为RSS摘要，仅能依据摘要中的有限信息。",
-    "270102-13为全文，提供了变电站电磁场比较的较完整技术描述。"
+    "本期多条来源为RSS订阅摘要，仅能确认标题或摘要级信息，技术参数与实验细节未在来源中出现。",
+    "270102-03与270102-09为每周资讯汇总，仅列出主题，未展开具体内容。",
+    "270102-01的排名为来源声称，统计口径与数据未在来源中给出。",
+    "本期多数条目为RSS摘要，仅270102-15为全文，其余技术细节受摘要范围限制。",
+    "构网型技术同时出现在燃煤机组黑启动与储能订单两条摘要中，但摘要未给出具体控制与设备参数。",
+    "800伏直流供电系统条目中的“世界首个”为来源表述，摘要未提供验证细节。"
   ],
-  "quality_notes": "除270102-13外，其余事件均为RSS摘要，未提供全文；相关技术参数与产业化细节以摘要明确内容为限。",
-  "daily_summary": "2027-01-02 今日技术简报：共 1 条已验证事件。来源构成：国际资讯1条。技术方向：GFM/PCS（1）。重点条目：Kehua Tech Ranks No. 1 in Global PCS (>750 kW) Shipments Among Chinese Brands, Reinforcing Its Strength in Utility-Scale Energy Storage - CleanTechnica。技术观察：CleanTechnica：本条仅依据订阅摘要而非全文",
+  "quality_notes": "除270102-15为全文外，其余条目均为RSS摘要，仅能依据摘要中明确出现的信息；摘要未给出的拓扑、参数与产业化细节均未补充。",
+  "daily_summary": "2027-01-02 今日技术简报：共 1 条已验证事件。来源构成：国际资讯1条。技术方向：GFM/PCS（1）。重点条目：Kehua Tech Ranks No. 1 in Global PCS (>750 kW) Shipments Among Chinese Brands, Reinforcing Its Strength in Utility-Scale Energy Storage - CleanTechnica。技术观察：CleanTechnica：来源标题称科华技术在中国品牌中位列全球PCS（>750 kW）出货量第一",
   "daily_highlights": [
     {
       "rank": 1,
