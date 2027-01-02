@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#161b22" media="(prefers-color-scheme: dark)"><link rel="manifest" href="./manifest.webmanifest?v=20270102-ui1"><link rel="icon" href="./icons/icon.svg?v=20270102-ui1" type="image/svg+xml"><link rel="apple-touch-icon" href="./icons/app-192.png?v=20270102-ui1">
-<title>Power Electronics Radar · 电力电子技术雷达</title>
+<title>电力电子雷达 · 变换器与控制</title>
 <style>/* Minimal structure styles; visual system lives in radar-polish.css */
 :root{--max:1500px}*{box-sizing:border-box}body{margin:0}a{text-decoration:none}button{cursor:pointer}
 </style>
@@ -20,7 +20,8 @@
 #projectAIResult:empty{display:none}
 </style>
 <link rel="stylesheet" href="./suite.css?v=20270102-ui1">
-<script src="./suite.js?v=20270102-ui1" defer></script>
+<script src="./suite.js?v=20270102-m1" defer></script>
+<link rel="stylesheet" href="./assets/mobile.css?v=20270102-m1">
 </head>
 <body>
 <header class="suite">
@@ -49,23 +50,31 @@
   <div class="suite-buttons"><button class="primary" id="saveProxyBtn">保存地址</button><button id="testKeyBtn">测试连接</button><button id="clearKeyBtn">恢复默认</button></div>
   <div id="keyStatus" role="status"></div>
 </dialog>
+<nav id="pocketNav" class="phone" aria-label="主导航">
+  <button type="button" data-screen-link="learn" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 6C9 4 6 4 2 5v14q5-1.5 10 1 5-2.5 10-1V5c-4-1-7-1-10 1v14"/></svg>学习</button>
+  <button type="button" data-screen-link="repos" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 6a2 2 0 0 1 2-2h5l2.5 3H19a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z M10 11l-2.5 2.5L10 16m4-5 2.5 2.5L14 16"/></svg>项目</button>
+  <button type="button" data-screen-link="news" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M18 20H5a2 2 0 0 1-2-2V4h14v14a2 2 0 0 0 4 0V8h-4 M7 8h6M7 12h6M7 16h4"/></svg>资讯</button>
+  <button type="button" data-screen-link="me" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M16 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4 21v-1a7 6 0 0 1 7-6h2a7 6 0 0 1 7 6v1"/></svg>我的</button>
+</nav>
 <section id="powerRadarView">
 <nav class="mobile-nav" id="mobileNav" aria-label="资讯分类与时间筛选"></nav>
 <div class="layout">
-<aside class="side"><h4>资讯分类</h4><nav class="nav" id="nav"></nav><h4 style="margin-top:30px">归档日期</h4><div class="dates" id="dates"></div><h4 style="margin-top:30px">技术方向</h4><div class="focus"><div><b>SST</b> · 固态变压器</div><div><b>SiC / GaN</b> · 宽禁带器件</div><div><b>GFM / PCS</b> · 构网与储能</div><div><b>DAB / CLLC / LLC</b> · 隔离 DC/DC</div><div><b>800V / AI DC</b> · 数据中心电源</div><div><b>MAGNETICS</b> · 高频磁件</div></div><div class="note">每天按发布时间建立时间索引。AI 分析严格区分“通俗版”和“技术版”；原文没有提供的参数不补写。</div></aside>
+<aside class="side"><h4>资讯分类</h4><nav class="nav" id="nav"></nav><h4 style="margin-top:30px">归档日期</h4><div class="dates" id="dates"></div><h4 style="margin-top:30px">技术方向</h4><div class="focus"><div><b>SST</b> · 固态变压器</div><div><b>SiC / GaN</b> · 宽禁带器件</div><div><b>GFM / PCS</b> · 构网与储能</div><div><b>DAB / CLLC / LLC</b> · 隔离 DC/DC</div><div><b>800V / AI DC</b> · 数据中心电源</div><div><b>MAGNETICS</b> · 高频磁件</div></div><details id="savedDesktop"><summary>资讯稍后读</summary><div id="deskList"></div></details><div class="note">每天按发布时间建立时间索引。AI 分析严格区分“通俗版”和“技术版”；原文没有提供的参数不补写。</div></aside>
 <main class="main">
 <div class="hero"><div><div class="crumb">TECHNICAL INTELLIGENCE / POWER CONVERSION</div><h1>电力电子技术雷达</h1><p class="lead">按北京时间查看国内外动态。先读技术要点，再回到原始来源核对参数和工况。</p></div><div class="hero-meta" id="meta"></div></div>
 <div id="newsSearch" class="quick-find"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 17l5 5 M19 11a8 8 0 1 1-16 0 8 8 0 1 1 16 0"/></svg><input type="search" id="q" aria-label="搜索国内外资讯、技术方向或关键词" placeholder="搜索国内外资讯、技术方向或关键词" autocomplete="off"><button id="clearSearch" aria-label="清空搜索" hidden><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M6 18L18 6"/></svg></button></div>
-<div class="toolbar"><label>月份：</label><select id="monthFilter" aria-label="按月份筛选"><option value="all">全部月份</option></select><label>时间：</label><div id="timeButtons"></div><label>参考等级：</label><div id="qualityButtons"></div></div>
+<div class="toolbar"><button class="phone" type="button" id="newsFilters" aria-expanded="false" aria-controls="moreFilters">筛选</button><div id="moreFilters"><label for="monthFilter">月份</label><select id="monthFilter" aria-label="按月份筛选"><option value="all">全部月份</option></select><label>参考等级</label><div id="qualityButtons"></div></div><div id="timeButtons"></div></div>
 <section class="brief"><div class="brief-head"><h2>技术简报</h2><span id="briefDate"></span></div><p id="daily"></p><div class="stats" id="stats"></div></section>
 <div class="section-title"><h2>技术事件</h2><span id="allCount"></span></div>
+<div id="emptyFeed" hidden>清除筛选并切换时间范围<button type="button" id="weekFeed">查看近 7 天</button><button type="button" id="allFeed">查看全部</button></div>
+<div id="feedStatus" role="status"></div>
 <div id="all"></div>
 <button type="button" class="project-load-more" id="moreNews" hidden>加载更多资讯</button>
 <div class="footer">数据链路：国内外行业资讯 RSS / 新闻源 → 原始来源解析 → 事件聚类 → DeepSeek 结构化分析 → 可解释评分 → GitHub Pages。日期以来源发布时间为准；无法解析发布时间的事件回退到报告日期。</div>
 </main></div>
 </section>
 <section id="projectRadarView" aria-label="GitHub 开源项目雷达" hidden>
-  <div class="project-hero"><div><div class="crumb">POWER ELECTRONICS / LAB</div><h1>变换器与控制实验室</h1></div><div class="hero-meta">GitHub 项目更新<br><span id="projectScanTime">正在读取</span></div></div>
+  <div class="project-hero"><div><div class="crumb">POWER ELECTRONICS / LAB</div><h1>变换器与控制实验室</h1></div><div class="hero-meta">项目更新 · <span id="projectScanTime">正在读取</span></div></div>
   <section class="project-ai" id="projectAI" hidden><div style="display:flex;justify-content:space-between;gap:12px;align-items:center"><h2 id="projectAIHeading">AI 中文总结</h2><button id="projectCloseAI">收起总结</button></div>
     <p>中文总结基于仓库 README 内容；它是初步概览，不等同于源码审查。涉及运行、依赖、测试和安全性请以实际仓库文件为准。</p>
     <div id="projectAIStatus" role="status" class="small-note">首次生成需验证；生成成功后会在本机缓存，重复打开不再验证。</div>
@@ -73,6 +82,17 @@
     <div class="project-ai-result" id="projectAIResult">选择项目卡片上的「中文总结」开始。</div>
   </section>
 <section id="studyGuide" aria-label="变换器与控制学习路线">
+  <div class="phone course-banner">
+    <svg class="signal" viewBox="0 0 168 94" aria-hidden="true">
+      <defs><pattern id="scopeGrid" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M14 0H0V14" stroke="#b5deff" stroke-opacity=".32" fill="none"/></pattern></defs>
+      <rect width="168" height="94" fill="url(#scopeGrid)"/>
+      <path d="M0 64H17V22H47V64H77V22H107V64H137V22H168" fill="none" stroke="#92dcff" stroke-width="2"/>
+      <path d="M0 43H168" fill="none" stroke="#a2ffde" stroke-width="2" stroke-dasharray="5 5"/>
+    </svg>
+    <div class="course-line"><span id="stagePosition"></span><button id="stageMenu" aria-expanded="false" aria-controls="studyTabs"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 6h1m4 0h11M4 12h1m4 0h11M4 18h1m4 0h11"/></svg>课程目录</button></div>
+    <h1 id="stageName"></h1>
+    <div id="stageMeter" aria-hidden="true"></div>
+  </div>
   <div id="studyTabs" role="group" aria-label="选择学习阶段"></div>
   <div class="study-body">
     <div>
@@ -81,7 +101,7 @@
       <div class="primary-reading"><small>建议先读</small><a id="firstRead" target="_blank" rel="noopener noreferrer"></a></div>
       <div class="study-links">
         <button type="button" data-open="sim" id="startLab">开始实验 →</button>
-        <a href="#studyFocus" id="studyJump">查看推荐项目 ↓</a>
+        <a href="#studyFocus" id="studyJump">推荐项目 →</a>
       </div>
     </div>
     <div>
@@ -144,11 +164,29 @@
     <p class="lab-caption">笔记和进度保存在当前浏览器，清除站点数据后会丢失。导出包含六个阶段与 MIT 任务的 Markdown 文件，可放进自己的 GitHub 仓库。</p>
   </section>
 </section>
+<div id="discovery">
 <div id="summaryBusy" role="status"></div>
 <div id="projectFind" class="quick-find"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 17l5 5 M19 11a8 8 0 1 1-16 0 8 8 0 1 1 16 0"/></svg><input type="search" id="projectSearch" aria-label="搜索仓库、技术方向或语言" placeholder="搜索仓库、技术方向或语言" autocomplete="off"><button id="clearProjectSearch" aria-label="清空搜索" hidden><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M6 18L18 6"/></svg></button></div>
 <div class="project-tools"><button type="button" id="toggleProjectSearch" aria-expanded="false" aria-controls="projectSearchControls">更多筛选</button><button id="projectFavorites">我的收藏</button><button id="projectLearning">学习清单</button><div id="projectSearchControls" class="project-search-controls" hidden><select id="projectLanguageFilter" aria-label="按语言筛选"><option value="all">所有语言</option></select><select id="projectActivityFilter" aria-label="按活跃度筛选"><option value="all">全部活跃度</option><option value="recent">30天内更新</option><option value="active">180天内更新</option><option value="stale">半年未更新</option><option value="archived">已归档</option></select><select id="projectStarsFilter" aria-label="最低 Star 数"><option value="0">全部 Star 数</option><option value="100">≥100 Stars</option><option value="500">≥500 Stars</option><option value="1000">≥1k Stars</option><option value="5000">≥5k Stars</option></select><select id="projectStatusFilter" aria-label="学习状态筛选"><option value="all">全部学习状态</option><option value="later">待学习</option><option value="learning">学习中</option><option value="done">已复现</option><option value="ignore">暂不关注</option></select><select id="projectSort" aria-label="项目排序"><option value="study">按学习阶段推荐</option><option value="discovery">按领域优先级 + 发现分</option><option value="growth">按 Star 增长</option><option value="stars">按 Star 总数</option><option value="updated">按最近推送</option><option value="name">按名称</option></select><button id="projectClearFilters">清除筛选</button><button id="projectReload">刷新数据</button></div></div>
   <div class="project-categories" id="projectCategories"></div><div class="project-stats" id="projectStats"></div>
   <div class="section-title"><h2 tabindex="-1" id="studyFocus">推荐项目</h2><span id="projectCount" aria-live="polite">等待数据</span></div><p class="study-note" id="studyNote"></p><div class="project-grid" id="projectGrid"><div class="project-empty">首次采集完成后，这里会显示项目列表。</div></div><button id="projectLoadMore" class="project-load-more" type="button" hidden>加载更多项目</button>
+</div>
+<section id="personal" class="phone" aria-label="我的学习">
+  <h1>我的学习</h1>
+  <div class="home-group">
+    <button id="resumeCourse"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 6C9 4 6 4 2 5v14q5-1.5 10 1 5-2.5 10-1V5c-4-1-7-1-10 1v14"/></svg><span>继续学习<small id="resumeTitle"></small></span><b id="resumeCount"></b></button>
+    <button id="openNotes"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M14 4H5v16h14V10M10 11l8-8 3 3-8 8-4 1z"/></svg>实验记录与导出</button>
+    <button id="showFavorites"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 4Q6 3 7 3H17Q18 3 18 4V21L12 17 6 21Z"/></svg>收藏的项目<b id="favTotal"></b></button>
+    <button id="showLearning"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 6a2 2 0 0 1 2-2h5l2.5 3H19a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z M10 11l-2.5 2.5L10 16m4-5 2.5 2.5L14 16"/></svg>学习中与已复现<b id="learnTotal"></b></button>
+  </div>
+  <h2>资讯稍后读</h2>
+  <div id="readingList" class="home-group"></div>
+  <p class="device-note">收藏、进度与笔记保存在当前浏览器。</p>
+  <div class="home-group">
+    <a href="https://offddo.github.io/github-trending/"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 17l6-6 4 4 7-9M15 6h6v6"/></svg>GitHub Trending</a>
+    <button id="myInstall"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 16v4h16v-4M12 3v12M7 10l5 5 5-5"/></svg>安装到主屏幕</button>
+  </div>
+</section>
   
 </section>
 <dialog id="verify" aria-label="安全验证"><div class="row"><h2>安全验证</h2><button type="button">取消验证</button></div><div id="turnstileWidget"></div></dialog>
@@ -156,7 +194,7 @@
 <script src="./scripts/study.js?v=20270101-lab2"></script>
 <script src="./scripts/lab.js?v=20270101-lab2"></script>
 <script src="./ai-client.js?v=20270102a"></script>
-<script src="./scripts/project-radar.js?v=20270102-ui1"></script>
+<script src="./scripts/project-radar.js?v=20270102-m1"></script>
 <script>
 let DATA=null,current='全部',query='',timeMode='yesterday',qualityFilter='all',monthMode='all';
 const navs=['全部','国内资讯','国际资讯'];
@@ -169,7 +207,72 @@ function matches(e){if(current!=='全部'&&typeOf(e)!==current)return false;if(!
 function cls(t){return t==='国内资讯'?'bnews':'bintl'}
 function quality(e){const depth=Number(e.technical_depth_score)||0,rel=Number(e.relevance_score)||0,content=e.source_content_status==="full_or_article_text"?100:(e.source_content_status==="rss_only"||e.source_content_status==="rss_excerpt"?60:35);const score=Math.round(depth*.50+rel*.35+content*.15);return {score,level:score>=85?"S":score>=70?"A":score>=55?"B":"C"};}
 function qualityLabel(e){const q=quality(e);return `<span class="quality-badge q-${q.level.toLowerCase()}" title="启发式分数 ${q.score}/100（技术深度50%、相关度35%、正文可得性15%）">参考 ${q.level} · ${q.score}</span>`}
-function card(e){let t=typeOf(e),tags=(e.category||[]).slice(0,6),facts=(e.evidence?.confirmed_facts||[]).slice(0,2);return `<article class="card"><div class="meta"><span class="badge ${cls(t)}">${esc(t)}</span>${qualityLabel(e)}${(e.source_content_status==="rss_only"||e.source_content_status==="rss_excerpt")?`<span class="badge bexcerpt">RSS摘要 · 未抓取全文</span>`:e.source_content_status==="full_or_article_text"?`<span class="badge bfull">已抓取原文内容</span>`:`<span class="badge bexcerpt">正文状态未知</span>`}<span>${esc(e.primary_source||'原始来源')}</span><span>${esc(dateOf(e))}</span><span class="score">Radar ${esc(e.radar_score??'—')}</span></div><h3><a href="${esc(Study.link(e.link))}" target="_blank" rel="noopener">${esc(e.title||'')}</a></h3>${e.plain_summary||e.summary?`<div class="plain"><b>通俗版</b> · ${esc(e.plain_summary||e.summary)}</div>`:''}${e.technical_summary?`<div class="tech"><b>技术版</b> · ${esc(e.technical_summary)}</div>`:''}${facts.length?`<div class="evidence"><b>原文事实</b> · ${esc(facts.join('；'))}</div>`:''}<div class="labels">${tags.map(x=>`<span class="label">${esc(x)}</span>`).join('')}</div><div class="scores"><span>相关度 <b>${esc(e.relevance_score??'—')}</b></span><span>热度 <b>${esc(e.heat_score??'—')}</b></span><span>技术深度 <b>${esc(e.technical_depth_score??'—')}</b></span></div><div class="source-links">${(e.sources||[]).filter(x=>x&&x.link).slice(0,5).map(x=>`<a href="${esc(Study.link(x.link))}" target="_blank" rel="noopener">${esc(x.source||'来源')}</a>`).join('')}</div></article>`}
+const savedNewsKey='power-radar-later-v1';
+function loadNewsList(){
+  try{
+    const rows=JSON.parse(localStorage.getItem(savedNewsKey)||'[]');
+    return Array.isArray(rows)?rows.filter(x=>x && typeof x.key==='string' && Study.link(x.link)!=='#'):[];
+  }catch{return []}
+}
+let bookmarks=loadNewsList();
+function renderSaved(){
+  const list=document.getElementById('readingList');
+  list.innerHTML=bookmarks.length ? bookmarks.map(x=>`<div class="later-item">
+    <a href="${esc(Study.link(x.link))}" target="_blank" rel="noopener noreferrer">${esc(x.title)}<small>${esc(x.source)} · ${esc(x.date)}</small></a>
+    <button data-remove="${esc(x.key)}" aria-label="移除稍后读" type="button">移除</button></div>`).join(''):'<p>点资讯右上角的书签，就能在这里找回原文。</p>';
+  document.getElementById('deskList').innerHTML=list.innerHTML;
+}
+function changeBookmark(key,button){
+  bookmarks=loadNewsList();
+  const saved=bookmarks.some(x=>x.key===key);
+  let next=bookmarks.filter(x=>x.key!==key);
+  if(!saved){
+    const item=DATA?.events?.find(e=>String(e.link||e.id||'')===key);
+    if(!item||Study.link(item.link)==='#')return;
+    next.unshift({key,link:Study.link(item.link),source:item.primary_source||'原始来源',date:dateOf(item),title:item.title||'查看原文'});
+  }
+  try{localStorage.setItem(savedNewsKey,JSON.stringify(next))}
+  catch{button.textContent='保存失败';return}
+  bookmarks=next;
+  renderSaved();
+  for(const b of document.querySelectorAll('[data-bookmark]')){
+    if(b.dataset.bookmark!==key)continue;
+    b.setAttribute('aria-pressed',String(!saved));
+    b.setAttribute('aria-label',saved?'加入稍后读':'取消稍后读');
+  }
+  const message=document.getElementById('feedStatus');
+  message.textContent=saved?'已移除':'已加入稍后读';
+  clearTimeout(changeBookmark.timer);
+  changeBookmark.timer=setTimeout(()=>message.textContent='',1800);
+}
+document.getElementById('all').onclick=e=>{
+  const btn=e.target.closest('[data-bookmark]');
+  if(btn)changeBookmark(btn.dataset.bookmark,btn);
+};
+document.getElementById('deskList').onclick=document.getElementById('readingList').onclick=e=>{
+  const btn=e.target.closest('[data-remove]');
+  if(btn)changeBookmark(btn.dataset.remove,btn);
+};
+renderSaved();
+const filters=document.getElementById('newsFilters');
+filters.onclick=()=>{
+  const expanded=filters.getAttribute('aria-expanded')!=='true';
+  filters.setAttribute('aria-expanded',String(expanded));
+  document.getElementById('moreFilters').classList.toggle('expanded',expanded);
+};
+function widenPeriod(mode){
+  timeMode=mode;
+  current='全部';query='';qualityFilter='all';monthMode='all';
+  document.getElementById('q').value='';
+  document.getElementById('clearSearch').hidden=true;
+  document.getElementById('monthFilter').value='all';
+  renderNav();renderTime();render();
+}
+document.getElementById('weekFeed').onclick=()=>widenPeriod('7d');
+document.getElementById('allFeed').onclick=()=>widenPeriod('all');
+function card(e){let t=typeOf(e),tags=(e.category||[]).slice(0,6),facts=(e.evidence?.confirmed_facts||[]).slice(0,2);const key=String(e.link||e.id||'');
+const saved=bookmarks.some(x=>x.key===key);
+return `<article class="card feed-card"><div class="feed-head"><div class="meta"><span class="badge ${cls(t)}">${esc(t)}</span>${qualityLabel(e)}${(e.source_content_status==="rss_only"||e.source_content_status==="rss_excerpt")?`<span class="badge bexcerpt">RSS摘要 · 未抓取全文</span>`:e.source_content_status==="full_or_article_text"?`<span class="badge bfull">已抓取原文内容</span>`:`<span class="badge bexcerpt">正文状态未知</span>`}<span>${esc(e.primary_source||'原始来源')}</span><span>${esc(dateOf(e))}</span><span class="score">Radar ${esc(e.radar_score??'—')}</span></div><button class="save" ${Study.link(e.link)==='#'?'hidden':''} data-bookmark="${esc(key)}" type="button" aria-pressed="${saved}" aria-label="${saved?'取消稍后读':'加入稍后读'}" title="稍后读"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 4Q6 3 7 3H17Q18 3 18 4V21L12 17 6 21Z"/></svg></button></div><h3><a href="${esc(Study.link(e.link))}" target="_blank" rel="noopener">${esc(e.title||'')}</a></h3>${e.plain_summary||e.summary?`<div class="plain"><b>通俗版</b> · ${esc(e.plain_summary||e.summary)}</div>`:''}<details class="feed-details" ${window.matchMedia('(max-width: 760px)').matches?'':'open'}><summary><span>展开详情</span><span>收起详情</span></summary>${e.technical_summary?`<div class="tech"><b>技术版</b> · ${esc(e.technical_summary)}</div>`:''}${facts.length?`<div class="evidence"><b>原文事实</b> · ${esc(facts.join('；'))}</div>`:''}<div class="labels">${tags.map(x=>`<span class="label">${esc(x)}</span>`).join('')}</div><div class="scores"><span>相关度 <b>${esc(e.relevance_score??'—')}</b></span><span>热度 <b>${esc(e.heat_score??'—')}</b></span><span>技术深度 <b>${esc(e.technical_depth_score??'—')}</b></span></div><div class="source-links">${(e.sources||[]).filter(x=>x&&x.link).slice(0,5).map(x=>`<a href="${esc(Study.link(x.link))}" target="_blank" rel="noopener">${esc(x.source||'来源')}</a>`).join('')}</div></details></article>`}
 function renderNav(){let html=navs.map(x=>`<button class="${x===current?'active':''}" type="button" aria-pressed="${x===current?'true':'false'}" data-v="${x}">${x}</button>`).join('');document.getElementById('nav').innerHTML=html;document.getElementById('mobileNav').innerHTML=html;document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{current=b.dataset.v;renderNav();render()})}
 function renderTime(){let names=[['today','今天'],['yesterday','昨天'],['7d','近7天'],['all','全部']];let html=names.map(([k,v])=>`<button class="${k===timeMode?'active':''}" type="button" aria-pressed="${k===timeMode?'true':'false'}" data-time="${k}">${v}</button>`).join('');document.getElementById('timeButtons').innerHTML=html;document.getElementById('dates').innerHTML=html;document.querySelectorAll('[data-time]').forEach(b=>b.onclick=()=>{timeMode=b.dataset.time;monthMode='all';document.getElementById('monthFilter').value='all';renderTime();render()});let qs=[['all','全部等级'],['S','S级'],['A','A级'],['B','B级'],['C','C级']];document.getElementById('qualityButtons').innerHTML=qs.map(([k,v])=>`<button class="${k===qualityFilter?'active':''}" type="button" aria-pressed="${k===qualityFilter?'true':'false'}" data-quality="${k}">${v}</button>`).join('');document.querySelectorAll('[data-quality]').forEach(b=>b.onclick=()=>{qualityFilter=b.dataset.quality;renderTime();render()})}
 function renderMonthOptions(){const months=Array.from(new Set((DATA.events||[]).map(dateOf).filter(d=>/^\d{4}-\d\d-\d\d$/.test(d)).map(d=>d.slice(0,7)))).sort().reverse();const select=document.getElementById('monthFilter');select.innerHTML='<option value="all">全部月份</option>'+months.map(m=>`<option value="${m}">${m}</option>`).join('');select.value=months.includes(monthMode)?monthMode:'all';if(!months.includes(monthMode))monthMode='all';}
@@ -181,10 +284,12 @@ function render(append=false){
   const label=monthMode!=='all'?monthMode:({today:'今天 · '+Study.day(),yesterday:'昨天 · '+Study.day(-1),'7d':'近 7 天',all:'全部月份'})[timeMode];
   el('meta').textContent='快照 '+DATA.report_date+' · 每 6 小时采集';
   el('briefDate').textContent=label;
+  el('emptyFeed').hidden=ev.length!==0;
+  filters.textContent=(monthMode!=='all'||qualityFilter!=='all')?'筛选 •':'筛选';
   const topics=new Map();
   ev.forEach(e=>(e.relevance_factors?.matched_topics||e.category||[]).forEach(t=>topics.set(t,(topics.get(t)||0)+1)));
   const top=[...topics].sort((a,b)=>b[1]-a[1]).slice(0,4).map(([t,n])=>t+' ('+n+')');
-  el('daily').textContent=ev.length ? (top.length?'主要方向 · '+top.join('、'):'按月份分组，组内优先展示技术深度和相关度较高的事件。') : '当前筛选暂无资讯，可查看近 7 天或全部月份。';
+  el('daily').textContent=ev.length ? (top.length?'主要方向 · '+top.join('、'):'按月份分组，组内优先展示技术深度和相关度较高的事件。') : '当前筛选暂无资讯。';
   el('stats').innerHTML=navs.slice(1).map(t=>'<span class="stat"><b>'+ev.filter(e=>typeOf(e)===t).length+'</b>'+t+'</span>').join('');
   const month=e=>dateOf(e).slice(0,7);
   ev.sort((a,b)=>month(b).localeCompare(month(a))||quality(b).score-quality(a).score||(b.radar_score||0)-(a.radar_score||0));
@@ -195,7 +300,9 @@ function render(append=false){
     groups.get(m).push(e);
   });
   el('allCount').textContent=ev.length+' 条 · 已显示 '+Math.min(newsLimit,ev.length);
+  const opened=new Set([...el('all').querySelectorAll('details[open]')].map(x=>x.closest('article').querySelector('[data-bookmark]').dataset.bookmark));
   el('all').innerHTML=[...groups].map(([m,items])=>`<section class="monthly-group"><div class="monthly-heading"><h3>${esc(m)}</h3><span>按参考分排序</span></div><div class="grid">${items.map(card).join('')}</div></section>`).join('');
+  if(append)el('all').querySelectorAll('article').forEach(a=>a.querySelector('details').open=opened.has(a.querySelector('[data-bookmark]').dataset.bookmark));
   el('moreNews').hidden=ev.length<=newsLimit;
   el('moreNews').onclick=()=>{newsLimit+=12;render(true)};
 }
