@@ -1,4 +1,4 @@
-const CACHE_NAME="power-radar-shell-v27";
+const CACHE_NAME="power-radar-shell-v28";
 const SHELL=[
   "./",
   "./index.html",
@@ -21,7 +21,7 @@ const SHELL=[
   "./examples/buck_pwm.cir",
   "./examples/power_studies.m"
 ];
-self.addEventListener("install",event=>{event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(SHELL)).then(()=>self.skipWaiting()));});
+self.addEventListener("install",event=>{event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(SHELL.map(url=>new Request(url,{cache:"reload"})))).then(()=>self.skipWaiting()));});
 self.addEventListener("activate",event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith("power-radar-shell-")&&k!==CACHE_NAME).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
 self.addEventListener("fetch",event=>{
  const req=event.request;
@@ -36,7 +36,11 @@ self.addEventListener("fetch",event=>{
   return;
  }
  if(isNav||isShell){
-  event.respondWith(fetch(req).then(res=>{if(res.ok&&res.type==="basic"){const copy=res.clone();caches.open(CACHE_NAME).then(c=>c.put(req,copy));};return res;}).catch(()=>caches.match(req).then(c=>c||(isNav?caches.match("./index.html"):Response.error()))));
+  // Revalidate the unversioned entry page even when the browser has fresh HTML.
+  // Preserve explicit reload/no-store policies and the existing offline fallback.
+  const html=isNav||url.pathname.endsWith(".html");
+  const online=html && req.cache==="default" ? fetch(req,{cache:"no-cache"}) : fetch(req);
+  event.respondWith(online.then(res=>{if(res.ok&&res.type==="basic"){const copy=res.clone();caches.open(CACHE_NAME).then(c=>c.put(req,copy));};return res;}).catch(()=>caches.match(req).then(c=>c||(isNav?caches.match("./index.html"):Response.error()))));
   return;
  }
  event.respondWith(caches.match(req).then(c=>c||fetch(req).then(res=>{if(res.ok&&res.type==="basic"){const copy=res.clone();caches.open(CACHE_NAME).then(cache=>cache.put(req,copy));};return res;})));
