@@ -26,12 +26,14 @@
 @media(max-width:760px) {
   :root {--header-h:calc(57px + env(safe-area-inset-top));--dock:calc(66px + env(safe-area-inset-bottom));scroll-padding-bottom:calc(var(--dock) + 20px)}
   body {padding-bottom:calc(var(--dock) + 18px);min-width:0;overflow-wrap:anywhere}
-  .suite .suite-tabs,.suite #pwaInstall,.suite .sites a:not([aria-current]) {display:none}
-  .suite .suite-inner {width:var(--page);padding:0;min-height:56px;flex-wrap:nowrap}
-  .suite .sites {padding:0;background:transparent}
-  .suite .sites a[aria-current] {padding:0;border:none;box-shadow:none;background:none;font-size:17px;letter-spacing:0;gap:8px}
-  .suite .sites a svg {width:28px;height:28px}
-  #settingsToggle {font-size:13px;padding:0 10px;min-height:40px}
+  /* Keep the same two site links as Trending; the local tabs move to the bottom. */
+  .suite .suite-tabs,.suite #pwaInstall {display:none}
+  .suite .suite-inner {padding:0;min-height:56px;flex-wrap:nowrap}
+  .suite .sites a {min-height:40px}
+  @media(max-width:360px) {
+    .suite .sites a svg {display:none}
+    .suite .sites a {padding-inline:5px}
+  }
   .suite-tools #findInList {width:44px;min-height:44px}
   .suite-tools #findInList svg {width:20px;height:20px}
   #settingsPanel,#installHelp {margin:auto auto 0;width:100%;max-width:none;max-height:88dvh;overscroll-behavior:contain;padding:16px 18px calc(22px + env(safe-area-inset-bottom));border-radius:20px 20px 0 0}
