@@ -44,6 +44,8 @@
   function find() {
     let input;
     if (radar) {
+      const tab=document.body.dataset.screen;
+      if(tab==='learn' || tab==='me')document.querySelector('[data-screen-link="repos"]').click();
       input = el('projectRadarView').hidden ? el('q') : el('projectSearch');
     } else if (document.body.dataset.view === 'search') {
       if (el('searchPanel').hidden) el('editSearch').click();
@@ -84,5 +86,5 @@
     try {await installPrompt.prompt(); await installPrompt.userChoice}
     finally {installPrompt = null}
   };
-  window.addEventListener('appinstalled', () => {install.hidden = true});
+  window.addEventListener('appinstalled', () => {install.hidden = true; if (el('myInstall')) el('myInstall').hidden=true});
 })();

@@ -3,7 +3,7 @@
 "use strict";
 var $=function(id){return document.getElementById(id);};
 var store={get:function(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d;}catch(e){return d;}},set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}};
-var state={data:null,category:"all",query:"",sort:"study",favorites:(function(v){return Array.isArray(v)?v:[];})(store.get("project-radar-favorites",[])),statuses:(function(v){return v&&typeof v==="object"&&!Array.isArray(v)?v:{};})(store.get("project-radar-statuses",{})),view:"all",activityFilter:"all",languageFilter:"all",starsMin:0,statusFilter:"all",pageSize:24,aiTarget:null,aiCard:null,aiHome:null,busy:false,summaryCache:store.get("project-radar-ai-cache",{})};
+var state={fetching:false,data:null,category:"all",query:"",sort:"study",favorites:(function(v){return Array.isArray(v)?v:[];})(store.get("project-radar-favorites",[])),statuses:(function(v){return v&&typeof v==="object"&&!Array.isArray(v)?v:{};})(store.get("project-radar-statuses",{})),view:"all",activityFilter:"all",languageFilter:"all",starsMin:0,statusFilter:"all",pageSize:24,aiTarget:null,aiCard:null,aiHome:null,busy:false,summaryCache:store.get("project-radar-ai-cache",{})};
 var esc=function(v){return String(v==null?"":v).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});};
 var fmt=function(n){return Number(n||0).toLocaleString("zh-CN");};
 var daysSince=function(v){if(!v)return null;var d=new Date(v);return isNaN(d.getTime())?null:Math.max(0,Math.floor((Date.now()-d.getTime())/86400000));};
@@ -18,6 +18,7 @@ const notebook=store.get(labKey,{});
 const asRecord=v=>v && typeof v==='object' && !Array.isArray(v) ? v : {};
 const notes=asRecord(notebook?.notes), values=asRecord(notebook?.values);
 const params=new URLSearchParams(location.search);
+const phone=window.matchMedia('(max-width: 760px)');
 const panels={reading:'labReading',sim:'labSim',mit:'labMit',notes:'labNotes'};
 const guide=$('studyGuide');
 const panelButtons=guide.querySelectorAll('[data-lab]');
@@ -116,7 +117,16 @@ function saveGuide(){
 function updateProgress(){
   const count = stage.steps.filter((_,i)=>progress[stage.id+i]===true).length;
   $('studyCount').textContent = count+' / '+stage.steps.length+' 项';
+  $('studyProgress').max=stage.steps.length;
   $('studyProgress').value = count;
+  $('stagePosition').textContent='第 '+(Study.stages.indexOf(stage)+1)+' / '+Study.stages.length+' 阶段';
+  $('stageName').textContent=stage.name;
+  $('resumeTitle').textContent=stage.name;
+  $('stageMeter').innerHTML=Study.stages.map(s=>{
+    const done=s.steps.filter((_,i)=>progress[s.id+i]===true).length;
+    return '<span class="'+(s===stage?'current':'')+'"><i style="width:'+100*done/s.steps.length+'%"></i></span>';
+  }).join('');
+  $('resumeCount').textContent=count+' / '+stage.steps.length+' 项';
   const pending=stage.steps.findIndex((_,i)=>progress[stage.id+i]!==true);
   $('taskHeading').textContent=pending<0?'本阶段已完成':'验收清单';
   $('studySteps').querySelectorAll('label').forEach((row,i)=>row.classList.toggle('next-step',i===pending));
@@ -133,8 +143,12 @@ function showGuide(){
   ).join('');
   $('studyTitle').textContent=stage.title;
   $('studyIntro').textContent=stage.intro;
+  const taskText=(text,i)=>{
+    if(i===0 && stage.id==='buck')return '推导两条状态方程<span class="equations"><span>L · di<sub>L</sub>/dt = D · V<sub>in</sub> − v<sub>o</sub></span><span>C · dv<sub>o</sub>/dt = i<sub>L</sub> − v<sub>o</sub>/R</span></span>';
+    return esc(text).replace(/(\d) (μH|μF|V|A|Ω|kHz|W)(?=[^a-zA-Z]|$)/g,'$1&nbsp;$2');
+  };
   $('studySteps').innerHTML=stage.steps.map((text,i)=>
-    `<label><input type="checkbox" data-step="${i}" ${progress[stage.id+i]===true?'checked':''}><span>${text}</span></label>`
+    `<label><input type="checkbox" data-step="${i}" ${progress[stage.id+i]===true?'checked':''}><span>${taskText(text,i)}</span></label>`
   ).join('');
   showLab();
   $('studyFocus').textContent=stage.name+' · 推荐项目';
@@ -155,7 +169,12 @@ function chooseStage(target){
   stage=target;
   saveGuide();
   showGuide();
-  $('studyTabs').querySelector('[aria-pressed=true]').focus({preventScroll:true});
+  if(phone.matches){
+    $('stageMenu').setAttribute('aria-expanded','false');
+    $('studyTabs').classList.toggle('expanded',false);
+    $('stageMenu').focus({preventScroll:true});
+    window.scrollTo(0,0);
+  }else $('studyTabs').querySelector('[aria-pressed=true]').focus({preventScroll:true});
   state.sort='study';
   $('projectSort').value='study';
   state.pageSize=24;
@@ -212,7 +231,7 @@ function renderProjects(){
     : "发现分依据仓库元数据估算。复现前请核对依赖、版本和许可证。";
   if(studying && !matched)$("studyFocus").textContent="全部筛选结果";
   $("projectGrid").innerHTML=visible.length?visible.map(card).join(""):'<div class="project-empty">当前没有匹配项目。可以更换领域、搜索词或收藏筛选。</div>';$("projectCount").textContent=fmt(list.length)+" 个项目"+(visible.length<list.length?" · 当前显示 "+visible.length:"");$("projectLoadMore").hidden=visible.length>=list.length;$("projectLoadMore").textContent="继续加载 · 剩余 "+fmt(list.length-visible.length);$("projectStats").innerHTML='<span class="project-stat"><b>'+fmt(state.data.repository_count||0)+'</b>候选仓库</span><span class="project-stat"><b>'+fmt(state.data.category_count||6)+'</b>技术领域</span><span class="project-stat"><b>'+esc(state.data.report_date||"等待采集")+'</b>最近采集日期</span><span class="project-stat"><b>'+fmt(state.favorites.length)+'</b>本地收藏</span>';$("projectGrid").querySelectorAll("[data-fav]").forEach(function(b){b.onclick=function(){var id=b.dataset.fav;state.favorites=state.favorites.indexOf(id)>=0?state.favorites.filter(function(x){return x!==id;}):state.favorites.concat([id]);store.set("project-radar-favorites",state.favorites);renderProjects();};});$("projectGrid").querySelectorAll("[data-status]").forEach(function(s){s.onchange=function(){state.statuses[s.dataset.status]=s.value;store.set("project-radar-statuses",state.statuses);if(state.view==="learning" || state.statusFilter!=="all")renderProjects();};});$("projectGrid").querySelectorAll("[data-ai]").forEach(function(b){b.onclick=function(){openAI(b.dataset.ai,b.closest(".project-card"));};});}
-function syncViewButtons(){$("projectFavorites").classList.toggle("active",state.view==="favorites");$("projectFavorites").setAttribute("aria-pressed",state.view==="favorites"?"true":"false");$("projectLearning").classList.toggle("active",state.view==="learning");$("projectLearning").setAttribute("aria-pressed",state.view==="learning"?"true":"false");}function setView(v){if(v!=="power"&&v!=="projects")v="power";try{localStorage.setItem("power-radar-active-view",v);}catch(e){}var power=$("powerRadarView"),projects=$("projectRadarView");power.hidden=v!=="power";projects.hidden=v!=="projects";power.style.display=v==="power"?"block":"none";projects.style.display=v==="projects"?"block":"none";document.querySelectorAll("[data-radar-view]").forEach(function(b){var active=b.dataset.radarView===v;b.classList.toggle("active",active);b.setAttribute("aria-pressed",active?"true":"false");});if(v==="projects"&&!state.data)loadProjects();}async function loadProjects(){parkAI();$("projectGrid").innerHTML='<div class="project-empty">正在读取项目数据…</div>';try{var r=await fetch("./data/projects/latest.json?ts="+Date.now(),{cache:"no-store"});if(!r.ok)throw new Error("HTTP "+r.status);state.data=await r.json();renderCategories();renderProjects();$("projectScanTime").textContent=state.data.scanned_at?new Date(state.data.scanned_at).toLocaleString("zh-CN"):"等待首次自动采集";}catch(e){$("projectGrid").innerHTML='<div class="project-empty">项目数据读取失败：'+esc(e.message)+'</div>';}}
+function syncViewButtons(){$("projectFavorites").classList.toggle("active",state.view==="favorites");$("projectFavorites").setAttribute("aria-pressed",state.view==="favorites"?"true":"false");$("projectLearning").classList.toggle("active",state.view==="learning");$("projectLearning").setAttribute("aria-pressed",state.view==="learning"?"true":"false");}function setView(v){if(v!=="power"&&v!=="projects")v="power";try{localStorage.setItem("power-radar-active-view",v);}catch(e){}var power=$("powerRadarView"),projects=$("projectRadarView");power.hidden=v!=="power";projects.hidden=v!=="projects";power.style.display=v==="power"?"block":"none";projects.style.display=v==="projects"?"block":"none";document.querySelectorAll("[data-radar-view]").forEach(function(b){var active=b.dataset.radarView===v;b.classList.toggle("active",active);b.setAttribute("aria-pressed",active?"true":"false");});if(v==="projects"&&!state.data)loadProjects();}async function loadProjects(){if(state.fetching)return;state.fetching=true;parkAI();$("projectGrid").innerHTML='<div class="project-empty">正在读取项目数据…</div>';try{var r=await fetch("./data/projects/latest.json?ts="+Date.now(),{cache:"no-store"});if(!r.ok)throw new Error("HTTP "+r.status);state.data=await r.json();renderCategories();renderProjects();$("projectScanTime").textContent=state.data.scanned_at?new Date(state.data.scanned_at).toLocaleString("zh-CN",{timeZone:"Asia/Shanghai",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hour12:false}):"等待首次自动采集";}catch(e){$("projectGrid").innerHTML='<div class="project-empty">项目数据读取失败：'+esc(e.message)+'</div>';}finally{state.fetching=false;}}
 async function getReadme(r){
 var parts=String(r.full_name||"").split("/");
 if(parts.length!==2)throw new Error("仓库地址格式无效");
@@ -333,6 +352,7 @@ async function analyze(){
 document.querySelectorAll("[data-radar-view]").forEach(function(b){b.onclick=function(){setView(b.dataset.radarView);
 window.scrollTo?.(0,0);
 const link=new URL(location.href);
+link.searchParams.delete('tab');
 if(link.searchParams.has('view')){
   link.searchParams.set('view',b.dataset.radarView);
   history.replaceState(null,"",link);
@@ -345,7 +365,71 @@ $("projectLearning").onclick=function(){state.view=state.view==="learning"?"all"
 $("projectReload").onclick=loadProjects;
 $('projectCloseAI').onclick=()=>{state.aiCard?.querySelector('[data-ai]')?.focus({preventScroll:true});$('projectAI').hidden=true;parkAI();state.aiTarget=null;state.aiCard=null;};
 $('projectGenerateSummary').onclick=analyze;
-$("projectLanguageFilter").onchange=function(e){state.languageFilter=e.target.value;state.pageSize=24;renderProjects();};$("projectActivityFilter").onchange=function(e){state.activityFilter=e.target.value;state.pageSize=24;renderProjects();};$("projectStarsFilter").onchange=function(e){state.starsMin=Number(e.target.value)||0;state.pageSize=24;renderProjects();};$("projectStatusFilter").onchange=function(e){state.statusFilter=e.target.value;state.pageSize=24;renderProjects();};$("projectClearFilters").onclick=function(){state.category="all";state.query="";state.languageFilter="all";state.activityFilter="all";state.starsMin=0;state.statusFilter="all";state.view="all";state.sort="study";state.pageSize=24;$("clearProjectSearch").hidden=true;$("projectSearch").value="";$("projectLanguageFilter").value="all";$("projectActivityFilter").value="all";$("projectStarsFilter").value="0";$("projectStatusFilter").value="all";$("projectSort").value="study";syncViewButtons();renderCategories();renderProjects();};$("projectLoadMore").onclick=function(){state.pageSize+=24;renderProjects();};$("studyJump").onclick=function(){$("projectClearFilters").click();};
+$("projectLanguageFilter").onchange=function(e){state.languageFilter=e.target.value;state.pageSize=24;renderProjects();};$("projectActivityFilter").onchange=function(e){state.activityFilter=e.target.value;state.pageSize=24;renderProjects();};$("projectStarsFilter").onchange=function(e){state.starsMin=Number(e.target.value)||0;state.pageSize=24;renderProjects();};$("projectStatusFilter").onchange=function(e){state.statusFilter=e.target.value;state.pageSize=24;renderProjects();};$("projectClearFilters").onclick=function(){state.category="all";state.query="";state.languageFilter="all";state.activityFilter="all";state.starsMin=0;state.statusFilter="all";state.view="all";state.sort="study";state.pageSize=24;$("clearProjectSearch").hidden=true;$("projectSearch").value="";$("projectLanguageFilter").value="all";$("projectActivityFilter").value="all";$("projectStarsFilter").value="0";$("projectStatusFilter").value="all";$("projectSort").value="study";syncViewButtons();renderCategories();renderProjects();};$("projectLoadMore").onclick=function(){state.pageSize+=24;renderProjects();};
 var savedRadar="projects";try{var storedRadar=localStorage.getItem("power-radar-active-view");if(storedRadar==="projects"||storedRadar==="power")savedRadar=storedRadar;}catch(e){}const requested=params.get('view');
-setView(["power","projects"].includes(requested)?requested:savedRadar);
+const initial=["power","projects"].includes(requested)?requested:savedRadar;
+setView(initial);
+
+// Mobile tabs reuse the existing project filters, labs and news views.
+const destinations=['learn','repos','news','me'];
+const links=[...document.querySelectorAll('[data-screen-link]')];
+const positions={};
+let active;
+function mobileHome(){
+  $('favTotal').textContent=state.favorites.length;
+  $('learnTotal').textContent=Object.values(state.statuses).filter(v=>v==='learning'||v==='done').length;
+}
+function switchScreen(name,remember=true,reset=false){
+  if(!destinations.includes(name))name='learn';
+  if(active && active!==name)positions[active]=window.scrollY;
+  const mode=name==='news'?'power':'projects';
+  if($('powerRadarView').hidden!==(mode!=='power'))setView(mode);
+  if(name==='me')mobileHome();
+  document.body.dataset.screen=name;
+  links.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.screenLink===name)));
+  if(remember){
+    const url=new URL(location.href);
+    url.searchParams.set('view',mode);
+    url.searchParams.set('tab',name);
+    url.searchParams.delete('panel');
+    url.hash='';
+    history.replaceState(null,'',url);
+    window.scrollTo(0,reset||active===name?0:positions[name]||0);
+  }
+  active=name;
+}
+function syncScreen(){
+  if(!phone.matches){
+    active=null;
+    delete document.body.dataset.screen;
+    return;
+  }
+  const url=new URL(location.href);
+  const tab=url.searchParams.get('tab');
+  const target=$('powerRadarView').hidden
+    ? (url.hash==='#studyFocus'?'repos':tab==='news'?'learn':tab) : 'news';
+  switchScreen(target,false);
+}
+links.forEach(b=>b.onclick=()=>switchScreen(b.dataset.screenLink));
+phone.addEventListener('change',syncScreen);
+syncScreen();
+$('stageMenu').onclick=()=>{
+  const open=$('stageMenu').getAttribute('aria-expanded')!=='true';
+  $('stageMenu').setAttribute('aria-expanded',String(open));
+  $('studyTabs').classList.toggle('expanded',open);
+};
+$('studyJump').onclick=e=>{
+  $('projectClearFilters').click();
+  if(phone.matches){e.preventDefault();switchScreen('repos',true,true);}
+};
+$('resumeCourse').onclick=()=>switchScreen('learn',true,true);
+$('openNotes').onclick=()=>{switchScreen('learn',true,true);showPanel('notes',true)};
+function openProjects(which){
+  $('projectClearFilters').click();
+  $(which).click();
+  switchScreen('repos',true,true);
+}
+$('showFavorites').onclick=()=>openProjects('projectFavorites');
+$('showLearning').onclick=()=>openProjects('projectLearning');
+$('myInstall').onclick=()=>$('pwaInstall').click();
 })();
