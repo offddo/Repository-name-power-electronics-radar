@@ -12,6 +12,13 @@ assert.ok(!ids.includes('themeToggle'));
 for (const name of ['github-trending','Repository-name-power-electronics-radar']) {
   assert.ok(html.includes('https://offddo.github.io/'+name+'/'));
 }
+// A secondary link in the personal panel does not replace the global switcher.
+const switcher = html.match(/<nav class="sites"[^>]*>([\s\S]*?)<\/nav>/)?.[1] || '';
+assert.ok(switcher.includes('href="https://offddo.github.io/github-trending/"'));
+assert.equal((switcher.match(/<a /g)||[]).length,2);
+const mobile = read('assets/mobile.css');
+assert.doesNotMatch(mobile,/\.sites(?:\s+a(?::not\(\[aria-current\]\))?)?\s*\{[^}]*display\s*:\s*none/i,
+  'Mobile must keep both site links visible');
 for (const file of html.matchAll(/<(?:script|link)[^>]+(?:src|href)="(\.\/[^"]+)"/g)) {
   assert.ok(read('sw.js').includes(file[1]),file[1]);
   const path=file[1].split('?')[0];
